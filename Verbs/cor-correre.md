@@ -34,7 +34,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | coreva | u curüü / sum curüü (da/f) | eva corüü / seva corüü |
 | *ti* | ta corevat | te curüü / ta se(t) curüü (da/f) | ta evat corüü / ta sevat corüü |
-| *le / lü* | la/al coreva | la curüü / l’è curüü (da/f) | l’eva corüü (da) |
+| *le / lü* | la/al coreva | l’a curüü / l’è curüü (da/f) | l’eva corüü (da) |
 | *nüm* | corevum | em curüü / sem curüü | evum corüü / sevum corüü |
 | *vialtri* | corevuf | ii curüü / sii curüü | evuf corüü / sevuf corüü |
 | *lur* | i corevan | ia (n) curüü / ié curüü | i evan corüü / i eva corüü |

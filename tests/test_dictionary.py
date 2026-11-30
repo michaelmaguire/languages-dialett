@@ -163,6 +163,31 @@ def test_verbs_show_three_forms():
     report(bad, "verbs without their 1st singular and participle")
 
 
+def test_verb_forms_without_page():
+    """A form in etc/verb_forms_without_page.csv is shown in the dictionary without † and its verb has no
+    verb page (owner, 2026-11-30: possi of pusà, which the dictionary showed as the predicted pusi †)."""
+    from conftest import CLDF, VERBS
+    entries = {e["ID"]: e for e in read_csv(CLDF / "entries.csv")}
+    cells = {(entries[p["Entry_ID"]]["Headword"], p["Tense"], p["Person"]): p for p in read_csv(CLDF / "paradigms.csv")
+             if not entries[p["Entry_ID"]]["Conjugation_Class"]}
+    titles = {re.sub(r" †$", "", re.search(r"^# (.+)$", p.read_text(encoding="utf-8"), flags=re.M).group(1))
+              for p in VERBS.glob("*.md") if p.name != "README.md"}
+    labels = {}
+    for r in lookup_rows("dialett.md"):
+        labels.setdefault(headword(r["_head"]), []).extend(re.findall(r"\*(v\.[^*]*)\*", r["_head"]))
+    bad = []
+    for r in read_csv(ETC / "verb_forms_without_page.csv"):
+        p = cells.get((r["Headword"], r["Tense"], r["Person"]))
+        if not p or p["Form"] != r["Form"] or p["Status"] != "attested":
+            bad.append(f"{r['Headword']}: {r['Form']!r} is not an attested form in cldf/paradigms.csv")
+        if r["Headword"] in titles:
+            bad.append(f"{r['Headword']}: has a verb page")
+        if (r["Tense"], r["Person"]) == ("presente", "1s") and not any(
+                re.match(rf"v\. \({re.escape(r['Form'])},", lab) for lab in labels.get(r["Headword"], [])):
+            bad.append(f"{r['Headword']}: the dictionary shows {labels.get(r['Headword'])}, not {r['Form']!r}")
+    report(bad, "verb forms without a page not shown as agreed")
+
+
 def test_no_doubled_to():
     """English verbs are 'to …' once ('to to arrive', 2026-10-28)."""
     bad = [f"{p}: {l[:80]}" for p in PAGES for l in (DICT / p).read_text().splitlines() if re.search(r"\bto to\b", l)]

@@ -8,9 +8,9 @@ Tutto ciò che nelle pagine generate non è preso direttamente da un documento d
 |---|---|
 | [† Infiniti dialettali dedotti](#infiniti-dedotti) | 56 |
 | [† Forme verbali dedotte](#forme-verbali-dedotte) | 7780 |
-| [† Italiano aggiunto agli elenchi solo in dialetto](#italiano-aggiunto) | 2 |
+| [† Italiano aggiunto agli elenchi solo in dialetto](#italiano-aggiunto) | 7 |
 | [Domande aperte](#domande-aperte) | 8 |
-| [Grafie preferite](#grafie-preferite) | 56 |
+| [Grafie preferite](#grafie-preferite) | 57 |
 | [† Parole nei nomi degli argomenti non trovate nel corso](#nomi-degli-argomenti) | 6 |
 | [⚠ Estrazioni incerte](#estrazioni-incerte) | 7 |
 
@@ -55,6 +55,7 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | ier · ièr | ieri | yesterday |
 | istaa · isctaa | estate | summer |
 | italian · itaglian | italiano | Italian |
+| kifer · chifer · chifar | cornetto | croissant |
 | lacc · latt | latte | milk |
 | lavurà · laurà | lavorare | to work |
 | lünedi · lünedì | lunedì | Monday |
@@ -306,6 +307,11 @@ Queste parole compaiono nelle lezioni solo in dialetto, in elenchi sotto un tito
 |---|---|---|---|
 | interessant | interessante | interesting, exciting | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
 | remignaga | albicocca | apricot | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
+| mica | pagnotta | loaf | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
+| nuschifer | cornetto alle noci | nut croissant | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
+| pagnota | pagnotta | loaf | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
+| sciavata | ciabatta (pane) | ciabatta (bread) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
+| treza | treccia (pane) | plaited loaf | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
 
 ## Nomi degli argomenti
 

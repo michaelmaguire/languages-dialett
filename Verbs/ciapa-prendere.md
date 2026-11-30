@@ -34,7 +34,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | ciapava | u ciapaa | eva ciapaa |
 | *ti* | ta ciapavat | te ciapaa | ta evat ciapaa |
-| *le / lü* | la/al ciapava | la ciapaa | l’eva ciapaa |
+| *le / lü* | la/al ciapava | l’a ciapaa | l’eva ciapaa |
 | *nüm* | ciapavum | em ciapaa | evum ciapaa |
 | *vialtri* | ciapavuf | ii ciapaa | evuf ciapaa |
 | *lur* | i ciapavan | ia (n) ciapaa | i evan ciapaa |

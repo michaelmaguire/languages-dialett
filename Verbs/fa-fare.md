@@ -36,7 +36,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | fava | u fai | eva fai (a) |
 | *ti* | ta favat | te fai | ta evat fai (a) |
-| *le / lü* | la/al fava | la fai | l’eva fai (a) |
+| *le / lü* | la/al fava | l’a fai | l’eva fai (a) |
 | *nüm* | favum | em fai | evum fai |
 | *vialtri* | favuf | ii fai | evuf fai |
 | *lur* | i favan | ia (n) fai | i evan fai |

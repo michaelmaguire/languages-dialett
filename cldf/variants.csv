@@ -106,6 +106,8 @@ ier-ier,ier,ièr,spelling,accepted,"Claude: all these spellings occur in the Rö
 in-gir-ticinese-2-in-gir,in-gir-ticinese,"in gir,",typo,typo,Claude inferred: trailing comma from the poem line; decided 2026-10-14,2025-02-20-1019-poesie-in-dialetto[l.7]
 istaa-isctaa,istaa,isctaa,spelling,accepted,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted",2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.86];2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.42]
 italian-itaglian,italian,itaglian,spelling,accepted,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted",2024-01-29-2020-il-condizionale-presente[l.47]
+kifer-chifar,kifer,chifar,spelling,accepted,"Claude: kifer in frasi fai 1 (l.80), chifer in lesson 7 (l.17), chifar in varie situazioni (l.103); all accepted",owner-notes[l.46]
+kifer-chifer,kifer,chifer,spelling,accepted,"Claude: kifer in frasi fai 1 (l.80), chifer in lesson 7 (l.17), chifar in varie situazioni (l.103); all accepted",owner-notes[l.46]
 l-ai-l-ai,ai,l'ai,article,accepted,the form written in the source,owner-notes[l.2]
 l-altrer-l-altrer,altrer,l’altrèr,article,accepted,the form written in the source,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.36]
 l-an-l-an,an,l’an,article,accepted,the form written in the source,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.40]

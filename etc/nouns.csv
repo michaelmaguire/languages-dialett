@@ -274,7 +274,6 @@ rogn,padèla,f,,,Claude inferred: best guess from the Italian (padella); the sou
 rogn,padelin,m,,,Claude inferred: best guess from the Italian (padellino); the source gives no article
 basso-ceresio,pagüra,f,,,"Claude inferred: the gender from the texts: “la pagüra”, 2025-09-17-0933-Fregüi da vita dal Mendrisiòtt.docx[l.25]"
 rogn,pala,f,,,Claude inferred: best guess from the Italian (badile); the source gives no article
-ticinese,pan,m,,,"Claude inferred: the gender from the texts: “un pan”, 2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx[l.26]"
 basso-ceresio,panetee,m,,,"Claude inferred: the gender from the texts: “al panetee”, 2023-03-14-1034-cors da dialet da Rögn 9a leziun.docx[l.108]"
 basso-ceresio,pantoful,f,pantoful,,Claude inferred: best guess from the Italian (pantofole); the source gives no article; the source gives the plural
 basso-ceresio,pantrid,m,,,Claude inferred: best guess from the Italian (pane cotto); the source gives no article
@@ -453,3 +452,10 @@ basso-ceresio,sfett,m,,,"Claude inferred: il taglio, m.; no article in the sourc
 rogn,dopumescdì,m,dopumescdì,,"Claude inferred: il pomeriggio, as dopudiscnà (owner’s notes, 2026-11-10)"
 rogn,tapa,f,,,"Claude inferred: la tappa (owner’s notes, 2026-11-10)"
 rogn,uscida,f,,,"Claude inferred: l’uscita (owner’s notes, 2026-11-10)"
+rogn,lapis,m,lapis,,"Claude inferred: masculine, as un/al lapis in a Biasca text (testi dal Burghett di Biasca); plural a best guess"
+rogn,kifer,m,kifer,,"Claude inferred: masculine, as un kifer (frasi fai 1, l.80) and al chifer (lesson 7, l.17); plural a best guess"
+rogn,pagnota,f,,,"Claude inferred: feminine as the Italian pagnotta (lesson 7, l.17)"
+rogn,mica,f,,,"Claude inferred: feminine from the form; Gaggini glosses mica as pagnotta (lesson 7, l.17)"
+rogn,sciavata,f,,,"Claude inferred: la sciavata in the list (lesson 7, l.17)"
+rogn,treza,f,,,"Claude inferred: la treza in the list (lesson 7, l.17)"
+rogn,nuschifer,m,nuschifer,,"Claude inferred: al nuschifer in the list (lesson 7, l.17)"

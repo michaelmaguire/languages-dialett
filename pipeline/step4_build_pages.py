@@ -265,6 +265,10 @@ def drop_particle(form, particles):
 def shown_form(name, tense, form, manual):
     """A verb form as the pages show it, so that the lexicon cites its source under the same spelling."""
     form = clitic_order(form)
+    if tense == "passato prossimo":
+        # the auxiliary written as one word with its clitic, la fai: a typo for l’a fai (owner, 2026-11-30);
+        # a pronoun after la (la sa, la ga, la s’è) is the subject clitic and stays
+        form = re.sub(r"^la\s+(?!(?:sa|ga|ma|ta)\b|s['’]|gh['’]|è\b)(?=\w)", "l’a ", form)
     if tense == "condizionale presente":
         form = join_endings(form).lower()
     m = manual.get(key(name), {})

@@ -51,7 +51,7 @@
 |---|---|---|
 | *mi* | u ciapaa | eva ciapaa |
 | *ti* | te ciapaa | ta evat ciapaa |
-| *le / lü* | la ciapaa | l’eva ciapaa |
+| *le / lü* | l’a ciapaa | l’eva ciapaa |
 | *nüm* | em ciapaa | evum ciapaa |
 | *vialtri* | ii ciapaa | evuf ciapaa |
 | *lur* | ia (n) ciapaa | i evan ciapaa |

@@ -19,7 +19,7 @@
         {
             "rdf:about": "git@github.com:michaelmaguire/languages-dialett",
             "rdf:type": "prov:Entity",
-            "dc:created": "f303d9a",
+            "dc:created": "b6cdc6c",
             "dc:title": "Repository"
         }
     ],
@@ -38,7 +38,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 1571,
+            "dc:extent": 1585,
             "tableSchema": {
                 "columns": [
                     {
@@ -213,7 +213,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 1626,
+            "dc:extent": 1641,
             "tableSchema": {
                 "columns": [
                     {
@@ -384,7 +384,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 1268,
+            "dc:extent": 1269,
             "tableSchema": {
                 "columns": [
                     {
@@ -711,7 +711,7 @@
             "url": "media.csv"
         },
         {
-            "dc:extent": 307,
+            "dc:extent": 309,
             "tableSchema": {
                 "columns": [
                     {
@@ -779,7 +779,7 @@
             "url": "variants.csv"
         },
         {
-            "dc:extent": 10132,
+            "dc:extent": 10133,
             "tableSchema": {
                 "columns": [
                     {

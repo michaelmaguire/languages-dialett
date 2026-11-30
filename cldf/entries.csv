@@ -1,6 +1,7 @@
 ID,Language_ID,Headword,Part_Of_Speech,Variant_Of,Feminine_Of,Base_Verb,Conjugation_Class,Gender,Plural,Feminine,Feminine_Status,Masculine_Status,Auxiliary,Status,Comment,Note,Note_English,Source
 01-01-2024,rogn,01-01-2024,,,,,,,,,,,,rejected,"Claude inferred: NUVANT'ANN, the date line of the text, not a word; decided 2026-10-14",,,2025-04-12-1249-nuvant-ann[l.62]
 a-denta-ticinese,ticinese,"a, denta",preposition,,,,,,,,,,,accepted,,,,owner-spreadsheet
+a-l-inizi,rogn,a l'inizi,adverb,,,,,,,,,,,accepted,,,,owner-notes[l.48]
 a-n-gran-ticinese,ticinese,a ’n gran,,,,,,,,,,,,rejected,"Claude inferred: fragment of a line of poetry, not a dictionary word; decided 2026-10-14",,,2025-02-20-1019-poesie-in-dialetto[l.18]
 a-pena-duma-ticinese,ticinese,"a pena, dumà",adverb,,,,,,,,,,,accepted,,,,owner-spreadsheet
 a-pena-ticinese,ticinese,a pena,adverb,,,,,,,,,,,accepted,,,,owner-spreadsheet
@@ -117,6 +118,7 @@ blo,rogn,blö,adjective,,,,,,,blö,inferred,attested,,accepted,,,,2023-01-30-000
 blusc,rogn,blusc,noun,,,,,f,blusc,,,,,accepted,,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.63]
 boca,rogn,boca,noun,,,,,f,bocc,,,,,accepted,,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.95];2025-02-20-1019-poesie-in-dialetto[l.15]
 bocc-ticinese,ticinese,böcc,noun,,,,,m,böcc,,,,,accepted,"Claude inferred: Italian misspelt ""bucco"" in the spreadsheet; decided 2026-10-14",,,owner-spreadsheet
+bofa,rogn,bofà,verb,,,,,,,,,,,accepted,,,,owner-notes[l.51]
 bona-sirada-ticinese,ticinese,bóna sirada,interjection,,,,,,,,,,,accepted,,,,owner-spreadsheet
 bonisim-ticinese,ticinese,bonisim,adjective,,,,,,,bonisima,inferred,attested,,accepted,,,,owner-spreadsheet
 bota-basso-ceresio,basso-ceresio,bôta,noun,,,,,f,bôt,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.95]
@@ -250,6 +252,7 @@ cita,rogn,cità,noun,,,,,f,cità,,,,,accepted,,,,2025-02-28-1445-brevi-frasi[l.5
 citadin,rogn,citadin,noun,,,,,m,citadin,,,,,accepted,,,,2025-10-21-1500-articolo-cdt[l.27]
 ciudin-basso-ceresio,basso-ceresio,ciudin,noun,,,,,m,ciudin,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.252]
 ciuff-basso-ceresio,basso-ceresio,ciüff,noun,,,,,m,ciüff,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.280]
+ciulaa,rogn,ciulaa,adjective,,,,,,,ciulada,inferred,attested,,accepted,,,,owner-notes[l.50]
 classeur,rogn,classeur,noun,,,,,m,classeur,,,,,accepted,,,,owner-notes[l.4]
 coa,rogn,coa,noun,,,,,f,co,,,,,accepted,,,,2025-02-28-1445-brevi-frasi[l.176]
 colic,rogn,colic,noun,,,,,f,colic,,,,,accepted,,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.57]
@@ -607,6 +610,7 @@ irregolari,rogn,irregolari.,,,,,,,,,,,,rejected,"Claude inferred: ""irregolari."
 istaa,rogn,istaa,noun,,,,,f,ista,,,,,accepted,,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.86];2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.42]
 italia,rogn,Italia,proper noun,,,,,,,,,,,accepted,,,,2025-02-28-1445-brevi-frasi[l.65]
 italian,rogn,italian,adjective,,,,,,,italiana,attested,attested,,accepted,,,,2024-01-29-2020-il-condizionale-presente[l.47]
+kifer,rogn,kifer,noun,,,,,m,kifer,,,,,accepted,,,,owner-notes[l.46]
 l-e-nai-ticinese,ticinese,l’è nai,phrase,,,,,,,,,,,accepted,,,,2025-02-20-1019-poesie-in-dialetto[l.4]
 l-e-pu-bianch-ticinese,ticinese,"l’è pü bianch,",,,,,,,,,,,,rejected,Claude inferred: fragment of a line of poetry cut mid-sentence; decided 2026-10-14,,,2025-02-20-1019-poesie-in-dialetto[l.25]
 l-e-sofic,rogn,l’è sofic,phrase,,,,,,,,,,,accepted,,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.71]
@@ -619,6 +623,7 @@ lacc,rogn,lacc,noun,,,,,m,lacc,,,,,accepted,,,,2025-02-28-1445-brevi-frasi[l.79]
 lacc-latte-basso-ceresio,basso-ceresio,lacc - latte,,,,,,,,,,,,rejected,"Claude inferred: a pronunciation note from the Gaggini list (cc is always soft), not a pair; decided 2026-10-14",,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.31]
 ladru,rogn,ladru,noun,,,,,m,ladri,,,,,accepted,,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.138]
 lampada,rogn,lampada,noun,,,,,f,lampad,,,,,accepted,,,,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.31]
+lapis,rogn,lapis,noun,,,,,m,lapis,,,,,accepted,,,,owner-notes[l.43]
 laras,rogn,laras,noun,,,,,m,laras,,,,,accepted,,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.11]
 larg,rogn,larg,adjective,,,,,,,larga,inferred,attested,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.5]
 lasa,rogn,lasà,verb,,,,1st conjugation,,,,,,vegh,inferred,"Claude, from the translated sentences (2026-10-28): lasa (imperative), lasaa; infinitive inferred",,,2026-10-27-1006-la-spesa-che-non-ti-aspetti;2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi
@@ -767,6 +772,8 @@ mia-setimana,rogn,mia setimana,noun,,,,,f,mi setiman,,,,,accepted,"Owner: checke
 mia-sicur,rogn,mia sicür,adjective,,,,,,,mia sicüra,attested,attested,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.78]
 mia-simil,rogn,mia simil,adjective,,,,,,,mia simila,attested,attested,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.57]
 mia-ticinese,ticinese,mia,adverb,,,,,,,,,,,accepted,,,,owner-spreadsheet
+mica,rogn,mica,noun,,,,,f,micc,,,,,accepted,,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17]
+micheta,rogn,micheta,noun,,,,,f,michett,,,,,accepted,,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.18]
 miee,rogn,miée,noun,,,,,f,miée,,,,,accepted,,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.32]
 miglio-ticinese,ticinese,miglio,noun,,,,,m,miglio,,,,,accepted,"Claude inferred: Italian misspelt ""millione"" in the spreadsheet; decided 2026-10-14",,,owner-spreadsheet
 migliur,rogn,migliur,adjective,,,,,,,migliura,attested,attested,,accepted,,,,2024-11-18-1837-domande-di-vario-tipo[l.134]
@@ -862,6 +869,7 @@ numm,rogn,nümm,pronoun,,,,,,,,,,,accepted,,,,2024-08-20-1910-frasi-fai-1-copia[
 nuri-basso-ceresio,basso-ceresio,nüri,noun,,,,,f,nüri,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.180]
 nurmal,rogn,nurmal,adjective,,,,,,,nurmala,inferred,attested,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.58]
 nus-nos,rogn,nus – nos,noun,,,,,f,nus – nos,,,,,accepted,,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.17]
+nuschifer,rogn,nuschifer,noun,,,,,m,nuschifer,,,,,accepted,,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17]
 nuvant-ann,rogn,nUVANT’ANN,,,,,,,,,,,,rejected,"Claude inferred: NUVANT'ANN, the title of the text, not a dictionary word; decided 2026-10-14",,,2025-04-12-1249-nuvant-ann[l.1]
 nuvembar-ticinese,ticinese,nuvembar,noun,,,,,m,nuvembar,,,,,accepted,,,,owner-spreadsheet
 o-ticinese,ticinese,o,conjunction,,,,,,,,,,,accepted,,,,owner-spreadsheet
@@ -883,11 +891,12 @@ padrun,rogn,padrun,noun,,,,,m,padrun,,,,,accepted,,,,2024-05-29-1014-frasi-fatte
 paes,rogn,paes,noun,,,,,m,paes,,,,,accepted,,,,2024-05-29-1014-frasi-fatte[l.180]
 paesan,rogn,paesan,noun,,,,,m,paesan,,,,,accepted,,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.111]
 paga,rogn,pagà,verb,,,,1st conjugation,,,,,,vegh,accepted,frasi fai: 'a mia pagà',Dal latino PACARE «pacificare»: pagando si mette in pace il creditore. †,From Latin PACARE ‘pacify’: paying settles the creditor. †,2024-01-29-2020-il-condizionale-presente
+pagnota,rogn,pagnota,noun,,,,,f,pagnot,,,,,accepted,,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17]
 pagura-basso-ceresio,basso-ceresio,pagüra,noun,,,,,f,pagür,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.140];2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.184]
 paguratt,rogn,pagüratt,adjective,,,,,,,pagüratta,inferred,attested,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.18]
 pai,rogn,pai,preposition,,,,,,,,,,,accepted,,,,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.28]
 pala,rogn,pala,noun,,,,,f,pal,,,,,accepted,,,,2023-04-20-1234-cors-da-dialet-da-rogn-13a-leziun[l.81]
-pan-ticinese,ticinese,pan,noun,,,,,m,pan,,,,,accepted,,,,owner-spreadsheet
+pan,rogn,pan,noun,,,,,m,pan,,,,,accepted,,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17]
 panetee-basso-ceresio,basso-ceresio,panetee,noun,,,,,m,panetee,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.196]
 pantoful-basso-ceresio,basso-ceresio,pantoful,noun,,,,,f,pantoful,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.217]
 pantrid-basso-ceresio,basso-ceresio,pantrid,noun,,,,,m,pantrid,,,,,accepted,,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.182]
@@ -1044,7 +1053,7 @@ puras,rogn,püras,noun,,,,,m,püras,,,,,accepted,,,,2023-02-27-1529-cors-da-dial
 purcel,rogn,purcel,noun,,,,,m,purcei,,,,,accepted,,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.20];2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.21]
 purcelin,rogn,purcelin,noun,,,,,m,purcelin,,,,,accepted,,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.23]
 purta,rogn,purtà,verb,,,,1st conjugation,,,,,,vegh,accepted,"Claude, from the translated sentences (2026-10-28): infinitive in translated sentences; participle purtaa",,,2024-10-10-1054-varie-situazioni
-pusa,rogn,pusà,verb,,,,,,,,,,,accepted,,,,2025-12-02-1358-canto-1-della-divina-commedia[l.29]
+pusa,rogn,pusà,verb,,,,,,,,,,,accepted,,,,owner-notes[l.47];2025-12-02-1358-canto-1-della-divina-commedia[l.29]
 puse-tantu-tanti-ticinese,ticinese,"puse, tantu tanti",adverb,,,,,,,,,,,accepted,,,,owner-spreadsheet
 pusee,rogn,püsee,adverb,,,,,,,,,,,accepted,,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.23]
 pusiziun,rogn,pusiziun,noun,,,,,f,pusiziun,,,,,accepted,,,,2025-10-21-1500-articolo-cdt[l.21]
@@ -1188,6 +1197,7 @@ schiscia-patati,rogn,schiscia patati,noun,,,,,m,schiscia patati,,,,,accepted,,,,
 scia-dai-ticinese,ticinese,"scià, dai",interjection,,,,,,,,,,,accepted,,,,owner-spreadsheet
 sciapa-tegn-ticinese,ticinese,"sciapa, tegn",interjection,,,,,,,,,,,accepted,,,,owner-spreadsheet
 sciat,rogn,sciat,noun,,,,,m,sciat,,,,,accepted,,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.63]
+sciavata,rogn,sciavata,noun,,,,,f,sciavat,,,,,accepted,,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17]
 sciavatt-ziblett-o-sibrett,rogn,sciavatt (ziblett o sibrett),noun,,,,,f,sciavatt (ziblett o sibrett),,,,,accepted,,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.58]
 scigola,rogn,scigola,noun,,,,,f,scigoll,,,,,accepted,,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.7]
 scigueta,rogn,scigueta,noun,,,,,f,sciguett,,,,,accepted,,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.19]
@@ -1341,6 +1351,7 @@ suletic-basso-ceresio,basso-ceresio,suletic,noun,,,,,m,suletic,,,,,accepted,,,,2
 sum-bon-a-da,rogn,sum bon (a) da,phrase,,,,,,,,,,,accepted,,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.19]
 sum-bun-da,rogn,sum bun da,phrase,,,,,,,,,,,accepted,,,,owner-notes[l.25]
 sum-chi,rogn,sum chì,phrase,,,,,,,,,,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.55]
+sum-d-acordi,rogn,sum d'acordi,phrase,,,,,,,,,,,accepted,,,,owner-notes[l.49]
 sum-in-grado-da,rogn,sum in grado da,phrase,,,,,,,,,,,accepted,,,,owner-notes[l.24]
 sum-mia-chi,rogn,sum mia chì,phrase,,,,,,,,,,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.55]
 sumea,rogn,sumeà,verb,,,,1st conjugation,,,,,,vegh,inferred,"Claude, from the translated sentences (2026-10-28): al sumea, la sumeava in the texts; the infinitive is not in the documents",,,2025-10-21-1500-articolo-cdt;2024-05-29-1014-frasi-fatte
@@ -1425,6 +1436,7 @@ trata,rogn,tratà,verb,,,,,,,,,,,accepted,,,,2025-12-02-1358-canto-1-della-divin
 tredas,rogn,tredas,numeral,,,,,,,,,,,accepted,,,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.244]
 tren,rogn,tren,noun,,,,,m,tren,,,,,accepted,,,,2024-01-29-2020-il-condizionale-presente[l.113]
 trenta-ticinese,ticinese,trenta,numeral,,,,,,,,,,,accepted,,,,owner-spreadsheet
+treza,rogn,treza,noun,,,,,f,trez,,,,,accepted,,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17]
 tri,rogn,tri,numeral,,,,,,,,,,,accepted,,,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.234]
 tri-m-tre-f-ticinese,ticinese,tri(m) tre(f),numeral,,,,,,,,,,,accepted,,,,owner-spreadsheet
 tribunal,rogn,tribünal,noun,,,,,m,tribünai,,,,,accepted,,,,2025-10-21-1500-articolo-cdt[l.3]
@@ -1443,6 +1455,8 @@ tua-preson-ticinese,ticinese,tua presón,phrase,,,,,,,,,,,accepted,,,,2025-02-20
 tuaia,rogn,tuaia,noun,,,,,f,tuai,,,,,accepted,,,,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.15]
 tuaioo-mantin,rogn,tuaiöö (mantin),noun,,,,,m,tuaiöö,,,,,accepted,,,,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.16]
 tuca,rogn,tucà,verb,,,,1st conjugation,,,,,,vegh,inferred,"Claude, from the translated sentences (2026-10-28): m'è tucaa (brevi frasi); infinitive inferred",,,2025-02-28-1445-brevi-frasi
+tucc-e-do,rogn,tücc e dô,pronoun,,,,,,,,,,,accepted,,,,owner-notes[l.44]
+tucc-e-duu,rogn,tücc e düü,pronoun,,,,,,,,,,,accepted,,,,owner-notes[l.45]
 tulerant,rogn,tulerant,adjective,,,,,,,tuleranta,inferred,attested,,accepted,,,,2026-10-27-1006-aggettivi-e-contrari[l.75]
 tulipan,rogn,tülipan,noun,,,,,m,tülipan,,,,,accepted,,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.26]
 tumatis,rogn,tumatis,noun,,,,,m,tumatis,,,,,accepted,,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.31]

@@ -8,6 +8,7 @@ Sayings, idioms and phrases about this topic, from all the course documents. ⚠
 
 | Dialett | Italiano | English | Region | Source |
 |---|---|---|---|---|
+| l’a ciapaa na piumba | si è ubriacato, si è preso una sbornia | he got drunk, he got plastered | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
 | a sunt pien cum'è n'öv | sono pieno come un uovo | I am as full as an egg (stuffed) | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
 | al'à alza un pu tropp ul gumbat | ha alzato troppo il gomito | he has had one too many | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
 | al'a cataa dent | si dice di persona che si è ubriacata | said of a person who has got drunk | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
@@ -24,7 +25,6 @@ Sayings, idioms and phrases about this topic, from all the course documents. ⚠
 | al bef cumè na pidria | beve molto (pidria | he drinks a lot | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
 | Bürlass giò ul mund, da lünedì ma sa meti a dieta | Cascasse il mondo, da lunedì mi metto a dieta. | Come what may, I’m going on a diet from Monday. | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
 | Chi sa ingòsa a maià sii o ga sa s’ciöpa ul véntru o al tra sii. | Chi si ingozza a mangiare o gli scoppia il ventre o vomita. | He who gorges himself either bursts his belly or throws up. | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| la ciapaa na piumba | si è ubriacato, si è preso una sbornia | he got drunk, he got plastered | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
 | Come sa mangia a cà sua, sa mangia da nesüna part | Come si mangia a casa propria non si mangia da nessuna parte. | Nowhere do you eat as well as at home. | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
 | Come sa mangia in Italia, sa mangia da nessüna part | Come si mangia in Italia, non si mangia da nessuna parte. | Nowhere do you eat as well as in Italy. | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
 | L’è un vin facil ma al sctess temp impegnatif | E’ un vino facile ma al tempo stesso impegnativo. | It’s an easy wine but at the same time a demanding one. | Rögn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |

@@ -721,6 +721,7 @@ def make(writer):
     missing_spellings = add_spellings(rows)
     missing_notes = add_notes(rows)
     missing_pos = add_parts_of_speech(rows)
+    missing_forms = add_forms_without_page(rows, bib)
     verbs_in_english(rows)
     unsorted = place_examples(rows, bib)
     lesson_meta = {r["file"]: r for r in pages.read(ETC / "lesson_sources.csv")}
@@ -745,6 +746,9 @@ def make(writer):
         print(f"  WARNING: spelling variant row matched no entry: {r['Language_ID']} {r['Headword']!r}")
     for r in missing_pos:
         print(f"  WARNING: etc/parts_of_speech.csv row matched no entry: {r['Language_ID']} {r['Headword']!r}")
+    for r in missing_forms:
+        print(f"  WARNING: etc/verb_forms_without_page.csv row matched no verb without a page: "
+              f"{r['Language_ID']} {r['Headword']!r}")
     untyped = [e for e in rows["entries.csv"] if e["Status"] not in ("rejected", "typo") and not e.get("Variant_Of")
                and not e.get("Part_Of_Speech")]
     if untyped:
@@ -814,6 +818,36 @@ def add_notes(rows):
         for e in matches:
             e["Note"] = (r.get("Note") or "").strip() + mark or None
             e["Note_English"] = (r.get("Note_English") or "").strip() + mark or None
+    return missing
+
+
+def add_forms_without_page(rows, bib):
+    """etc/verb_forms_without_page.csv: a form found in a document of a verb that has no verb page (owner,
+    2026-11-30: possi, I rest, of pusà). It becomes an attested row of paradigms.csv, so the dictionary shows
+    it instead of a predicted form; for_pages() makes no page for a verb without a Conjugation_Class. Run
+    after add_parts_of_speech(). Returns the rows that matched no verb, or a verb that has a page (its forms
+    belong in verb_forms_from_texts.csv)."""
+    path = ETC / "verb_forms_without_page.csv"
+    if not path.exists():
+        return []
+    lesson_meta = {r["file"]: r for r in pages.read(ETC / "lesson_sources.csv")}
+    have = {b.id for b in bib}
+    missing = []
+    for r in pages.read(path):
+        matches = [e for e in rows["entries.csv"] if e["Language_ID"] == r["Language_ID"]
+                   and pages.key(e["Headword"]) == pages.key(r["Headword"]) and e["Part_Of_Speech"] == "verb"
+                   and e["Status"] != "rejected" and not e.get("Conjugation_Class")]
+        if not matches:
+            missing.append(r)
+        for e in matches:
+            person = r["Person"].strip() or None
+            rows["paradigms.csv"].append({
+                "ID": f"{e['ID']}-{Ids().make(r['Tense'])}-{person or 'x'}", "Entry_ID": e["ID"], "Tense": r["Tense"],
+                "Person": person, "Form": r["Form"], "Status": "attested", "Comment": None,
+                "Source": [cite(r["Source"], r["Line"])]})
+            if source_key(r["Source"]) not in have:
+                have.add(source_key(r["Source"]))
+                bib.append(bib_entry(r["Source"], lesson_meta))
     return missing
 
 
@@ -1204,7 +1238,8 @@ def for_pages():
         if e["Part_Of_Speech"] != "verb":
             continue
         ss = sorted(senses_of[e["ID"]], key=lambda s: (bool(s["Comment"]), s["ID"]))
-        if not ss or not cells[e["ID"]]:              # a verb from a word list, with no forms: no table
+        # a verb from a word list, with no forms (or only those of etc/verb_forms_without_page.csv): no table
+        if not ss or not cells[e["ID"]] or not e["Conjugation_Class"]:
             continue
         name = ss[0]["Description"]
         for s in ss:

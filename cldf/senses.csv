@@ -1,6 +1,7 @@
 ID,Description,Entry_ID,Description_English,Status,Unsure_About,Comment,Source,Example_IDs
 01-01-2024-celso-tantardini,Celso Tantardini,01-01-2024,,attested,,,2025-04-12-1249-nuvant-ann[l.62],
 a-denta-ticinese-a-in,"a, in",a-denta-ticinese,at,attested,,,owner-spreadsheet,
+a-l-inizi-all-inizio,all'inizio,a-l-inizi,at the beginning,attested,,,owner-notes[l.48],
 a-n-gran-ticinese-ad-una-grande,ad una grande,a-n-gran-ticinese,to a great,attested,,,2025-02-20-1019-poesie-in-dialetto[l.18],
 a-pena-duma-ticinese-appena-solo,"appena, solo",a-pena-duma-ticinese,only,attested,,,owner-spreadsheet,
 a-pena-ticinese-appena,appena,a-pena-ticinese,just,attested,,,owner-spreadsheet,
@@ -164,6 +165,7 @@ blo-blu,blu,blo,blue,confirmed,,Italian and English supplied (the lesson gives t
 blusc-blusa-da-lavoro,blusa (da lavoro),blusc,work smock,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.63],
 boca-bocca,bocca,boca,mouth,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.95],2025-06-05-0915-espressi-237;2025-06-05-0915-espressi-296;acqua-n-boca
 bocc-ticinese-bucco,buco,bocc-ticinese,hole,attested,,,owner-spreadsheet,
+bofa-soffiare,soffiare,bofa,to blow,attested,,,owner-notes[l.51],
 bona-sirada-ticinese-buona-serata,buona serata,bona-sirada-ticinese,good evening,attested,,,owner-spreadsheet,
 bonisim-ticinese-buonissima,buonissima,bonisim-ticinese,very good,attested,,,owner-spreadsheet,
 bota-basso-ceresio-colpo,colpo,bota-basso-ceresio,blow / hit,attested,,also: colp,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.95],
@@ -288,6 +290,7 @@ cita-citta,città,cita,"city, town",attested,,,2025-02-28-1445-brevi-frasi[l.5],
 citadin-cittadino,cittadino,citadin,citizen,attested,,,2025-10-21-1500-articolo-cdt[l.27],
 ciudin-basso-ceresio-chiodi-piccoli,chiodi piccoli,ciudin-basso-ceresio,small nails,attested,,also: stachett,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.252],
 ciuff-basso-ceresio-ciuffo,ciuffo,ciuff-basso-ceresio,tuft,attested,,also: züff,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.280],
+ciulaa-fregato,fregato,ciulaa,"cheated, ripped off; nicked",attested,,,owner-notes[l.50],2025-02-28-1445-brevi-fr-107
 classeur-classeur,classeur,classeur,binder,attested,,,owner-notes[l.4],
 coa-coda,coda,coa,queue; tail,attested,,,2025-02-28-1445-brevi-frasi[l.176],
 colic-coliche,coliche,colic,colic,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.57],
@@ -631,6 +634,7 @@ irregolari-verbi-regolari,verbi regolari,irregolari,regular verbs,attested,,,202
 istaa-estate,estate,istaa,summer,rejected,,duplicate of a sense of l-istaa,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.42],
 italia-italia,Italia,italia,Italy,attested,,,2025-02-28-1445-brevi-frasi[l.65],2025-02-28-1445-brevi-fr-65;2024-05-29-1014-frasi-fa-92;2024-05-29-1014-frasi-fa-120;2024-05-29-1014-frasi-fa-138
 italian-italiano,italiano,italian,Italian,attested,,,2024-01-29-2020-il-condizionale-presente[l.47],2024-01-29-2020-il-condi-47;2025-04-06-1703-dialoghi-178;2025-04-06-1703-dialoghi-428;2025-04-06-1703-dialoghi-436;2025-04-06-1703-dialoghi-440;2024-05-29-1014-frasi-fa-45
+kifer-cornetto,cornetto,kifer,croissant,attested,,,owner-notes[l.46],2024-08-20-1910-frasi-fa-79
 l-ai-aglio,aglio,ai,garlic,attested,,,owner-notes[l.2],
 l-altrer-l-altroieri,altroieri,altrer,day before yesterday,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.36],
 l-an-l-anno,anno,an,year,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.40],
@@ -724,6 +728,7 @@ labri-labbra,labbra,labri,lips,attested,,,2023-02-13-0000-cors-da-dialett-da-rog
 lacc-latte,latte,lacc,milk,attested,,,2025-02-28-1445-brevi-frasi[l.79],2025-02-28-1445-brevi-fr-79;2025-06-05-0915-espressi-7;2025-06-05-0915-espressi-12
 lacc-latte-basso-ceresio-si-pronunciano-sempre-d,si pronunciano sempre dolci:,lacc-latte-basso-ceresio,always pronounced soft:,attested,,tecc – tetto; magg - maggio,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.31],
 lampada-lampada,lampada,lampada,lamp,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.31],
+lapis-matita,matita,lapis,pencil,attested,,,owner-notes[l.43],
 laras-larice,larice,laras,larch,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.11],
 larg-largo,largo,larg,wide,attested,,contrario: sctrecc (stretto),2026-10-27-1006-aggettivi-e-contrari[l.5],
 lasa-lasciare,lasciare,lasa,to leave; let,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti;2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi,2023-05-01-0000-cors-da-247;2024-08-20-1910-frasi-fa-144
@@ -853,6 +858,8 @@ mia-sctess-diverso,diverso,mia-sctess,different,attested,,contrario: sctess (ugu
 mia-sicur-insicuro,insicuro,mia-sicur,"insecure, unsure",attested,,contrario: sicür (sicuro),2026-10-27-1006-aggettivi-e-contrari[l.78],
 mia-simil-dissimile,dissimile,mia-simil,dissimilar,attested,,contrario: simil (simile),2026-10-27-1006-aggettivi-e-contrari[l.57],
 mia-ticinese-per-nulla-mica,"per nulla, mica",mia-ticinese,at all,attested,,,owner-spreadsheet,
+mica-pagnotta,pagnotta,mica,loaf,supplied,,Italian and English supplied; the lesson gives the dialect only,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17],
+micheta-panino,panino,micheta,bread roll,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.18],2023-03-14-1034-cors-da-18
 miee-moglie,moglie,miee,wife,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.32],2023-05-01-0000-cors-da-32;2023-05-01-0000-cors-da-36;2023-05-01-0000-cors-da-48;2023-05-01-0000-cors-da-87;2023-05-01-0000-cors-da-90;2023-05-01-0000-cors-da-93;2023-05-01-0000-cors-da-166
 miglio-ticinese-millione,milione,miglio-ticinese,million,attested,,,owner-spreadsheet,
 migliur-migliore,migliore,migliur,"better, best",attested,,,2024-11-18-1837-domande-di-vario-tipo[l.134],2024-11-18-1837-domande-134;2024-08-20-1910-frasi-fa-66;2024-05-29-1014-frasi-fa-45;2024-05-29-1014-frasi-fa-59
@@ -939,6 +946,7 @@ numm-noi,noi,numm,"we, us",attested,,,2024-08-20-1910-frasi-fai-1-copia[l.51],
 nuri-basso-ceresio-nuvole,nuvole,nuri-basso-ceresio,clouds,attested,,also: nivul,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.180],
 nurmal-normale,normale,nurmal,normal,attested,,contrario: mia nurmal (anormale),2026-10-27-1006-aggettivi-e-contrari[l.58],2025-04-06-1703-dialoghi-110
 nus-nos-noce,noce,nus-nos,walnut tree,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.17],
+nuschifer-cornetto-alle-noci,cornetto alle noci,nuschifer,nut croissant,supplied,,Italian and English supplied; the lesson gives the dialect only,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17],
 nuvant-ann-novant-anni,novant’anni,nuvant-ann,,attested,,,2025-04-12-1249-nuvant-ann[l.1],
 nuvembar-ticinese-novembre,novembre,nuvembar-ticinese,November,attested,,,owner-spreadsheet,
 o-ticinese-o,o,o-ticinese,or,attested,,,owner-spreadsheet,
@@ -956,12 +964,13 @@ padelin-padellino,padellino,padelin,small frying pan,confirmed,,Italian and Engl
 padrun-padrone,padrone,padrun,"master, owner",attested,,,2024-05-29-1014-frasi-fatte[l.158],2024-05-29-1014-frasi-fa-158
 paes-paese,paese,paes,village; country,attested,,,2024-05-29-1014-frasi-fatte[l.180],2024-05-29-1014-frasi-fa-180;2024-05-29-1014-frasi-fa-196;2026-09-24-0946-100-fras-82
 paga-pagare,pagare,paga,to pay,attested,,,2024-01-29-2020-il-condizionale-presente,
+pagnota-pagnotta,pagnotta,pagnota,loaf,supplied,,Italian and English supplied; the lesson gives the dialect only,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17],
 pagura-basso-ceresio-fifa,fifa,pagura-basso-ceresio,fear (the jitters),attested,,also: paura,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.140],
 pagura-basso-ceresio-paura,paura,pagura-basso-ceresio,fear,attested,,also: petéra,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.184],
 paguratt-pauroso,pauroso,paguratt,fearful,attested,,contrario: curagios (coraggioso),2026-10-27-1006-aggettivi-e-contrari[l.18],
 pai-per-i,per i,pai,for the (pl.),attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.28],
 pala-badile,badile,pala,shovel,attested,,,2023-04-20-1234-cors-da-dialet-da-rogn-13a-leziun[l.81],
-pan-ticinese-pane,pane,pan-ticinese,bread,attested,,,owner-spreadsheet,
+pan-pane,pane,pan,bread,attested,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17],
 panetee-basso-ceresio-panettiere,panettiere,panetee-basso-ceresio,baker,attested,,also: prestinée,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.196],
 pantoful-basso-ceresio-pantofole,pantofole,pantoful-basso-ceresio,slippers,attested,,also: siblétt,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.217],
 pantrid-basso-ceresio-pane-cotto,pane cotto,pantrid-basso-ceresio,bread soup,attested,,also: pan cott,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.182],
@@ -1100,6 +1109,7 @@ pur-pure,pure,pur,also; go ahead,attested,,,2024-09-24-1032-al-congiuntif-2[l.14
 puras-ticinese-pulce,pulce,puras,flea,rejected,,duplicate of a sense of ul-un-puras,owner-spreadsheet,
 purta-portare,portare,purta,"to carry, to bring",attested,,,2024-10-10-1054-varie-situazioni,2025-05-07-0930-imperati-257
 pusa-posare,posare,pusa,to put down; to rest,attested,,,2025-12-02-1358-canto-1-della-divina-commedia[l.29],
+pusa-riposare,riposare,pusa,to rest,attested,,,owner-notes[l.47],
 puse-tantu-tanti-ticinese-piu-tanto,"più, tanto",puse-tantu-tanti-ticinese,more,attested,,,owner-spreadsheet,
 pusee-piu,più,pusee,more,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.23],
 pusiziun-posizione,posizione,pusiziun,position,attested,,,2025-10-21-1500-articolo-cdt[l.21],
@@ -1229,6 +1239,7 @@ schiscia-patati-schiaccia-patate,schiaccia patate,schiscia-patati,potato masher,
 schiscia-schiacciare,schiacciare,schiscia,to crush,attested,,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn,
 scia-dai-ticinese-dai,dai,scia-dai-ticinese,come on,attested,,"scia, scia möv es! = come on, move!",owner-spreadsheet,
 sciapa-tegn-ticinese-ecco-qui,ecco qui,sciapa-tegn-ticinese,here you go,attested,,,owner-spreadsheet,
+sciavata-ciabatta-pane,ciabatta (pane),sciavata,ciabatta (bread),supplied,,Italian and English supplied; the lesson gives the dialect only,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17],
 sciavatt-ziblett-o-sibrett-ciabatte,ciabatte,sciavatt-ziblett-o-sibrett,slippers,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.58],
 scigola-scigoll-cipolla,cipolla,scigola,onion,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.7],
 scima-cima,cima,scima,"top, summit",attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.18],2026-09-24-0946-100-fras-18;2026-09-24-0946-100-fras-63;2026-09-24-0946-100-fras-74;2026-09-24-0946-100-fras-88;2026-09-24-0946-100-fras-93
@@ -1365,6 +1376,7 @@ suletic-basso-ceresio-solletico,solletico,suletic-basso-ceresio,tickling,atteste
 sum-bon-a-da-sono-capace-a-di,sono capace a / di,sum-bon-a-da,I am able to,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.19],
 sum-bun-da-sono-capace-di,sono capace di,sum-bun-da,I am capable of,attested,,"Another teacher of the course, answering how to say ""io sono in grado di""",owner-notes[l.25],
 sum-chi-presente,presente,sum-chi,present,attested,,contrario: sum mia chì (assente),2026-10-27-1006-aggettivi-e-contrari[l.55],
+sum-d-acordi-sono-d-accordo,sono d'accordo,sum-d-acordi,I agree,attested,,,owner-notes[l.49],
 sum-in-grado-da-sono-in-grado-di,sono in grado di,sum-in-grado-da,I am able to,attested,,"Another teacher of the course, answering how to say ""io sono in grado di""",owner-notes[l.24],
 sum-mia-chi-assente,assente,sum-mia-chi,absent,attested,,contrario: sum chì (presente),2026-10-27-1006-aggettivi-e-contrari[l.55],
 sumea-sembrare,sembrare,sumea,to seem,attested,,,2025-10-21-1500-articolo-cdt;2024-05-29-1014-frasi-fatte,2024-08-20-1910-frasi-fa-68;2024-08-20-1910-frasi-fa-160;2024-05-29-1014-frasi-fa-114;2025-05-07-0930-imperati-177;2026-09-17-0948-100-fr-6;2026-09-17-0948-100-fr-23;2026-09-17-0948-100-fr-55;2026-09-17-0948-100-fr-59;2026-09-17-0948-100-fr-75;2026-09-24-0946-100-fras-6;2026-09-24-0946-100-fras-13;2026-09-24-0946-100-fras-29;2026-09-24-0946-100-fras-37;2026-09-24-0946-100-fras-66;2026-09-24-0946-100-fras-69;2026-09-24-0946-100-fras-78;2026-09-24-0946-100-fras-23;2026-09-24-0946-100-fras-33;2026-09-24-0946-100-fras-52
@@ -1441,6 +1453,7 @@ trata-trattare,trattare,trata,"to deal with, to treat",attested,,,2025-12-02-135
 tredas-tredici,tredici,tredas,thirteen,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.244],
 tren-treno,treno,tren,train,attested,,,2024-01-29-2020-il-condizionale-presente[l.113],2024-01-29-2020-il-condi-113;2025-04-06-1703-dialoghi-130;2025-04-06-1703-dialoghi-150;2024-08-20-1910-frasi-fa-87;2024-05-29-1014-frasi-fa-202;2024-05-29-1014-frasi-fa-236;2023-03-14-1034-cors-da-20
 trenta-ticinese-trenta,trenta,trenta-ticinese,thirty,attested,,,owner-spreadsheet,
+treza-treccia-pane,treccia (pane),treza,plaited loaf,supplied,,Italian and English supplied; the lesson gives the dialect only,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.17],
 tri-m-tre-f-ticinese-tre,tre,tri-m-tre-f-ticinese,three,attested,,,owner-spreadsheet,
 tri-tre,tre,tri,three,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.234],
 tribunal-tribunale,tribunale,tribunal,court,attested,,,2025-10-21-1500-articolo-cdt[l.3],
@@ -1457,6 +1470,8 @@ tua-preson-ticinese-tua-prigione,tua prigione,tua-preson-ticinese,your prison,at
 tuaia-tovaglia,tovaglia,tuaia,tablecloth,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.15],
 tuaioo-mantin-tovagliolo,tovagliolo,tuaioo-mantin,napkin,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.16],
 tuca-toccare,toccare,tuca,to touch; have to (m’è tucaa),attested,,,2025-02-28-1445-brevi-frasi,
+tucc-e-do-entrambe,entrambe,tucc-e-do,both,attested,,feminine,owner-notes[l.44],
+tucc-e-duu-entrambi,entrambi,tucc-e-duu,both,attested,,masculine,owner-notes[l.45],
 tulerant-tollerante,tollerante,tulerant,tolerant,attested,,contrario: intulerant (intollerante),2026-10-27-1006-aggettivi-e-contrari[l.75],
 tulipan-tulipano,tulipano,tulipan,tulip,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.26],
 tumatis-pomodori,pomodori,tumatis,tomatoes,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.31],2025-04-06-1703-dialoghi-297;mi-mangi-i-tumatis

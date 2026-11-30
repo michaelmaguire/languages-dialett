@@ -15,7 +15,7 @@ Topic names are given in dialect, Italian and English. The dialect names were co
 | [Bon dì, grazie e arivedes](bon-di-grazie-e-arivedes-saluti.md) | Saluti e cortesia | Greetings and courtesy | 2 | 35 |
 | [Dumand e esclamaziun†](dumand-e-esclamaziun-conversazione.md) | Domande ed esclamazioni | Questions and exclamations | 33 | 75 |
 | [Cumè che l'è la gent](cume-che-l-e-la-gent-carattere.md) | Carattere e comportamento | Character and behaviour | 142 | 7 |
-| [Ul cör e l'umur†](ul-cor-e-l-umur-sentimenti.md) | Sentimenti e umore | Feelings and moods | 15 | 11 |
+| [Ul cör e l'umur†](ul-cor-e-l-umur-sentimenti.md) | Sentimenti e umore | Feelings and moods | 15 | 12 |
 | [Famiglia, amis e amur](famiglia-amis-e-amur-famiglia.md) | Famiglia, amici e amore | Family, friends and love | 75 | 8 |
 | [Ul corp† e la salüt](ul-corp-e-la-salut-salute.md) | Corpo e salute | Body and health | 21 | 3 |
 | [Mangià e bef](mangia-e-bef-cibo.md) | Mangiare e bere | Food and drink | 27 | 74 |

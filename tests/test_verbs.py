@@ -174,3 +174,17 @@ def test_links_to_verb_pages_lead_somewhere():
         if not (ROOT / unquote(target)).exists():
             bad.append(f"README/TO-CHECK -> {target}")
     report(bad, "links to verb pages that do not exist")
+
+
+def test_auxiliary_is_written_l_a():
+    """In a compound tense the auxiliary is l'a, never la (la fai, la ciapaa na piumba): the owner asked for
+    it to be corrected as a typo wherever we show it, 2026-11-30. Checked in the 3rd person of the passato
+    prossimo and in the expressions; raw/ keeps the teacher's spelling."""
+    from conftest import CLDF, read_csv
+    participle = r"(?:\w+(?:aa|üü|ii)|fai|dai|dii|visct|töi|metüü)"
+    pat = re.compile(rf"(?<![\w'’])la {participle}(?!\w)", re.I)
+    bad = [f"{p['ID']}: {p['Form']!r}" for p in read_csv(CLDF / "paradigms.csv")
+           if p["Tense"] == "passato prossimo" and p["Person"] == "3s" and pat.search(p["Form"])]
+    bad += [f"{x['ID']}: {x['Primary_Text'][:70]!r}" for x in read_csv(CLDF / "examples.csv")
+            if x["Language_ID"] == "rogn" and x["Status"] != "rejected" and pat.search(x["Primary_Text"])]
+    report(bad, "la written for the auxiliary l'a")

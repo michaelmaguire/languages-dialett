@@ -34,7 +34,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | beveva | u bevüü | eva bevüü |
 | *ti* | ta bevevat | te bevüü | ta evat bevüü |
-| *le / lü* | la/al beveva | la bevüü | l’eva bevüü |
+| *le / lü* | la/al beveva | l’a bevüü | l’eva bevüü |
 | *nüm* | bevevum | em bevüü | evum bevüü |
 | *vialtri* | bevevuf | ii bevüü | evuf bevüü |
 | *lur* | i bevevan | ia (n) bevüü | i evan bevüü |
