@@ -10,7 +10,7 @@ import pytest
 
 from conftest import CLDF, DATA, ETC, PRIVATE, ROOT, build, read_csv, report
 
-PUBLISHED = [p for d in ("Dictionary", "Expressions", "Verbs", "Grammar") for p in sorted((ROOT / d).glob("*.md"))] \
+PUBLISHED = [p for d in ("Dictionary", "Expressions", "Verbs", "Grammar") for p in sorted((ROOT / d).rglob("*.md"))] \
     + sorted(DATA.glob("*.csv")) + sorted(CLDF.glob("*.csv")) + [ROOT / "README.md", ROOT / "TO-CHECK.md"]
 
 

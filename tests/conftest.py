@@ -57,10 +57,16 @@ def table_rows(path):
     return out
 
 
+def letter_pages(page):
+    """The pages of one look-up, a letter each, in order: dialett.md -> Dictionary/dialett/a.md, b.md …"""
+    return sorted((DICT / page.removesuffix(".md")).glob("*.md"))
+
+
 def lookup_rows(page):
-    """The rows of a dictionary look-up page as dicts keyed by column name, senses split into lists."""
+    """The rows of a dictionary look-up (all its letter pages) as dicts keyed by column name, senses split into
+    lists; _section is the letter."""
     rows = []
-    for section, header, cells in table_rows(DICT / page):
+    for section, header, cells in ((f.stem.upper(), h, c) for f in letter_pages(page) for _, h, c in table_rows(f)):
         if header[0] not in ("Dialett", "Italiano", "English"):
             continue
         r = {h: c for h, c in zip(header, cells)}

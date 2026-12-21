@@ -163,7 +163,7 @@ def test_links_to_verb_pages_lead_somewhere():
     from conftest import ROOT
     bad = []
     for folder in ("Dictionary", "Expressions", "Verbs", "Grammar"):
-        for page in (ROOT / folder).glob("*.md"):
+        for page in (ROOT / folder).rglob("*.md"):
             for target in re.findall(r"\]\(((?:\.\./)?Verbs/[^)#]+\.md|[^)/#]+\.md)\)", page.read_text()):
                 if "Verbs/" not in target and folder != "Verbs":
                     continue

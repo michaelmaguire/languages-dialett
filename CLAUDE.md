@@ -76,9 +76,12 @@ around them, so a printed copy shows nothing: a PDF link itself is never printed
 every page before and after (only sub-pixel anti-aliasing moved) and by `tests/test_pdfs.py`. No links
 between PDF files (they break when one is downloaded alone).
 **File sizes (owner, 2026-12-21):** the PDFs are printed without accessibility tags (`--disable-pdf-tagging`; they
-were most of the A4 dictionary's 6.8 MB); screen readers have the Markdown pages. GitHub does not render a
-Markdown file over about 512 KB, so the dictionary pages give each source address once, at the end
-(`short_links()` in step 4, `[↗][12]` in the rows); a test keeps every page under 500,000 bytes.
+were most of the A4 dictionary's 6.8 MB); screen readers have the Markdown pages. Each
+dictionary look-up is an index (`Dictionary/dialett.md`) and a page per letter (`Dictionary/dialett/s.md`), since one
+page had grown to 660 KB; an entry without its Italian or English is on the Dialett pages only, with a build
+warning (`dictionary_pages()` in step 4). Never use numbered reference links (`[↗][12]`) there: GitHub stops resolving
+them in a long page (983 rows of `dialett.md` lost their link). To see whether GitHub shows a page, open it in a
+browser: its first response says "truncated" for pages that do render.
 **Binding margin (owner, 2026-10-30):** the PDFs are printed double-sided and punched for a binder, so the
 binding side (left of odd pages, right of even ones; `@page :right` / `:left` in step 5) has 20 mm (verbs
 21 mm) and the outer side 8 mm (9 mm): the text keeps its width, only shifted. The covers keep margin 0.
@@ -243,7 +246,7 @@ Templates (not data) are in `pipeline/templates/`: `readme_intro.md`, `cldf_read
   *doppio/a* is one word, *himself/herself* swaps one word). Until then the whole string was the headword, so
   only the first word could be found. The regional filter compares accents and *to* (*però* is not *pero*, *to
   hit* is not *hit*).
-- **Dictionary:** three pages named for the look-up language (Dialett lists every entry), verbs included
+- **Dictionary:** three look-ups named for their language, a page per letter (Dialett lists every entry), verbs included
   (English as `to …`). The owner's spreadsheet and notes are ordinary sources. No mention of "Oxford 3000".
 - **Expressions (decided 2026-10-14):** grouped by **topic** (`etc/topics.csv`), not by lesson. Topics are named
   Dialett · Italiano · English; page files follow the verb pages, dialect then Italian:

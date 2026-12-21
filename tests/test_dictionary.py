@@ -3,7 +3,7 @@ import re
 
 import pytest
 
-from conftest import DICT, ETC, DATA, build, headword, lookup_rows, pdf_pages, read_csv, report
+from conftest import DICT, ETC, DATA, build, headword, letter_pages, lookup_rows, pdf_pages, read_csv, report
 
 PAGES = ["dialett.md", "italiano.md", "english.md"]
 LOOKUP = {"italian": ("italiano.md", "Italiano"), "english": ("english.md", "English")}
@@ -60,7 +60,8 @@ def test_no_double_arrow():
     """Each line of the PDF has one arrow between headword and translations ('cumün → → comün', 2026-10-28)."""
     bad = [l.strip() for p in pdf_pages("Dictionary/arogno-dictionary.pdf") for l in p.splitlines()
            if re.search(r"→\s*→", l)]
-    bad += [f"{page}: {l[:80]}" for page in PAGES for l in (DICT / page).read_text().splitlines() if re.search(r"→\s*→", l)]
+    bad += [f"{page}: {l[:80]}" for page in PAGES for f in letter_pages(page)
+            for l in f.read_text().splitlines() if re.search(r"→\s*→", l)]
     report(bad, "lines with a double arrow")
 
 
@@ -197,7 +198,8 @@ def test_verb_forms_without_page():
 
 def test_no_doubled_to():
     """English verbs are 'to …' once ('to to arrive', 2026-10-28)."""
-    bad = [f"{p}: {l[:80]}" for p in PAGES for l in (DICT / p).read_text().splitlines() if re.search(r"\bto to\b", l)]
+    bad = [f"{p}: {l[:80]}" for p in PAGES for f in letter_pages(p)
+           for l in f.read_text().splitlines() if re.search(r"\bto to\b", l)]
     report(bad, "lines with 'to to'")
 
 
@@ -272,7 +274,7 @@ def test_pdf_and_pages_list_the_same_headwords_in_the_same_order():
 def test_no_empty_source_links():
     """2026-11-10: bürlà denta, a verb with a particle given only in etc/verb_details.csv, had no source, and its
     dictionary row linked to the bare raw repository (…/blob/main/). Every source link must name a document."""
-    failures = [f"{p.name}:{n}: {line[:80]}" for p in sorted(DICT.glob("*.md"))
+    failures = [f"{p.name}:{n}: {line[:80]}" for p in sorted(DICT.rglob("*.md"))
                 for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1) if "/blob/main/)" in line]
     report(failures, "dictionary rows linking to no document")
 
@@ -290,27 +292,49 @@ def test_quoted_dialogue_is_not_a_word():
     assert step2.kind_of("il freddo", "al frecc") == "word"
 
 
-def test_pages_are_small_enough_for_github():
-    """GitHub does not render a Markdown file over about 512 KB: on 2026-12-21, with 1,500 more words, dialett.md
-    reached 660 KB and was no longer shown as a page. Every page stays under 500,000 bytes."""
-    from conftest import ROOT
-    files = [*ROOT.glob("*.md"), *(ROOT / "cldf").glob("*.md")]
-    for folder in ("Dictionary", "Expressions", "Verbs", "Grammar"):
-        files += (ROOT / folder).glob("*.md")
-    report([f"{f.relative_to(ROOT)}: {f.stat().st_size} bytes" for f in files if f.stat().st_size >= 500_000],
-           "pages too long for GitHub to render")
+@pytest.mark.parametrize("page", PAGES)
+def test_every_entry_is_on_its_letter_page(page):
+    """Each look-up is an index and a page per letter (owner, 2026-12-21). Every entry of the dictionary model
+    is on the page of its letter, once and in order, and the index counts each page's words. An entry without
+    the look-up's word (no Italian yet) has no letter and is left out there."""
+    import dictionary_model
+    book = dictionary_model.load()
+    part = dict(zip(["dialett.md", "italiano.md", "english.md"], book["parts"]))[page]
+    stem, bad = page.removesuffix(".md"), []
+    index = dict(re.findall(r"\| \[(\w)\]\(" + stem + r"/\w\.md\) \| (\d+) \|", (DICT / page).read_text(encoding="utf-8")))
+    on_page = {}
+    for r in lookup_rows(page):
+        on_page.setdefault(r["_section"], []).append(r["_head"].replace(" ⚠", ""))
+    for s in part["sections"]:
+        if s["letter"] == "#":
+            bad += [f"{e['head']!r} is on no page" for e in s["entries"] if not e["no_word"]]
+            continue
+        want = [" · ".join(e["words"]) if part["head"] == "dialect" else e["head"] for e in s["entries"]]
+        got = on_page.pop(s["letter"], [])
+        if [build.cell(w) for w in want] != [build.cell(g) for g in got]:
+            bad.append(f"{s['letter']}: {len(got)} rows on the page, {len(want)} entries, or in another order")
+        if index.get(s["letter"]) != str(len(want)):
+            bad.append(f"{s['letter']}: the index says {index.get(s['letter'])}, not {len(want)}")
+    report(bad + [f"a page for {x}, which has no entries" for x in on_page], f"letters of {page}")
 
 
 @pytest.mark.parametrize("page", PAGES)
-def test_source_links_are_defined_once(page):
-    """The rows link to the source documents by number ([↗][12]), with each address once at the end of the page
-    (owner, 2026-12-21): every number used has an address, and every address is used."""
-    text = (DICT / page).read_text(encoding="utf-8")
-    used = set(re.findall(r"\]\[(\d+)\]", text))
-    defined = re.findall(r"^\[(\d+)\]: https://\S+$", text, flags=re.M)
-    bad = [f"[{n}] has no address" for n in sorted(used - set(defined))]
-    bad += [f"[{n}] is not used" for n in sorted(set(defined) - used)]
-    bad += [f"{len(defined) - len(set(defined))} numbers defined twice"] if len(defined) != len(set(defined)) else []
-    bad += ["no source links"] if not used else []
-    bad += ["an address written out in a row"] if re.search(r"^\|.*languages-dialett-raw/", text, flags=re.M) else []
+def test_every_row_links_to_its_source_in_full(page):
+    """↗ is always a link with its address written out. Numbered reference links ([↗][12]), used for a few hours on
+    2026-12-21, left 983 rows of dialett.md with plain text: GitHub stops resolving them in a long page."""
+    link = re.compile(r"\[↗\]\(https://github\.com/\S+?/blob/main/[^)\s]+\)")
+    bad = [f"{r['_head'][:40]!r}: {s!r}" for r in lookup_rows(page) for s in r["_senses"]["Source"]
+           if s.strip() and not link.fullmatch(s.strip())]
+    assert any(link.search(r["Source"]) for r in lookup_rows(page))
     report(bad, f"source links on {page}")
+
+
+def test_links_between_pages_lead_somewhere():
+    """Every link from README.md, TO-CHECK.md and the dictionary's pages to another page of the repository leads to a
+    file that exists (2026-12-21: TO-CHECK.md linked to the letters of italiano.md, now pages of their own)."""
+    from urllib.parse import unquote
+    from conftest import ROOT
+    bad = [f"{f.relative_to(ROOT)} -> {t}" for f in [ROOT / "README.md", ROOT / "TO-CHECK.md", *sorted(DICT.rglob("*.md"))]
+           for t in sorted(set(re.findall(r"\]\((?!https?:|#|mailto:)([^)#]+)", f.read_text(encoding="utf-8"))))
+           if not (f.parent / unquote(t)).exists()]
+    report(bad, "links to pages that do not exist")

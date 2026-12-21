@@ -208,11 +208,11 @@ and of the pages: a change to an input should only change what you expected.
 - **Homographs are separate entries.** The verb `vert` (to open) and the colour `vert` (green) are two
   entries. A word pair is attached to a verb's entry only when its Italian is one of that verb's
   infinitives (`andare = na`).
-- **Look-ups give the Rögn word.** From Italian or English (`italiano.md`, `english.md` and those
+- **Look-ups give the Rögn word.** From Italian or English (the `italiano` and `english` pages and those
   parts of the PDF), an entry from another region is left out when a Rögn entry has the same Italian or
   the same English. The Dialett direction lists everything, with its region. The English pages show
   English, then Dialett, then Italiano.
-- **One row per headword.** In all three dictionary pages and the PDF, the senses and regional forms of a
+- **One row per headword.** In all three look-ups and the PDF, the senses and regional forms of a
   word share one row (in the Markdown tables, one line each inside the cells). A form whose words are all
   contained in another form of the same region is not repeated (`tütt` beside `tütt, tücc`). The logic is
   `merge_same_head()` in `step4_build_pages.py`, used by both steps 4 and 5.
@@ -229,8 +229,8 @@ and of the pages: a change to an input should only change what you expected.
 - **Nothing is deleted.** Rejected entries and typos stay in `cldf/` with their reason and sources; the
   pages leave them out.
 - **"?" in the owner's spreadsheet means "not known yet"** and is read as blank. An entry with neither
-  Italian nor English (`tarlücc`) gets the Description `[?]`, status `pending`, and is listed at the end of
-  `italiano.md` under "No Italian yet"; the PDF leaves an entry out of a look-up direction whose word it lacks.
+  Italian nor English (`tarlücc`) gets the Description `[?]`, status `pending`, and is only on
+  the Dialett pages (the build prints a warning for it); the PDF leaves an entry out of a look-up direction whose word it lacks.
 - **The Italian is the sense `Description`** (CLDF requires a description), English the added
   `Description_English`. An entry whose source gives no Italian has its English in brackets and is
   `pending`.

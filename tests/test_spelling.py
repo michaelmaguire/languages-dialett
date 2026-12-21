@@ -45,7 +45,7 @@ def english_of(text):
 def test_canadian_spelling():
     files = sorted(CLDF.glob("*.csv")) + [ROOT / "README.md", ROOT / "ATTRIBUTIONS.md"]
     for folder in ("Dictionary", "Expressions", "Verbs", "Grammar"):
-        files += sorted((ROOT / folder).glob("*.md"))
+        files += sorted((ROOT / folder).rglob("*.md"))
     bad = []
     for f in files:
         for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):

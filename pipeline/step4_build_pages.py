@@ -5,7 +5,7 @@ main() reads ../cldf (lexicon.for_pages) and calls render(). This module also ho
 lexicon.py uses in step 3 to gather everything steps 1-2 found plus the curation in ../etc, and the shared
 helpers (key, slug, verb_tables, ...).
 
-Writes ../README.md, ../TO-CHECK.md, ../Dictionary/*.md, ../Expressions/*.md, ../Verbs/*.md and the
+Writes ../README.md, ../TO-CHECK.md, ../Dictionary/**/*.md, ../Expressions/*.md, ../Verbs/*.md and the
 plain-table exports data/dictionary.csv, data/expressions.csv, data/verb_tables.csv.
 The pages in Dictionary/, Expressions/ and Verbs/ are cleared and rewritten on every run (the PDFs there are left for
 step 5 to replace): never edit them by hand.
@@ -83,18 +83,6 @@ def src_link(source, depth=1, text=None):
         return ""
     label = text or re.sub(r"\.(docx|pdf|txt)$", "", source)
     return f"[{cell(label)}]({RAW_URL}/blob/main/{quote(source)})"     # depth: kept for callers, unused
-
-
-def short_links(text):
-    """The links to the source documents as reference links: [↗][12] in the rows, each address once at the
-    end of the page (owner, 2026-12-21). Written out in every row they were 60% of a dictionary page, and at
-    660 KB GitHub no longer rendered dialett.md. Numbered in the order of the documents' names (their dates)."""
-    link = re.compile(r"\]\((" + re.escape(RAW_URL) + r"/[^()\s]+)\)")
-    number = {url: n for n, url in enumerate(sorted(set(link.findall(text))), 1)}
-    if not number:
-        return text
-    text = link.sub(lambda m: f"][{number[m.group(1)]}]", text)
-    return text.rstrip("\n") + "\n\n" + "".join(f"[{n}]: {url}\n" for url, n in number.items())
 
 
 def table(header, rows):
@@ -609,16 +597,25 @@ def dictionary_table(part, entries):
     return table([names[part["head"]]] + [names[c] for c in cols], body)
 
 
-def dictionary_page(part):
-    """A look-up page: the letters, then a table per letter (English: one table, no letters)."""
-    if part["head"] == "english":
-        return "\n".join([f"# {part['title']}\n", f"The {part['blank']} entries that have no English yet are at the end.\n",
-                          dictionary_table(part, [e for s in part["sections"] for e in s["entries"]])])
-    out = [f"# {part['title']}\n", " · ".join(f"[{s['name']}](#{s['name'].lower()})" for s in part["sections"]
-                                              if len(s["name"]) == 1) + "\n"]
-    for s in part["sections"]:
-        out += [f"## {s['name']}\n", dictionary_table(part, s["entries"])]
-    return "\n".join(out)
+def dictionary_pages(part, stem):
+    """{path under Dictionary/: text}: one look-up as an index page (dialett.md) and a page per letter
+    (dialett/s.md), with the row of letters at the top of each (owner, 2026-12-21: one page per look-up had
+    grown to 660 KB). An entry without its Italian or English has no letter to be looked up under: it is on
+    the Dialett pages only, and the build lists it (owner, same day)."""
+    letters = [s for s in part["sections"] if s["letter"] != "#"]
+    for e in (e for s in part["sections"] if s["letter"] == "#" for e in s["entries"]):
+        print(f"  WARNING: on no page of Dictionary/{stem}/, no word to look up: "
+              + ", ".join(f"{s['dialect']} = {s['italian'] or '?'} = {s['english'] or '?'}" for s in e["senses"]))
+    index = [f"# {part['title']}\n",
+             table(["Letter", "Words"], [[f"[{s['name']}]({stem}/{s['name'].lower()}.md)", len(s["entries"])] for s in letters]),
+             "[← Dictionary](README.md)\n"]
+    out = {f"{stem}.md": "\n".join(index)}
+    for here in letters:
+        row = " · ".join(f"**{s['name']}**" if s is here else f"[{s['name']}]({s['name'].lower()}.md)" for s in letters)
+        out[f"{stem}/{here['name'].lower()}.md"] = "\n".join([
+            f"# {part['title']}: {here['name']}\n", row + "\n", dictionary_table(part, here["entries"]),
+            row + "\n", f"[← all letters](../{stem}.md)\n"])
+    return out
 
 
 def join_endings(form):
@@ -903,7 +900,7 @@ def render(uniq, tables, eng, topics=None):
     # Clear the old pages, but leave the PDFs: step 5 overwrites them a minute later, and deleting them here
     # meant a commit made in between recorded them as removed (2026-10-14)
     for d in GENERATED:
-        for f in (ROOT / d).glob("*"):
+        for f in (ROOT / d).rglob("*"):                      # Dictionary/dialett/s.md too
             if f.is_file() and f.suffix != ".pdf":
                 f.unlink()
     # The master tables: everything the pages show, as plain CSV, rewritten on every build.
@@ -941,9 +938,9 @@ def render(uniq, tables, eng, topics=None):
     note_lookup = (note + " Looking up from Italiano or English, a word from another region is left out when the "
                    "Rögn course has a word with the same meaning; the Dialett page lists them all. A word with several "
                    "translations is listed under each of them (*viagg* under both *journey* and *trip*).")
-    write(ROOT / "Dictionary/italiano.md", short_links(dictionary_page(italiano)))
-    write(ROOT / "Dictionary/dialett.md", short_links(dictionary_page(dialett)))
-    write(ROOT / "Dictionary/english.md", short_links(dictionary_page(english)))
+    for part, stem in ((italiano, "italiano"), (dialett, "dialett"), (english, "english")):
+        for path, text in dictionary_pages(part, stem).items():
+            write(ROOT / "Dictionary" / path, text)
 
     write(ROOT / "Dictionary/README.md", "\n".join([
         "# Dictionary\n",
@@ -1042,10 +1039,8 @@ def render(uniq, tables, eng, topics=None):
 
     def where(p):
         if p["kind"] == "word":
-            if p["italian"].startswith("["):
-                return "[Dizionario](Dictionary/italiano.md#no-italian-yet)"
             letter = (plain(bare(p["italian"])) or "#")[0]
-            return f"[Dizionario](Dictionary/italiano.md#{letter})" if letter.isalpha() else "[Dizionario](Dictionary/italiano.md)"
+            return f"[Dizionario](Dictionary/{f'italiano/{letter}' if letter.isalpha() else 'italiano'}.md)"
         t = names.get(p["topic"]) or names.get("altro")
         return f"[Espressioni](Expressions/{quote(topic_file(t))})" if t else "[Espressioni](Expressions/README.md)"
 
