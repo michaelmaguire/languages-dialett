@@ -16,7 +16,7 @@
 
 |  | [*ciapà*](../Verbs/ciapa-prendere.md) | [*bef*](../Verbs/bef-bere.md) | [*dörmi*](../Verbs/dormi-dormire.md) | [*vegnì*](../Verbs/vegni-venire.md) |
 |---|---|---|---|---|
-|  | ciapaa | bevüü | dörmii | vegnüü |
+|  | ciapaa | bevüü | dormii | vegnüü |
 
 | Italiano | English |
 |---|---|

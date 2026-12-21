@@ -288,3 +288,29 @@ def test_quoted_dialogue_is_not_a_word():
     bad = [it for it, di in cases if step2.kind_of(it, di) != "expression"]
     assert not bad, f"{len(bad)} quoted sentences taken as words: {bad}"
     assert step2.kind_of("il freddo", "al frecc") == "word"
+
+
+def test_pages_are_small_enough_for_github():
+    """GitHub does not render a Markdown file over about 512 KB: on 2026-12-21, with 1,500 more words, dialett.md
+    reached 660 KB and was no longer shown as a page. Every page stays under 500,000 bytes."""
+    from conftest import ROOT
+    files = [*ROOT.glob("*.md"), *(ROOT / "cldf").glob("*.md")]
+    for folder in ("Dictionary", "Expressions", "Verbs", "Grammar"):
+        files += (ROOT / folder).glob("*.md")
+    report([f"{f.relative_to(ROOT)}: {f.stat().st_size} bytes" for f in files if f.stat().st_size >= 500_000],
+           "pages too long for GitHub to render")
+
+
+@pytest.mark.parametrize("page", PAGES)
+def test_source_links_are_defined_once(page):
+    """The rows link to the source documents by number ([↗][12]), with each address once at the end of the page
+    (owner, 2026-12-21): every number used has an address, and every address is used."""
+    text = (DICT / page).read_text(encoding="utf-8")
+    used = set(re.findall(r"\]\[(\d+)\]", text))
+    defined = re.findall(r"^\[(\d+)\]: https://\S+$", text, flags=re.M)
+    bad = [f"[{n}] has no address" for n in sorted(used - set(defined))]
+    bad += [f"[{n}] is not used" for n in sorted(set(defined) - used)]
+    bad += [f"{len(defined) - len(set(defined))} numbers defined twice"] if len(defined) != len(set(defined)) else []
+    bad += ["no source links"] if not used else []
+    bad += ["an address written out in a row"] if re.search(r"^\|.*languages-dialett-raw/", text, flags=re.M) else []
+    report(bad, f"source links on {page}")

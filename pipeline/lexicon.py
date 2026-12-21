@@ -203,7 +203,9 @@ def candidates():
             for person, (form, inferred) in grid[tense].items():
                 if form == "–":
                     continue
-                src = [] if inferred else sorted(set(seen_at.get((tense, person, pages.key(form)), [])))[:4]
+                # a cell with several forms (u dormii / u dörmii) cites the documents of each
+                src = [] if inferred else sorted({c for f in (form, *form.split(" / "))
+                                                  for c in seen_at.get((tense, person, pages.key(f)), [])})[:4]
                 paradigms.append({"ID": ids["paradigms"].make(f"{e['ID']}-{tense}-{person}"), "Entry_ID": e["ID"],
                                   "Tense": tense, "Person": person if person != "-" else None, "Form": form,
                                   "Status": "inferred" if inferred else "attested",

@@ -73,7 +73,7 @@
 | *le / lü* | la/al sia | la/l’abbia | la/al naga / al naga | la/al faga | la/al canta |
 | *nüm* | a sium | a abbium | nagum | a fagum | a cantum |
 | *vialtri* | siuf | a abbiuf | naguf | a faguf | cantuf |
-| *lur* | i sia (n) / sian | i abbian / i abbia / i abian | i nagan | i faga (n) / i faga / che i fagan | i cantan |
+| *lur* | i sia (n) / sian | i abbian / i abbia / i abian | i nagan | i faga (n) / i faga / i fagan | i cantan |
 
 | Italiano | English |
 |---|---|

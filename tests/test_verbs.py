@@ -188,3 +188,35 @@ def test_auxiliary_is_written_l_a():
     bad += [f"{x['ID']}: {x['Primary_Text'][:70]!r}" for x in read_csv(CLDF / "examples.csv")
             if x["Language_ID"] == "rogn" and x["Status"] != "rejected" and pat.search(x["Primary_Text"])]
     report(bad, "la written for the auxiliary l'a")
+
+
+def test_participle_is_the_one_the_lessons_teach():
+    """A participle written in a lesson's verb table (eva dormii, lesson 18) is the verb's participle, whatever a
+    story writes once: u dörmii of in giro per l'Europa had replaced dormii in the grammar and in most of the
+    verb's compound tenses (owner, 2026-12-21). etc/verb_details.csv can still give another (pp)."""
+    from conftest import CLDF, DATA, ETC, build, read_csv
+    entries = {e["ID"]: e for e in read_csv(CLDF / "entries.csv")}
+    verb_of = {}
+    for s in read_csv(CLDF / "senses.csv"):
+        if entries[s["Entry_ID"]]["Conjugation_Class"]:
+            verb_of.setdefault(build.key(s["Description"]), s["Entry_ID"])
+    participle = {p["Entry_ID"]: p["Form"] for p in read_csv(CLDF / "paradigms.csv") if p["Tense"] == "participio passato"}
+    details = {build.key(r["italian"]): r for r in read_csv(ETC / "verb_details.csv")}
+    taught = {}
+    for r in read_csv(DATA / "extracted_verb_forms.csv"):
+        name = build.key(r["verb_italian"])
+        words = re.sub(r"\([^)]*\)", "", r["form"]).split()
+        if r["canonical"] == "yes" and r["person"] == "1s" and len(words) == 2 and not details.get(name, {}).get("pp") \
+                and r["tense"] in ("passato prossimo", "trapassato prossimo", "futuro prossimo", "condizionale passato"):
+            taught.setdefault(name, set()).add(words[1])
+    checked = {n: f for n, f in taught.items() if participle.get(verb_of.get(n))}
+    assert "dormire" in checked, "the case this test is for is not checked"
+    report([f"{n}: {participle[verb_of[n]]!r}, but the lessons write {sorted(f)}" for n, f in checked.items()
+            if not f & set(participle[verb_of[n]].split(" / "))], "participles that are not the lessons'")
+
+
+def test_no_che_in_verb_forms():
+    """The subjunctive's che (that) is not part of the form: che i fagan stood beside i faga (owner, 2026-12-21)."""
+    from conftest import CLDF, read_csv
+    report([f"{p['ID']}: {p['Form']!r}" for p in read_csv(CLDF / "paradigms.csv")
+            if re.search(r"(^|/ )che ", p["Form"])], "verb forms with che")

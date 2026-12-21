@@ -75,6 +75,10 @@ to its page on GitHub (`…/blob/main/Verbs/<file>`). The links (class `web`) ar
 around them, so a printed copy shows nothing: a PDF link itself is never printed. Checked by rendering
 every page before and after (only sub-pixel anti-aliasing moved) and by `tests/test_pdfs.py`. No links
 between PDF files (they break when one is downloaded alone).
+**File sizes (owner, 2026-12-21):** the PDFs are printed without accessibility tags (`--disable-pdf-tagging`; they
+were most of the A4 dictionary's 6.8 MB); screen readers have the Markdown pages. GitHub does not render a
+Markdown file over about 512 KB, so the dictionary pages give each source address once, at the end
+(`short_links()` in step 4, `[↗][12]` in the rows); a test keeps every page under 500,000 bytes.
 **Binding margin (owner, 2026-10-30):** the PDFs are printed double-sided and punched for a binder, so the
 binding side (left of odd pages, right of even ones; `@page :right` / `:left` in step 5) has 20 mm (verbs
 21 mm) and the outer side 8 mm (9 mm): the text keeps its width, only shifted. The covers keep margin 0.

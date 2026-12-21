@@ -106,10 +106,10 @@ bef-congiuntivo-presente-2s,bef,congiuntivo presente,2s,ta bevat,attested,,2024-
 bef-congiuntivo-presente-3p,bef,congiuntivo presente,3p,i beva (n),attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.61]
 bef-congiuntivo-presente-3s,bef,congiuntivo presente,3s,la/al beva,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.58]
 bef-futuro-1p,bef,futuro,1p,bevarem,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.72];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.55]
-bef-futuro-1s,bef,futuro,1s,bevarò / bevaroo,attested,,
+bef-futuro-1s,bef,futuro,1s,bevarò / bevaroo,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.69];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.52]
 bef-futuro-2p,bef,futuro,2p,bevarii,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.73];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.56]
 bef-futuro-2s,bef,futuro,2s,ta bevaré,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.70];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.53]
-bef-futuro-3p,bef,futuro,3p,i bevaran / bevarà (n),attested,,
+bef-futuro-3p,bef,futuro,3p,i bevaran / bevarà (n),attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.74];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.57]
 bef-futuro-3s,bef,futuro,3s,la/al bevarà,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.54]
 bef-futuro-prossimo-1p,bef,futuro prossimo,1p,avrem bevüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.55]
 bef-futuro-prossimo-1s,bef,futuro prossimo,1s,avrò bevüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.52]
@@ -451,12 +451,12 @@ burla-gio-passato-prossimo-2p,burla-gio,passato prossimo,2p,sii bürlaa giò,inf
 burla-gio-passato-prossimo-2s,burla-gio,passato prossimo,2s,ta se/set bürlaa giò,inferred,,
 burla-gio-passato-prossimo-3p,burla-gio,passato prossimo,3p,i è bürlaa giò,inferred,,
 burla-gio-passato-prossimo-3s,burla-gio,passato prossimo,3s,l’è bürlaa giò,inferred,,
-burla-gio-presente-1p,burla-gio,presente,1p,bürlum giò / bürlum giô,attested,,
-burla-gio-presente-1s,burla-gio,presente,1s,bürli giò / bürli giô,attested,,
-burla-gio-presente-2p,burla-gio,presente,2p,bürluf giò / bürluf giô,attested,,
-burla-gio-presente-2s,burla-gio,presente,2s,ta bürlat giò / ta bürlat giô,attested,,
-burla-gio-presente-3p,burla-gio,presente,3p,i bürlan giò / i bürlan giô,attested,,
-burla-gio-presente-3s,burla-gio,presente,3s,la/al bürla giò / la/al bürla giô,attested,,
+burla-gio-presente-1p,burla-gio,presente,1p,bürlum giò / bürlum giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.136];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.30];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.134]
+burla-gio-presente-1s,burla-gio,presente,1s,bürli giò / bürli giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.133];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.27];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.131]
+burla-gio-presente-2p,burla-gio,presente,2p,bürluf giò / bürluf giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.137];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.31];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.135]
+burla-gio-presente-2s,burla-gio,presente,2s,ta bürlat giò / ta bürlat giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.134];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.28];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.132]
+burla-gio-presente-3p,burla-gio,presente,3p,i bürlan giò / i bürlan giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.138];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.32];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.136]
+burla-gio-presente-3s,burla-gio,presente,3s,la/al bürla giò / la/al bürla giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.135];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.29];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.133]
 burla-gio-trapassato-prossimo-1p,burla-gio,trapassato prossimo,1p,sevum bürlaa giò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.30]
 burla-gio-trapassato-prossimo-1s,burla-gio,trapassato prossimo,1s,seva bürlaa (da) giò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.27]
 burla-gio-trapassato-prossimo-2p,burla-gio,trapassato prossimo,2p,sevuf bürlaa giò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.31]
@@ -1135,7 +1135,7 @@ ciapa-congiuntivo-presente-2s,ciapa,congiuntivo presente,2s,ta ciapat,attested,,
 ciapa-congiuntivo-presente-3p,ciapa,congiuntivo presente,3p,i ciapa (n),attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.41]
 ciapa-congiuntivo-presente-3s,ciapa,congiuntivo presente,3s,la/al ciapa,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.38]
 ciapa-futuro-1p,ciapa,futuro,1p,ciaparem,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.42];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.32]
-ciapa-futuro-1s,ciapa,futuro,1s,ciaparò / ciaparoo,attested,,
+ciapa-futuro-1s,ciapa,futuro,1s,ciaparò / ciaparoo,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.39];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.29]
 ciapa-futuro-2p,ciapa,futuro,2p,ciaparii,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.43];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.33]
 ciapa-futuro-2s,ciapa,futuro,2s,ta ciaparé,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.30]
 ciapa-futuro-3p,ciapa,futuro,3p,i ciaparan,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.34]
@@ -1167,10 +1167,10 @@ ciapa-passato-prossimo-2s,ciapa,passato prossimo,2s,te ciapaa,attested,,2023-03-
 ciapa-passato-prossimo-3p,ciapa,passato prossimo,3p,ia (n) ciapaa,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.44]
 ciapa-passato-prossimo-3s,ciapa,passato prossimo,3s,l’a ciapaa,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.41]
 ciapa-presente-1p,ciapa,presente,1p,ciapum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.38];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.42];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.32];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.39]
-ciapa-presente-1s,ciapa,presente,1s,ciapí / ciapi,attested,,
+ciapa-presente-1s,ciapa,presente,1s,ciapí / ciapi,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.35];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.39];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.29];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.36]
 ciapa-presente-2p,ciapa,presente,2p,ciapuf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.39];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.43];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.33];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.40]
 ciapa-presente-2s,ciapa,presente,2s,ta ciapat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.36];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.40];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.30];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.37]
-ciapa-presente-3p,ciapa,presente,3p,i ciapa / i ciapan,attested,,
+ciapa-presente-3p,ciapa,presente,3p,i ciapa / i ciapan,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.40];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.44];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.34];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.41]
 ciapa-presente-3s,ciapa,presente,3s,la/al ciapa,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.37];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.41];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.31];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.38]
 ciapa-trapassato-prossimo-1p,ciapa,trapassato prossimo,1p,evum ciapaa,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.32]
 ciapa-trapassato-prossimo-1s,ciapa,trapassato prossimo,1s,eva ciapaa,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.29]
@@ -1179,7 +1179,7 @@ ciapa-trapassato-prossimo-2s,ciapa,trapassato prossimo,2s,ta evat ciapaa,atteste
 ciapa-trapassato-prossimo-3p,ciapa,trapassato prossimo,3p,i evan ciapaa,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.34]
 ciapa-trapassato-prossimo-3s,ciapa,trapassato prossimo,3s,l’eva ciapaa,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.31]
 circunda-participio-passato-x,circunda,participio passato,,circundada,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.204]
-comudass-congiuntivo-presente-3p,comudass,congiuntivo presente,3p,che i sa comuda,attested,,2024-09-24-1032-al-congiuntif-2[l.63]
+comudass-congiuntivo-presente-3p,comudass,congiuntivo presente,3p,i sa comuda,attested,,2024-09-24-1032-al-congiuntif-2[l.63]
 considerass-presente-2s,considerass,presente,2s,ta sa considerat,attested,,2024-11-18-1837-domande-di-vario-tipo[l.123]
 convinc-participio-passato-x,convinc,participio passato,,convinciüü,attested,,2026-06-07-1609-i-duu-magnan[l.53]
 cor-condizionale-passato-1p,cor,condizionale passato,1p,avrium/avressum curüü,inferred,,
@@ -1238,16 +1238,16 @@ cor-passato-prossimo-2p,cor,passato prossimo,2p,ii curüü / sii curüü,atteste
 cor-passato-prossimo-2s,cor,passato prossimo,2s,te curüü / ta se curüü (da/f),attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.80]
 cor-passato-prossimo-3p,cor,passato prossimo,3p,ia (n) curüü / ié curüü,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.84]
 cor-passato-prossimo-3s,cor,passato prossimo,3s,l’a curüü / l’è curüü (da/f),attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.81]
-cor-presente-1p,cor,presente,1p,corum / côrum,attested,,
-cor-presente-1s,cor,presente,1s,cori / côri,attested,,
-cor-presente-2p,cor,presente,2p,coruf / côruf,attested,,
-cor-presente-2s,cor,presente,2s,ta corat / ta côrat,attested,,
+cor-presente-1p,cor,presente,1p,corum / côrum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.68];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.82];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.69]
+cor-presente-1s,cor,presente,1s,cori / côri,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.65];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.79];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.61];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.66]
+cor-presente-2p,cor,presente,2p,coruf / côruf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.69];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.83];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.70]
+cor-presente-2s,cor,presente,2s,ta corat / ta côrat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.66];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.80];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.62];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.67]
 cor-presente-3p,cor,presente,3p,i cor / coran / i côr / côran,attested,,
-cor-presente-3s,cor,presente,3s,la/al cor / la/al côr,attested,,
+cor-presente-3s,cor,presente,3s,la/al cor / la/al côr,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.67];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.81];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.68]
 cor-trapassato-prossimo-1p,cor,trapassato prossimo,1p,evum corüü / sevum corüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.63]
 cor-trapassato-prossimo-1s,cor,trapassato prossimo,1s,eva corüü / seva corüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.60]
 cor-trapassato-prossimo-2p,cor,trapassato prossimo,2p,evuf corüü / sevuf corüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.64]
-cor-trapassato-prossimo-2s,cor,trapassato prossimo,2s,ta evat corüü / ta sevat corüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.61]
+cor-trapassato-prossimo-2s,cor,trapassato prossimo,2s,ta evat corüü / ta sevat corüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.61];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.62]
 cor-trapassato-prossimo-3p,cor,trapassato prossimo,3p,i evan corüü / i eva corüü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.65]
 cor-trapassato-prossimo-3s,cor,trapassato prossimo,3s,l’eva corüü (da),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.62]
 costa-presente-3p,costa,presente,3p,i cosctan / i costan,attested,,2024-08-20-1910-frasi-fai-1-copia[l.129];2024-08-20-1910-frasi-fai-1-copia[l.35]
@@ -1703,7 +1703,7 @@ da-congiuntivo-presente-1p,da,congiuntivo presente,1p,dagum,attested,,2024-09-24
 da-congiuntivo-presente-1s,da,congiuntivo presente,1s,daga,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.156]
 da-congiuntivo-presente-2p,da,congiuntivo presente,2p,daguf,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.160]
 da-congiuntivo-presente-2s,da,congiuntivo presente,2s,ta dagat,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.157]
-da-congiuntivo-presente-3p,da,congiuntivo presente,3p,i dagan / i daga,attested,,
+da-congiuntivo-presente-3p,da,congiuntivo presente,3p,i dagan / i daga,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.161];2024-11-18-1837-domande-di-vario-tipo[l.114]
 da-congiuntivo-presente-3s,da,congiuntivo presente,3s,la/al daga,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.158]
 da-futuro-1p,da,futuro,1p,darem,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.56]
 da-futuro-1s,da,futuro,1s,darò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.53]
@@ -1738,7 +1738,7 @@ da-passato-prossimo-2s,da,passato prossimo,2s,te dai,inferred,,
 da-passato-prossimo-3p,da,passato prossimo,3p,i an dai,inferred,,
 da-passato-prossimo-3s,da,passato prossimo,3s,l’a dai,inferred,,
 da-presente-1p,da,presente,1p,dem,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.161];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.56];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.159]
-da-presente-1s,da,presente,1s,dò / do,attested,,
+da-presente-1s,da,presente,1s,dò / do,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.158];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.53];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.156]
 da-presente-2p,da,presente,2p,dii,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.162];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.57];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.160]
 da-presente-2s,da,presente,2s,ta de,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.159];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.54];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.157]
 da-presente-3p,da,presente,3p,i da(n),attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.163];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.58];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.161]
@@ -1828,7 +1828,7 @@ di-condizionale-passato-2s,di,condizionale passato,2s,t’avriat/t’avressat di
 di-condizionale-passato-3p,di,condizionale passato,3p,i avrian/i avressan dii,inferred,,
 di-condizionale-passato-3s,di,condizionale passato,3s,l’avria/l’avressa dii,inferred,,
 di-condizionale-presente-1p,di,condizionale presente,1p,disarium/disaressum,inferred,,
-di-condizionale-presente-1s,di,condizionale presente,1s,disaria / disares / a disaresa,attested,,
+di-condizionale-presente-1s,di,condizionale presente,1s,disaria / disares / a disaresa,attested,,2024-08-20-1910-frasi-fai-1-copia[l.95];2025-04-06-1703-dialoghi-a-lugano[l.310];2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.32]
 di-condizionale-presente-2p,di,condizionale presente,2p,disariuf/disaressuf,inferred,,
 di-condizionale-presente-2s,di,condizionale presente,2s,ta disaressat,attested,,2024-11-18-1837-domande-di-vario-tipo[l.142]
 di-condizionale-presente-3p,di,condizionale presente,3p,i disarian/disaressan,inferred,,
@@ -1844,7 +1844,7 @@ di-congiuntivo-presente-1s,di,congiuntivo presente,1s,diga,inferred,,
 di-congiuntivo-presente-2p,di,congiuntivo presente,2p,diguf,inferred,,
 di-congiuntivo-presente-2s,di,congiuntivo presente,2s,ta digat,inferred,,
 di-congiuntivo-presente-3p,di,congiuntivo presente,3p,i digan,inferred,,
-di-congiuntivo-presente-3s,di,congiuntivo presente,3s,che ma la disa,attested,,2024-09-24-1032-al-congiuntif-2[l.64]
+di-congiuntivo-presente-3s,di,congiuntivo presente,3s,ma la disa,attested,,2024-09-24-1032-al-congiuntif-2[l.64]
 di-futuro-1p,di,futuro,1p,disarem,inferred,,
 di-futuro-1s,di,futuro,1s,disarò,attested,,2025-12-02-1358-canto-1-della-divina-commedia[l.10]
 di-futuro-2p,di,futuro,2p,disarii,inferred,,
@@ -1882,7 +1882,7 @@ di-presente-1s,di,presente,1s,disi,attested,,2025-02-28-1445-brevi-frasi[l.98]
 di-presente-2p,di,presente,2p,disuf,attested,,
 di-presente-2s,di,presente,2s,ta disat,attested,,
 di-presente-3p,di,presente,3p,i disan,attested,,
-di-presente-3s,di,presente,3s,la/al dis / diis,attested,,
+di-presente-3s,di,presente,3s,la/al dis / diis,attested,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.494]
 di-trapassato-prossimo-1p,di,trapassato prossimo,1p,evum dii,inferred,,
 di-trapassato-prossimo-1s,di,trapassato prossimo,1s,eva dii,inferred,,
 di-trapassato-prossimo-2p,di,trapassato prossimo,2p,evuf dii,inferred,,
@@ -2034,12 +2034,12 @@ diventa-trapassato-prossimo-2s,diventa,trapassato prossimo,2s,ta sevat diventaa,
 diventa-trapassato-prossimo-3p,diventa,trapassato prossimo,3p,i evan diventaa,inferred,,
 diventa-trapassato-prossimo-3s,diventa,trapassato prossimo,3s,l’eva diventaa,inferred,,
 diverti-imperfetto-3s,diverti,imperfetto,3s,sa sa divertiva,attested,,2024-05-29-1014-frasi-fatte[l.94]
-dormi-condizionale-passato-1p,dormi,condizionale passato,1p,avrium/avressum dörmii,inferred,,
-dormi-condizionale-passato-1s,dormi,condizionale passato,1s,avria/avress dörmii,inferred,,
-dormi-condizionale-passato-2p,dormi,condizionale passato,2p,avriuf/avressuf dörmii,inferred,,
-dormi-condizionale-passato-2s,dormi,condizionale passato,2s,t’avriat/t’avressat dörmii,inferred,,
-dormi-condizionale-passato-3p,dormi,condizionale passato,3p,i avrian/i avressan dörmii,inferred,,
-dormi-condizionale-passato-3s,dormi,condizionale passato,3s,l’avria/l’avressa dörmii,inferred,,
+dormi-condizionale-passato-1p,dormi,condizionale passato,1p,avrium/avressum dormii,inferred,,
+dormi-condizionale-passato-1s,dormi,condizionale passato,1s,avria/avress dormii,inferred,,
+dormi-condizionale-passato-2p,dormi,condizionale passato,2p,avriuf/avressuf dormii,inferred,,
+dormi-condizionale-passato-2s,dormi,condizionale passato,2s,t’avriat/t’avressat dormii,inferred,,
+dormi-condizionale-passato-3p,dormi,condizionale passato,3p,i avrian/i avressan dormii,inferred,,
+dormi-condizionale-passato-3s,dormi,condizionale passato,3s,l’avria/l’avressa dormii,inferred,,
 dormi-condizionale-presente-1p,dormi,condizionale presente,1p,dormarium/dormaressum,inferred,,
 dormi-condizionale-presente-1s,dormi,condizionale presente,1s,dormaria/dormaressa,inferred,,
 dormi-condizionale-presente-2p,dormi,condizionale presente,2p,dormariuf/dormaressuf,inferred,,
@@ -2082,19 +2082,19 @@ dormi-imperfetto-1s,dormi,imperfetto,1s,dormiva,attested,,2023-09-27-1739-cors-d
 dormi-imperfetto-2p,dormi,imperfetto,2p,dormivuf,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.7]
 dormi-imperfetto-2s,dormi,imperfetto,2s,ta dormivat,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.4]
 dormi-imperfetto-3p,dormi,imperfetto,3p,i dormiva,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.8]
-dormi-imperfetto-3s,dormi,imperfetto,3s,la/al dormiva / la/al durmiva,attested,,
-dormi-participio-passato,dormi,participio passato,,dörmii,attested,,
-dormi-passato-prossimo-1p,dormi,passato prossimo,1p,em dörmii,inferred,,
-dormi-passato-prossimo-1s,dormi,passato prossimo,1s,u dörmii,attested,,2026-12-20-2017-in-giro-per-l-europa[l.687]
-dormi-passato-prossimo-2p,dormi,passato prossimo,2p,ii dörmii,inferred,,
-dormi-passato-prossimo-2s,dormi,passato prossimo,2s,te dörmii,inferred,,
-dormi-passato-prossimo-3p,dormi,passato prossimo,3p,i an dörmii,inferred,,
-dormi-passato-prossimo-3s,dormi,passato prossimo,3s,l’a dörmii,inferred,,
+dormi-imperfetto-3s,dormi,imperfetto,3s,la/al dormiva / la/al durmiva,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.5];2026-06-07-1609-i-duu-magnan[l.85]
+dormi-participio-passato,dormi,participio passato,,dormii,attested,,
+dormi-passato-prossimo-1p,dormi,passato prossimo,1p,em dormii,inferred,,
+dormi-passato-prossimo-1s,dormi,passato prossimo,1s,u dormii / u dörmii,attested,,2026-12-20-2017-in-giro-per-l-europa[l.687]
+dormi-passato-prossimo-2p,dormi,passato prossimo,2p,ii dormii,inferred,,
+dormi-passato-prossimo-2s,dormi,passato prossimo,2s,te dormii,inferred,,
+dormi-passato-prossimo-3p,dormi,passato prossimo,3p,i an dormii,inferred,,
+dormi-passato-prossimo-3s,dormi,passato prossimo,3s,l’a dormii,inferred,,
 dormi-presente-1p,dormi,presente,1p,dormum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.112];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.6];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.110]
 dormi-presente-1s,dormi,presente,1s,dormi,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.109];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.3];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.107]
 dormi-presente-2p,dormi,presente,2p,dormuf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.113];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.7];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.111]
 dormi-presente-2s,dormi,presente,2s,ta dormat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.110];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.4];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.108]
-dormi-presente-3p,dormi,presente,3p,i dorman / i dorma,attested,,
+dormi-presente-3p,dormi,presente,3p,i dorman / i dorma,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.114];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.8];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.112]
 dormi-presente-3s,dormi,presente,3s,la/al dorma,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.111];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.5];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.109]
 dormi-trapassato-prossimo-1p,dormi,trapassato prossimo,1p,evum dormii,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.6]
 dormi-trapassato-prossimo-1s,dormi,trapassato prossimo,1s,eva dormii,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.3]
@@ -2111,7 +2111,7 @@ due-condizionale-passato-3s,due,condizionale passato,3s,l’avria/l’avressa du
 due-condizionale-presente-1p,due,condizionale presente,1p,duaressum,attested,,2024-01-29-2020-il-condizionale-presente[l.40]
 due-condizionale-presente-1s,due,condizionale presente,1s,duaria/duaressa,attested,,2024-01-29-2020-il-condizionale-presente[l.37]
 due-condizionale-presente-2p,due,condizionale presente,2p,duaressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.41]
-due-condizionale-presente-2s,due,condizionale presente,2s,ta duaressat / ta duaresat,attested,,
+due-condizionale-presente-2s,due,condizionale presente,2s,ta duaressat / ta duaresat,attested,,2024-01-29-2020-il-condizionale-presente[l.38];2024-08-20-1910-frasi-fai-1-copia[l.20]
 due-condizionale-presente-3p,due,condizionale presente,3p,duarian/duaressan,attested,,2024-01-29-2020-il-condizionale-presente[l.42]
 due-condizionale-presente-3s,due,condizionale presente,3s,duaria/duaressa,attested,,2024-01-29-2020-il-condizionale-presente[l.39]
 due-congiuntivo-imperfetto-1p,due,congiuntivo imperfetto,1p,duvessum,inferred,,
@@ -2296,7 +2296,7 @@ dupra-passato-prossimo-2s,dupra,passato prossimo,2s,te dupraa,inferred,,
 dupra-passato-prossimo-3p,dupra,passato prossimo,3p,i an dupraa,inferred,,
 dupra-passato-prossimo-3s,dupra,passato prossimo,3s,l’a dupraa,inferred,,
 dupra-presente-1p,dupra,presente,1p,doprum,inferred,,
-dupra-presente-1s,dupra,presente,1s,dopri / duperi,attested,,
+dupra-presente-1s,dupra,presente,1s,dopri / duperi,attested,,2024-10-10-1054-varie-situazioni[l.90];2025-04-06-1703-dialoghi-a-lugano[l.138]
 dupra-presente-2p,dupra,presente,2p,duperuf,attested,,2025-05-07-0930-imperativo[l.174]
 dupra-presente-2s,dupra,presente,2s,ta doprat,inferred,,
 dupra-presente-3p,dupra,presente,3p,i dopran,inferred,,
@@ -2333,10 +2333,10 @@ fa-congiuntivo-presente-1p,fa,congiuntivo presente,1p,a fagum,attested,,2024-09-
 fa-congiuntivo-presente-1s,fa,congiuntivo presente,1s,faga,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.26]
 fa-congiuntivo-presente-2p,fa,congiuntivo presente,2p,a faguf,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.30]
 fa-congiuntivo-presente-2s,fa,congiuntivo presente,2s,ta fagat,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.27]
-fa-congiuntivo-presente-3p,fa,congiuntivo presente,3p,i faga (n) / i faga / che i fagan,attested,,
+fa-congiuntivo-presente-3p,fa,congiuntivo presente,3p,i faga (n) / i faga / i fagan,attested,,2024-09-24-1032-al-congiuntif-2[l.52];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.31];2024-11-18-1837-domande-di-vario-tipo[l.115]
 fa-congiuntivo-presente-3s,fa,congiuntivo presente,3s,la/al faga,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.28]
 fa-futuro-1p,fa,futuro,1p,farem,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.32];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.24]
-fa-futuro-1s,fa,futuro,1s,farò / faroo,attested,,
+fa-futuro-1s,fa,futuro,1s,farò / faroo,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.29];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.21]
 fa-futuro-2p,fa,futuro,2p,farii,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.33];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.25]
 fa-futuro-2s,fa,futuro,2s,ta faré,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.22]
 fa-futuro-3p,fa,futuro,3p,i faran,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.26]
@@ -2358,8 +2358,8 @@ fa-imperfetto-1p,fa,imperfetto,1p,favum,attested,,2023-05-15-0000-cors-da-dialet
 fa-imperfetto-1s,fa,imperfetto,1s,fava,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.21]
 fa-imperfetto-2p,fa,imperfetto,2p,favuf,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.25]
 fa-imperfetto-2s,fa,imperfetto,2s,ta favat,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.22]
-fa-imperfetto-3p,fa,imperfetto,3p,i favan / i fasevan,attested,,
-fa-imperfetto-3s,fa,imperfetto,3s,la/al fava / la/al faseva,attested,,
+fa-imperfetto-3p,fa,imperfetto,3p,i favan / i fasevan,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.26];2026-12-20-2017-in-giro-per-l-europa[l.738]
+fa-imperfetto-3s,fa,imperfetto,3s,la/al fava / la/al faseva,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.23];2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.131]
 fa-participio-passato,fa,participio passato,,fai,attested,,
 fa-passato-prossimo-1p,fa,passato prossimo,1p,em fai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.32]
 fa-passato-prossimo-1s,fa,passato prossimo,1s,u fai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.29]
@@ -2367,11 +2367,11 @@ fa-passato-prossimo-2p,fa,passato prossimo,2p,ii fai,attested,,2023-03-07-1652-c
 fa-passato-prossimo-2s,fa,passato prossimo,2s,te fai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.30]
 fa-passato-prossimo-3p,fa,passato prossimo,3p,ia (n) fai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.34]
 fa-passato-prossimo-3s,fa,passato prossimo,3s,l’a fai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.31]
-fa-presente-1p,fa,presente,1p,fem / femm,attested,,
+fa-presente-1p,fa,presente,1p,fem / femm,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.28];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.32];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.24];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.29]
 fa-presente-1s,fa,presente,1s,fò,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.25];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.29];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.21];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.26]
 fa-presente-2p,fa,presente,2p,fii,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.29];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.33];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.25];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.30]
 fa-presente-2s,fa,presente,2s,ta fé,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.26];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.30];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.22];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.27]
-fa-presente-3p,fa,presente,3p,i fa / i fann / i fan,attested,,
+fa-presente-3p,fa,presente,3p,i fa / i fann / i fan,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.30];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.34];2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.127];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.26]
 fa-presente-3s,fa,presente,3s,la/al fa,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.27];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.31];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.23];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.28]
 fa-su-condizionale-passato-1p,fa-su,condizionale passato,1p,avrium/avressum fai sù,inferred,,
 fa-su-condizionale-passato-1s,fa-su,condizionale passato,1s,avria/avress fai sù,inferred,,
@@ -2650,7 +2650,7 @@ gioga-passato-prossimo-2s,gioga,passato prossimo,2s,te giügaa,inferred,,
 gioga-passato-prossimo-3p,gioga,passato prossimo,3p,i an giügaa,inferred,,
 gioga-passato-prossimo-3s,gioga,passato prossimo,3s,l’a giügaa,inferred,,
 gioga-presente-1p,gioga,presente,1p,giögum,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.129]
-gioga-presente-1s,gioga,presente,1s,giöghi / giüghi,attested,,
+gioga-presente-1s,gioga,presente,1s,giöghi / giüghi,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.126];2024-10-10-1054-varie-situazioni[l.100]
 gioga-presente-2p,gioga,presente,2p,giöguf,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.130]
 gioga-presente-2s,gioga,presente,2s,ta giögat,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.127]
 gioga-presente-3p,gioga,presente,3p,i giöga(n),attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.131]
@@ -3097,10 +3097,10 @@ lavas-passato-prossimo-3p,lavas,passato prossimo,3p,i s’è lavaa,inferred,,
 lavas-passato-prossimo-3s,lavas,passato prossimo,3s,la/al s’è lavaa,inferred,,
 lavas-presente-1p,lavas,presente,1p,sa lavum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.185];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.81];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.183]
 lavas-presente-1s,lavas,presente,1s,ma sa lavi,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.182];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.78];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.180]
-lavas-presente-2p,lavas,presente,2p,sa lavut / sa lavuf,attested,,
+lavas-presente-2p,lavas,presente,2p,sa lavut / sa lavuf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.186];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.82];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.184]
 lavas-presente-2s,lavas,presente,2s,ta sa lavat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.183];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.79];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.181]
 lavas-presente-3p,lavas,presente,3p,i sa lavan,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.83];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.185]
-lavas-presente-3s,lavas,presente,3s,sa lava / la/al sa lava,attested,,
+lavas-presente-3s,lavas,presente,3s,sa lava / la/al sa lava,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.184];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.80];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.182]
 lavas-trapassato-prossimo-1p,lavas,trapassato prossimo,1p,sevum lavaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.81]
 lavas-trapassato-prossimo-1s,lavas,trapassato prossimo,1s,seva lavaa (da),attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.78]
 lavas-trapassato-prossimo-2p,lavas,trapassato prossimo,2p,sevuf lavaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.82]
@@ -3232,7 +3232,7 @@ lenc-passato-prossimo-2s,lenc,passato prossimo,2s,te lengiüü,inferred,,
 lenc-passato-prossimo-3p,lenc,passato prossimo,3p,i an lengiüü,inferred,,
 lenc-passato-prossimo-3s,lenc,passato prossimo,3s,l’a lengiüü,inferred,,
 lenc-presente-1p,lenc,presente,1p,le(n)gium,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.46]
-lenc-presente-1s,lenc,presente,1s,le(n)gi / a legi,attested,,
+lenc-presente-1s,lenc,presente,1s,le(n)gi / a legi,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.43];2024-10-10-1054-varie-situazioni[l.88]
 lenc-presente-2p,lenc,presente,2p,le(n)giuf,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.47]
 lenc-presente-2s,lenc,presente,2s,ta le(n)giat,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.44]
 lenc-presente-3p,lenc,presente,3p,i le(n)gian,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.48]
@@ -3782,12 +3782,12 @@ met-passato-prossimo-2p,met,passato prossimo,2p,ii metüü,inferred,,
 met-passato-prossimo-2s,met,passato prossimo,2s,te metüü,inferred,,
 met-passato-prossimo-3p,met,passato prossimo,3p,i an metüü,inferred,,
 met-passato-prossimo-3s,met,passato prossimo,3s,l’a metüü,inferred,,
-met-presente-1p,met,presente,1p,metum / mettum,attested,,
+met-presente-1p,met,presente,1p,metum / mettum,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.205];2024-08-20-1910-frasi-fai-1-copia[l.2]
 met-presente-1s,met,presente,1s,meti,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.202]
 met-presente-2p,met,presente,2p,metuf,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.206]
 met-presente-2s,met,presente,2s,ta metat,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.203]
 met-presente-3p,met,presente,3p,i met,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.207]
-met-presente-3s,met,presente,3s,la/al meta / la/al met,attested,,
+met-presente-3s,met,presente,3s,la/al meta / la/al met,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.204]
 met-su-condizionale-passato-1p,met-su,condizionale passato,1p,avrium/avressum metüü sü,inferred,,
 met-su-condizionale-passato-1s,met-su,condizionale passato,1s,avria/avress metüü sü,inferred,,
 met-su-condizionale-passato-2p,met-su,condizionale passato,2p,avriuf/avressuf metüü sü,inferred,,
@@ -4029,7 +4029,7 @@ na-congiuntivo-presente-1s,na,congiuntivo presente,1s,naga,attested,,2024-09-24-
 na-congiuntivo-presente-2p,na,congiuntivo presente,2p,naguf,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.50]
 na-congiuntivo-presente-2s,na,congiuntivo presente,2s,ta nagat,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.47]
 na-congiuntivo-presente-3p,na,congiuntivo presente,3p,i nagan,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.51]
-na-congiuntivo-presente-3s,na,congiuntivo presente,3s,la/al naga / al naga,attested,,
+na-congiuntivo-presente-3s,na,congiuntivo presente,3s,la/al naga / al naga,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.48];2025-04-06-1703-dialoghi-a-lugano[l.192]
 na-fora-condizionale-passato-1p,na-fora,condizionale passato,1p,sarium/saressum nai föra,inferred,,
 na-fora-condizionale-passato-1s,na-fora,condizionale passato,1s,saria/saress nai föra,inferred,,
 na-fora-condizionale-passato-2p,na-fora,condizionale passato,2p,sariuf/saressuf nai föra,inferred,,
@@ -4099,16 +4099,16 @@ na-fora-trapassato-prossimo-2s,na-fora,trapassato prossimo,2s,ta sevat nai (a) f
 na-fora-trapassato-prossimo-3p,na-fora,trapassato prossimo,3p,i evan nai föra / i eva nai föra,inferred,,
 na-fora-trapassato-prossimo-3s,na-fora,trapassato prossimo,3s,l’eva nai (a) föra,inferred,,
 na-futuro-1p,na,futuro,1p,narem,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.62];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.46]
-na-futuro-1s,na,futuro,1s,narò / naroo,attested,,
+na-futuro-1s,na,futuro,1s,narò / naroo,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.59];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.43]
 na-futuro-2p,na,futuro,2p,narii,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.63];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.47]
 na-futuro-2s,na,futuro,2s,ta naré,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.60];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.44]
-na-futuro-3p,na,futuro,3p,i naran / i narà,attested,,
+na-futuro-3p,na,futuro,3p,i naran / i narà,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.48]
 na-futuro-3s,na,futuro,3s,la/al narà,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.45]
 na-futuro-prossimo-1p,na,futuro prossimo,1p,sarem nai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.46]
 na-futuro-prossimo-1s,na,futuro prossimo,1s,sarò nai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.43]
 na-futuro-prossimo-2p,na,futuro prossimo,2p,sarii nai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.47]
 na-futuro-prossimo-2s,na,futuro prossimo,2s,ta saré nai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.44]
-na-futuro-prossimo-3p,na,futuro prossimo,3p,i saran nai / i sarà nai,attested,,
+na-futuro-prossimo-3p,na,futuro prossimo,3p,i saran nai / i sarà nai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.48]
 na-futuro-prossimo-3s,na,futuro prossimo,3s,la/al sarà nai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.45]
 na-gerundio,na,gerundio,,nando,attested,,2025-06-01-1159-il-gerundio[l.9]
 na-gio-condizionale-passato-1p,na-gio,condizionale passato,1p,sarium/saressum nai giò,inferred,,
@@ -4167,12 +4167,12 @@ na-gio-passato-prossimo-2p,na-gio,passato prossimo,2p,sii nai giò,inferred,,
 na-gio-passato-prossimo-2s,na-gio,passato prossimo,2s,ta sé nai (femminile = naia) giò,inferred,,
 na-gio-passato-prossimo-3p,na-gio,passato prossimo,3p,ié nai giò,inferred,,
 na-gio-passato-prossimo-3s,na-gio,passato prossimo,3s,l’è naia (lü l’è nai) giò,inferred,,
-na-gio-presente-1p,na-gio,presente,1p,vem giò / vem giô,attested,,
-na-gio-presente-1s,na-gio,presente,1s,vo giò / vo giô,attested,,
-na-gio-presente-2p,na-gio,presente,2p,vii giò / vii giô,attested,,
-na-gio-presente-2s,na-gio,presente,2s,ta vet giò / ta vet giô,attested,,
-na-gio-presente-3p,na-gio,presente,3p,i van giò / i van giô,attested,,
-na-gio-presente-3s,na-gio,presente,3s,la/al va giò / la/al va giô,attested,,
+na-gio-presente-1p,na-gio,presente,1p,vem giò / vem giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.144];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.40];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.142]
+na-gio-presente-1s,na-gio,presente,1s,vo giò / vo giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.141];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.37];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.139]
+na-gio-presente-2p,na-gio,presente,2p,vii giò / vii giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.145];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.41];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.143]
+na-gio-presente-2s,na-gio,presente,2s,ta vet giò / ta vet giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.142];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.38];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.140]
+na-gio-presente-3p,na-gio,presente,3p,i van giò / i van giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.146];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.42];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.144]
+na-gio-presente-3s,na-gio,presente,3s,la/al va giò / la/al va giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.143];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.39];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.141]
 na-gio-trapassato-prossimo-1p,na-gio,trapassato prossimo,1p,sevum nai giò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.40]
 na-gio-trapassato-prossimo-1s,na-gio,trapassato prossimo,1s,seva nai (a) giò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.37]
 na-gio-trapassato-prossimo-2p,na-gio,trapassato prossimo,2p,sevuf nai giò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.41]
@@ -4189,7 +4189,7 @@ na-imperfetto-1p,na,imperfetto,1p,navum,attested,,2023-05-15-0000-cors-da-dialet
 na-imperfetto-1s,na,imperfetto,1s,nava,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.43]
 na-imperfetto-2p,na,imperfetto,2p,navuf,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.47]
 na-imperfetto-2s,na,imperfetto,2s,ta navat,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.44]
-na-imperfetto-3p,na,imperfetto,3p,i navan / i nava,attested,,
+na-imperfetto-3p,na,imperfetto,3p,i navan / i nava,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.48]
 na-imperfetto-3s,na,imperfetto,3s,la/al nava,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.45]
 na-innanz-condizionale-passato-1p,na-innanz,condizionale passato,1p,sarium/saressum nai innanz,inferred,,
 na-innanz-condizionale-passato-1s,na-innanz,condizionale passato,1s,saria/saress nai innanz,inferred,,
@@ -4266,12 +4266,12 @@ na-passato-prossimo-2p,na,passato prossimo,2p,sii nai,attested,,2023-03-07-1652-
 na-passato-prossimo-2s,na,passato prossimo,2s,ta sé nai (femminile = naia),attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.60]
 na-passato-prossimo-3p,na,passato prossimo,3p,ié nai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.64]
 na-passato-prossimo-3s,na,passato prossimo,3s,l’è naia (lü l’è nai),attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.61]
-na-presente-1p,na,presente,1p,vem / nem / nemm,attested,,
+na-presente-1p,na,presente,1p,vem / nem / nemm,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.48];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.62];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.46];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.49]
 na-presente-1s,na,presente,1s,vo,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.45];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.59];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.43];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.46]
 na-presente-2p,na,presente,2p,vii,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.49];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.63];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.47];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.50]
-na-presente-2s,na,presente,2s,ta ve / ta vet,attested,,
-na-presente-3p,na,presente,3p,i van / i va(n),attested,,
-na-presente-3s,na,presente,3s,la/al va / la/al ve,attested,,
+na-presente-2s,na,presente,2s,ta ve / ta vet,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.46];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.60];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.44];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.47]
+na-presente-3p,na,presente,3p,i van / i va(n),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.48];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.51]
+na-presente-3s,na,presente,3s,la/al va / la/al ve,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.47];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.61];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.45];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.48]
 na-su-condizionale-passato-1p,na-su,condizionale passato,1p,sarium/saressum nai sù,inferred,,
 na-su-condizionale-passato-1s,na-su,condizionale passato,1s,saria/saress nai sù,inferred,,
 na-su-condizionale-passato-2p,na-su,condizionale passato,2p,sariuf/saressuf nai sù,inferred,,
@@ -4344,7 +4344,7 @@ na-trapassato-prossimo-1p,na,trapassato prossimo,1p,sevum nai,attested,,2023-05-
 na-trapassato-prossimo-1s,na,trapassato prossimo,1s,seva nai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.43]
 na-trapassato-prossimo-2p,na,trapassato prossimo,2p,sevuf nai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.47]
 na-trapassato-prossimo-2s,na,trapassato prossimo,2s,ta sevat nai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.44]
-na-trapassato-prossimo-3p,na,trapassato prossimo,3p,i evan nai / i eva nai,attested,,
+na-trapassato-prossimo-3p,na,trapassato prossimo,3p,i evan nai / i eva nai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.48]
 na-trapassato-prossimo-3s,na,trapassato prossimo,3s,l’eva nai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.45]
 nass-condizionale-passato-1p,nass,condizionale passato,1p,sarium/saressum nasüü,inferred,,
 nass-condizionale-passato-1s,nass,condizionale passato,1s,saria/saress nasüü,inferred,,
@@ -4806,7 +4806,7 @@ pasa-imperfetto-2p,pasa,imperfetto,2p,pasavuf,inferred,,
 pasa-imperfetto-2s,pasa,imperfetto,2s,ta pasavat,inferred,,
 pasa-imperfetto-3p,pasa,imperfetto,3p,i pasavan,inferred,,
 pasa-imperfetto-3s,pasa,imperfetto,3s,la/al pasava,inferred,,
-pasa-participio-passato,pasa,participio passato,,pasaa / passaa,attested,,
+pasa-participio-passato,pasa,participio passato,,pasaa / passaa,attested,,2024-10-10-1054-varie-situazioni[l.16];2025-12-02-1358-canto-1-della-divina-commedia[l.22]
 pasa-passato-prossimo-1p,pasa,passato prossimo,1p,em pasaa,inferred,,
 pasa-passato-prossimo-1s,pasa,passato prossimo,1s,u pasaa,inferred,,
 pasa-passato-prossimo-2p,pasa,passato prossimo,2p,ii pasaa,inferred,,
@@ -5182,7 +5182,7 @@ piase-condizionale-presente-1s,piase,condizionale presente,1s,piasaria/piasaress
 piase-condizionale-presente-2p,piase,condizionale presente,2p,piasariuf/piasaressuf,inferred,,
 piase-condizionale-presente-2s,piase,condizionale presente,2s,ta piasariat/piasaressat,inferred,,
 piase-condizionale-presente-3p,piase,condizionale presente,3p,i piasarian/piasaressan,inferred,,
-piase-condizionale-presente-3s,piase,condizionale presente,3s,ma piasaress / piasaria,attested,,
+piase-condizionale-presente-3s,piase,condizionale presente,3s,ma piasaress / piasaria,attested,,2024-08-20-1910-frasi-fai-1-copia[l.99];2024-10-10-1054-varie-situazioni[l.48]
 piase-congiuntivo-imperfetto-1p,piase,congiuntivo imperfetto,1p,piasessum,inferred,,
 piase-congiuntivo-imperfetto-1s,piase,congiuntivo imperfetto,1s,piasessa,inferred,,
 piase-congiuntivo-imperfetto-2p,piase,congiuntivo imperfetto,2p,piasessuf,inferred,,
@@ -5296,7 +5296,7 @@ pica-passato-prossimo-2s,pica,passato prossimo,2s,te picaa,inferred,,
 pica-passato-prossimo-3p,pica,passato prossimo,3p,i an picaa,inferred,,
 pica-passato-prossimo-3s,pica,passato prossimo,3s,l’a picaa,inferred,,
 pica-presente-1p,pica,presente,1p,picum,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.9]
-pica-presente-1s,pica,presente,1s,"pichi / meni, ti ta menat, lü/ la/al mena, nüm menum, vialtri menuf, lur i mena",attested,,
+pica-presente-1s,pica,presente,1s,"pichi / meni, ti ta menat, lü/ la/al mena, nüm menum, vialtri menuf, lur i mena",attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.10];2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.9]
 pica-presente-2p,pica,presente,2p,picuf,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.9]
 pica-presente-2s,pica,presente,2s,ta picat,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.9]
 pica-presente-3p,pica,presente,3p,i pican,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.9]
@@ -5319,10 +5319,10 @@ pode-condizionale-passato-2p,pode,condizionale passato,2p,avriuf/avressuf pudü�
 pode-condizionale-passato-2s,pode,condizionale passato,2s,t’avriat/t’avressat pudüü,inferred,,
 pode-condizionale-passato-3p,pode,condizionale passato,3p,i avrian/i avressan pudüü,inferred,,
 pode-condizionale-passato-3s,pode,condizionale passato,3s,l’avria/l’avressa pudüü,inferred,,
-pode-condizionale-presente-1p,pode,condizionale presente,1p,podaressum / pudaressum / podaresum / pudressum,attested,,
+pode-condizionale-presente-1p,pode,condizionale presente,1p,podaressum / pudaressum / podaresum / pudressum,attested,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.63];2024-01-29-2020-il-condizionale-presente[l.40];2024-10-10-1054-varie-situazioni[l.18];2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.49]
 pode-condizionale-presente-1s,pode,condizionale presente,1s,podaria/podaressa,attested,,2024-01-29-2020-il-condizionale-presente[l.37]
 pode-condizionale-presente-2p,pode,condizionale presente,2p,podaressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.41]
-pode-condizionale-presente-2s,pode,condizionale presente,2s,ta podaressat / ta pudaressat,attested,,
+pode-condizionale-presente-2s,pode,condizionale presente,2s,ta podaressat / ta pudaressat,attested,,2024-01-29-2020-il-condizionale-presente[l.38];2024-11-18-1837-domande-di-vario-tipo[l.57]
 pode-condizionale-presente-3p,pode,condizionale presente,3p,podarian/podaressan,attested,,2024-01-29-2020-il-condizionale-presente[l.42]
 pode-condizionale-presente-3s,pode,condizionale presente,3s,podaria/podaressa,attested,,2024-01-29-2020-il-condizionale-presente[l.39]
 pode-congiuntivo-imperfetto-1p,pode,congiuntivo imperfetto,1p,pudessum,inferred,,
@@ -5533,12 +5533,12 @@ produ-condizionale-passato-2p,produ,condizionale passato,2p,avriuf/avressuf prod
 produ-condizionale-passato-2s,produ,condizionale passato,2s,t’avriat/t’avressat prodüsüü,inferred,,
 produ-condizionale-passato-3p,produ,condizionale passato,3p,i avrian/i avressan prodüsüü,inferred,,
 produ-condizionale-passato-3s,produ,condizionale passato,3s,l’avria/l’avressa prodüsüü,inferred,,
-produ-condizionale-presente-1p,produ,condizionale presente,1p,prodüsarium/prodüsaressum / farium/faressum,attested,,2024-01-29-2020-il-condizionale-presente[l.79]
+produ-condizionale-presente-1p,produ,condizionale presente,1p,prodüsarium/prodüsaressum / farium/faressum,attested,,2024-01-29-2020-il-condizionale-presente[l.68];2024-01-29-2020-il-condizionale-presente[l.79]
 produ-condizionale-presente-1s,produ,condizionale presente,1s,prodüsaria/prodüsaressa / faria/faressa,attested,,2024-01-29-2020-il-condizionale-presente[l.76]
-produ-condizionale-presente-2p,produ,condizionale presente,2p,prodüsariuf/prodüsaressuf / fariuf/faressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.80]
-produ-condizionale-presente-2s,produ,condizionale presente,2s,prodüsariat/prodüsaressat / fariat/faressat,attested,,2024-01-29-2020-il-condizionale-presente[l.77]
-produ-condizionale-presente-3p,produ,condizionale presente,3p,prodüsarian/prodüsaressan / farian/faressan,attested,,2024-01-29-2020-il-condizionale-presente[l.81]
-produ-condizionale-presente-3s,produ,condizionale presente,3s,prodüsaria/prodüsaressa / faria/faressa,attested,,2024-01-29-2020-il-condizionale-presente[l.78]
+produ-condizionale-presente-2p,produ,condizionale presente,2p,prodüsariuf/prodüsaressuf / fariuf/faressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.69];2024-01-29-2020-il-condizionale-presente[l.80]
+produ-condizionale-presente-2s,produ,condizionale presente,2s,prodüsariat/prodüsaressat / fariat/faressat,attested,,2024-01-29-2020-il-condizionale-presente[l.66];2024-01-29-2020-il-condizionale-presente[l.77]
+produ-condizionale-presente-3p,produ,condizionale presente,3p,prodüsarian/prodüsaressan / farian/faressan,attested,,2024-01-29-2020-il-condizionale-presente[l.70];2024-01-29-2020-il-condizionale-presente[l.81]
+produ-condizionale-presente-3s,produ,condizionale presente,3s,prodüsaria/prodüsaressa / faria/faressa,attested,,2024-01-29-2020-il-condizionale-presente[l.67];2024-01-29-2020-il-condizionale-presente[l.78]
 produ-congiuntivo-imperfetto-1p,produ,congiuntivo imperfetto,1p,prodüsessum,inferred,,
 produ-congiuntivo-imperfetto-1s,produ,congiuntivo imperfetto,1s,prodüsessa,inferred,,
 produ-congiuntivo-imperfetto-2p,produ,congiuntivo imperfetto,2p,prodüsessuf,inferred,,
@@ -5777,7 +5777,7 @@ purta-futuro-prossimo-3p,purta,futuro prossimo,3p,i avran purtaa,inferred,,
 purta-futuro-prossimo-3s,purta,futuro prossimo,3s,l’avrà purtaa,inferred,,
 purta-gerundio,purta,gerundio,,purtando,inferred,,
 purta-imperativo-1p,purta,imperativo,1p,purtem,inferred,,
-purta-imperativo-2p,purta,imperativo,2p,portii / purtee,attested,,
+purta-imperativo-2p,purta,imperativo,2p,portii / purtee,attested,,2025-05-07-0930-imperativo[l.187];2026-09-24-0946-100-frasi-di-persone-in-montagna[l.63]
 purta-imperativo-2s,purta,imperativo,2s,porta,inferred,,
 purta-imperativo-negativo-1p,purta,imperativo negativo,1p,purtem mia,inferred,,
 purta-imperativo-negativo-2p,purta,imperativo negativo,2p,purtii mia,inferred,,
@@ -6004,13 +6004,13 @@ rescpond-imperfetto-2p,rescpond,imperfetto,2p,rescpondevuf,inferred,,
 rescpond-imperfetto-2s,rescpond,imperfetto,2s,ta rescpondevat,inferred,,
 rescpond-imperfetto-3p,rescpond,imperfetto,3p,i rescpondevan,inferred,,
 rescpond-imperfetto-3s,rescpond,imperfetto,3s,la/al rescpondeva,inferred,,
-rescpond-participio-passato,rescpond,participio passato,,rescpundüü / riscpundüü,attested,,
+rescpond-participio-passato,rescpond,participio passato,,rescpundüü / riscpundüü,attested,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.693];2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.20]
 rescpond-passato-prossimo-1p,rescpond,passato prossimo,1p,em rescpundüü,inferred,,
 rescpond-passato-prossimo-1s,rescpond,passato prossimo,1s,u rescpundüü,inferred,,
 rescpond-passato-prossimo-2p,rescpond,passato prossimo,2p,ii rescpundüü,inferred,,
 rescpond-passato-prossimo-2s,rescpond,passato prossimo,2s,te rescpundüü,inferred,,
 rescpond-passato-prossimo-3p,rescpond,passato prossimo,3p,i an rescpundüü,inferred,,
-rescpond-passato-prossimo-3s,rescpond,passato prossimo,3s,l’a riscpundüü / l’a respundüü,attested,,
+rescpond-passato-prossimo-3s,rescpond,passato prossimo,3s,l’a riscpundüü / l’a respundüü,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.210];2026-12-20-2017-in-giro-per-l-europa[l.924]
 rescpond-presente-1p,rescpond,presente,1p,rescpondum,inferred,,
 rescpond-presente-1s,rescpond,presente,1s,rescpondi,inferred,,
 rescpond-presente-2p,rescpond,presente,2p,rescponduf,inferred,,
@@ -6446,7 +6446,7 @@ riva-presente-1s,riva,presente,1s,rivi,inferred,,
 riva-presente-2p,riva,presente,2p,rivuf,inferred,,
 riva-presente-2s,riva,presente,2s,ta rivat,inferred,,
 riva-presente-3p,riva,presente,3p,i rivan,inferred,,
-riva-presente-3s,riva,presente,3s,la/al riva / ariva,attested,,
+riva-presente-3s,riva,presente,3s,la/al riva / ariva,attested,,2025-04-06-1703-dialoghi-a-lugano[l.395];2025-04-06-1703-dialoghi-a-lugano[l.41]
 riva-trapassato-prossimo-1p,riva,trapassato prossimo,1p,sevum rivaa,inferred,,
 riva-trapassato-prossimo-1s,riva,trapassato prossimo,1s,seva rivaa,inferred,,
 riva-trapassato-prossimo-2p,riva,trapassato prossimo,2p,sevuf rivaa,inferred,,
@@ -6656,7 +6656,7 @@ save-passato-prossimo-3s,save,passato prossimo,3s,l’a savüü,inferred,,
 save-presente-1p,save,presente,1p,savum,inferred,,
 save-presente-1s,save,presente,1s,so,attested,,
 save-presente-2p,save,presente,2p,savuf,inferred,,
-save-presente-2s,save,presente,2s,ta set / ta se,attested,,
+save-presente-2s,save,presente,2s,ta set / ta se,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.6];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.10];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.6];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.7]
 save-presente-3p,save,presente,3p,i sann,attested,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.240]
 save-presente-3s,save,presente,3s,la/al sa,attested,confirmed by the owner,
 save-trapassato-prossimo-1p,save,trapassato prossimo,1p,evum savüü,inferred,,
@@ -7000,12 +7000,12 @@ scbrisiga-passato-prossimo-2p,scbrisiga,passato prossimo,2p,ii scbrisigaa,inferr
 scbrisiga-passato-prossimo-2s,scbrisiga,passato prossimo,2s,te scbrisigaa,inferred,,
 scbrisiga-passato-prossimo-3p,scbrisiga,passato prossimo,3p,i an scbrisigaa,inferred,,
 scbrisiga-passato-prossimo-3s,scbrisiga,passato prossimo,3s,l’a scbrisigaa,inferred,,
-scbrisiga-presente-1p,scbrisiga,presente,1p,scrisigum / scbrisigum,attested,,
-scbrisiga-presente-1s,scbrisiga,presente,1s,scrisighi / scbrisighi,attested,,
-scbrisiga-presente-2p,scbrisiga,presente,2p,scrisiguf / scbrisiguf,attested,,
-scbrisiga-presente-2s,scbrisiga,presente,2s,ta scrisigat / ta scbrisigat,attested,,
-scbrisiga-presente-3p,scbrisiga,presente,3p,i scrisigan / i scbrisigan,attested,,
-scbrisiga-presente-3s,scbrisiga,presente,3s,la/al scrisiga / la/al scbrisiga,attested,,
+scbrisiga-presente-1p,scbrisiga,presente,1p,scrisigum / scbrisigum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.202];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.99];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.200]
+scbrisiga-presente-1s,scbrisiga,presente,1s,scrisighi / scbrisighi,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.199];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.96];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.197]
+scbrisiga-presente-2p,scbrisiga,presente,2p,scrisiguf / scbrisiguf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.203];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.100];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.201]
+scbrisiga-presente-2s,scbrisiga,presente,2s,ta scrisigat / ta scbrisigat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.200];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.97];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.198]
+scbrisiga-presente-3p,scbrisiga,presente,3p,i scrisigan / i scbrisigan,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.204];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.101];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.202]
+scbrisiga-presente-3s,scbrisiga,presente,3s,la/al scrisiga / la/al scbrisiga,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.201];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.98];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.199]
 scbrisiga-trapassato-prossimo-1p,scbrisiga,trapassato prossimo,1p,evum scbrisigaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.99]
 scbrisiga-trapassato-prossimo-1s,scbrisiga,trapassato prossimo,1s,eva scbrisigaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.96]
 scbrisiga-trapassato-prossimo-2p,scbrisiga,trapassato prossimo,2p,evuf scbrisigaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.100]
@@ -7077,7 +7077,7 @@ schiscia-passato-prossimo-3s,schiscia,passato prossimo,3s,l’a schisciaa,inferr
 schiscia-presente-1p,schiscia,presente,1p,schiscium,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.12]
 schiscia-presente-1s,schiscia,presente,1s,schisci,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.12]
 schiscia-presente-2p,schiscia,presente,2p,schisciuf,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.12]
-schiscia-presente-2s,schiscia,presente,2s,ta schisciat / ta schiscat,attested,,
+schiscia-presente-2s,schiscia,presente,2s,ta schisciat / ta schiscat,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.12];2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.54]
 schiscia-presente-3p,schiscia,presente,3p,i schiascia,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.12]
 schiscia-presente-3s,schiscia,presente,3s,la/al schiscia,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.12]
 schiscia-trapassato-prossimo-1p,schiscia,trapassato prossimo,1p,evum schisciaa,inferred,,
@@ -7146,7 +7146,7 @@ scolta-o-sculta-passato-prossimo-2s,scolta-o-sculta,passato prossimo,2s,te scult
 scolta-o-sculta-passato-prossimo-3p,scolta-o-sculta,passato prossimo,3p,i an scultaa,inferred,,
 scolta-o-sculta-passato-prossimo-3s,scolta-o-sculta,passato prossimo,3s,l’a scultaa,inferred,,
 scolta-o-sculta-presente-1p,scolta-o-sculta,presente,1p,scoltum,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.139]
-scolta-o-sculta-presente-1s,scolta-o-sculta,presente,1s,scolti /sculti(?) / i scolti,attested,,
+scolta-o-sculta-presente-1s,scolta-o-sculta,presente,1s,scolti /sculti(?) / i scolti,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.136];2024-05-29-1014-frasi-fatte[l.171]
 scolta-o-sculta-presente-2p,scolta-o-sculta,presente,2p,scoltuf,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.140]
 scolta-o-sculta-presente-2s,scolta-o-sculta,presente,2s,ta scoltat,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.137]
 scolta-o-sculta-presente-3p,scolta-o-sculta,presente,3p,i scolta(n),attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.141]
@@ -7288,7 +7288,7 @@ scpiega-passato-prossimo-1s,scpiega,passato prossimo,1s,u scpiegaa,inferred,,
 scpiega-passato-prossimo-2p,scpiega,passato prossimo,2p,ii scpiegaa,inferred,,
 scpiega-passato-prossimo-2s,scpiega,passato prossimo,2s,te scpiegaa,inferred,,
 scpiega-passato-prossimo-3p,scpiega,passato prossimo,3p,i an scpiegaa,inferred,,
-scpiega-passato-prossimo-3s,scpiega,passato prossimo,3s,l’a scpiegaa / l’a spiegaa,attested,,
+scpiega-passato-prossimo-3s,scpiega,passato prossimo,3s,l’a scpiegaa / l’a spiegaa,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.27]
 scpiega-presente-1p,scpiega,presente,1p,scpiegum,inferred,,
 scpiega-presente-1s,scpiega,presente,1s,scpieghi,inferred,,
 scpiega-presente-2p,scpiega,presente,2p,scpieguf,inferred,,
@@ -7502,7 +7502,7 @@ sctudia-passato-prossimo-2s,sctudia,passato prossimo,2s,te sctudiaa,inferred,,
 sctudia-passato-prossimo-3p,sctudia,passato prossimo,3p,i an sctudiaa,inferred,,
 sctudia-passato-prossimo-3s,sctudia,passato prossimo,3s,l’a sctudiaa,inferred,,
 sctudia-presente-1p,sctudia,presente,1p,sctudium,inferred,,
-sctudia-presente-1s,sctudia,presente,1s,stüdi / sctüdi,attested,,
+sctudia-presente-1s,sctudia,presente,1s,stüdi / sctüdi,attested,,2024-10-10-1054-varie-situazioni[l.96];2025-04-06-1703-dialoghi-a-lugano[l.73]
 sctudia-presente-2p,sctudia,presente,2p,sctudiuf,inferred,,
 sctudia-presente-2s,sctudia,presente,2s,ta sctudiat,inferred,,
 sctudia-presente-3p,sctudia,presente,3p,i sctudian,inferred,,
@@ -7917,12 +7917,12 @@ setas-gio-passato-prossimo-2p,setas-gio,passato prossimo,2p,sa sii setaa giò,in
 setas-gio-passato-prossimo-2s,setas-gio,passato prossimo,2s,ta sa set setaa giò,inferred,,
 setas-gio-passato-prossimo-3p,setas-gio,passato prossimo,3p,i s’è setaa giô,attested,,2026-12-20-2017-in-giro-per-l-europa[l.490]
 setas-gio-passato-prossimo-3s,setas-gio,passato prossimo,3s,la/al s’è setaa giô,attested,,2026-12-20-2017-in-giro-per-l-europa[l.71]
-setas-gio-presente-1p,setas-gio,presente,1p,sa setum giò / sa setum giô,attested,,
-setas-gio-presente-1s,setas-gio,presente,1s,ma sa seti giò / ma sa seti giô,attested,,
-setas-gio-presente-2p,setas-gio,presente,2p,sa setuf giò / sa setuf giô,attested,,
-setas-gio-presente-2s,setas-gio,presente,2s,ta sa setat giò / ta sa setat giô,attested,,
-setas-gio-presente-3p,setas-gio,presente,3p,i sa setan giò / i sa setan giô,attested,,
-setas-gio-presente-3s,setas-gio,presente,3s,sa seta giò / la/al sa seta giò / la/al sa seta giô,attested,,
+setas-gio-presente-1p,setas-gio,presente,1p,sa setum giò / sa setum giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.177];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.73];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.175]
+setas-gio-presente-1s,setas-gio,presente,1s,ma sa seti giò / ma sa seti giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.174];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.70];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.172]
+setas-gio-presente-2p,setas-gio,presente,2p,sa setuf giò / sa setuf giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.178];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.74];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.176]
+setas-gio-presente-2s,setas-gio,presente,2s,ta sa setat giò / ta sa setat giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.175];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.71];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.173]
+setas-gio-presente-3p,setas-gio,presente,3p,i sa setan giò / i sa setan giô,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.75];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.177]
+setas-gio-presente-3s,setas-gio,presente,3s,sa seta giò / la/al sa seta giò / la/al sa seta giô,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.176];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.72];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.174]
 setas-gio-trapassato-prossimo-1p,setas-gio,trapassato prossimo,1p,sa sevum setaa giò,inferred,,
 setas-gio-trapassato-prossimo-1s,setas-gio,trapassato prossimo,1s,ma seva setaa giò,inferred,,
 setas-gio-trapassato-prossimo-2p,setas-gio,trapassato prossimo,2p,sa sevuf setaa giò,inferred,,
@@ -7993,7 +7993,7 @@ sta-passato-prossimo-3s,sta,passato prossimo,3s,l’è sctai,inferred,,
 sta-presente-1p,sta,presente,1p,sctem,attested,,
 sta-presente-1s,sta,presente,1s,sctò,attested,,
 sta-presente-2p,sta,presente,2p,sctii,attested,,
-sta-presente-2s,sta,presente,2s,ta sctét / ta sté,attested,,
+sta-presente-2s,sta,presente,2s,ta sctét / ta sté,attested,,2024-10-10-1054-varie-situazioni[l.42]
 sta-presente-3p,sta,presente,3p,i sctan,inferred,,
 sta-presente-3s,sta,presente,3s,la/al scta,inferred,,
 sta-trapassato-prossimo-1p,sta,trapassato prossimo,1p,sevum sctai,inferred,,
@@ -8478,7 +8478,7 @@ taia-presente-1p,taia,presente,1p,taium,attested,,2023-01-30-0000-cors-da-dialet
 taia-presente-1s,taia,presente,1s,tai,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.95];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.120];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.97]
 taia-presente-2p,taia,presente,2p,taiuf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.99];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.124];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.101]
 taia-presente-2s,taia,presente,2s,ta taiat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.96];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.121];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.98]
-taia-presente-3p,taia,presente,3p,i taia / i taia (n),attested,,
+taia-presente-3p,taia,presente,3p,i taia / i taia (n),attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.100];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.125];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.102]
 taia-presente-3s,taia,presente,3s,la/al taia,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.97];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.122];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.99]
 taia-trapassato-prossimo-1p,taia,trapassato prossimo,1p,evum taiaa,inferred,,
 taia-trapassato-prossimo-1s,taia,trapassato prossimo,1s,eva taiaa,inferred,,
@@ -8547,7 +8547,7 @@ tase-presente-1s,tase,presente,1s,tasi,attested,,2023-02-28-0951-7a-leziun-da-di
 tase-presente-2p,tase,presente,2p,tasuf,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.14]
 tase-presente-2s,tase,presente,2s,ta tasat,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.14]
 tase-presente-3p,tase,presente,3p,i tas (i tasan),attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.14]
-tase-presente-3s,tase,presente,3s,la/al tas / la/al taas,attested,,
+tase-presente-3s,tase,presente,3s,la/al tas / la/al taas,attested,,2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.14];2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.413]
 tase-trapassato-prossimo-1p,tase,trapassato prossimo,1p,evum tasüü,inferred,,
 tase-trapassato-prossimo-1s,tase,trapassato prossimo,1s,eva tasüü,inferred,,
 tase-trapassato-prossimo-2p,tase,trapassato prossimo,2p,evuf tasüü,inferred,,
@@ -8592,7 +8592,7 @@ tegni-futuro-prossimo-3p,tegni,futuro prossimo,3p,i avran tegnüü,inferred,,
 tegni-futuro-prossimo-3s,tegni,futuro prossimo,3s,l’avrà tegnüü,inferred,,
 tegni-gerundio,tegni,gerundio,,tegnendo,inferred,,
 tegni-imperativo-1p,tegni,imperativo,1p,tegnem,inferred,,
-tegni-imperativo-2p,tegni,imperativo,2p,tignii / tegnii,attested,,
+tegni-imperativo-2p,tegni,imperativo,2p,tignii / tegnii,attested,,2025-05-07-0930-imperativo[l.205];2025-05-07-0930-imperativo[l.250]
 tegni-imperativo-2s,tegni,imperativo,2s,tegna,inferred,,
 tegni-imperativo-negativo-1p,tegni,imperativo negativo,1p,tegnem mia,inferred,,
 tegni-imperativo-negativo-2p,tegni,imperativo negativo,2p,tegnii mia,inferred,,
@@ -9364,12 +9364,12 @@ turna-o-torna-indre-passato-prossimo-1p,turna-o-torna-indre,passato prossimo,1p,
 turna-o-torna-indre-passato-prossimo-1s,turna-o-torna-indre,passato prossimo,1s,sum turnaa,inferred,,
 turna-o-torna-indre-passato-prossimo-2p,turna-o-torna-indre,passato prossimo,2p,sii turnaa,inferred,,
 turna-o-torna-indre-passato-prossimo-2s,turna-o-torna-indre,passato prossimo,2s,ta se/set turnaa,inferred,,
-turna-o-torna-indre-passato-prossimo-3p,turna-o-torna-indre,passato prossimo,3p,i è turnaa / i’è riturnaa,attested,,
+turna-o-torna-indre-passato-prossimo-3p,turna-o-torna-indre,passato prossimo,3p,i è turnaa / i’è riturnaa,attested,,2026-06-07-1609-i-duu-magnan[l.98];2026-12-20-2017-in-giro-per-l-europa[l.622]
 turna-o-torna-indre-passato-prossimo-3s,turna-o-torna-indre,passato prossimo,3s,l’è turnaa,inferred,,
 turna-o-torna-indre-presente-1p,turna-o-torna-indre,presente,1p,tornum in dré,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.116]
-turna-o-torna-indre-presente-1s,turna-o-torna-indre,presente,1s,torni in dré / turni,attested,,
+turna-o-torna-indre-presente-1s,turna-o-torna-indre,presente,1s,torni in dré / turni,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.113];2024-10-10-1054-varie-situazioni[l.98]
 turna-o-torna-indre-presente-2p,turna-o-torna-indre,presente,2p,tornuf in dré,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.117]
-turna-o-torna-indre-presente-2s,turna-o-torna-indre,presente,2s,ta tornat in dré / ta turnat,attested,,
+turna-o-torna-indre-presente-2s,turna-o-torna-indre,presente,2s,ta tornat in dré / ta turnat,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.114];2026-01-13-1438-canto-1-della-divina-commedia[l.88]
 turna-o-torna-indre-presente-3p,turna-o-torna-indre,presente,3p,i torna(n) in dré,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.118]
 turna-o-torna-indre-presente-3s,turna-o-torna-indre,presente,3s,la/al torna in dré,attested,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.115]
 turna-o-torna-indre-trapassato-prossimo-1p,turna-o-torna-indre,trapassato prossimo,1p,sevum turnaa,inferred,,
@@ -9565,7 +9565,7 @@ vede-imperativo-negativo-1p,vede,imperativo negativo,1p,vedem mia,inferred,,
 vede-imperativo-negativo-2p,vede,imperativo negativo,2p,vedii mia,inferred,,
 vede-imperativo-negativo-2s,vede,imperativo negativo,2s,ved mia,inferred,,
 vede-imperfetto-1p,vede,imperfetto,1p,vedevum,inferred,,
-vede-imperfetto-1s,vede,imperfetto,1s,vedeva / a vedevi,attested,,
+vede-imperfetto-1s,vede,imperfetto,1s,vedeva / a vedevi,attested,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.7];2026-12-20-2017-in-giro-per-l-europa[l.344]
 vede-imperfetto-2p,vede,imperfetto,2p,vedevuf,inferred,,
 vede-imperfetto-2s,vede,imperfetto,2s,ta vedevat,inferred,,
 vede-imperfetto-3p,vede,imperfetto,3p,i vedevan,inferred,,
@@ -9595,14 +9595,14 @@ vegh-condizionale-passato-2p,vegh,condizionale passato,2p,avriuf/avressuf vüü,
 vegh-condizionale-passato-2s,vegh,condizionale passato,2s,t’avriat / t’avressat vüü,attested,,2024-02-21-0902-il-condizionale-passato[l.16]
 vegh-condizionale-passato-3p,vegh,condizionale passato,3p,i avrian/i avressan vüü,attested,,2024-02-21-0902-il-condizionale-passato[l.20]
 vegh-condizionale-passato-3s,vegh,condizionale passato,3s,l’avria/l’avressa vüü,attested,,2024-02-21-0902-il-condizionale-passato[l.17]
-vegh-condizionale-presente-1p,vegh,condizionale presente,1p,avrium/avressum / gavaressum,attested,,
+vegh-condizionale-presente-1p,vegh,condizionale presente,1p,avrium/avressum / gavaressum,attested,,2024-01-29-2020-il-condizionale-presente[l.17];2024-08-20-1910-frasi-fai-1-copia[l.155]
 vegh-condizionale-presente-1s,vegh,condizionale presente,1s,avria/avressa,attested,,2024-01-29-2020-il-condizionale-presente[l.14]
 vegh-condizionale-presente-2p,vegh,condizionale presente,2p,avressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.18]
 vegh-condizionale-presente-2s,vegh,condizionale presente,2s,t’avressat,attested,,2024-01-29-2020-il-condizionale-presente[l.15]
-vegh-condizionale-presente-3p,vegh,condizionale presente,3p,i avrian/avressan / i gavaressan,attested,,
-vegh-condizionale-presente-3s,vegh,condizionale presente,3s,l’avria/avressa / l’avaress,attested,,
+vegh-condizionale-presente-3p,vegh,condizionale presente,3p,i avrian/avressan / i gavaressan,attested,,2024-01-29-2020-il-condizionale-presente[l.19];2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.179]
+vegh-condizionale-presente-3s,vegh,condizionale presente,3s,l’avria/avressa / l’avaress,attested,,2024-01-29-2020-il-condizionale-presente[l.16];2026-06-07-1609-i-duu-magnan[l.57]
 vegh-congiuntivo-imperfetto-1p,vegh,congiuntivo imperfetto,1p,avessum,inferred,,
-vegh-congiuntivo-imperfetto-1s,vegh,congiuntivo imperfetto,1s,avess / avessa,attested,,
+vegh-congiuntivo-imperfetto-1s,vegh,congiuntivo imperfetto,1s,avess / avessa,attested,,2024-01-29-2020-il-condizionale-presente[l.123];2024-09-24-1032-al-congiuntif-2[l.39]
 vegh-congiuntivo-imperfetto-2p,vegh,congiuntivo imperfetto,2p,avessuf,inferred,,
 vegh-congiuntivo-imperfetto-2s,vegh,congiuntivo imperfetto,2s,t’avessat,attested,,2026-12-20-2017-in-giro-per-l-europa[l.784]
 vegh-congiuntivo-imperfetto-3p,vegh,congiuntivo imperfetto,3p,i avessan,inferred,,
@@ -9611,14 +9611,14 @@ vegh-congiuntivo-presente-1p,vegh,congiuntivo presente,1p,a abbium,attested,,202
 vegh-congiuntivo-presente-1s,vegh,congiuntivo presente,1s,abbia,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.16]
 vegh-congiuntivo-presente-2p,vegh,congiuntivo presente,2p,a abbiuf,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.20]
 vegh-congiuntivo-presente-2s,vegh,congiuntivo presente,2s,t’abbiat,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.17];2024-11-18-1837-domande-di-vario-tipo[l.18]
-vegh-congiuntivo-presente-3p,vegh,congiuntivo presente,3p,i abbian / i abbia / i abian,attested,,
+vegh-congiuntivo-presente-3p,vegh,congiuntivo presente,3p,i abbian / i abbia / i abian,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.21];2024-11-18-1837-domande-di-vario-tipo[l.114];2025-05-07-0930-imperativo[l.224]
 vegh-congiuntivo-presente-3s,vegh,congiuntivo presente,3s,la/l’abbia,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.18]
-vegh-futuro-1p,vegh,futuro,1p,gavarem / gavrem,attested,,
-vegh-futuro-1s,vegh,futuro,1s,gavarò / gavroo / g’avrò,attested,,
-vegh-futuro-2p,vegh,futuro,2p,gavarii / gavrii,attested,,
-vegh-futuro-2s,vegh,futuro,2s,ta gavaré / gavré,attested,,
-vegh-futuro-3p,vegh,futuro,3p,i gavaran / gavran,attested,,
-vegh-futuro-3s,vegh,futuro,3s,la/al gavarà / gavrà,attested,,
+vegh-futuro-1p,vegh,futuro,1p,gavarem / gavrem,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.22];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.16]
+vegh-futuro-1s,vegh,futuro,1s,gavarò / gavroo / g’avrò,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.19];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.13];2026-12-20-2017-in-giro-per-l-europa[l.873]
+vegh-futuro-2p,vegh,futuro,2p,gavarii / gavrii,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.23];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.17]
+vegh-futuro-2s,vegh,futuro,2s,ta gavaré / gavré,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.20];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.14]
+vegh-futuro-3p,vegh,futuro,3p,i gavaran / gavran,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.24];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.18]
+vegh-futuro-3s,vegh,futuro,3s,la/al gavarà / gavrà,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.21];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.15]
 vegh-futuro-prossimo-1p,vegh,futuro prossimo,1p,gavarem vü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.16]
 vegh-futuro-prossimo-1s,vegh,futuro prossimo,1s,gavarò vü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.13]
 vegh-futuro-prossimo-2p,vegh,futuro prossimo,2p,gavarii vü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.17]
@@ -9637,7 +9637,7 @@ vegh-imperfetto-1s,vegh,imperfetto,1s,gheva,attested,,2023-05-15-0000-cors-da-di
 vegh-imperfetto-2p,vegh,imperfetto,2p,ghevuf,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.17]
 vegh-imperfetto-2s,vegh,imperfetto,2s,ta ghevat,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.14]
 vegh-imperfetto-3p,vegh,imperfetto,3p,i ghevan,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.18]
-vegh-imperfetto-3s,vegh,imperfetto,3s,la/al gheva / ga néva,attested,,
+vegh-imperfetto-3s,vegh,imperfetto,3s,la/al gheva / ga néva,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.15];2025-04-12-1249-frasi-di-ultranovantenni-di-arogno[l.8]
 vegh-participio-passato,vegh,participio passato,,vüü,attested,,
 vegh-passato-prossimo-1p,vegh,passato prossimo,1p,ghem vü,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.22]
 vegh-passato-prossimo-1s,vegh,passato prossimo,1s,go vü,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.19]
@@ -9650,7 +9650,7 @@ vegh-presente-1s,vegh,presente,1s,gò,attested,,2023-01-30-0000-cors-da-dialett-
 vegh-presente-2p,vegh,presente,2p,ghii,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.19];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.23];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.17];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.20]
 vegh-presente-2s,vegh,presente,2s,ta ghé,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.16];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.20];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.14];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.17]
 vegh-presente-3p,vegh,presente,3p,i ga,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.20];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.24];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.18];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.21]
-vegh-presente-3s,vegh,presente,3s,la/al ga / la/al gà,attested,,
+vegh-presente-3s,vegh,presente,3s,la/al ga / la/al gà,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.17];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.21];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.15];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.18]
 vegh-trapassato-prossimo-1p,vegh,trapassato prossimo,1p,ghevum vü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.16]
 vegh-trapassato-prossimo-1s,vegh,trapassato prossimo,1s,gheva vü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.13]
 vegh-trapassato-prossimo-2p,vegh,trapassato prossimo,2p,ghevuf vü,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.17]
@@ -9685,7 +9685,7 @@ vegni-futuro-1p,vegni,futuro,1p,vegnarem,attested,,2023-09-27-1739-cors-da-diale
 vegni-futuro-1s,vegni,futuro,1s,vegnarò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.11]
 vegni-futuro-2p,vegni,futuro,2p,vegnarii,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.15]
 vegni-futuro-2s,vegni,futuro,2s,ta vegnaret,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.12]
-vegni-futuro-3p,vegni,futuro,3p,i vegnarà / i vegnaran,attested,,
+vegni-futuro-3p,vegni,futuro,3p,i vegnarà / i vegnaran,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.16];2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.362]
 vegni-futuro-3s,vegni,futuro,3s,la/al vegnarà,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.13]
 vegni-futuro-prossimo-1p,vegni,futuro prossimo,1p,sarem vegnüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.14]
 vegni-futuro-prossimo-1s,vegni,futuro prossimo,1s,sarò vegnüü (da),attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.11]
@@ -9873,24 +9873,24 @@ ves-condizionale-presente-1s,ves,condizionale presente,1s,saria/saressa,attested
 ves-condizionale-presente-2p,ves,condizionale presente,2p,saressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.18]
 ves-condizionale-presente-2s,ves,condizionale presente,2s,ta saressat,attested,,2024-01-29-2020-il-condizionale-presente[l.15]
 ves-condizionale-presente-3p,ves,condizionale presente,3p,i sarian/saressan,attested,,2024-01-29-2020-il-condizionale-presente[l.19]
-ves-condizionale-presente-3s,ves,condizionale presente,3s,la/al saria/saressa / la/al sares,attested,,
+ves-condizionale-presente-3s,ves,condizionale presente,3s,la/al saria/saressa / la/al sares,attested,,2024-01-29-2020-il-condizionale-presente[l.16];2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.78]
 ves-congiuntivo-imperfetto-1p,ves,congiuntivo imperfetto,1p,füdessum,attested,,2024-01-29-2020-il-condizionale-presente[l.131]
-ves-congiuntivo-imperfetto-1s,ves,congiuntivo imperfetto,1s,füdessa / fossa,attested,,
+ves-congiuntivo-imperfetto-1s,ves,congiuntivo imperfetto,1s,füdessa / fossa,attested,,2024-01-29-2020-il-condizionale-presente[l.129];2024-09-24-1032-al-congiuntif-2[l.98]
 ves-congiuntivo-imperfetto-2p,ves,congiuntivo imperfetto,2p,füdessuf,inferred,,
 ves-congiuntivo-imperfetto-2s,ves,congiuntivo imperfetto,2s,ta fossat,attested,,2024-09-24-1032-al-congiuntif-2[l.98]
 ves-congiuntivo-imperfetto-3p,ves,congiuntivo imperfetto,3p,i füdessan,inferred,,
-ves-congiuntivo-imperfetto-3s,ves,congiuntivo imperfetto,3s,al füdess / la/al fos / la/al füssa,attested,,
+ves-congiuntivo-imperfetto-3s,ves,congiuntivo imperfetto,3s,al füdess / la/al fos / la/al füssa,attested,,2024-01-29-2020-il-condizionale-presente[l.125];2024-08-20-1910-frasi-fai-1-copia[l.175];2024-08-20-1910-frasi-fai-1-copia[l.65]
 ves-congiuntivo-presente-1p,ves,congiuntivo presente,1p,a sium,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.9]
 ves-congiuntivo-presente-1s,ves,congiuntivo presente,1s,sia,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.6]
 ves-congiuntivo-presente-2p,ves,congiuntivo presente,2p,siuf,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.10]
 ves-congiuntivo-presente-2s,ves,congiuntivo presente,2s,ta siat,attested,,2024-08-20-1910-frasi-fai-1-copia[l.151];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.7]
-ves-congiuntivo-presente-3p,ves,congiuntivo presente,3p,i sia (n) / sian,attested,,
+ves-congiuntivo-presente-3p,ves,congiuntivo presente,3p,i sia (n) / sian,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.11];2024-11-18-1837-domande-di-vario-tipo[l.123]
 ves-congiuntivo-presente-3s,ves,congiuntivo presente,3s,la/al sia,attested,,2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.8]
 ves-futuro-1p,ves,futuro,1p,sarem,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.12];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.8]
-ves-futuro-1s,ves,futuro,1s,sarò / saroo,attested,,
+ves-futuro-1s,ves,futuro,1s,sarò / saroo,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.9];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.5]
 ves-futuro-2p,ves,futuro,2p,sarii,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.13];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.9]
 ves-futuro-2s,ves,futuro,2s,ta saré,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.6]
-ves-futuro-3p,ves,futuro,3p,i saran / sarà (n) / i sarann,attested,,
+ves-futuro-3p,ves,futuro,3p,i saran / sarà (n) / i sarann,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.14];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.10];2024-08-20-1910-frasi-fai-1-copia[l.78]
 ves-futuro-3s,ves,futuro,3s,sarà,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.11];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.7]
 ves-futuro-prossimo-1p,ves,futuro prossimo,1p,sarem stai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.8]
 ves-futuro-prossimo-1s,ves,futuro prossimo,1s,sarò stai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.5]
@@ -9909,7 +9909,7 @@ ves-imperfetto-1p,ves,imperfetto,1p,sevum,attested,,2023-05-15-0000-cors-da-dial
 ves-imperfetto-1s,ves,imperfetto,1s,seva,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.5]
 ves-imperfetto-2p,ves,imperfetto,2p,sevuf,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.9]
 ves-imperfetto-2s,ves,imperfetto,2s,ta sevat,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.6]
-ves-imperfetto-3p,ves,imperfetto,3p,i eva / i evan,attested,,
+ves-imperfetto-3p,ves,imperfetto,3p,i eva / i evan,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.10];2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.125]
 ves-imperfetto-3s,ves,imperfetto,3s,eva,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.7]
 ves-participio-passato,ves,participio passato,,stai,attested,,
 ves-passato-prossimo-1p,ves,passato prossimo,1p,sem stai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.12]
@@ -9918,11 +9918,11 @@ ves-passato-prossimo-2p,ves,passato prossimo,2p,sii stai,attested,,2023-03-07-16
 ves-passato-prossimo-2s,ves,passato prossimo,2s,ta se stai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.10]
 ves-passato-prossimo-3p,ves,passato prossimo,3p,i è stai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.14]
 ves-passato-prossimo-3s,ves,passato prossimo,3s,l’è stai,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.11]
-ves-presente-1p,ves,presente,1p,sem / sémm,attested,,
+ves-presente-1p,ves,presente,1p,sem / sémm,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.8];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.12];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.8];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.9]
 ves-presente-1s,ves,presente,1s,sum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.5];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.9];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.5];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.6]
 ves-presente-2p,ves,presente,2p,sii,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.9];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.13];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.9];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.10]
 ves-presente-2s,ves,presente,2s,ta se,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.6];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.10];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.6];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.7]
-ves-presente-3p,ves,presente,3p,i e / i è / i é / i ien / i inn,attested,,
+ves-presente-3p,ves,presente,3p,i e / i è / i é / i ien / i inn,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.10];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.14];2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.9];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.10]
 ves-presente-3s,ves,presente,3s,l’è,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.7];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.11];2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.7];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.8]
 ves-trapassato-prossimo-1p,ves,trapassato prossimo,1p,sevum stai,attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.8]
 ves-trapassato-prossimo-1s,ves,trapassato prossimo,1s,seva stai (a),attested,,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.5]
@@ -10149,11 +10149,11 @@ vore-condizionale-passato-2s,vore,condizionale passato,2s,t’avriat/t’avressa
 vore-condizionale-passato-3p,vore,condizionale passato,3p,i avrian/i avressan vurüü,inferred,,
 vore-condizionale-passato-3s,vore,condizionale passato,3s,l’avria/l’avressa vurüü,inferred,,
 vore-condizionale-presente-1p,vore,condizionale presente,1p,vörarium/vöraressum,attested,,2024-01-29-2020-il-condizionale-presente[l.56]
-vore-condizionale-presente-1s,vore,condizionale presente,1s,vöraria/vöraressa / vöraresa / vörares / a vöraresi,attested,,
+vore-condizionale-presente-1s,vore,condizionale presente,1s,vöraria/vöraressa / vöraresa / vörares / a vöraresi,attested,,2024-01-29-2020-il-condizionale-presente[l.53];2024-08-20-1910-frasi-fai-1-copia[l.29];2024-08-20-1910-frasi-fai-1-copia[l.80];2025-02-28-1445-brevi-frasi[l.63]
 vore-condizionale-presente-2p,vore,condizionale presente,2p,vörariuf/vöraressuf,attested,,2024-01-29-2020-il-condizionale-presente[l.57]
 vore-condizionale-presente-2s,vore,condizionale presente,2s,vörariat/vöraressat,attested,,2024-01-29-2020-il-condizionale-presente[l.54]
 vore-condizionale-presente-3p,vore,condizionale presente,3p,vörarian/vöraressan,attested,,2024-01-29-2020-il-condizionale-presente[l.58]
-vore-condizionale-presente-3s,vore,condizionale presente,3s,vöraria/vöraressa / la vöraress,attested,,
+vore-condizionale-presente-3s,vore,condizionale presente,3s,vöraria/vöraressa / la vöraress,attested,,2024-01-29-2020-il-condizionale-presente[l.55];2024-10-10-1054-varie-situazioni[l.85]
 vore-congiuntivo-imperfetto-1p,vore,congiuntivo imperfetto,1p,vuressum,inferred,,
 vore-congiuntivo-imperfetto-1s,vore,congiuntivo imperfetto,1s,vuressa,inferred,,
 vore-congiuntivo-imperfetto-2p,vore,congiuntivo imperfetto,2p,vuressuf,inferred,,
@@ -10169,9 +10169,9 @@ vore-congiuntivo-presente-3s,vore,congiuntivo presente,3s,la/al vöra,attested,,
 vore-futuro-1p,vore,futuro,1p,vurarem,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.48]
 vore-futuro-1s,vore,futuro,1s,vurarò,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.45]
 vore-futuro-2p,vore,futuro,2p,vurarii,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.49]
-vore-futuro-2s,vore,futuro,2s,ta vuraret / ta vöraret,attested,,
+vore-futuro-2s,vore,futuro,2s,ta vuraret / ta vöraret,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.46];2026-02-02-1116-canto-1-della-divina-commedia[l.140]
 vore-futuro-3p,vore,futuro,3p,i vurarà,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.50]
-vore-futuro-3s,vore,futuro,3s,la/al vurarà / la ta vöraré / la ta vörarà,attested,,
+vore-futuro-3s,vore,futuro,3s,la/al vurarà / la ta vöraré / la ta vörarà,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.47];2024-08-20-1910-frasi-fai-1-copia[l.163]
 vore-futuro-prossimo-1p,vore,futuro prossimo,1p,avrem vurüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.48]
 vore-futuro-prossimo-1s,vore,futuro prossimo,1s,avrò vurüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.45]
 vore-futuro-prossimo-2p,vore,futuro prossimo,2p,avrii vurüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.49]
@@ -10190,7 +10190,7 @@ vore-imperfetto-1s,vore,imperfetto,1s,vureva,attested,,2023-09-27-1739-cors-da-d
 vore-imperfetto-2p,vore,imperfetto,2p,vurevuf,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.49]
 vore-imperfetto-2s,vore,imperfetto,2s,ta vurevat,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.46]
 vore-imperfetto-3p,vore,imperfetto,3p,i vurevan,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.50]
-vore-imperfetto-3s,vore,imperfetto,3s,la/al vureva / la/al vöreva,attested,,
+vore-imperfetto-3s,vore,imperfetto,3s,la/al vureva / la/al vöreva,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.47];2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.98]
 vore-participio-passato,vore,participio passato,,vurüü,attested,,
 vore-passato-prossimo-1p,vore,passato prossimo,1p,em vurüü,inferred,,
 vore-passato-prossimo-1s,vore,passato prossimo,1s,u vurüü,inferred,,
@@ -10202,8 +10202,8 @@ vore-presente-1p,vore,presente,1p,vörum,attested,,2023-01-30-0000-cors-da-diale
 vore-presente-1s,vore,presente,1s,vöri,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.150];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.45];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.148]
 vore-presente-2p,vore,presente,2p,vöruf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.154];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.49];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.152]
 vore-presente-2s,vore,presente,2s,ta vörat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.151];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.46];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.149]
-vore-presente-3p,vore,presente,3p,i vörlan / i vöran,attested,,
-vore-presente-3s,vore,presente,3s,la/al vö / la/al vör,attested,,
+vore-presente-3p,vore,presente,3p,i vörlan / i vöran,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.155];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.50];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.153]
+vore-presente-3s,vore,presente,3s,la/al vö / la/al vör,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.152];2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.36];2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.47];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.150]
 vore-trapassato-prossimo-1p,vore,trapassato prossimo,1p,evum vurüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.48]
 vore-trapassato-prossimo-1s,vore,trapassato prossimo,1s,eva vurüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.45]
 vore-trapassato-prossimo-2p,vore,trapassato prossimo,2p,evuf vurüü,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.49]
@@ -10266,12 +10266,12 @@ vosa-o-vusa-passato-prossimo-2p,vosa-o-vusa,passato prossimo,2p,ii vusaa,atteste
 vosa-o-vusa-passato-prossimo-2s,vosa-o-vusa,passato prossimo,2s,te vusaa,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.90]
 vosa-o-vusa-passato-prossimo-3p,vosa-o-vusa,passato prossimo,3p,ia (n) vusaa,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.94]
 vosa-o-vusa-passato-prossimo-3s,vosa-o-vusa,passato prossimo,3s,l’a vusaa,attested,,2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.91]
-vosa-o-vusa-presente-1p,vosa-o-vusa,presente,1p,vosum / vôsum,attested,,
-vosa-o-vusa-presente-1s,vosa-o-vusa,presente,1s,vosi / vôsi,attested,,
-vosa-o-vusa-presente-2p,vosa-o-vusa,presente,2p,vosuf / vôsuf,attested,,
-vosa-o-vusa-presente-2s,vosa-o-vusa,presente,2s,ta vosat / ta vôsat,attested,,
+vosa-o-vusa-presente-1p,vosa-o-vusa,presente,1p,vosum / vôsum,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.78];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.92];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.79]
+vosa-o-vusa-presente-1s,vosa-o-vusa,presente,1s,vosi / vôsi,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.75];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.89];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.76]
+vosa-o-vusa-presente-2p,vosa-o-vusa,presente,2p,vosuf / vôsuf,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.79];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.93];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.80]
+vosa-o-vusa-presente-2s,vosa-o-vusa,presente,2s,ta vosat / ta vôsat,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.76];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.90];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.77]
 vosa-o-vusa-presente-3p,vosa-o-vusa,presente,3p,i vosa / vosan / i vôsa / vôsan,attested,,
-vosa-o-vusa-presente-3s,vosa-o-vusa,presente,3s,la/al vosa / la/al vôsa,attested,,
+vosa-o-vusa-presente-3s,vosa-o-vusa,presente,3s,la/al vosa / la/al vôsa,attested,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.77];2023-03-07-1652-cors-da-dialet-da-rogn-8a-leziun[l.91];2024-09-24-1032-cors-da-dialett-da-rogn-al-congiuntif[l.78]
 vosa-o-vusa-trapassato-prossimo-1p,vosa-o-vusa,trapassato prossimo,1p,evum vusaa,inferred,,
 vosa-o-vusa-trapassato-prossimo-1s,vosa-o-vusa,trapassato prossimo,1s,eva vusaa,inferred,,
 vosa-o-vusa-trapassato-prossimo-2p,vosa-o-vusa,trapassato prossimo,2p,evuf vusaa,inferred,,

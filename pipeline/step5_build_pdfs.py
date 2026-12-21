@@ -246,7 +246,9 @@ def print_pdf(out, page):
     if not browser:
         print(f"{out.name}: skipped (needs Chrome or Chromium); the page to print is {page}")
         return False
-    subprocess.run([browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
+    # no accessibility tags (owner, 2026-12-21): 46,000 uncompressed records made the A4 dictionary 6.8 MB;
+    # screen readers have the same entries in the Markdown pages
+    subprocess.run([browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--disable-pdf-tagging",
                     f"--print-to-pdf={out}", page.as_uri()], check=True, capture_output=True, timeout=300)
     return True
 

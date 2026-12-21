@@ -85,6 +85,18 @@ def src_link(source, depth=1, text=None):
     return f"[{cell(label)}]({RAW_URL}/blob/main/{quote(source)})"     # depth: kept for callers, unused
 
 
+def short_links(text):
+    """The links to the source documents as reference links: [↗][12] in the rows, each address once at the
+    end of the page (owner, 2026-12-21). Written out in every row they were 60% of a dictionary page, and at
+    660 KB GitHub no longer rendered dialett.md. Numbered in the order of the documents' names (their dates)."""
+    link = re.compile(r"\]\((" + re.escape(RAW_URL) + r"/[^()\s]+)\)")
+    number = {url: n for n, url in enumerate(sorted(set(link.findall(text))), 1)}
+    if not number:
+        return text
+    text = link.sub(lambda m: f"][{number[m.group(1)]}]", text)
+    return text.rstrip("\n") + "\n\n" + "".join(f"[{n}]: {url}\n" for url, n in number.items())
+
+
 def table(header, rows):
     out = ["| " + " | ".join(header) + " |", "|" + "---|" * len(header)]
     out += ["| " + " | ".join(cell(c) for c in r) + " |" for r in rows]
@@ -647,11 +659,16 @@ def full_grid(name, e, manual, extra, done):
         else:
             predicted_extra.setdefault(r["tense"], {})[r["person"]] = r["form"]
 
+    taught = ""                           # the participle a lesson's table writes
     if not p["pp"]:                       # "eva dormii", "u ciapaa": the participle is there to be read off
-        for t in conjugate.COMPOUND:
-            words = re.sub(r"\([^)]*\)", "", (attested.get(t, {}).get("1s") or [""])[0]).split()
+        # from the lessons' tables first: one sentence of a story (u dörmii) does not replace the participle a
+        # lesson teaches (eva dormii; owner, 2026-12-21)
+        lessons = {t: row for t, row in e["forms"].items() if t not in skip}
+        for forms, t in [(f, t) for f in (lessons, attested) for t in conjugate.COMPOUND]:
+            words = re.sub(r"\([^)]*\)", "", (forms.get(t, {}).get("1s") or [""])[0]).split()
             if len(words) >= 2:
                 p["pp"], pp_sure = words[1], True
+                taught = words[1] if forms is lessons else ""
                 break
     infinitive = e["dialect"][0] if e["dialect"] else ""
     head, particle = conjugate.split_infinitive(infinitive)
@@ -684,7 +701,12 @@ def full_grid(name, e, manual, extra, done):
         grid[t] = {}
         for s in persons:
             if attested.get(t, {}).get(s):
-                grid[t][s] = (" / ".join(attested[t][s]), False)
+                forms, usual = attested[t][s], predicted.get(t, {}).get(s, "")
+                # found only with its participle spelt otherwise than in the lessons: theirs first (u dormii / u dörmii)
+                if t in conjugate.COMPOUND and taught and usual.endswith(" " + taught) and usual not in forms \
+                        and not e["forms"].get(t, {}).get(s) and plain(usual) in map(plain, forms):
+                    forms = [usual] + forms
+                grid[t][s] = (" / ".join(forms), False)
             elif predicted.get(t, {}).get(s):
                 seen = any(predicted[t][s] in f for row in attested.values() for fs in row.values() for f in fs)
                 sure = t == "participio passato" and (pp_sure or seen)
@@ -919,9 +941,9 @@ def render(uniq, tables, eng, topics=None):
     note_lookup = (note + " Looking up from Italiano or English, a word from another region is left out when the "
                    "Rögn course has a word with the same meaning; the Dialett page lists them all. A word with several "
                    "translations is listed under each of them (*viagg* under both *journey* and *trip*).")
-    write(ROOT / "Dictionary/italiano.md", dictionary_page(italiano))
-    write(ROOT / "Dictionary/dialett.md", dictionary_page(dialett))
-    write(ROOT / "Dictionary/english.md", dictionary_page(english))
+    write(ROOT / "Dictionary/italiano.md", short_links(dictionary_page(italiano)))
+    write(ROOT / "Dictionary/dialett.md", short_links(dictionary_page(dialett)))
+    write(ROOT / "Dictionary/english.md", short_links(dictionary_page(english)))
 
     write(ROOT / "Dictionary/README.md", "\n".join([
         "# Dictionary\n",

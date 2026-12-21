@@ -56,7 +56,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|
 | *mi* | diga † | disessa † |
 | *ti* | ta digat † | ta disessat † |
-| *le / lü* | che ma la disa | al disess |
+| *le / lü* | ma la disa | al disess |
 | *nüm* | digum † | disessum † |
 | *vialtri* | diguf † | disessuf † |
 | *lur* | i digan † | i disessan † |

@@ -655,3 +655,15 @@ def test_verb_headings_by_the_outer_edge(name):
                 bad.append(f"page {n}: {text!r} not set to the left")
     assert sheets > 50, f"only {sheets} verb sheets found in {name}"
     report(bad, f"verb headings away from the outer edge in {name}")
+
+
+@pytest.mark.parametrize("name", ["Dictionary/arogno-dictionary.pdf", "Expressions/arogno-expressions.pdf",
+                                  "Verbs/arogno-verbs.pdf", "Grammar/arogno-grammar.pdf"])
+def test_a4_pdfs_are_not_tagged(name):
+    """No accessibility tags in the A4 PDFs (owner, 2026-12-21): they were most of the 6.8 MB of the dictionary,
+    and screen readers have the Markdown pages."""
+    from conftest import ROOT
+    from pypdf import PdfReader
+    if not (ROOT / name).exists():
+        pytest.skip(f"{name} not built")
+    assert "/StructTreeRoot" not in PdfReader(ROOT / name).trailer["/Root"], f"{name} is tagged"

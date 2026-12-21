@@ -6,2738 +6,2785 @@ The 0 entries that have no English yet are at the end.
 
 | English | Dialett | Italiano | Region | Note | Source |
 |---|---|---|---|---|---|
-| a | una | una | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to abandon | abandunà *v. (abanduni †, abandunaa)* | abbandonare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| abnormal | mia nurmal/mia nurmala † *adj.* | anormale | Rögn | contrario: nurmal (normale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| about | circa *adv.* | circa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| about ten | dezena † *n. f., pl. dezen* | decina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| above | sora *adv.*<br>sura *adv.* | sopra<br>sopra | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| absent | sum mia chì *phr.* | assente | Rögn | contrario: sum chì (presente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| absent-minded | via cul cò *phr.* | distratto | Rögn | contrario: atent (attento) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| abundant | bundant/bundanta *adj.* | abbondante | Rögn | contrario: scars (scarso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to accept | acétá *v. (acéti †, acétaa †)* | accettare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| to accompany | cumpagnà † *v. (cumpagni †, cumpagnaa †)* | accompagnare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| according to | secund *prep.* | secondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| ace | ass *n. m., pl. ass* | asso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| aching bones | maa da oss *n. m., pl. maa da oss* | male alle ossa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| aching legs | maa da gamb *n. m., pl. maa da gamb* | male alle gambe | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to act | agì *v. (aghi †, aghii †)*<br>recità *v. (reciti †, recitaa †)* | agire<br>recitare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| active | atif/ativa *adj.* | attivo | Rögn | contrario: pasif (passivo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| actively | ativament *adv.* | attivamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| activity | attività *n. f., pl. attività* | attività | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| actor | ator *n. m., pl. ator* | attore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to add | tacà là *v. (tachi là †, tacaa là †)* | aggiungere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| address | indirizz *n. m., pl. indirizz* | indirizzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| administrative | amministratif/amministrativa † *adj.* | amministrativo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to admire | amirà *v. (amiri †, amiraa †)* | ammirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| advanced | avanzaa/avanzada † *adj.* | avanzato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| advantage | vantagg *n. m., pl. vantagg* | vantaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| Advent | Avént *prop. n.* | Avvento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| adventure | aventüra *n. f., pl. aventür* | avventura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to advise | cunsiglià † *v. (cunsigli †, cunsigliaa †)* | consigliare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| aeroplane | aeroplano *n. m., pl. aeroplani* | aeroplano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| affectionate | afetuos/afetuosa † *adj.* | affettuoso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| after | adré *adv.*<br>dopu / dop *adv.* | dietro, dopo<br>dopo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| afternoon | dopudiscnà *n. m., pl. dopudiscnà*<br>dopumescdì *n. m., pl. dopumescdì* | pomeriggio<br>pomeriggio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| again | ammò *adv.* | ancora | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| against | cuntra / contra *prep.* | contro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| age | età *n. f., pl. età* | età | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| aged | vegnüü vecc *phr.* | invecchiato | Basso Ceresio | also: invegii | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| agenda | tacuin *n. m., pl. tacuin* | taccuino |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| agitated | agitaa/agitada † *adj.* | agitato | Rögn | contrario: seren (sereno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| agreement | acordi *n. m., pl. acordi* | accordo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to aim | puntà † *v. (punti †, puntaa †)* | puntare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| air | aria *n. f., pl. ari* | aria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| airport | aeropurt *n. m., pl. aeropurt* | aeroporto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| alarm clock | scveglia *n. f., pl. scvegli* | sveglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| alive | vif/viva *adj.*<br>viv/viva *adj.* | vivo<br>vivo | Rögn<br>Rögn | contrario: mort (morto)<br>From Latin VIVERE; the final -v becomes -f (la vif, but vivum). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| all | tüta *pron.*<br>tütt *pron.* | tutta<br>tutto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| All Souls’ Day | dì di Mort *n. m., pl. dì di Mort* | Giorno dei Morti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to allow | permett † *v. (permetti †, permetüü)* | permettere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| almost | quasi *adv.* | quasi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| alone | sol †/sola *adj.* | solo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| alpine | alpin/alpina † *adj.* | alpino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| already | già *adv.* | già | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| also | anca *adv.*<br>pür *adv.* | anche<br>pure | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| always | sempru / sempar / sémpru *adv.* | sempre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| amazed | meravigliaa/meravigliada † *adj.* | meravigliato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| ambitious | ambizios/ambiziosa † *adj.* | ambizioso | Rögn | contrario: remissiv (remissivo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| America | America *prop. n.* | America | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| American | american/americana † *adj.* | americano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| among | tra *prep.* | tra |  | tra da nüm = among us, tra mi e ti = between you and me | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to amuse | divertì *v. (diverti †, divertii †)* | divertire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| ancient | antic/antica † *adj.*<br>vecc / vec / véce (vegia) *adj.* | antico<br>antico | Rögn<br>Rögn | contrario: mudernu (moderno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| and | e *conj.* | e |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| angel | angiul *n. m., pl. angiul* | angelo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| angelic | angelic †/angelica *adj.* | angelico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| animal | besctia *n. f., pl. bescti* | bestia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| ankle | canvèla *n. f., pl. canvell* | caviglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| annoyingly | fasctidiusament *adv.* | fastidiosamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to answer | rescpond / riscpund *v. (rescpondi †, rescpundüü / riscpundüü)* | rispondere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| answer | riscposcta † *n. f., pl. riscposct*<br>riscposta *n. f., pl. riscpost* | risposta<br>risposta | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| ant | furmiga *n. f., pl. furmig* | formica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| any | qualsiasi/qualsiasia † *adj.*<br>qualunque/qualunque † *adj.* | qualsiasi<br>qualunque | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| anyone | chiunque *pron.* | chiunque | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| anyway | comunque *adv.* | comunque | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| apartment | apartament *n. m., pl. apartament* | appartamento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| apathetic | apatic/apatica † *adj.* | apatico | Rögn | contrario: vivace (vivace) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| aperitif | aperitif *n. m., pl. aperitif* | aperitivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| app | aplicaziun *n. f., pl. aplicaziun* | applicazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to appeal | ricurr *v. (ricurri †, ricurüü)* | ricorrere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| appeal | ricurs / ricors *n. m., pl. ricurs* | ricorso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to appear | cumparì † *v. (cumpari †, cumparii)* | comparire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| appearance | paré *n. m., pl. paré* | parere, sembianza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| appellant | ricurent *n. m., pl. ricurent* | ricorrente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| apple | poma *n. f., pl. pomm* | mela | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| apple tree | poma *n. f., pl. pomm* | melo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to appreciate | apprezzà † *v. (apprezzi †, apprezzaa †)* | apprezzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| apricot | remignaga *n. f., pl. remagnag* | albicocca † | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| apricot tree | remignag *n. m., pl. remignag* | albicocco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| apricots | albicocch *n. f., pl. albicocch* | albicocche | Basso Ceresio | also: remignagh | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| April | april *n. m., pl. aprii* | aprile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| apron | scusaa *n. m., pl. scusaa* | grembiule | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| archaeologist | archeologo *n. m., pl. archeologi* | archeologo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| architect | architett *n. m., pl. archititt* | architetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| architecture | architetüra *n. f., pl. architetür* | architettura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| area | compart *n. m., pl. compart*<br>zona *n. f., pl. zon* | comparto<br>zona | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to argue | discüt *v. (discüti †, discütüü)* | discutere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| armchair | pultrona *n. f., pl. pultron* | poltrona | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| arms | brasc *n. m., pl. brasc* | braccia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| Arogno | Rögn *prop. n.* | Arogno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| around | intornu *adv.* | intorno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to arrange | sisctemà *v. (sisctemi †, sisctemaa †)* | sistemare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| arrival | ariv *n. m., pl. ariv* | arrivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to arrive | rivà *v. (rivi †, rivaa)* | arrivare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| arse | cüü *n. m., pl. cüü* | culo | Basso Ceresio | also: tafanari | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| art | arte *n. f., pl. arte* | arte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| artificial | artificial/artificiala † *adj.* | artificiale | Rögn | contrario: natüral (naturale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| artist | artiscta *n. m., pl. artiscti* | artista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| as | cumé / cuma *adv.* | come | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| as far as | fin *prep.*<br>fina *prep.* | fino<br>fino | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| as long as | finché *conj.* | finché | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| as much as | quant *adv.* | quanto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| as soon as | pena *adv.* | appena | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| ash tree | frasàn *n. m., pl. frasàn* | frassino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to ask | dumandà *v. (dumandi †, dumandaa)* | domandare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to assist | assisct † *v. (assiscti †, assisctüü †)* | assistere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| the Assumption holiday | feragosct *n. m., pl. feragosct* | ferragosto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| at | a, denta *prep.* | a, in |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| at all | mia *adv.* | per nulla, mica |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| at least | almen / almeno / almenu *adv.* | almeno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| at once | sübit *adv.* | subito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| at the beginning | a l'inizi *adv.* | all'inizio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| athlete | atleta † *n. m., pl. atleti* | atleta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| atmosphere | atmuscfera *n. f., pl. atmuscfer* | atmosfera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to attach | tacà *v. (tachi †, tacaa)* | attaccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to attend | frequentà † *v. (frequenti †, frequentaa)* | frequentare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| attention | atenziun *n. f., pl. atenziun*<br>tenziun / tenzion *n. f., pl. tenziun* | attenzione<br>attenzione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| attentive | atent/atenta † *adj.* | attento | Rögn | contrario: via cul cò (distratto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| attic | spazzacà *n. m., pl. spazzacà* | soffitta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| to attract | atirà † *v. (atiri †, atiraa)* | attirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| aubergines | melanzan *n. f., pl. melanzan* | melanzane | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| August | agost *n. m., pl. agost* | agosto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| aunt | zia *n. f., pl. zii; m. ziu* | zia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| author | autor *n. m., pl. autor* | autore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| automatic | automatic/automatica † *adj.* | automatico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| autumn | autün *n. m., pl. autün*<br>autunn *n. m., pl. autunn* | autunno<br>autunno | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| available | dispunibil/dispunibila † *adj.* | disponibile | Rögn | contrario: mia dispunibil (indisponibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| away | via *adv.* | via |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| axe | sügurin *n. m., pl. sügurin* | scure | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| backache | maa da schena *n. m., pl. maa da schena* | mal di schiena | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| bad | catif/cativa *adj.* | cattivo | Rögn | contrario: buon (buono) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| bad weather | brüt temp *n. m., pl. brüt temp* | brutto tempo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| badger | tass *n. m., pl. tass* | tasso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| badly | mal *adv.* | male | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| bag | borsa *n. f., pl. bors*<br>sachett / sachet *n. m., pl. sachitt* | borsa<br>sacchetto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| baguette | baguette *n. f., pl. baguette* | baguette | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| baker | prestinéé / panetee *n. m., pl. prestinéé / panetee* | panettiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| balcony | pogiöö *n. m., pl. pogiöö* | balcone | Basso Ceresio | also: balcon | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| bald | peraa/perada † *adj.* | senza capelli | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| ball | balon *n. m., pl. balon* | pallone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| band | banda *n. f., pl. band* | banda, schiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| bank | banca *n. f., pl. banc* | banca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| banker | banchéé *n. m., pl. banchéé* | banchiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| banknote | bigliett *n. m., pl. bigliitt* | biglietto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| banquet | banchett † *n. m., pl. banchitt* | banchetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| baptism | batesim *n. m., pl. batesim* | battesimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| barber | barbee *n. m., pl. barbee* | barbiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to bark | bajà † *v. (baji †, bajaa †)* | abbaiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| barrel | bot *n. f., pl. bot* | botte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| base | base *n. f., pl. base* | base | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| basin | cadin *n. m., pl. cadin* | catino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| basket | cavagna *n. f., pl. cavagn* | cesto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| bat | mezzarat *n. m., pl. mezzarat*<br>ratatagnöla *n. f., pl. ratatagnöl* | pipistrello<br>pipistrello | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| bath | bagn *n. m., pl. bagn* | bagno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| bathtub | vasca *n. f., pl. vasc* | vasca da bagno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| bay laurel | laur / loiro *n. m., pl. laur / loiri* | alloro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to be | stà *v. (sctò, sctai)*<br>ves / véss *v. (sum, stai)* | stare<br>essere | Rögn<br>Rögn | From Latin STARE. Like fà, dà and na it has short forms (sctò, ta sctét) and a participle in -i (sctai); sc marks an s said like sh. †<br>From Latin ESSE (spoken Latin *ESSERE); the initial v- was added before the vowel, as in Milanese vess. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to be able to | podé / pudé *v. (podi, pudüü)* | potere | Rögn | From spoken Latin *POTERE (classical POSSE); the -t- between vowels became -d-, as in nodà. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to be afraid | vegh pagüra / avech pagüra *v. (gò pagüra †, vüü pagüra †)* | avere paura | Rögn | also: sc’fótiga | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to be born | nass *v. (nassi †, nasüü)* | nascere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| to be missing | mancà *v. (manchi †, mancaa †)* | mancare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| be quiet | môcala *phr.*<br>taass *v.* | taci, smettila<br>taci | Basso Ceresio<br>Basso Ceresio | also: tas, smetala<br>also: taci | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to be reflected | scpecià † *v. (scpeci †, scpeciaa †)* | specchiarsi, riflettersi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to be silent | tasé *v. (tasi, tasüü)* | tacere | Rögn | From Latin TACERE; the -C- before e became -s-, as in dì (disi). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| to be worth | valé † *v. (vali †, varuu)* | valere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| beach | scpiaggia *n. f., pl. scpiaggg*<br>scpiagia *n. f., pl. scpiagg* | spiaggia<br>spiaggia | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| beach umbrella | umbrelun *n. m., pl. umbrelun* | ombrellone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| beam | traav *n. m., pl. traav* | trave | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| beans | fasöö *n. m., pl. fasöö* | fagioli | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| bear | ors *n. m., pl. ors*<br>urs *n. m., pl. urs* | orso<br>orso | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| beard | barba *n. f., pl. barb* | barba | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| beast | besctia *n. f., pl. bescti* | bestia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to beat | bastunà † *v. (bastuni †, bastunaa)*<br>batt *v. (batti †, batüü)*<br>pestà *v. (pesti, pestaa †)* | bastonare<br>battere<br>battere | Rögn<br>Rögn<br>Rögn | From Late Latin PISTARE ‘pound in a mortar’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| beautiful | bell / bel / bèla (bella) *adj.* | bello | Rögn | contrario: brütt (brutto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| beauty | béléza / belezza *n. f., pl. béléz* | bellezza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| because | parché *conj.* | perché |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to become | diventà *v. (diventi †, diventaa)* | diventare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| bed | let *n. m., pl. let*<br>lett (lecc) *n. m., pl. litt* | letto<br>letto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| bedbug | scimasa *n. f., pl. scimas* | cimice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| bedside table | cumudin *n. m., pl. cumudin* | comodino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| bee | vigia *n. f., pl. vigg* | ape | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| beech | fò *n. m., pl. fò* | faggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| beech marten | fuin *n. m., pl. fuin* | faina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| beer | bira *n. f., pl. bir* | birra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| before | prima, gìa *adv.* | prima, già |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to beg | pregà † *v. (preghi, pregaa †)* | pregare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to begin | cumincià / tacà *v. (incuminci, cuminciaa)* | incominciare | Rögn | From Latin *COMINITIARE (CUM + INITIARE ‘begin’), like Italian cominciare. Also tacà, ‘attach’ (compare Italian attaccare a parlare, ‘start talking’). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| beginning | inizi *n. m., pl. inizi* | inizio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to behave | cumportass † *v. (cumportassi †, cumportassüü †)* | comportarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| behind | adré *adv.*<br>dadrè *adv.* | dietro, dopo<br>dietro | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| beige | beige/beige † *adj.* | beige | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to believe | cred *v. (credi, credüü †)* | credere | Rögn | From Latin CREDERE. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| belly | véntru *n. m., pl. véntri* | ventre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| below | sott *adv.* | sotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| belt | curengia *n. f., pl. curengg*<br>zenta / zentura *n. f., pl. zent* | cintura<br>cintura | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to bend down | scgöbass † *v. (scgöbassi †, scgöbassüü †)* | chinarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| besides | sore tut *adv.* | oltretutto |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| best | miglior/migliora *adj.*<br>migliur/migliura *adj.* | migliore<br>migliore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| better | mei *adv.*<br>migliur/migliura *adj.* | meglio<br>migliore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| bewitched | stregaa †/stregada *adj.* | stregata |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| bicycle | biciclèta / biciclett *n. f., pl. biciclèt* | bicicletta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| big | grand/granda *adj.*<br>grant/granda *adj.*<br>gross / gros (grosa) *adj.* | grande<br>grande<br>grosso | Rögn<br>Rögn<br>Rögn | contrario: picul / pinin (piccolo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| a big rock | sass gros *n. m., pl. sass gros* | un grande sasso | Basso Ceresio | also: pelòcch | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| bike | bici *n. f., pl. bici* | bici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| bilberry | canesctrel *n. m., pl. canesctrei*<br>negrisöö *n. m., pl. negrisöö* | mirtillo<br>mirtillo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| billboard | cartelun *n. m., pl. cartelun* | cartellone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| billhook | folc *n. f., pl. folc* | roncola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| billion | miliard *n. m., pl. miliard* | miliardo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| billy goat | bec *n. m., pl. bec* | becco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| binder | classeur *n. m., pl. classeur* | classeur | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| bingo | túmbula *n. f., pl. túmbul* | tombola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| birch | bedòla *n. f., pl. bedòl* | betulla | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| bird | usèl *n. m., pl. usei* | uccello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| bird of prey | rapace *n. m., pl. rapace* | rapace | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| birthday | complean *n. m., pl. complean* | compleanno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| birthday candle | candelin *n. m., pl. candelin* | candelina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| biscuit | biscot *n. m., pl. biscot*<br>biscott *n. m., pl. biscott* | biscotto<br>biscotto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| bishop | vescuf *n. m., pl. vescuf* | vescovo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| a bit | puu *adv.* | po' | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| bitter | maar/maara † *adj.* | amaro | Rögn | contrario: dolz (dolce) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| black | negru/negra *adj.* | nero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| blackbird | merlu *n. m., pl. merli* | merlo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| blacksmith | faree *n. m., pl. faree* | fabbro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| blame | culpa *n. f., pl. culp* | colpa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| blanket | cuèrt *n. m., pl. cuèrt* | coperta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| to bless | benedì *v. (benedi †, benedii †)* | benedire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| blessed | beat †/béata *adj.* | beato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| blimey | cribbio *interj.* | cribbio, cavolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| blind | ciech †/cieca *adj.* | cieco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to block | blucà *v. (bluchi †, blucaa †)* | bloccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| blond | biund †/biunda *adj.* | biondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| blood | sang *n. m., pl. sang* | sangue | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| blouse | camisetta *n. f., pl. camisett* | camicetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to blow | bofà *v. (bofi †, bofaa †)* | soffiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| blow | colp *n. m., pl. colp*<br>stangada *n. f., pl. stangad* | colpo<br>legnata | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| blue | blö/blö † *adj.* | blu | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| bluebottle | muscun *n. m., pl. muscun* | moscone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| blunder | cantunada *n. f., pl. cantunad* | cantonata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| blunt | mõcch/mõcca † *adj.* | spuntato, mozzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| boar | purcel *n. m., pl. purcei* | verro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| board | ass/asett *n. f., pl. ass / asett*<br>cartèll *n. m., pl. cartei*<br>tabelún *n. m., pl. tabelún* | asse<br>cartella, cartellone<br>tabellone | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| boat | barca *n. f., pl. barc* | barca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| body | corp *n. m., pl. corp* | corpo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| boiled chestnuts | frü *n. f., pl. frü* | castagne bollite | Basso Ceresio | also: casc`tegn büii | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| boiling | büient †/büienta *adj.* | bollente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| bonnet | barèta (scüffia) *n. f., pl. barèt* | cuffia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| book | libru *n. m., pl. libri* | libro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| to book | prenutass † *v. (prenutassi †, prenutassüü †)* | prenotarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| bookshop | libreria † *n. f., pl. librerii* | libreria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| boot | sctivai *n. m., pl. sctivai* | stivale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| boots | stivaii *n. m., pl. stivaii* | stivali | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| border | cunfin *n. m., pl. cunfin* | confine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| boring | nüios/nüiosa † *adj.* | noioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| boss | cap *n. m., pl. cap* | capo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| both | tücc e dô *pron.*<br>tücc e düü *pron.* | entrambe<br>entrambi | Rögn<br>Rögn | feminine<br>masculine | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| bother | distürbu *n. m., pl. distürbi*<br>fasctidi *n. m., pl. fasctidi* | disturbo<br>fastidio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| bottle | butiglia † *n. f., pl. butigli* | bottiglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| bottom | fund *n. m., pl. fund* | fondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| boulevard | boulevard *n. m., pl. boulevard* | boulevard | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| bowl | scüdéla *n. f., pl. scüdell* | scodella | Basso Ceresio | also: baslótt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| box | scatula *n. f., pl. scatul* | scatola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| boyfriend | murus *n. m., pl. murus* | fidanzato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| boys | fiöö *n. m., pl. fiöö* | ragazzi | Basso Ceresio | also: bagaj | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| bra | regipetti *n. m., pl. regipetti* | reggiseno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| braces | tirant *n. m., pl. tirant* | bretelle | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| braggart | fanfarun *n. m., pl. fanfarun* | fanfarone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| branch | rama *n. f., pl. ram* | ramo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| brand | marca *n. f., pl. marc* | marca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| brave | curagios/curagiosa † *adj.* | coraggioso | Rögn | contrario: pagüratt (pauroso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| bread | pan *n. m., pl. pan* | pane | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| bread knife | curtel dal pan *n. m., pl. curtei dal pan* | coltello del pane | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| bread roll | micheta *n. f., pl. michett* | panino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| bread soup | pantrid *n. m., pl. pantrid* | pane cotto | Basso Ceresio | also: pan cott | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| break | pausa *n. f., pl. paus*<br>rota *n. f., pl. rot* | pausa<br>rotta | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| to break | romp † *v. (rompi †, rott)* | rompere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| breakfast | culaziun *n. f., pl. culaziun* | colazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| breast | téta *n. f., pl. tét* | tetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| breath | fiaa *n. m., pl. fiaa* | fiato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to breathe | rescpirà *v. (rescpiri †, rescpiraa †)* | respirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| Brescia | Brescia *prop. n.* | Brescia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| brick | quadrel / quadrell *n. m., pl. quadrei* | mattone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| bricklayer | müradu *n. m., pl. müradi* | muratore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| bridal | nüzial/nüziala † *adj.* | nuziale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| bride | scpusa *n. f., pl. scpus*<br>spusa *n. f., pl. spus* | sposa<br>sposa | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| bridegroom | scpos *n. m., pl. scpos* | sposo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| bright | lüminos/lüminosa † *adj.* | luminoso | Rögn | contrario: nocc (buio) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| brilliant | sperlüsent/sperlüsenta † *adj.* | brillante | Basso Ceresio | also: brillant | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to bring | purtà *v. (porti, purtaa)* | portare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to bring about | procürà † *v. (procüri †, procüraa †)* | procurare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to bring back | ripurtà † *v. (ripurti †, ripurtaa †)* | riportare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to bring near | visinà † *v. (visini †, visinaa)* | avvicinare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| brioche | brioche † *n. f., pl. brioches* | brioche | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| broccoli | brocul vert *n. m., pl. brocui vert* | broccolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| broken | rott/rotta *adj.* | rotto | Basso Ceresio | also: sc’ciapá | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| brook | riaa *n. m., pl. riaa* | ruscello, torrente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| broth | bröd / bröö *n. m., pl. bröd* | brodo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| brother | fredèl *n. m., pl. fredei* | fratello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| brother-in-law | cügnaa *n. m., pl. cügnaa; f. cügnada* | cognato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| brown | marunia/marunia † *adj.* | marrone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| bucket | sedèla *n. f., pl. sedèl* | secchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to build | fa sù *v. (fò sü, fai †)* | costruire | Rögn | fà + sü ‘up’ (Latin SURSUM): build, literally ‘make up’. It conjugates like fà. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| building | costruzion *n. f., pl. costruzion* | costruzione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| bull | tor *n. m., pl. tor* | toro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| buoy | boa *n. f., pl. bo* | boa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to burn | brüsà † *v. (brüsi †, brüsaa)* | bruciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to burst | s’ciupà † *v. (s’ciupi †, s’ciupaa †)* | scoppiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| bus | autobus *n. m., pl. autobus*<br>bus *n. m., pl. bus* | autobus<br>autobus | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| business | afari *n. m., pl. afari*<br>business *n. m., pl. business* | affare<br>business | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| busy | ciapaa/ciapada *adj.*<br>ucüpaa/ucüpada † *adj.* | occupato<br>occupato | Rögn<br>Rögn | contrario: libar (libero) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| but | però *conj.* | però | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| butcher | macelar *n. m., pl. macelar* | macellaio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| butcher’s shop | maceleria *n. f., pl. maceleri* | macelleria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| buttocks | ciapp *n. f., pl. ciapp* | natiche | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| button fastening | pata *n. f., pl. pat* | chiusura a bottoni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to buy | cumprà † *v. (cumpri †, cumpraa)*<br>töö / tö *v. (töghi †, töi)* | comprare<br>comprare | Rögn<br>Rögn | From Latin TOLLERE, like Italian togliere and the older tòrre; in the north it came to mean ‘take’ and then ‘buy’ (compare old Italian tòrre moglie, ‘take a wife’, and in the course «Chi tö miée da bunura», lesson 15). It conjugates like fà, dà, na: a stem with -g- (töghem, töghendu, tögaria) and a participle in -i (töi, like fai, dai, nai). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| by now | uramai / ormai / urmai *adv.* | ormai | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| by the sun | dal suu *phr.* | dal sole, |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| by the wind | dal vent *phr.* | dal vento, |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| cabbage | verza *n. f., pl. verz* | cavolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| Caiscio | Caiscio *prop. n.* | Caiscio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| cake | torta *n. f., pl. tort* | torta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| calendar | tacuin *n. m., pl. tacuin* | taccuino |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| calf | vedel *n. m., pl. vedei* | vitello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to call | ciamà *v. (ciami, ciamaa)* | chiamare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| call | riciam *n. m., pl. riciam* | richiamo, grido | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| calluses | cai / düron *n. m., pl. cai / düron* | calli | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| calm | calmu/calma *adj.*<br>seren/serena † *adj.*<br>tranquil/tranquila *adj.* | calmo<br>sereno<br>tranquillo | Rögn<br>Rögn<br>Rögn | contrario: nervus (nervoso)<br>contrario: agitaa (agitato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to calm down | quietass † *v. (quietassi †, quietassüü †)* | quietarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| candle | candela *n. f., pl. candel* | candela | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| canopy | baldüchin *n. m., pl. baldüchin* | baldacchino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| canteen | mensa *n. f., pl. mens* | mensa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| canton | cantun *n. m., pl. cantun* | cantone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| cantonal | cantunal/cantunala † *adj.* | cantonale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| canvas | tela *n. f., pl. tel* | tela | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| cap | barèta *n. f., pl. barèt* | berretto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| cape | pastran *n. m., pl. pastran* | pellerina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| capital | capital / capitaal † *n. f., pl. capitaii* | capitale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| capon | capun *n. m., pl. capun* | cappone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| cappuccino | capucino *n. m., pl. capucini* | cappuccino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| car | machina *n. f., pl. machin* | macchina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| card | carta *n. f., pl. cart*<br>cartèll *n. m., pl. cartei* | carta<br>cartella, cartellone | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| cardigan | giachetin *n. m., pl. giachetin* | golfino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| cardinal | cardinaa *n. m., pl. cardinaa* | cardinale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| careful | atent/atenta † *adj.*<br>prüdent/prüdenta † *adj.* | attento<br>prudente | Rögn<br>Rögn | contrario: via cul cò (distratto)<br>contrario: imprüdent (imprudente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to caress | carezzà † *v. (carezzi †, carezzaa)* | accarezzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| caricature | caricatüra † *n. f., pl. caricatür* | caricatura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| carnival | carnevaa *n. m., pl. carnevaa* | carnevale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| carpenter | legnamee *n. m., pl. legnamee*<br>teciatt *n. m., pl. teciatt* | falegname<br>carpentiere | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| carrion | carögna † *n. f., pl. carögn* | carogna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| carrots | carotul (a) *n. f., pl. carotul (a)* | carote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to carry | purtà *v. (porti, purtaa)* | portare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to carry out | realizzà † *v. (realizzi †, realizzaa †)* | realizzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| cart | car *n. m., pl. car*<br>carel *n. m., pl. carei* | carro<br>carrello | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| case | cas *n. m., pl. cas* | caso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| cashier | casèra *n. f., pl. casèr* | cassiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| cat | gatt / gat *n. m., pl. gatt* | gatto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| catapult | tirasass *n. m., pl. tirasass* | fionda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| catching | cuntagius †/cuntagiosa *adj.* | contagioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| caterpillar | bigat *n. m., pl. bigat* | bruco, baco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| cathedral | dom *n. m., pl. dom* | duomo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| caught up in work | ciapaa dal lavor *phr.* | preso dal lavoro | Basso Ceresio | also: cataa dal lavor | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| cauldron | caldiröö *n. m., pl. caldiröö* | paiolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| cauliflower | brocul bianc *n. m., pl. brocui bianc* | cavolfiore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| cause | causa *n. f., pl. caus* | causa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| caution | prüdenza *n. f., pl. prüdenz* | prudenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| cave | grota † *n. f., pl. grott* | grotta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| ceiling | plafon *n. m., pl. plafon*<br>plafun *n. m., pl. plafun* | soffitto<br>plafone | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| celery | zellar *n. m., pl. zellar* | sedano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| cent | centesim *n. m., pl. centesim* | centesimo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| centre | centru *n. m., pl. centri* | centro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| certain | certi *pron.* | certi, alcuni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| certainly | cert / certu *adv.* | certo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| chair | cadrèga *n. f., pl. cadrèg* | sedia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| chamois | camosc *n. m., pl. camosc* | camoscio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| chance | cas *n. m., pl. cas*<br>pusibilità *n. f., pl. pusibilità* | caso<br>possibilità | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to change | cambià *v. (cambi †, cambiaa †)* | cambiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| change | ricambi *n. m., pl. ricambi* | ricambio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| chapter | capitul *n. m., pl. capitui* | capitolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| character | carater *n. m., pl. carater* | carattere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| chard | cost *n. f., pl. cost* | bietole | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to chase each other | catáss *v. (ma sa cati †, cataa †)* | rincorrersi | Basso Ceresio | also: rincorrersi | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| chat | ciaciara † *n. f., pl. ciaciar* | chiacchiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| cheap | ecunomic/ecunomica † *adj.* | economico | Rögn | contrario: caar (costoso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to cheat | fregà *v. (ma san’ freghi, fregaa)*<br>imbruià † *v. (imbrui †, imbruiaa)* | fregare, imbrogliare<br>imbrogliare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| cheated | ciulaa/ciulada † *adj.* | fregato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to check | cuntrulà † *v. (cuntruli †, cuntrulaa)*<br>verificà † *v. (verifichi †, verificaa †)* | controllare<br>verificare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| cheeks | masèll *n. f., pl. masèll* | guance | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| cheerful | alegru/alegra † *adj.* | allegro | Rögn | contrario: trisct (triste) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| cheerfulness | alégría *n. f., pl. alégrí* | allegria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| cheese | furmacc *n. m., pl. furmacc*<br>furmagg *n. m., pl. furmagg* | formaggio<br>formaggio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| cheesemaker | furmagiatt *n. m., pl. furmagiatt* | casaro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| cheeses: formagella | furmagela (grasa/magra), formaggio dell’alpe *n. f., pl. furmagela, formaggio dell’alpe* | formaggi: formagella | Rögn | furmacc da l’alp, formaggino; furmagin (da vaca, cavra, pegura / piat, büsciun) gorgonzola; strachin) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| cherry | sciresa *n. f., pl. scires* | ciliegia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| chest of drawers | cumò *n. m., pl. cumò* | comò | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| chestnut tree | castàn *n. m., pl. castàn* | castagno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| chestnuts | biröll *n. f., pl. biröll* | castagne | Basso Ceresio | also: castégn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| chick | puiöö *n. m., pl. puiöö* | pulcino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| chicken | pulasctru † *n. m., pl. pulasctri* | pollo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| child | bagai † *n. m., pl. bagai* | bambino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| chimney sweep | spazacamin *n. m., pl. spazacamin* | spazzacamino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| chisel | scupèll *n. m., pl. scupei* | scalpello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| chocolate | ciculat *n. m., pl. ciculat* | cioccolato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to choose | catà fö / cata fö *v. (cati fö, catà)* | scegliere | Rögn | duplicate of a sense of cata-fo<br>catà comes from Latin CAPTARE ‘try to catch’ (also the source of French acheter, buy); with fö ‘out’ it means choose, literally ‘take out’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| Christianity | crisctianesim *n. m., pl. crisctianesim* | cristianesimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| Christmas | Natal *n. m., pl. Natai* | Natale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| chronic | cronic/cronica † *adj.* | cronico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| church | gèsa *n. f., pl. gès* | chiesa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| ciabatta | sciavata *n. f., pl. sciavat* | ciabatta (pane) † | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| cigar | sigar *n. m., pl. sigar* | sigaro | Basso Ceresio | also: sc’túmpach | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| cinema | cinema *n. m., pl. cinema* | cinema | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| circle | cerc † *n. m., pl. cerc* | cerchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| citizen | citadin *n. m., pl. citadin* | cittadino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| city | cità *n. f., pl. cità*<br>città *n. f., pl. città* | città<br>città | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| civilization | civiltà *n. f., pl. civiltà* | civiltà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| classical | clasic †/clasica *adj.* | classico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| clean | net/neta † *adj.* | pulito | Rögn | contrario: sporc (sporco) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to clean | netà † *v. (a neti, netaa †)* | pulire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| clear | ciaar/ciaara † *adj.*<br>ciar †/ciara *adj.*<br>limpid/limpida *adj.* | chiaro<br>chiaro<br>limpido | Rögn<br>Rögn<br>Rögn | contrario: scür (scuro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to clear up | sérénass *v. (sérénassi †, sérénassüü †)* | rasserenarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| clever | brav †/brava *adj.* | bravo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| climb | salida *n. f., pl. salid* | salita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| clock | urulocc *n. m., pl. urulocc*<br>urulogg *n. m., pl. urulogg* | orologio<br>orologio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to close | serà *v. (seri †, seràa)* | chiudere | Rögn | From Late Latin SERARE, from SERA ‘bolt’ (Italian serrare); in the dialect it is the everyday verb for ‘close’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| close | visin/visina *adj.* | vicino | Rögn | contrario: luntan (lontano) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| closed | seraa/serada † *adj.* | chiuso | Rögn | contrario: vèrt (aperto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| clothes airer | stendin *n. m., pl. stendin* | stendino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| clothes peg | mulèt di pagn *n. m., pl. mulèt di pagn* | molletta per i panni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| cloud | niula *n. f., pl. niul* | nuvola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| clouds | nüri *n. f., pl. nüri* | nuvole | Basso Ceresio | also: nivul | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| clumsy person | tarlücc/tarlücia † *adj.* | sciocco, tonto, imbranato | Rögn | insult? https://www.rsi.ch/sport/calcio/Le-cento-cose-da-non-dire-mai-a-un-arbitro-8423026.html | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| coach | pulman *n. m., pl. pulman* | pullman, autobus | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| coarse | grusulan/grusulana † *adj.* | grossolano | Rögn | contrario: rafinaa (raffinato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| coat hook | tacapagn *n. m., pl. tacapagn* | attaccapanni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| coat stand | tacapagn *n. m., pl. tacapagn* | attaccapanni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| cobbled paving | risciada *n. f., pl. risciad* | acciottolato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| coffee | cafè *n. m., pl. cafè* | caffè | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| coffee table | taulin *n. m., pl. taulin* | tavolino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| colander | cribbiu/scurin *n. m., pl. cribbiu / scurin* | scolapasta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| cold | frecc *n. m., pl. frecc*<br>frecc/frecia † *adj.*<br>fregg †/fregia *adj.*<br>rafrédoo *n. m., pl. rafrédoo* | freddo<br>freddo<br>freddo<br>raffreddore | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: calt (caldo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| colic | colic *n. f., pl. colic* | coliche | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| colleague | culega † *n. m., pl. culega* | collega | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| Colosseum | Colosseo *prop. n.* | Colosseo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| colour | color *n. m., pl. color*<br>culor o culur *n. m., pl. culor o culur* | colore<br>colore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to colour | culurà *v. (culuri †, culuraa)* | colorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| colubrid snake | scursun *n. m., pl. scursun* | colubro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to combine | cumbinà † *v. (cumbini †, cumbinaa)* | combinare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| to come | vegnì *v. (vegni, vegnüü)* | venire | Rögn | From Latin VENIRE; gn as in Italian vengo and in tegnì. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to come closer | avisinass † *v. (avisinassi †, avisinassüü †)*<br>scvisinass † *v. (scvisinassi †, scvisinassüü †)*<br>visinà † *v. (visini †, visinaa)* | avvicinarsi<br>avvicinarsi<br>avvicinare | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| come on | scià, dai *interj.* | dai |  | scia, scia möv es! = come on, move! | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to come round | rinvegnì † *v. (rinvegni †, rinvegnii †)* | rinvenire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| comedy | cumedia *n. f., pl. cumedi* | commedia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to command | cumandà *v. (cumandi †, cumandaa †)* | comandare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| commitment | impegn *n. m., pl. impegn* | impegno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| common | al solit *adv.*<br>urdinari/urdinaria † *adj.* | comune<br>comune | Rögn<br>Rögn | contrario: insolit (insolito) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| communication | comunicaziun *n. f., pl. comunicaziun* | comunicazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| company | azienda *n. f., pl. aziend*<br>cumpagnia *n. f., pl. cumpagni* | azienda<br>compagnia | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| competition | cuncors *n. m., pl. cuncors*<br>cuncurs *n. m., pl. cuncurs* | concorso<br>concorso | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to complain | lamentass † *v. (ma sa lamenti, lamentassüü †)* | lamentarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| complete | cumplet/cumpleta *adj.* | completo | Rögn | contrario: mia cumplet (incompleto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| completely | cumpletament *adv.* | completamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| complex | dificil/dificila *adj.* | complesso | Rögn | contrario: facil (semplice) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| complicated | cumplicaa †/cumplicada *adj.* | complicato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| compliment | cumpliment *n. m., pl. cumpliment* | complimento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| composting | cumpusctacc / cumpustacc *n. m., pl. cumpusctacc* | compostaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to compromise | cumprumett † *v. (cumprumetti †, cumprumettüü †)* | compromettere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| computer | computer *n. m., pl. computer* | computer | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| computer science | infurmatica *n. f., pl. infurmaticc* | informatica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| concert | cuncert *n. m., pl. cuncert* | concerto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| concrete | cuncret/cuncreta † *adj.* | concreto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to confess | cunfessass † *v. (cunfessassi †, cunfessassüü †)* | confessarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to confirm | cunfermà † *v. (cunfermi †, cunfermaa †)* | confermare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| confused | confüs †/confüsa *adj.* | confuso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| congratulations | cumplimenti *interj.* | complimenti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| connection | cunesion *n. f., pl. cunesion* | connessione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| conscience | cuscienza *n. f., pl. cuscienz* | coscienza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to consider oneself | considerass † *v. (considerassi †, considerassüü †)* | considerarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| constructive | costrütif †/costrütiva *adj.* | costruttivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| consulting | consülenza *n. f., pl. consülenz* | consulenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| continent | cuntinent *n. m., pl. cuntinent* | continente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to continue | cuntinuà † *v. (cuntinui †, cuntinuaa)* | continuare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| contrarian | basctian *n. m., pl. basctian* | bastian (contrario) | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| contrary | cuntrari/cuntraria † *adj.* | contrario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| to contribute | cuntribüì † *v. (cuntribüi †, cuntribüii †)* | contribuire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| conventional | cunvenziunal/cunvenziunala † *adj.* | convenzionale | Rögn | contrario: creatif (creativo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| conversation | conversaziun *n. f., pl. conversaziun* | conversazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to convince | convinc *v. (convinchi †, convinciüü)* | convincere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to cook | cüsinà *v. (fò da mangià, cüsinaa †)* | cucinare | Rögn | From cüsina, Late Latin COCINA (COQUINA) ‘kitchen’. The lessons also say fà da mangià. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| cooked | cott/cotta † *adj.* | cotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| cool | fresc/fresca *adj.*<br>fresch †/fresca *adj.* | fresco<br>fresco | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to cool down | vegn frecc *v. (vegni †, vegnüü †)* | raffreddare | Basso Ceresio | also: sóra | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to cooperate | culaburà *v. (culaburi †, culaburaa †)* | collaborare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| cordial | curdial/curdiala † *adj.* | cordiale | Rögn | contrario: antipatic (ostile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| corkscrew | cavatapp *n. m., pl. cavatapp* | cavatappi | Basso Ceresio | also: tira busciôn | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| corner | canton *n. m., pl. canton*<br>spigul *n. m., pl. spigui* | angolo<br>spigolo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| corns | cai / düron *n. m., pl. cai / düron* | calli | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to correct | curecc *v. (curecchi †, cureccüü †)* | correggere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to cost | costà † *v. (costi †, costaa †)* | costare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| cot | letin *n. m., pl. letin* | lettino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| cottage | casina *n. f., pl. casin* | casolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| cotton | cuton *n. m., pl. cuton* | cotone | Basso Ceresio | also: réff | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| cotton wool | bumbás *n. m., pl. bumbás* | ovatta | Basso Ceresio | also: ovatta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| couch | divan *n. m., pl. divan* | divano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| cough | töss *n. f., pl. töss* | tosse | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| council | cunsigli / cunsigliu *n. m., pl. cunsigli* | consiglio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| country | paes *n. m., pl. paes* | paese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| countryside | campagna *n. f., pl. campagn* | campagna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| courage | curagg / curagiu *n. m., pl. curagg* | coraggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| courgettes | züchin *n. m., pl. züchin* | zucchine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| course | cors / curs *n. m., pl. cors* | corso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| court | tribünal *n. m., pl. tribünai* | tribunale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| courteous | curtes †/curtesa *adj.* | cortese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| courtyard | curtil *n. m., pl. curtii* | cortile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| cousin | cüsin *n. m., pl. cüsin; f. cüsina*<br>cüsina *n. f., pl. cüsin; m. cüsin* | cugino<br>cugina | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| to cover | cuprí *v. (cupri †, cuprii †)* | coprire | Basso Ceresio | also: quatà | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| cow | vaca *n. f., pl. vacc* | mucca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| cowardice | viltà *n. f., pl. viltà* | viltà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| cramp | cramp *n. m., pl. cramp* | crampo | Basso Ceresio | also: ranf | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| cream | crema / crem / crème *n. f., pl. crem* | crema | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to create | creà *v. (crei †, creaa)* | creare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| creative | creatif/creativa *adj.* | creativo | Rögn | contrario: cunvenziunal (convenzionale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| cricket | grì *n. m., pl. grì* | grillo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| crisis | crisi *n. f., pl. crisi* | crisi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| crisps | patatin *n. f., pl. patatin* | patatine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| criticism | critica *n. f., pl. criticc* | critica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| croissant | kifer / chifar / chifer *n. m., pl. kifer* | cornetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| crooked | sctort/sctorta *adj.* | storto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to cross | traversà † *v. (traversi †, traversaa †)* | attraversare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| crowd | banda *n. f., pl. band* | banda, schiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| cruel | crüdel †/crüdela *adj.* | crudele | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| crumbs | fregüi *n. f., pl. fregüi* | briciole | Basso Ceresio | also: briciul | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to crush | schiscià *v. (schisci, schisciaa †)* | schiacciare | Rögn | Imitative, like Italian schiacciare; Milanese schiscetta, the lunch box, comes from the same root. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| to cry | piang *v. (pianghi †, piangüü †)* | piangere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| cuckoo | cucù *n. m., pl. cucù* | cuculo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| cucumber | cücümar *n. m., pl. cücümar* | cetriolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| culinary | cülinari/cülinaria † *adj.* | culinario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| cunning | fürbi/fürbia † *adj.* | furbo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| cunning eyes | öcc balòss *n. m., pl. öcc balòss* | occhi furbi, |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| cup | taza *n. f., pl. tazz* | tazza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| curd | quagiada *n. f., pl. quagiad* | cagliata |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| curiosity | curiosità *n. f., pl. curiosità*<br>curiusità *n. f., pl. curiusità* | curiosità<br>curiosità | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| curious | curios/curiosa *adj.*<br>curius/curiusa *adj.* | curioso<br>curioso | Rögn<br>Rögn | contrario: indifferent (indifferente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to curse | besctemà † *v. (besctemi †, besctemaa †)* | bestemmiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| cursed | maledett †/maledeta *adj.* | maledetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| curtain | tenda *n. f., pl. tend* | tenda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| customer | client *n. m., pl. client* | cliente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to cut | taià *v. (tai, taiaa)* | tagliare | Rögn | From Late Latin TALEARE (from TALEA ‘cutting’); the gli of Italian tagliare is i here (tai, taium). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| cut | sfett *n. m., pl. sfitt* | taglio | Basso Ceresio | also: tai | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| CV | curriculum *n. m., pl. curriculum* | curriculum | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| daffodil | garland *n. m., pl. garland* | narciso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| dairy | latticini *n. m., pl. latticini* | latticini | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| damage | dagn *n. m., pl. dagn* | danno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| damp | ümid/ümida † *adj.* | umido | Rögn | contrario: sec (secco) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to dance | balà *v. (bali †, balaa †)* | ballare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| dance | balet *n. m., pl. balit* | balletto, danza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| dandelion | denc da lèon *n. m., pl. denc da lèon* | dente di leone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| dangerous | periculos/periculosa *adj.* | pericoloso | Rögn | contrario: sicür (sicuro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| dangling | dundùn *adv.* | ciondoloni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to dare | voscà *v. (voschi, voscaa)* | osare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| dark | fundent/fundenta † *adj.*<br>nocc / nott *n. f., pl. nocc*<br>scür/scüra *adj.*<br>tenebrus †/tenebrusa *adj.* | fondente<br>buio<br>scuro<br>tenebroso | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: lüminos (luminoso)<br>contrario: ciaar (chiaro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| date | puntell *n. m., pl. puntei* | appuntamento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| daughter | tusa / tôsa / tosa *n. f., pl. tusann; m. fiöö* | figlia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| daughter-in-law | nöra *n. f., pl. nör* | nuora | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| dawn | alba *n. f., pl. alb* | alba | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| day | giurnada *n. f., pl. giurnad / giurnaad* | giornata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| the day after tomorrow | dopuduman *adv.* | dopodomani | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| day before yesterday | altrèr *adv.* | altroieri | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| dead | mort/morta *adj.* | morto | Rögn | contrario: vif (vivo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| deadly | murtal †/murtala *adj.* | mortale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| deal | afari *n. m., pl. afari* | affare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to deal with | tratà *v. (trati †, trataa †)* | trattare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| debt | puff *n. m., pl. puff* | debito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| decade | decenni *n. m., pl. decenni* | decennio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| deceit | ingan *n. m., pl. ingan* | inganno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to deceive | inganà † *v. (ingani †, inganaa)* | ingannare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| December | dicembar *n. m., pl. dicembar* | dicembre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to decide | decid *v. (decidi †, decidüü)* | decidere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| decision | decisiun *n. f., pl. decisiun* | decisione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to declare | dichiarà † *v. (dichiari †, dichiaraa †)* | dichiarare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| decoction | décòtt *n. m., pl. décòtt* | decotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to decree | decretà † *v. (decreti †, decretaa †)* | decretare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| deep | prufund/prufunda † *adj.*<br>prufunt/prufunda † *adj.* | profondo<br>profondo | Rögn<br>Rögn | contrario: süperficial (superficiale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| deeply | prufundament *adv.* | profondamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| deer | cervo *n. m., pl. cervi*<br>cervu *n. m., pl. cervi* | cervo<br>cervo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to defend | difend *v. (difendi †, difendüü †)* | difendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to defend oneself | difendas *v. (ma sa difendi †, difendaa †)* | difendersi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to define | definì *v. (defini †, definii †)* | definire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| delicate | delicaa/delicada † *adj.* | delicato | Rögn | contrario: resisctent (resistente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| delicious | delizius/deliziusa † *adj.* | delizioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| demanding | impegnatif/impegnativa † *adj.* | impegnativo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| demon | demoni *n. m., pl. demoni* | demonio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| deodorant | deodurant *n. m., pl. deodurant*<br>deudurant *n. m., pl. deudurant* | deodorante<br>deodorante | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| department | dipartiment *n. m., pl. dipartiment*<br>reparto *n. m., pl. reparti* | dipartimento<br>reparto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| departure | partenza *n. f., pl. partenz* | partenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| depressed | depress/depressa † *adj.* | depresso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| deputy mayor | vicesindic *n. m., pl. vicesindic* | vicesindaco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| descent | discesa *n. f., pl. disces* | discesa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to describe | descriv † *v. (descrivi †, descrivüü †)* | descrivere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| deserted | desert †/deserta *adj.* | deserto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| to deserve | meritass † *v. (meritassi †, meritassüü †)* | meritare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to desire | désidérà *v. (désidéri †, désidéraa †)* | desiderare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| desk | scrivania *n. f., pl. scrivani* | scrivania | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| despair | disperaziun *n. f., pl. disperaziun* | disperazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| despite | malgradu *prep.* | malgrado | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| destination | desctinaziun *n. f., pl. desctinaziun* | destinazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to destine | desctinà † *v. (desctini †, desctinaa)* | destinare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| destiny | desctin *n. m., pl. desctin* | destino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| detail | detail *n. m., pl. detaii* | dettaglio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| detergent | detersiv *n. m., pl. detersiv* | detersivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| determination | determinaziun *n. f., pl. determinaziun* | determinazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to develop | scvilüpà † *v. (scvilüpi †, scvilüpada)* | sviluppare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| development | scvilupp *n. m., pl. scvilupp* | sviluppo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| devil | diaul *n. m., pl. diaui* | diavolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| dialect | dialet *n. m., pl. dialit* | dialetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| dialogue | dialogo *n. m., pl. dialogi* | dialogo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| dictator | ditaduu *n. m., pl. ditaduu* | dittatore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| to die | murì *v. (muri †, murii †)* | morire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| diet | dieta *n. f., pl. diett* | dieta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| difference | diferenza *n. f., pl. diferenz* | differenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| different | diferent / divers † (diferenta) *adj.*<br>mia sctess/mia sctessa *adj.* | diverso, differente<br>diverso | Rögn<br>Rögn | contrario: sctess (uguale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| difficult | dificil/dificila *adj.* | difficile | Rögn | contrario: facil (facile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| dignity | dignità *n. f., pl. dignità* | dignità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| din | bacan *n. m., pl. bacan* | baccano, tumulto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| dinner | scena *n. f., pl. scen* | cena | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| dinosaur | dinosaur † *n. m., pl. dinosauri* | dinosauro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| direct | diret †/direta *adj.* | diretto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| direction | direziun *n. f., pl. direziun*<br>indicaziun *n. f., pl. indicaziun* | direzione<br>indicazione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| director | diretor *n. m., pl. diretor* | direttore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| dirt on the hands | cröcc *n. m., pl. cröcc* | sporco sulle mani | Basso Ceresio | also: man sporch | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to dirty | burdegà † *v. (burdeghi †, burdegaa)*<br>scporcà † *v. (scporchi †, scporcaa †)* | imbrattare, sporcare<br>sporcare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| dirty | scporc/scporca *adj.*<br>scpurc/scpurca † *adj.*<br>sporc/sporca *adj.* | sporco<br>sporco<br>sporco | Rögn<br>Rögn<br>Rögn | contrario: net (pulito) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| disaster | disasctru / disastru *n. m., pl. disasctri* | disastro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| disco | discoteca *n. f., pl. discotecc* | discoteca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to discover | scuprì *v. (scupri †, scuprii †)* | scoprire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to discuss | discüt *v. (discüti †, discütüü)* | discutere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| discussion | discüssiun *n. f., pl. discüssiun* | discussione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| dishevelled | spétinaa/spétinada † *adj.* | spettinato | Basso Ceresio | also: scaviaa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| dishonest | disunesct/disunescta † *adj.* | disonesto | Rögn | contrario: unesct (onesto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| disloyal | mia leal/mia leala † *adj.*<br>scleal/scleala † *adj.* | sleale<br>sleale | Rögn<br>Rögn | contrario: leal (leale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| display | display *n. m., pl. display*<br>espusiziun *n. f., pl. espusiziun* | display<br>esposizione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| dissimilar | mia simil/mia simila *adj.* | dissimile | Rögn | contrario: simil (simile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| distant | disctant/disctanta † *adj.*<br>distant/distanta † *adj.* | distante<br>distante | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| district | quartièr *n. m., pl. quartièr* | quartiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| distrustful | mia fidücios/mia fidüciosa † *adj.* | diffidente | Rögn | contrario: fidücios (fiducioso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| disturbing | inquietant/inquietanta † *adj.* | inquietante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to dive | tüfass *v. (tüfassi †, tüfassüü †)* | tuffarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| divine | divin/divina *adj.* | divino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| to do | fà / fa *v. (fò, fai)* | fare | Rögn | From Latin FACERE, shortened like Italian fare, fo. Like dà, stà and na it has short forms (fò, ta fé) and a participle in -i (fai). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to do the shopping | pruved *v. (pruvedi †, pruvedüü †)* | provvedere, fare la spesa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| doctor | dutor *n. m., pl. dutor*<br>dutur *n. m., pl. dutur* | medico<br>dottore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| document | document *n. m., pl. document* | documento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| dog | can *n. m., pl. can* | cane | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| dollar | dolar *n. m., pl. dolar* | dollaro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to dominate | duminà † *v. (dumini †, duminaa †)* | dominare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| donkey | asan *n. m., pl. asan; f. asina* | asino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| door | porta *n. f., pl. port* | porta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| dormer window | lücernari *n. m., pl. lücernari* | abbaino | Basso Ceresio | also: abain | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| dormouse | gira *n. f., pl. gir* | ghiro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| double | doppi *n. m., pl. doppi*<br>matrimunial/matrimuniala † *adj.* | doppio<br>matrimoniale | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| doubt | dübi *n. m., pl. dübi* | dubbio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| dove | culumb *n. m., pl. culumb* | colomba | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| down | giò / giô / giõ *adv.* | giù | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| dowry | döta *n. f., pl. döt* | dote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| dramatic | dramatic/dramatica † *adj.* | drammatico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| draughtsman | disegnaduu *n. m., pl. disegnaduu* | disegnatore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to draw | disegnà *v. (disegni †, disegnaa †)* | disegnare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| dream | sögn *n. m., pl. sögn* | sogno | Rögn | plural sögn (sogni, dreams) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| dress | vesctii / visctii *n. m., pl. vesctii*<br>vestii *n. m., pl. vestii* | vestito<br>vestito | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to drink | bef / bèf *v. (bevi, bevüü)* | bere | Rögn | From Latin BIBERE, like Italian bere (older bevere); the -v- comes back in bevi, bevum. The final -f is -v made voiceless at the end of a word, as in möf, scrif, vif. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| drink | drink *n. m., pl. drink* | drink | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| drinking fountain | funtanela *n. f., pl. funtanel* | fontanella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| drum | tambor *n. m., pl. tambor* | tamburo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| drums | bateria *n. f., pl. bateri* | batteria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| drunk | ciocc/ciocia † *adj.* | ubriaco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| drunkenness | scimmia *n. f., pl. scimmi* | scimmia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| dry | sec/seca *adj.* | secco | Rögn | contrario: ümid (umido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| dry earth | tèra seca *n. f., pl. tèr secc* | terra secca |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| dubbing actor | dopiaduu *n. m., pl. dopiaduu* | doppiatore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| dummy | tarlücc/tarlücia † *adj.* | sciocco, tonto, imbranato | Rögn | insult? https://www.rsi.ch/sport/calcio/Le-cento-cose-da-non-dire-mai-a-un-arbitro-8423026.html | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| during | dürant *prep.* | durante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| dust | pulvura *n. f., pl. pulvur* | polvere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| duvet | piümin *n. m., pl. piümin* | piumino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| dynamic | dinamic/dinamica † *adj.* | dinamico | Rögn | contrario: sctatic (statico) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| each | ogni *pron.* | ogni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| eagle | aquila *n. f., pl. aquil* | aquila | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| earache | maa da urecc *n. m., pl. maa da urecc* | mal d’orecchie | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| early | bunura *adv.*<br>presct / prést *adv.* | presto, di buon’ora<br>presto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| earrings | uregin *n. m., pl. uregin* | orecchini | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| ears | urecc *n. f., pl. urecc* | orecchie | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| earth | tèra *n. f., pl. tèr* | terra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| earthquake | teremot *n. m., pl. teremot* | terremoto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| earthworm | biot *n. m., pl. biot* | lombrico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| ease | comud *n. m., pl. comud* | comodo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| Easter | Pasqua *prop. n.* | Pasqua | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| Easter Monday | Pasquèta *n. f., pl. Pasquèt* | Pasquetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| easy | facil/facila *adj.* | facile | Rögn | contrario: dificil (difficile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to eat | maià *v. (mai †, maiaa †)*<br>mangià *v. (mangi, mangiaa)* | mangiare<br>mangiare | Rögn<br>Rögn | From Old French mangier, from Latin MANDUCARE ‘chew’; Italian mangiare also comes from French. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| echo | eco *n. f., pl. eco* | eco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to echo | rimbumbà † *v. (rimbumbi †, rimbumbaa †)* | rimbombare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| economical | ecunomic/ecunomica † *adj.* | economico | Rögn | contrario: caar (costoso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| economics | ecunumia *n. f., pl. ecunumi* | economia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| ecstasy | esctasi *n. f., pl. esctasi* | estasi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| effect | efet *n. m., pl. efit*<br>efett *n. m., pl. efitt* | effetto<br>effetto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| effort | fadiga *n. f., pl. fadig* | fatica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| egg | ööv *n. m., pl. ööv* | uovo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| eight | uott *num.*<br>vot *num.* | otto<br>otto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| eighteen | discdot *num.*<br>discdott *num.* | diciotto<br>diciotto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| eighth | utav *n. m., pl. utav* | un ottavo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| eighty | vutant / vutan *num.* | ottanta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| elbow | gumbat *n. m., pl. gumbat* | gomito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| elbow pain | maa da gumbat *n. m., pl. maa da gumbat* | male al gomito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| electronic | eletronic †/eletronica *adj.* | elettronico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| elegant | ben visctii/ben visctida † *adj.*<br>elegant/eleganta *adj.* | elegante<br>elegante | Rögn<br>Rögn | contrario: trasandaa / cunsc da trà via (trasandato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| eleven | vüdas *num.*<br>vündas *num.* | undici<br>undici | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| embers | brasa *n. f., pl. bras* | brace | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| emotion | emuziun *n. f., pl. emuziun* | emozione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| emperor | imperaduu *n. m., pl. imperaduu* | imperatore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| to empty | scvöscdà † *v. (scvöscdi †, scvöscdaa)* | svuotare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| empty | vöi/vöia *adj.*<br>vösct/vöscta † *adj.* | vuoto<br>vuoto | Rögn<br>Rögn | contrario: pien (pieno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| enchanted | incantaa †/incantada *adj.* | incantato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| enemy | nemis *n. m., pl. nemis* | nemico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| energetic | energic/energica † *adj.* | energico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| energy | energia † *n. f., pl. energii* | energia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| engineer | ingegner *n. m., pl. ingegner* | ingegnere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| England | Inghiltera *prop. n.* | Inghilterra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| English | ingles/inglesa † *adj.* | inglese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to enjoy again | rigüsctass *v. (rigüsctassi †, rigüsctassüü †)* | rigustarsi, godersi di nuovo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| enough | abasctanza *adv.*<br>assee / asée *adv.*<br>bascta *adv.* | abbastanza<br>abbastanza<br>basta, purché | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| enthusiasm | entüsiascmo / entüsiascmu / entüsiasmo *n. m., pl. entüsiascmi* | entusiasmo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| entire | intregh †/intrega *adj.* | intera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| entrance | entrada *n. f., pl. entrad* | entrata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| entranced | rapii †/rapìda *adj.* | rapito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| envious | invidius/invidiusa † *adj.* | invidioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| environment | ambient *n. m., pl. ambient* | ambiente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| envy | invidia *n. f., pl. invidi* | invidia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to escape | scampà *v. (scampi †, scampaa †)* | scampare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| eternal | eternu/eterna *adj.* | eterno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| eternally | eternament *adv.* | eternamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| euro | euro *n. m., pl. euro* | euro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| even | adiritüra *adv.* | addirittura, persino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| evening | sira *n. f., pl. sir*<br>sirada *n. f., pl. sirad* | sera<br>serata | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| every | ogni *pron.* | ogni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| everything | tütt *pron.* | tutto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| evil | malign †/maligna *adj.* | maligno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| evocative | sügesctif/sügesctiva † *adj.* | suggestivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| exactly | esatament *adv.* | esattamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to exaggerate | esagerà † *v. (esageri †, esageraa †)* | esagerare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| exam | esam *n. m., pl. esam* | esame | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| example | esempi *n. m., pl. esempi* | esempio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| excellent | otim †/otima *adj.* | ottimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| except | salvo *prep.* | salvo, tranne | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| exception | eceziun *n. f., pl. eceziun* | eccezione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to exchange | scambiass † *v. (scambiassi †, scambiassüü †)* | scambiarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| excited | emuziunaa/emuziunada † *adj.* | emozionato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| exciting | interessant/interessanta *adj.* | interessante † | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to exclaim | esclamà † *v. (esclami †, esclamaa)*<br>vosà o vusà / vôsà o vusà *v. (vosi / vôsi, vusaa)* | esclamare<br>esclamare | Rögn<br>Rögn | From vos ‘voice’ (Latin VOX), like Italian vociare. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| excuse | scüsa *n. f., pl. scüs* | scusa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to excuse | scüsà *v. (scüsi †, scüsaa †)* | scusare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| executive | esecütif *n. m., pl. esecütif* | esecutivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| exit | uscida *n. f., pl. uscid* | uscita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| expedition | scpediziun *n. f., pl. scpediziun* | spedizione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| expense | scpesa *n. f., pl. scpes* | spesa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| expensive | caar/caara † *adj.* | costoso | Rögn | contrario: ecunomic (economico) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| experience | escperienza / esperienza *n. f., pl. escperienz* | esperienza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| expert | escpert *n. m., pl. escpert* | esperto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to explain | scpiegà *v. (scpieghi †, scpiegaa)* | spiegare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to explore | escplurà *v. (escpluri †, escpluraa †)* | esplorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| expression | escpressiun / espressiun *n. f., pl. escpressiun* | espressione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| exquisite | scquisii/scquisida † *adj.* | squisito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| external | da föra *adv.*<br>escternu/escterna † *adj.* | esterno<br>esterno | Rögn<br>Rögn | contrario: internu / da denta (interno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| extra | süpplementar/süpplementara † *adj.* | supplementare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| extraordinary | sctraurdinari/sctraurdinaria *adj.* | straordinario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| eyes | öcc *n. m., pl. öcc* | occhi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| face | facia *n. f., pl. facc* | viso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| facility | impiant *n. m., pl. impiant* | impianto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| faculty | facultà / facoltà *n. f., pl. facultà* | facoltà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to faint | scvegnì *v. (scvegni †, scvegnii †)* | svenire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| fair | giüsct/giüsta *adj.* | giusto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| fairly | equament *adv.* | equamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| faith | feed *n. f., pl. feed* | fede | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to fall | bürlà *v. (bürli, bürlaa)* | cascare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to fall down | bürlà giò / bürlà giô *v. (bürli giò / bürli giô, bürlaa)* | cadere | Rögn | duplicate of a sense of burla-gio | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-Cors%20da%20dialett%20da%20R%C3%B6gn%20al%20congiuntif.docx) |
-| to fall for it | bürlà denta *v. (bürli denta †, bürlaa denta)* | cascarci | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| to fall in | bürlà denta *v. (bürli denta †, bürlaa denta)* | cascarci | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| to fall in love | innamurass † *v. (innamurassi †, innamurassüü †)* | innamorarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| falling in love | inamuramént *n. m., pl. inamuramént* | innamoramento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| false | busard/busarda † *adj.*<br>fals/falsa † *adj.* | bugiardo<br>falso | Rögn<br>Rögn | contrario: sincèr (sincero) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| fame | nomea *n. f., pl. nome* | fama | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| family | famiglia *n. f., pl. famigli* | famiglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| famous | celebre/celebre † *adj.*<br>famus / famos (famusa) *adj.* | celebre<br>famoso | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| far | distant/distanta † *adj.*<br>lontan/lontana † *adj.*<br>luntan/luntana † *adj.* | distante<br>lontano<br>lontano | Rögn<br>Rögn<br>Rögn | contrario: visin (vicino) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| farewell | adio *interj.* | addio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| farmer | paesan *n. m., pl. paesan* | contadino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| fascinating | fascinant/fascinanta † *adj.* | affascinante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| fashion | moda *n. f., pl. mod* | moda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| fast | impresa / impressa *adv.*<br>svelt/svelta † *adj.* | veloce, in fretta<br>veloce | Rögn<br>Rögn | contrario: lent (lento) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| fate | sort *n. f., pl. sort* | sorte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| father | pà *n. m., pl. pà* | padre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| father-in-law | sösar *n. m., pl. sösar; f. sösara, f. sösura* | suocero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| fatigue | fadiga *n. f., pl. fadig* | fatica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to fatten | ingrasà *v. (ingrasi †, ingrasaa †)* | ingrassare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| fault | culpa *n. f., pl. culp* | colpa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| fear | pagüra *n. f., pl. pagür* | paura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| fearful | pagüratt/pagüratta † *adj.* | pauroso | Rögn | contrario: curagios (coraggioso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| February | febrar *n. m., pl. febrar* | febbraio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| federal | federal / federale (federala †) *adj.* | federale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to feel | sentì *v. (senti, sentüü)* | sentire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| feeling | sensazion *n. f., pl. sensazion* | sensazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| female donkey | asina *n. f., pl. asan; m. asan* | asina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| female mule | müla *n. f., pl. mül; m. mül* | mula | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| fennel | fenöcc *n. m., pl. fenöcc* | finocchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| fever | fébra *n. f., pl. fébri* | febbre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| fifteen | quindas *num.* | quindici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| fifth | quint *n. m., pl. quint* | un quinto |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| fifty | cinquanta *num.* | cinquanta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| fig tree | fic *n. m., pl. fic* | fico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| figure | figüra *n. f., pl. figür* | figura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to fill | impienì *v. (impieni †, impienii †)* | riempire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| film | film *n. m., pl. film* | film | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| final | definitiv †/definitiva *adj.*<br>final/finala † *adj.* | definitivo<br>finale | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| finally | finalment *adv.* | finalmente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to find | truà *v. (trövi, truaa †)* | trovare | Rögn | From spoken Latin *TROPARE ‘invent’ (compare troubadour), like Italian trovare; where the stress falls the o becomes ö (trövi). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to find again | ritruà *v. (ritrui †, ritruaa)* | ritrovare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| to find oneself | truas *v. (ma sa trui †, truaa †)* | trovarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| fine | mülta *n. f., pl. mült*<br>pregiaa/pregiada † *adj.* | multa<br>pregiato | Rögn<br>Rögn | contrario: scadent (scadente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| fingers | dii *n. m., pl. dii* | dita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to finish | finì *v. (finisi †, finii)* | finire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| fire | föc *n. m., pl. föc* | fuoco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| fireplace | camin *n. m., pl. camin* | camino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| firewood | legna *n. f., pl. legn* | legna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| firm | ditta *n. f., pl. ditt* | ditta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| first | prim/prima *adj.* | primo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| fish | pes / pess *n. m., pl. pes* | pesce | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| fishing line | sedál *n. m., pl. sedál* | filo da pesca | Basso Ceresio | also: fil da pescà | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| fishmonger | pesat *n. m., pl. pesat* | pescivendolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| fishmonger’s | pessat *n. m., pl. pessat* | pescheria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| fist | pügn *n. m., pl. pügn* | pugno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| fit to burst | crepapel *adv.* | crepapelle | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| five | cinc *num.* | cinque | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| five hundred | cinccent *num.* | cinquecento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| flat | apartament *n. m., pl. apartament*<br>in pian *adv.* | appartamento<br>pianeggiante | Rögn<br>Rögn | contrario: ripid / in pee (ripido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| flavour | güsct / güst *n. m., pl. güsct* | gusto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| flea | püras *n. m., pl. püras* | pulce | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| flexible | flessibil/flessibila † *adj.* | flessibile | Rögn | contrario: rigit (rigido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| flight of steps | scalinada *n. f., pl. scalinad* | scalinata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| floor | söl *n. m., pl. söi* | pavimento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| Florence | Firenze *prop. n.* | Firenze | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| florist | fiuriscta *n. m., pl. fiuriscta* | fiorista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| flour | farina *n. f., pl. farin* | farina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| to flow | scorr *v. (scorri †, scorrüü †)* | scorrere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| flower | fiur *n. m., pl. fiur* | fiore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| flower vase | vas da fioo/fiuu *n. m., pl. vas da fioo / fiuu* | vaso da fiori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| flu | influenza (grippe) *n. f., pl. influenz* | influenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to fly | gurà † *v. (guri †, guraa †)*<br>vulà † *v. (vuli †, vulaa)* | volare<br>volare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| fly | mosca *n. f., pl. mòsch* | mosca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| fog | nebia *n. f., pl. nebi* | nebbia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to follow | seguì † *v. (segui †, seguii †)* | seguire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| food mill | passvit *n. m., pl. passvit* | passa verdura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| fool | tarlücc/tarlücia † *adj.*<br>taröch *n. m., pl. taröch* | sciocco, tonto, imbranato<br>stupido | Rögn<br>Rögn | insult? https://www.rsi.ch/sport/calcio/Le-cento-cose-da-non-dire-mai-a-un-arbitro-8423026.html | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| foolish | matt / mat (mata) *adj.* | sciocco | Rögn | contrario: savio (saggio) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| foot | pè / pé / pée / pee *n. m., pl. pè* | piede | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| football | fotbal *n. m., pl. fotbai* | calcio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| for | par *prep.* | per | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| for the | pai *prep.* | per i | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| forecast | previsiun *n. f., pl. previsiun* | previsione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| forecourt | piazzal *n. m., pl. piazzai* | piazzale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to foresee | prevedé † *v. (prevedi †, previsct)* | prevedere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| forest | bosc *n. m., pl. bosc*<br>furescta *n. f., pl. furesct*<br>selva *n. f., pl. selv* | bosco<br>foresta<br>selva | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| to forget | discmentigà / dismentiga † *v. (discmentighi †, discmentigaa)* | dimenticare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to forgive | perdunà † *v. (perduni †, perdunaa †)* | perdonare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| fork | furchèta *n. f., pl. furchett* | forchetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| forty | quaranta *num.* | quaranta |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| forty-eight | quarantott *num.* | quarantotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| forty-five | quarantacinc *num.* | quarantacinque | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| four | quatar *num.*<br>quatru *num.* | quattro<br>quattro | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| four-pronged fork | rastru *n. m., pl. rastri* | quattrodenti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| fourteen | quatordas *num.* | quattordici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| fourth | quart *num.* | quarto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| fox | golp *n. f., pl. golp* | volpe | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| fragile | debul/debula † *adj.* | fragile | Rögn | contrario: fort (forte) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| franc | franc *n. m., pl. franc* | franco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| France | Francia *prop. n.* | Francia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| free | libar/libara † *adj.*<br>liber †/libera *adj.* | libero<br>libero | Rögn<br>Rögn | contrario: ucüpaa / ciapaa (occupato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to free | liberà † *v. (liberi †, liberaa)* | liberare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| French | francès/francèsa † *adj.* | francese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| frequent | da scpess *adv.* | frequente | Rögn | contrario: da raar (raro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| fresh | fresch †/fresca *adj.* | fresco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| Friday | venerdi *n. m., pl. venerdi* | venerdì | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| fridge | frigo/refrigèrant *n. m., pl. frigi / refrigèrant* | frigorifero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| friend | amis *n. m., pl. amis*<br>amisa *n. f., pl. amis*<br>soci *n. m., pl. soci* | amico<br>amica<br>amico, compagno | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| friendly | amichevul/amichevula † *adj.*<br>curdial/curdiala † *adj.* | amichevole<br>cordiale | Rögn<br>Rögn | contrario: mia amichevul (inamichevole)<br>contrario: antipatic (ostile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| friendship | amicizia † *n. f., pl. amicizi* | amicizia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| frog | rana *n. f., pl. ran* | rana | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| from | da *prep.* | di/da/dal/dalla |  | lü l'è da Lügan = he's from Lugano, al ven da Lügan = he came from Lugano | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| from the | dal *prep.*<br>dala *prep.* | del, dal<br>della, dalla | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| fruit | früta *n. f., pl. früt* | frutta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| frying pan | padèla *n. f., pl. padell* | padella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| full | pien/piena *adj.* | pieno | Rögn | contrario: vösct / vöi (vuoto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| fun | divertent/divertenta *adj.*<br>divertiment *n. m., pl. divertiment* | divertente<br>divertimento | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| funnel | pedriöö *n. m., pl. pedriöö* | imbuto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| funny | divertent/divertenta *adj.* | divertente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| fur | peer / pei *n. m., pl. peer* | pelo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| fury | füria *n. f., pl. füri* | furia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| gaiters | ghett / ghet *n. f., pl. ghett* | ghette | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| game | giöc *n. m., pl. giöc*<br>giöch *n. m., pl. giöch* | gioco<br>gioco | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| garage | garage *n. m., pl. garage* | garage | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| garden | giardin *n. m., pl. giardin* | giardino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| garlic | ai *n. m., pl. ai* | aglio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| gate | cancell *n. m., pl. cancei* | cancello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to gather | tirà sü *v. (tiri sü †, tiraa sü †)* | raccogliere | Basso Ceresio | also: catà sü | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to gaze back at | rimirà *v. (rimiri †, rimiraa †)* | rimirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| generous | generus/generusa † *adj.* | generoso | Rögn | contrario: piöcc / brascin / tirex (avaro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| generous measure | grand/granda *adj.* | misura abbondante | Basso Ceresio | also: agius | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| gentleman | sciur / scioor *n. m., pl. sciur*<br>signur / Signor *n. m., pl. signur* | signore, ricco<br>signore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| geranium | gerani *n. m., pl. gerani* | geranio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to get away | sctacà *v. (sctachi †, sctacaa †)* | staccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to get bored | sctüfiss *v. (sctüfissi †, sctüfissüü †)* | annoiarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to get dressed | vesctiss *v. (ma sa vesctisi, vesctissüü †)* | vestirsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to get into a mess | infögnass † *v. (infögnassi †, infögnassüü †)* | inguaiarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to get lost | perdas *v. (ma sa perdi †, perdaa †)* | perdersi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to get married | maridass *v. (maridassi †, maridassüü †)*<br>spusass *v. (spusassi †, spusassüü †)* | sposarsi<br>sposarsi | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to get on | truas *v. (ma sa trui †, truaa †)* | trovarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to get out of the way | töss fö *v. (ma sa töghi fö †, töi)* | togliersi di torno | Rögn | The reflexive of töö with fö (‘get out of the way’); it conjugates like töö. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to get tired | sctracass † *v. (ma sa sctrachi, sctracassüü †)* | stancarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to get up to | cumbinà † *v. (cumbini †, cumbinaa)* | combinare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| to get wrong | sbaià / sbaglià † *v. (sbai, sbaiada / sbagliáa / scbaiaa)* | sbagliare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| gigantic | gigantesch †/gigantesca *adj.* | gigantesco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| girl | tusa / tôsa / tosa *n. f., pl. tusann; m. fiöö* | ragazza | Rögn | the singular of i tusann, which the teacher translates as le ragazze (owner, 2026-10-28) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| girlfriend | murosa *n. f., pl. muros* | fidanzata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| to give | dà *v. (dò / do, dai)*<br>regalà † *v. (regali †, regalaa †)* | dare<br>regalare | Rögn<br>Rögn | From Latin DARE. Like fà, stà and na it has short forms (dò, ta de, la da) and a participle in -i (dai). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to give a lift | strepp *v. (streppi †, streppüü †)* | dare un passaggio | Basso Ceresio | also: dam un pasacc | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| gladly | vulentèra *adv.* | volentieri | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| glance | ögiada *n. f., pl. ögiad* | occhiata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| glass | bicèr *n. m., pl. bicèr*<br>védar *n. m., pl. védar*<br>vedru *n. m., pl. vedri* | bicchiere<br>vetro<br>vetro | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| glasses | ögiaa *n. m., pl. ögiaa*<br>ugiaa (ügiaa) *n. m., pl. ugiaa (ügiaa)* | occhiali<br>occhiali | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| global | glubal/glubala † *adj.* | globale | Rögn | contrario: lucal (locale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to go | na / nà *v. (vo, nai)* | andare | Rögn | Like Italian andare / vado it mixes two verbs: na (andare without an-) and the forms of Latin VADERE (vo, ta ve, la va). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| go ahead | pür *adv.* | pure | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| to go around | girà *v. (giri †, giraa)* | girare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| go away | vann *v.* | vattene | Basso Ceresio | also: disfescià | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to go down | na giò / na giô *v. (vo giò / vo giô, nai)* | scendere | Rögn | na + giò ‘down’ (Latin DEORSUM): go down. It conjugates like na, with the auxiliary ves. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to go mad | impazzì † *v. (impazzi †, impazzii †)* | impazzire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to go on foot | nà a pè *v. (vo a pè †, nai a pè †)* | andare a piedi | Basso Ceresio | also: pesciana | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to go out | na föra *v. (vo föra, nai †)* | uscire | Rögn | na + föra ‘out’ (Latin FORAS): go out. It conjugates like na, with the auxiliary ves. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to go up | na sù *v. (vo sü, nai †)* | salire | Rögn | na + sü ‘up’ (Latin SURSUM): go up. It conjugates like na, with the auxiliary ves. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| goat | cavara *n. f., pl. cavar*<br>cavra *n. f., pl. cavri* | capra<br>capra | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| God | dio *n. m., pl. dio* | dio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| godfather | güdazz *n. m., pl. güdazz* | padrino | Basso Ceresio | also: padrin | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| golden | duraa/durada † *adj.* | dorato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| good | brav †/brava *adj.*<br>bun / bon (bona) *adj.*<br>buon/buona *adj.* | bravo<br>buono<br>buono | Rögn<br>Rögn<br>Rögn | contrario: catif (cattivo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| good evening | bóna sirada *interj.* | buona serata |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| good weather | bel temp *n. m., pl. bei temp* | bel tempo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| goodbye | arivedes *interj.*<br>ciao *interj.* | arrivederci<br>ciao | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| good-for-nothing | barlafüss *n. m., pl. barlafüss* | buono a niente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| good-natured fellow | bunascion *n. m., pl. bunascion* | bonaccione | Basso Ceresio | also: paciaròtt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| goodness | buntà *n. f., pl. buntà* | bontà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| gorgonzola | gurgunzöla *n. m., pl. gurgunzöla* | gorgonzola | Basso Ceresio | also: strachin | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to govern | guvérnà *v. (guvérni †, guvérnaa †)* | governare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| grace | grazia *n. f., pl. grazi* | grazia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| gracious | grazius †/graziusa *adj.* | grazioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| gram | gramm *n. m., pl. gramm* | grammo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| grandchildren | neut *n. m., pl. neut; f. neuda* | nipoti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| granddaughter | neuda *n. f., pl. neut; m. neut* | nipote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| grandfather | nonu *n. m., pl. noni; f. nona* | nonno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| grandmother | nona *n. f., pl. noni; m. nonu* | nonna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| grandparents | noni *n. m., pl. noni* | nonni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| grandson | neut *n. m., pl. neut; f. neuda* | nipote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| grass | erba *n. f., pl. erb* | erba | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| grass snake | bisa *n. f., pl. biss* | biscia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| grasshopper | saltarot *n. m., pl. saltarot* | cavalletta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| gravedigger | bechin *n. m., pl. bechin* | becchino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| greasy | vunc †/vuncia *adj.* | unto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| great | gran/grana † *adj.*<br>grand/granda *adj.* | gran, grande<br>grande | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| greater | magiur / magior (magiura †) *adj.* | maggiore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| great-grandfather | biscnonu *n. m., pl. biscnoni; f. biscnona* | bisnonno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| great-grandmother | biscnona *n. f., pl. biscnoni; m. biscnonu* | bisnonna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| great-grandparents | biscnoni *n. m., pl. biscnoni* | bisnonni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| greedy | brascin/brascina † *adj.*<br>piöcc/piöcia † *adj.*<br>tirex *n. m., pl. tirex* | avaro<br>avaro<br>avaro | Rögn<br>Rögn<br>Rögn | contrario: generus (generoso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| green | vert / vèrt (verda) *adj.* | verde | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| green beans | curnitt *n. m., pl. curnitt* | fagiolini | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| green lizard | ghezz *n. m., pl. ghezz* | ramarro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| greengrocer | urtulan *n. m., pl. urtulan* | fruttivendolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to greet | salüdà † *v. (salüdi †, salüdaa †)* | salutare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| grey | gris/grisa *adj.* | grigio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| grill | griglia *n. f., pl. grigli* | griglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| groceries | cumesctibil *n. m., pl. cumesctibii* | alimentari, commestibili | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| grouch | risibiatt *n. m., pl. risibiatt* | attaccabrighe | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| ground | tèra *n. f., pl. tèr* | terra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| group | grüpp / grüp *n. m., pl. grüpp* | gruppo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to grow fond | afezionass † *v. (afezionassi †, afezionassüü †)* | affezionarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to grow longer | sclungass † *v. (sclungassi †, sclungassüü †)* | allungarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to grow old | invegià *v. (invegi †, invegiaa †)* | invecchiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to guarantee | garantì *v. (garanti †, garantida)* | garantire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| guardian | guardian *n. m., pl. guardian* | guardiano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| guest | oscpit *n. m., pl. oscpit* | ospite | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| guide | guida *n. f., pl. guid* | guida | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| guts | fidig *n. m., pl. fidig* | fegato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| gym | palèsctra *n. f., pl. palèsctri* | palestra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| hail | tempesta *n. f., pl. tempest* | grandine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| hair | cavii *n. m., pl. cavii*<br>cis *n. m., pl. cis*<br>peel *n. m., pl. peei*<br>peer / pei *n. m., pl. peer* | capelli<br>capelli<br>pelo<br>pelo | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| hairdresser | barbèra *n. f., pl. barbèr* | parrucchiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| hairpin bend | cürva a gômbatt *n. f., pl. cürv a gômbatt* | curva a gomito | Basso Ceresio | also: turnichè | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| half | mez/meza † *adj.* | mezzo/a/metà |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| hall | salun *n. m., pl. salun* | salone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| ham | giambun *n. m., pl. giambun* | prosciutto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| hammer | martèll *n. m., pl. martei* | martello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| hand | man *n. f., pl. man* | mano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| hand lathe | girabachin *n. m., pl. girabachin* | tornio manuale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| hand towel | salvièta *n. f., pl. salvièt* | salvietta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| handle | manic *n. m., pl. manic* | manico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| hands | man *n. f., pl. man* | mani | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| to hang | tacà sü *v. (tachi sü †, tacaa sü)* | appendere | Rögn | tacà ‘attach’ + sü ‘up’: hang up. tacà also means ‘begin’ (see cumincià). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to happen | capità *v. (capiti †, capitaa †)*<br>süced *v. (sücedi †, sücedüü)* | capitare<br>succedere | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| happiness | felicità *n. f., pl. felicità* | felicità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| happy | content/contenta *adj.*<br>cuntent/cuntenta *adj.*<br>felice/felice † *adj.* | contento<br>felice<br>felice | Rögn<br>Rögn<br>Rögn | contrario: mia cuntent (infelice) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| hard | dür/düra *adj.*<br>dürament *adv.* | duro<br>duramente | Rögn<br>Rögn | contrario: murisin (morbido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| hare | legura *n. f., pl. legur* | lepre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| harm | maa *n. m., pl. maa* | il male | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| has gone | l’è nai *phr.* | è andato |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| hat | capél / capèl *n. m., pl. capei*<br>capell *n. m., pl. capei* | cappello<br>cappello | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| haughty | süperbo/süperba † *adj.* | superbo | Rögn | contrario: ümil (umile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to have | vegh / vee / veg / végh *v. (gò, vüü)* | avere | Rögn | From Latin HABERE. The -gh is the ci of Italian ci ho: the dialect always says gò, ta ghé, la ga, and the infinitive vegh is (a)vé + ghe. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to have dinner | scenà † *v. (sceni †, scenàa)* | cenare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| to have lunch | discnà *v. (a discni, discnaa †)* | pranzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to have to | dué *v. (devi †, duvüü)*<br>tucà *v. (tuchi †, tucaa)* | dovere<br>toccare | Rögn<br>Rögn | From Latin DEBERE, which has lost its -b-; a -v- comes back in ta devat, duvüü. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| hay | fen *n. m., pl. fen* | fieno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| hazel | nisciöla *n. f., pl. nisciöl* | nocciolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| he has | lü al ghe *phr.* | lui ha |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| head | tescta *n. f., pl. tesct*<br>testa *n. f., pl. test* | testa<br>testa | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| headache | maa da cò *n. m., pl. maa da cò* | mal di testa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| health | salüd / salüt *n. f., pl. salüd* | salute | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| healthy | san/sana *adj.* | sano | Rögn | contrario: maraa (malato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| heap | mücc *n. m., pl. mücc*<br>scfraca *n. f., pl. scfracc* | mucchio<br>sacco, gran quantità | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to hear | sentì *v. (senti, sentüü)* | sentire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| heart | cöör / cör *n. m., pl. cöör* | cuore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| hearth | fuculaa *n. m., pl. fuculaa* | focolaio | Basso Ceresio | also: fuguraa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| heat | cald *n. m., pl. cald* | caldo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| heating | riscaldament *n. m., pl. riscaldament* | riscaldamento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| heavily | fort/forta *adj.* | forte | Rögn | contrario: debul (debole) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| heavy | pesant/pesanta *adj.* | pesante | Rögn | contrario: legèr (leggero) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| hedgehog | risc *n. m., pl. risc* | riccio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| heel | tac *n. m., pl. tac* | tacco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| hell | inferno *n. m., pl. inferni*<br>infernu *n. m., pl. inferni* | inferno<br>inferno | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| hello | ciao *interj.* | ciao | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| to help | iütà † *v. (iüti / üti, ütáa)* | aiutare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| hen | galina *n. f., pl. galin* | gallina | Rögn | coccodee | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| her | lee *pron.*<br>sua *pron.* | lei<br>sua | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| here | chì *adv.* | qui | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| here is | ecu / eccu *adv.* | ecco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| here you go | sciapa, tegn *interj.* | ecco qui |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| hereditary | ereditari †/ereditaria *adj.* | ereditario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| hero | eroe *n. m., pl. eroe* | eroe | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| hey | ehi *interj.* | ehi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to hide | scund *v. (scundi †, scundüü)* | nascondere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| high | alt/alta *adj.* | alto | Rögn | contrario: bass (basso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| hiker | escürsioniscta *n. m., pl. escürsioniscti* | escursionista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| hill | culina *n. f., pl. culin* | collina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| hip pain | maa d’anca *n. m., pl. maa d’anca* | male all’anca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to hire | nulegià *v. (nulegi †, nulegiaa †)* | noleggiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| his | sua *pron.* | sua | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| historian | sctoric *n. m., pl. sctoric* | storico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to hit | picà *v. (pichi / meni, ti ta menat, lü/ la/al mena, nüm menum, vialtri menuf, lur i mena, picaa †)* | picchiare | Rögn | Imitates the sound of a blow, like Italian picchiare. The lessons also have menà. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| hit | bôta *n. f., pl. bôt* | colpo | Basso Ceresio | also: colp | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| hmm | mmmh *interj.* | mmm | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| hoe | sapa *n. f., pl. sap* | zappa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to hold | tegnì *v. (tegni †, tegnüü †)* | tenere | Rögn | From Latin TENERE, moved into -ì; gn as in Italian tengo and in vegnì. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| hole | böcc *n. m., pl. böcc* | buco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| holiday | fescta / festa *n. f., pl. fesct*<br>vacanza *n. f., pl. vacanz* | festa<br>vacanza | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| homeland | patria *n. f., pl. patri* | patria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| homework | compit *n. m., pl. compit* | compito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| honest | unesct/unescta † *adj.* | onesto | Rögn | contrario: disunesct (disonesto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| honour | unur *n. m., pl. unur* | onore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to honour | unurà *v. (unori †, unuraa †)* | onorare | Rögn | From Latin HONORARE; an unstressed o often becomes u (unurà, duprà / doprà). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to hope | scperà / sperà *v. (scperi, scperaa †)* | sperare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| hope | scperanza *n. f., pl. scperanz* | speranza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| horizon | urizunt *n. m., pl. urizunt* | orizzonte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| horoscope | uroscup *n. m., pl. uroscup* | oroscopo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| horrible | uribil/uribila † *adj.* | orribile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| horse | caval *n. m., pl. cavai; f. cavala* | cavallo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| horsefly | tavan *n. m., pl. tavan* | tafano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| hospitality | uscpitalità *n. f., pl. uscpitalità* | ospitalità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| hostile | antipatic/antipatica *adj.* | ostile | Rögn | contrario: curdial (cordiale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| hot | calt/calda *adj.* | caldo | Rögn | contrario: frecc (freddo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| hotel | albergo *n. m., pl. albergi* | albergo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| hour | ura / uur *n. f., pl. ur* | ora | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| house | cà *n. f., pl. cà* | casa |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| house painter | pitor *n. m., pl. pitor* | imbianchino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| housewife | dona da cà *n. f., pl. donn da cà* | casalinga | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| how | cumé / cuma *adv.* | come | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| how many | quanti *pron.* | quanti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| how much | quant *adv.*<br>quantu *adv.* | quanto<br>quanto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| however | però *conj.*<br>tütavia *adv.* | però<br>tuttavia | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| hue | scfümadüra † *n. f., pl. scfümadür* | sfumatura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to hug | brascià *v. (brasci †, brasciaa)* | abbracciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| huge | enorme/enorme † *adj.* | enorme | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| human | uman †/umana *adj.* | umano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| humble | ümil/ümila *adj.* | umile | Rögn | contrario: süperbo (superbo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| humidity | ümidità *n. f., pl. ümidità* | umidità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| hundred | cént *num.* | cento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| hundredth | centesim *n. m., pl. centesim* | centesimo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| hunger | fam *n. f., pl. fam* | fame | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| hurry | presa *n. f., pl. pres* | fretta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| husband | marì *n. m., pl. marì* | marito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| hydrangea | urtensia *n. f., pl. urtensi* | ortensia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| I | mi *pron.* | io |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| I agree | sum d'acordi *phr.* | sono d'accordo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| I am able to | sum bon (a) da *phr.*<br>sum in grado da *phr.* | sono capace a / di<br>sono in grado di | Rögn<br>Rögn | Another teacher of the course, answering how to say "io sono in grado di" | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| I am afraid | gò pagüra *phr.* | ho paura | Basso Ceresio | also: aver paura | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| I am capable of | sum bun da *phr.* | sono capace di | Rögn | Another teacher of the course, answering how to say "io sono in grado di" | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| I can | a podi *phr.* | posso | Rögn | Another teacher of the course, answering how to say "io sono in grado di" | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| idea | idea *n. f., pl. ide* | idea | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| ideal | ideal †/ideala *adj.* | ideale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| idiot | idiota *n. m., pl. idiota* | idiota | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| if | qualura *conj.* | qualora | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| ignorant | ignurant/ignuranta † *adj.* | ignorante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to ignore | ignurà † *v. (ignuri †, ignurada)* | ignorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| ill | maraa/marada † *adj.* | malato | Rögn | contrario: san (sano) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| illegal | ilegal †/ilegala *adj.*<br>illegal/illegala † *adj.* | illegale<br>illegale | Rögn<br>Rögn | contrario: legal (legale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| illness | malatia *n. f., pl. malati* | malattia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| illnesses | maa (malatii) e dulur *n. m., pl. maa e dulur* | malattie / dolori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| image | imagin *n. f., pl. imagin* | immagine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| imagination | immaginaziun *n. f., pl. immaginaziun* | immaginazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to imagine | immaginà † *v. (immagini †, immaginaa)* | immaginare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| immature | brogg/brogga † *adj.* | immaturo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| immediately | immediatament *adv.* | immediatamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| immense | immens †/immensa *adj.* | immenso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| impatient | impazient/impazienta † *adj.* | impaziente | Rögn | contrario: pazient (paziente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| impolite | maleducaa/maleducada † *adj.* | maleducato | Rögn | contrario: educaa (educato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| importance | impurtanza *n. f., pl. impurtanz* | importanza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| important | important/importanta † *adj.*<br>impurtant/impurtanta *adj.* | importante<br>importante | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| impossible | impusibil/impusibila † *adj.*<br>impussibil/impussibila † *adj.* | impossibile<br>impossibile | Rögn<br>Rögn | contrario: pussibil (possibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| imprecise | mia precis/mia precisa † *adj.* | impreciso | Rögn | contrario: precis (preciso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to improve | migliurà † *v. (migliuri †, migliuraa)* | migliorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| imprudent | imprüdent/imprüdenta † *adj.* | imprudente | Rögn | contrario: prüdent (prudente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| in | denta *adv.* | in |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| in a bad way | cunsc/cunsca † *adj.* | conciato, malridotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| in agreement | dacordi *adv.* | d’accordo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| in debt | pien debat *phr.* | indebitato | Basso Ceresio | also: pufatt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| in fact | infatti *adv.* | infatti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| in flower | fiurii/fiurida † *adj.* | fiorito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| in front | dananz *adv.*<br>davanti *adv.* | davanti, dinanzi<br>davanti | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| in hand | in man *adv.* | in mano |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| in order to | par *prep.* | per | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| in principle | pregiüdizial/pregiüdiziala † *adj.* | pregiudiziale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| in short | insôma *adv.* | insomma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| in summer | d’estaa *adv.* | d’estate |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| in the | nal *prep.*<br>nala *prep.*<br>ni *prep.* | nel<br>nella<br>nei, nelle | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| incomplete | mia cumplet/mia cumpleta *adj.* | incompleto | Rögn | contrario: cumplet (completo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| incorrigible | incuregibil/incuregibila † *adj.* | incorreggibile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| incredible | incredibil/incredibila *adj.* | incredibile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| Indian | indian/indiana † *adj.* | indiano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| indifferent | indifferent/indifferenta † *adj.* | indifferente | Rögn | contrario: curios (curioso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| industry | indüscstria † *n. f., pl. indüsctri* | industria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| infamy | infamia *n. f., pl. infami* | infamia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| infernal | infernal †/infernala *adj.* | infernale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| infinitely | infinitament *adv.* | infinitamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| initiative | iniziativa *n. f., pl. iniziativ* | iniziativa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| injustice | ingiüstizia *n. f., pl. ingiüstizi* | ingiustizia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| inn | usctería *n. f., pl. uscterí* | osteria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| innkeeper | osct *n. m., pl. osct* | oste | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| insecure | mia sicür/mia sicüra *adj.* | insicuro | Rögn | contrario: sicür (sicuro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| insensitive | insensibil/insensibila † *adj.* | insensibile | Rögn | contrario: sensibil (sensibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| inside | da denta *adv.*<br>dent *adv.*<br>internu/interna † *adj.* | interno<br>dentro<br>interno | Rögn<br>Rögn<br>Rögn | contrario: escternu / da föra (esterno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| instalment | rata *n. f., pl. rat* | rata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| instead | invece *adv.*<br>inveci *adv.* | invece<br>invece | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| instead of | al posct *adv.* | invece |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| intellect | intelett *n. m., pl. intelitt* | intelletto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| intelligent | inteligent/inteligenta † *adj.* | intelligente | Rögn | contrario: sctüpid (stupido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| intense | intens †/intensa *adj.* | intenso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| intention | intenziun *n. f., pl. intenziun* | intenzione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| interest | interes *n. m., pl. interes* | interesse | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to interest | interesà † *v. (interesi †, interesaa †)* | interessare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| interesting | interesant/interesanta *adj.*<br>interessant/interessanta *adj.* | interessante<br>interessante † | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| inter-municipal | sovracomünal/sovracomünala † *adj.* | sovracomunale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| internal | da denta *adv.*<br>internu/interna † *adj.* | interno<br>interno | Rögn<br>Rögn | contrario: escternu / da föra (esterno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| internet | internet *n. m., pl. internit* | internet | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| intervention | intervent *n. m., pl. intervent* | intervento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| intolerant | intulerant/intuleranta † *adj.* | intollerante | Rögn | contrario: tulerant (tollerante) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to introduce | presentà *v. (presenti, presentaa †)* | presentare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to invent | inventà † *v. (inventi †, inventaa †)* | inventare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| investment | invesctiment *n. m., pl. invesctiment* | investimento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to invite | invidà † *v. (invidi †, invidaa)* | invitare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| iron | fèr *n. m., pl. fèr*<br>fèr da stir *n. m., pl. fèr da stir* | ferro<br>ferro da stiro | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| to iron | stirá *v. (stiri †, stiraa †)* | stirare | Basso Ceresio | also: supresá | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| iron bar | livera *n. f., pl. liver* | palo di ferro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| ironic | ironic †/ironica *adj.* | ironico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| ironing board | as da stir *n. f., pl. as da stir* | asse da stiro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| irregular | irregular/irregulara † *adj.*<br>mia regular/mia regulara † *adj.* | irregolare<br>irregolare | Rögn<br>Rögn | contrario: regular (regolare) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| irresponsible | mia respunsabil/mia respunsabila † *adj.* | irresponsabile | Rögn | contrario: respunsabil (responsabile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| it is damp | l’è ümid *phr.* | è umido | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| it is drizzling | al gota *phr.* | pioviggina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| it is dry | l’è sücc (l’è sec) *phr.* | è asciutto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| it is necessary | bisögna *phr.* | bisogna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| it is raining | al piöf *phr.* | piove | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| it lacks salt | fatt/fatta *adj.* | manca di sale | Basso Ceresio | also: manca da saa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| Italian | italian / itaglian (italiana) *adj.*<br>taglian/tagliana † *adj.* | italiano<br>italiano | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| Italy | Italia *prop. n.* | Italia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| jacket | giaca *n. f., pl. giacc*<br>giübot *n. m., pl. giübot* | giacca<br>giubbotto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| jam | cunfitüra *n. f., pl. cunfitür* | marmellata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| January | genar *n. m., pl. genar*<br>génée *n. m., pl. génée* | gennaio<br>gennaio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| jay | sgagia *n. f., pl. sgac* | ghiandaia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| jewel | giuiel *n. m., pl. giuiel* | gioiello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| jog | cursèta *n. f., pl. cursèt* | corsetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to join | met insema *v. (meti insema, metüü †)* | unire | Rögn | met + insema ‘together’ (Latin IN SIMUL): join. It conjugates like met. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| joke | scherz *n. m., pl. scherz* | scherzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to joke | scherzà † *v. (scherzi †, scherzaa)* | scherzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| journalist | giornalista *n. m., pl. giornalista* | giornalista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| journey | viagg *n. m., pl. viagg* | viaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| joy | gioia *n. f., pl. gioi* | gioia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| to judge | giüdicà *v. (giüdichi †, giüdicaa †)* | giudicare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| juice | giüs *n. m., pl. giüs* | succo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| July | lüi *n. m., pl. lüi* | luglio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| jump | salt *n. m., pl. salt* | salto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to jump | saltà *v. (salti †, saltaa)* | saltare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| jumper | pulover *n. m., pl. pulover* | pullover | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| June | giügn *n. m., pl. giügn* | giugno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| junk | strafüsari *n. m., pl. strafüsari* | cianfrusaglie | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| just | giüsst/giüssta † *adj.*<br>pena *adv.*<br>propi / propri *adv.* | giusto<br>appena<br>proprio | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| justice | giüsctizia / giüstizia *n. f., pl. giüsctizi* | giustizia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to keep | manté / mantégnì *v. (manti †, mantüü †)* | mantenere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to keep on | sità † *v. (a siti, sitaa †)* | continuare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| key | ciaf *n. f., pl. ciaf* | chiave | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| kid | cavrett *n. m., pl. cavritt* | capretto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| kids | fiöö *n. m., pl. fiöö* | ragazzi | Basso Ceresio | also: bagaj | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to kill | mazzà *v. (mazi / copi, mazzaa †)* | uccidere | Rögn | From mazza ‘club’ (Latin *MATTEA): ‘kill with a club’, like Italian ammazzare. The lessons also have copà. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| kind | benign †/benigna *adj.*<br>gentil/gentila *adj.*<br>sort *n. f., pl. sort*<br>tipo *n. m., pl. tipi* | benigno<br>gentile<br>sorte<br>tipo | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: rübesctic (scortese) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| kindly | gentilment *adv.* | gentilmente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| kingdom | regno *n. m., pl. regni* | regno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to kiss | basà † *v. (basi †, basaa)* | baciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| kiss | basin *n. m., pl. basin* | bacio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| kitten | gatin *n. m., pl. gatin* | gattino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| kitty | minin *n. m., pl. minin* | gattino, micio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| knee | ginöcc (genöcc) *n. m., pl. ginöcc* | ginocchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| knee pain | maa da ginöcc *n. m., pl. maa da ginöcc* | male al ginocchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| knife | curtel *n. m., pl. curtei* | coltello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| knight | cavalièr *n. m., pl. cavalièr* | cavaliere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to know | cugnoss / cugnöss / cunoss *v. (cugnossi †, cugnusüü)*<br>savé *v. (so, savüü †)* | conoscere<br>sapere | Rögn<br>Rögn | From Latin SAPERE ‘taste, be wise’; the -p- became -v-. The forms so, ta set, la sa are short like Italian so, sa. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| label | etichetta † *n. f., pl. etichett* | etichetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| labourer | magütt *n. m., pl. magütt* | manovale | Basso Ceresio | also: manual | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| laden | caric †/carica *adj.* | carico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| lady | dama † *n. f., pl. dam*<br>sciura *n. f., pl. sciur* | dama<br>signora, ricca | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| lake | laag *n. m., pl. laag*<br>lag *n. m., pl. lag* | lago<br>lago | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| lamb | agnell *n. m., pl. agnei*<br>barin *n. m., pl. barin* | agnello<br>agnello | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| lamp | lampada *n. f., pl. lampad*<br>lùm *n. m., pl. lùm* | lampada<br>lume | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| landscape | paesagg *n. m., pl. paesagg* | paesaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| language | lingua *n. f., pl. lingu* | lingua | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| larch | laras *n. m., pl. laras* | larice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| large | grant/granda *adj.* | grande | Rögn | contrario: picul / pinin (piccolo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| larger | magiur / magior (magiura †) *adj.* | maggiore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| lasagna | lasagna † *n. f., pl. lasagn* | lasagna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to last | dürà *v. (düri †, düraa †)* | durare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| last | ültim/ültima *adj.* | ultimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| late | tardi *adv.* | tardi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| laugh | ghignada † *n. f., pl. ghignaad*<br>ridüda *n. f., pl. ridüd* | risata<br>risata | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to laugh | rid *v. (ridi †, ridüü)* | ridere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| laundry basket | cèsta di pagn *n. f., pl. cèst di pagn* | cesta dei panni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| Laveggio | Lavegg *prop. n.* | Laveggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| lavender | lavanda *n. f., pl. lavand* | lavanda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| law | legg *n. f., pl. legg* | legge | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| laws | lécc *n. f., pl. lécc* | leggi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| lawyer | avucat *n. m., pl. avucat* | avvocato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| lazy | pigru/pigra *adj.* | pigro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to lead | menà *v. (meni, menaa †)* | condurre | Rögn | From Latin MINARE ‘drive (cattle)’; like Italian menare it means both lead and hit (see picà). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| to lean | pugià † *v. (pugi †, pugiaa †)* | appoggiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| leap | bisèst/bisèsta † *adj.* | bisestile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| leap year | an bisesct *n. m., pl. an bisesct* | anno bisestile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to learn | imparà *v. (impari †, imparaa)* | imparare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| leather | curam *n. m., pl. curam* | cuoio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to leave | lasà *v. (lasi †, lasaa)*<br>partì *v. (partisi †, partii)*<br>piantà † *v. (pianti †, piantaa)* | lasciare<br>partire<br>piantare | Rögn<br>Rögn<br>Rögn | From Latin PARTIRE ‘divide’, then ‘part, leave’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| leek | por *n. m., pl. por* | porro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| left | sinisctra *n. f., pl. sinisctri* | sinistra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| leg | gamba *n. f., pl. gamb* | gamba | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| legal | legal/legala † *adj.* | legale | Rögn | contrario: illegal (illegale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| legs | gamb *n. f., pl. gamb* | gambe | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| leisure | scvag *n. m., pl. scvag* | svago | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| lemon | limon *n. m., pl. limon* | limone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| lemonade | limunada *n. f., pl. limunad* | limonata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| Lent | Quarescma *n. f., pl. Quarescm* | Quaresima | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| less | men *adv.* | meno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| lesson | leziun *n. f., pl. leziun* | lezione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to let | lasà *v. (lasi †, lasaa)* | lasciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| letter | letra *n. f., pl. letri*<br>lettra *n. f., pl. lettri* | lettera<br>lettera | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| level | in pian *adv.*<br>livel *n. m., pl. livei*<br>quota *n. f., pl. quot* | pianeggiante<br>livello<br>quota | Rögn<br>Rögn<br>Rögn | contrario: ripid / in pee (ripido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| library | biblioteca *n. f., pl. bibliotecc* | biblioteca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| lid | büsciöön *n. m., pl. büsciöön* | tappo-coperchio | Basso Ceresio | also: tapp-cuverc | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| lie | busia † *n. f., pl. busii* | bugia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| life | vita *n. f., pl. vit* | vita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| life-saving | salvavita/salvavita † *adj.* | salvavita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| lift | pasagg *n. m., pl. pasagg*<br>sctrepp *n. m., pl. sctrepp* | passaggio<br>passaggio (in macchina) | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to lift | tirà sü *v. (tiri sü †, tiraa sü †)* | alzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| light | ciaar/ciaara † *adj.*<br>legèr/legera *adj.*<br>lùm *n. m., pl. lùm*<br>lüs / lüüs *n. f., pl. lüs* | chiaro<br>leggero<br>lume<br>luce | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: scür (scuro)<br>contrario: pesant (pesante) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to light | pizzà † *v. (pizzi †, pizzaa)* | accendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| light blue | celesct †/celescta *adj.* | celeste | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to light up | illüminà † *v. (illümini †, illüminaa)*<br>ilüminà † *v. (ilümini †, ilüminada)*<br>pizzass *v. (pizzassi †, pizzassüü †)*<br>risciarà † *v. (risciari †, risciaraa)* | illuminare<br>illuminare<br>accendersi<br>rischiarare | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| lightning | stralüsc *n. m., pl. stralüsc* | fulmine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| like | cumé / cuma *adv.* | come | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| to like | piasé *v. (piasi †, piasüü †)* | piacere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| like this | inscì *adv.* | così | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| likewise | altretant *adv.* | altrettanto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| limbo | limbo *n. m., pl. limbi* | limbo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| limit | limit *n. m., pl. limit* | limite | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| linen | biancheria *n. f., pl. biancheri* | biancheria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| lion | leon *n. m., pl. leon*<br>leun *n. m., pl. leun* | leone<br>leone | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| lips | labri *n. m., pl. labri* | labbra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| lira | lira † *n. f., pl. lir* | lira | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| list | liscta *n. f., pl. lisct* | lista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to listen | scoltà o scultà *v. (scolti /sculti(?) / i scolti, scultaa †)* | ascoltare | Rögn | From Latin AUSCULTARE, with the first vowel lost (Italian ascoltare). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| little | poc / pòch / pooc *adv.* | poco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| a little | zicch / zica *n. m., pl. zicch* | un po’ | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| little animal | besctin *n. m., pl. besctin*<br>besctiöö † *n. m., pl. besctiöö* | animaletto<br>animaletto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| little bag | sachetin *n. m., pl. sachetin* | sacchettino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| little bit | pézzétt *n. m., pl. pézzétt* | pezzetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| little dog | cagnèta *n. f., pl. cagnèt* | cagnetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| little girl | tusanell *n. f., pl. tusanell*<br>tuseta *n. f., pl. tusett* | femminuccia<br>ragazzina | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| little head | crapin *n. m., pl. crapin* | testolina |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| little man | umétt *n. m., pl. umétt* | ometto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| little note | fuieet *n. m., pl. fuieit* | bigliettino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| little owl | scigueta *n. f., pl. sciguett* | civetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| little restaurant | riscturantin *n. m., pl. riscturantin* | ristorantino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| a little something | quaicusurina *pron.* | qualcosina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| little street | sctradina † *n. f., pl. sctradin* | stradina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| little toe | didin *n. m., pl. didin* | ditino (del piede) | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| little vice | viziett *n. m., pl. viziitt* | vizietto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to live | vif *v. (vivi †, visüü)* | vivere | Rögn | From Latin VIVERE; the final -v becomes -f (la vif, but vivum). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| lively | vivace/vivace † *adj.* | vivace | Rögn | same word in Italian and dialect, so the parser skipped it; contrario: apatic (apatico) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| liver | fidic *n. m., pl. fidic*<br>fidig *n. m., pl. fidig* | fegato<br>fegato | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| lizard | lüserta *n. f., pl. lüsert* | lucertola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| loaf | mica *n. f., pl. micc*<br>pagnota *n. f., pl. pagnot* | pagnotta †<br>pagnotta † | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| loan | presctit *n. m., pl. presctit* | prestito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| local | lucal/lucala † *adj.*<br>nusctran/nusctrana † *adj.* | locale<br>nostrano | Rögn<br>Rögn | contrario: glubal (globale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| location | übicaziun *n. f., pl. übicaziun* | ubicazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| loft | sulee *n. m., pl. sulee* | solaio | Basso Ceresio | also: tebiaa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| Lombard | lumbard/lumbarda † *adj.* | lombardo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| London | Lundra *prop. n.* | Londra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| long | lung/lunga *adj.* | lungo | Rögn | contrario: cürt (corto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to long for | bramà *v. (brami †, bramaa †)* | bramare | Rögn | Like Italian bramare, of Germanic origin. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| look | aria *n. f., pl. ari* | aria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to look | vardà *v. (vardi †, vardaa †)* | guardare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to look at | guardà *v. (guardi, guardaa)* | guardare | Rögn | Of Germanic origin (*wardōn ‘keep watch’), like Italian guardare, French garder and English ward. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to look at each other | guardas *v. (ma sa guardi †, guardaa)* | guardarsi | Rögn | The reflexive of guardà (guardà + sa), like Italian guardarsi: look at oneself, or look at each other (Quand guardass in di öcc…, San Martin). It conjugates like guardà and lavas. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to look at oneself | guardas *v. (ma sa guardi †, guardaa)* | guardarsi | Rögn | The reflexive of guardà (guardà + sa), like Italian guardarsi: look at oneself, or look at each other (Quand guardass in di öcc…, San Martin). It conjugates like guardà and lavas. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to look for | cercà *v. (cerchi, cercaa †)* | cercare | Rögn | From Late Latin CIRCARE ‘go around’, from CIRCA. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| lord | signur / Signor *n. m., pl. signur* | signore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| lorry driver | camiuniscta *n. m., pl. camiuniscta* | camionista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to lose | perd *v. (perdi †, perdüü †)* | perdere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to lose out | rimett *v. (rimetti †, rimettüü †)* | rimettere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to lose weight | dimagrì *v. (dimagri †, dimagrii †)* | dimagrire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| a lot | moltu / multo / multu *adv.*<br>sac *n. m., pl. sac*<br>tant *adv.* | molto<br>sacco<br>tanto | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| lot | scfraca *n. f., pl. scfracc* | sacco, gran quantità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| louse | piöcc *n. m., pl. piöcc* | pidocchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| lout | vilan *n. m., pl. vilan* | villano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to love | amà *v. (ami †, amaa)* | amare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| love | amur *n. m., pl. amur* | amore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to love each other | vöras ben *v. (ma sa vöri ben †, vurüü †)* | amarsi | Rögn | vöré + sa + ben: love each other (Italian volersi bene). It conjugates like vöré. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| lover | amante *n. m., pl. amante* | amante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| low | bass/basa *adj.* | basso | Rögn | contrario: alt (alto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to lower | scbasà † *v. (scbasi †, scbasaa)* | abbassare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| loyal | leal/leala † *adj.* | leale | Rögn | contrario: scleal / mia leal (sleale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| luck | fortuna *n. f., pl. fortun*<br>furtüna *n. f., pl. furtün* | fortuna<br>fortuna | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| lucky | beat †/béata *adj.*<br>furtünaa/furtünada *adj.* | beato<br>fortunato | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| Lugano | Lügan *prop. n.* | Lugano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| lukewarm | tevid/tevida † *adj.* | tiepido | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| lunch | discnaa *n. m., pl. discnaa* | pranzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| luxury | lüsu *n. m., pl. lüsi* | lusso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| lying | busard/busarda † *adj.* | bugiardo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| machinery | machinari *n. m., pl. machinari* | macchinario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| magic | magic †/magica *adj.* | magico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| magnet | calamita † *n. f., pl. calamit* | calamita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| magnetic | magnetic/magnetica † *adj.* | magnetico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| magnificent | magnific/magnifica *adj.* | magnifico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| maid | serva *n. f., pl. serv* | serva | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| to maintain | manté / mantégnì *v. (manti †, mantüü †)* | mantenere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to make | fà / fa *v. (fò, fai)*<br>rend † *v. (rendi †, rendüü †)* | fare<br>rendere | Rögn<br>Rögn | From Latin FACERE, shortened like Italian fare, fo. Like dà, stà and na it has short forms (fò, ta fé) and a participle in -i (fai). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to make a mess | pastrügnà *v. (pastrügni, pastrügnaa †)* | pasticciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to make a mistake | sbagliaa *v. (sbagli †, sbagliaa)* | sbagliare | Basso Ceresio | also: ratà | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to make fall in love | inamurà *v. (inamuri †, inamuraa †)* | innamorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to make oneself comfortable | comudass † *v. (comudassi †, comudassüü †)* | accomodarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| male | masct *n. m., pl. masct* | maschio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to manage | riess † *v. (ga riesi / riessi, riüsii)* | riuscire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| mandarin tree | mandarin *n. m., pl. mandarin* | mandarino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| mandarins | portüghai *n. m., pl. portüghai* | mandarini | Basso Ceresio | also: mandarin | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| manner | manèra *n. f., pl. manèr*<br>mudalità *n. f., pl. mudalità* | maniera, modo<br>modalità | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| Mantuan | mantuvan / mantovana (mantuvana †) *adj.* | mantovano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| manual | manuel/manuela *adj.* | manuale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| many | tanti *pron.* | tanti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| map | cartina *n. f., pl. cartin* | cartina, mappa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| marble | marmu *n. m., pl. marmi* | marmo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| March | marz *n. m., pl. marz* | marzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| mare | cavala *n. f., pl. cavall; m. caval* | cavalla | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| market | mercaa *n. m., pl. mercaa* | mercato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| marmot | varoza *n. f., pl. varoz* | marmotta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to marry | maridà *v. (maridi †, maridaa †)*<br>scpusà † *v. (scpusi †, scpusaa)* | maritare, sposare<br>sposare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| mass | mésa *n. f., pl. més* | messa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| master | padron *n. m., pl. padron*<br>padrun *n. m., pl. padrun* | padrone<br>padrone | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| matches | fiamífar *n. m., pl. fiamífar* | fiammiferi | Basso Ceresio | also: Zufranei | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| mate | soci *n. m., pl. soci* | amico, compagno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| maternal | maternu/materna † *adj.* | materno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| mathematics | matematica *n. f., pl. matematicc* | matematica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| matter | facenda *n. f., pl. facend*<br>quesctiun *n. f., pl. quesctiun* | faccenda, vicenda<br>questione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| mattress | materazz *n. m., pl. materazz* | materasso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| May | magg *n. m., pl. magg* | maggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| maybe | magari *adv.* | magari | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| mayor | sindic *n. m., pl. sindic* | sindaco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| meaning | sens / senso / sensu *n. m., pl. sens*<br>significaa *n. m., pl. significaa* | senso<br>significato | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| meanwhile | intant *adv.* | intanto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| measure | misüra *n. f., pl. misür* | misura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| meat | carn *n. f., pl. carn* | carne | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| medicine | médésina † *n. f., pl. médésin* | medicina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| medium | medi †/media *adj.* | medio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to meet | cugnoss / cugnöss / cunoss *v. (cugnossi †, cugnusüü)*<br>incuntrà † *v. (incuntri †, incuntráa)* | conoscere<br>incontrare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| meeting | sedüda *n. f., pl. sedüd* | seduta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| meeting place | ritröv *n. m., pl. ritröv* | ritrovo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| melodramatic | meludrammatic †/meludrammatica *adj.* | melodrammatico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| melody | melodia *n. f., pl. melodi* | melodia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| memory | memoria *n. f., pl. memori*<br>regord *n. m., pl. regord* | memoria<br>ricordo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| Mendrisio | Mendris *prop. n.* | Mendrisio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| Mendrisiotto | Mendrisiott *prop. n.* | Mendrisiotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| menu | menù *n. m., pl. menù* | menù | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| merciful | pietuus/pietuusa † *adj.* | pietoso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| mercy | misericordia *n. f., pl. misericordi* | misericordia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| merit | merit *n. m., pl. merit* | merito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| mess | paciüg *n. m., pl. paciüg*<br>pastrügn *n. m., pl. pastrügn* | pasticcio<br>pasticcio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| message | mesagg *n. m., pl. mesagg* | messaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to miaow | mögnà † *v. (mögni †, mögnaa †)* | miagolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| miaow | mugnada *n. f., pl. mugnad* | miagolata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| midday | mescdì *n. m., pl. mescdì* | mezzogiorno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| middle | mezz *n. m., pl. mezz* | mezzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| midnight | mezzanocc *n. f., pl. mezzanocc* | mezzanotte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| midwife | cumãa *n. f., pl. cumã* | levatrice | Basso Ceresio |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| Milan | Milan *prop. n.* | Milano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| milk | lacc / latt *n. m., pl. lacc* | latte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| million | miliun / milion *n. m., pl. miliun* | milione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| mind | animo *n. m., pl. animi*<br>ment *n. f., pl. ment* | animo<br>mente | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| minute | minüt *n. m., pl. minüt* | minuto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| miracle | miracul *n. m., pl. miracui* | miracolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| mirror | specc *n. m., pl. specc* | specchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| miser | tacagn *n. m., pl. tacagn* | tirchio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| miserable | gram/grama † *adj.*<br>miserabil †/miserabila *adj.* | gramo<br>miserabile | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to miss | mancà *v. (manchi †, mancaa †)* | mancare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| mistake | errur *n. m., pl. errur*<br>scbagli *n. m., pl. scbagli* | errore<br>sbaglio, errore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to mix | miscià † *v. (misci †, misciaa †)*<br>trüsà / rügà *v. (rüghi/trüsi, trüsaa †)*<br>trüsà o rügà *v. (rüghi/trüsi †, trüsaa †)* | mischiare<br>mescolare<br>mescolare | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| mobile phone | natel *n. m., pl. natei* | cellulare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| mode | mudalità *n. f., pl. mudalità* | modalità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| model | mudell *n. m., pl. mudei* | modello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| modern | muderno/muderno † *adj.*<br>mudernu/muderna *adj.* | moderno<br>moderno | Rögn<br>Rögn | contrario: vecc (antico) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| moka coffee pot | cafetèra *n. f., pl. cafetèr* | Caffettiera Moka | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| mole | trapüscee *n. m., pl. trapüscee* | talpa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| mom | mama *n. f., pl. mam* | mamma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| moment | atim *n. m., pl. atim*<br>boff *n. m., pl. boff*<br>moment *n. m., pl. moment*<br>mument *n. m., pl. mument* | attimo, istante<br>soffio, attimo<br>momento<br>momento | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| Monday | lünedi / lünedì *n. m., pl. lünedi* | lunedì | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| money | danee *n. m., pl. danee* | soldi, denaro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| monkey | scimmia *n. f., pl. scimmi* | scimmia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| month | mees *n. m., pl. mees*<br>mès *n. m., pl. mès* | mese<br>mese | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| monument | monument *n. m., pl. monument*<br>munüment *n. m., pl. munüment* | monumento<br>monumento | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| moon | lüna *n. f., pl. lün* | luna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| more | piü *adv.*<br>püsee / püssee *adv.* | più<br>più | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| moreover | e pö *adv.* | inoltre |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| morning | matina *n. f., pl. matin* | mattino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| mother | mamm / mam *n. f., pl. mamm* | madre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| mother-in-law | sösara *n. f., pl. sösar; m. sösar*<br>sösura *n. f., pl. sösar; m. sösar* | suocera<br>suocera | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| Mother’s Day | Festa dala Mamm *n. f., pl. Fest dala Mamm* | Festa della Mamma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| motionless | immobil/immobila † *adj.* | immobile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| motorbike | moto *n. f., pl. moto* | moto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| mould | müfa *n. f., pl. müf* | muffa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| mountain | munt *n. m., pl. munt*<br>muntagna *n. f., pl. muntagn* | monte<br>montagna | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| mountain hut | baita *n. f., pl. bait* | baita, rifugio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| mouse | rat *n. m., pl. rat*<br>ratt *n. m., pl. ratt* | topo<br>topo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| moustache | barbiis / barbis *n. m., pl. barbiis* | baffi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| mouth | boca *n. f., pl. boc*<br>foce *n. f., pl. foce* | bocca<br>foce | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| to move | möf *v. (mövi, mövüü †)*<br>mövas *v. (ma sa mövi †, mövüü †)* | muovere<br>muoversi | Rögn<br>Rögn | From Latin MOVERE: the stressed short O becomes ö, the final -v becomes -f (möf, but mövi). †<br>The reflexive of möf (möv- + sa). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| move | mossa † *n. f., pl. moss*<br>trascloc *n. m., pl. trascloc* | mossa<br>trasloco | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| much | parecch *adv.* | parecchio |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| much worse | ammò peg *adv.* | molto peggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| muggy | sòfich/sòfica † *adj.* | afoso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| mule | mül *n. m., pl. müi; f. müla*<br>mull *n. m., pl. mui* | mulo<br>mulo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| municipal | cumünal/cumünala † *adj.* | comunale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| municipality | comün / cumün *n. m., pl. comün* | comune | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to murmur | murmurà † *v. (murmuri †, murmuraa †)* | mormorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| museum | museo *n. m., pl. museo* | museo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| mushroom | func *n. m., pl. func*<br>fung † *n. m., pl. funcc* | fungo<br>fungo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| music | müsica *n. f., pl. müsicc* | musica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| musician | müsiciscta † *n. m., pl. müsiciscti* | musicista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| my | mè *pron.* | mio, mia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| my week | mia setimana *n. f., pl. mi setiman* | mia settimana | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| mysterious | miscterius/miscteriusa † *adj.* | misterioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| nail | cioo *n. m., pl. cioo*<br>ungia *n. f., pl. uncc* | chiodo<br>unghia | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| naked | biòtt/biòtta † *adj.* | nudo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| name | nom *n. m., pl. nom* | nome | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to name | nominà *v. (nomini †, nominaa †)* | nominare | Rögn | From Latin NOMINARE, from NOMEN ‘name’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| nap | sögnett *n. m., pl. sögnitt* | sonnellino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| nape | coll *n. m., pl. coi* | collo-nuca | Basso Ceresio | also: cupin | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| napkin | tuaiöö (mantin) *n. m., pl. tuaiöö* | tovagliolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| narrow | sctrecc/sctrecia † *adj.* | stretto | Rögn | contrario: larg (largo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| nasty | catif/cativa *adj.* | cattivo | Rögn | contrario: buon (buono) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| nasty person | ambrotula *n. f., pl. ambrotul* | verme, persona cattiva | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| nation | naziun / nazion *n. f., pl. naziun* | nazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| national holiday | fescta naziunal (1° agosto) *n. f., pl. fesct naziunal* | festa nazionale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| natural | natüral/natürala † *adj.* | naturale | Rögn | contrario: artificial (artificiale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| naturally | natüralment *adv.* | naturalmente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| nature | natüra *n. f., pl. natür* | natura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| nearness | prossimità *n. f., pl. prossimità* | prossimità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| necessary | necesari/necesaria † *adj.*<br>necessari/necessaria † *adj.* | necessario<br>necessario | Rögn<br>Rögn | contrario: da pü / che cress (superfluo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| neck | col *n. m., pl. coi* | collo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| necklace | culana *n. f., pl. culan* | collana | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| need | bisögn *n. m., pl. bisögn*<br>necessità *n. f., pl. necessità* | bisogno<br>necessità | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| neighbourhood | quartièr *n. m., pl. quartièr* | quartiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| neither | né *conj.* | né |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| nephew | neut *n. m., pl. neut; f. neuda* | nipote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| nephews and nieces | neut *n. m., pl. neut; f. neuda* | nipoti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| nervous | nervus/nervusa † *adj.* | nervoso | Rögn | contrario: calmu (calmo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| never | mai *adv.* | mai | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| new | nöf / neuf (növa) *adj.* | nuovo | Rögn | contrario: vecc (vecchio) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| next | prosim †/prosima *adj.*<br>prossim/prossima *adj.* | prossimo<br>prossimo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| to nibble | mangiucá *v. (mangiuchi †, mangiucaa †)* | mangiucchiare | Basso Ceresio | also: bucunà | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| nice | bell / bel / bèla (bella) *adj.* | bello | Rögn | contrario: brütt (brutto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| nicked | ciulaa/ciulada † *adj.* | fregato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| niece | neuda *n. f., pl. neut; m. neut* | nipote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| night | nocc / nott *n. f., pl. nocc* | notte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| nightmare | sögnasc *n. m., pl. sögnasc* | incubo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| nine | növ *num.* | nove | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| nine hundred | nöfcent / növcent *num.* | novecento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| nineteen | discnöv *num.* | diciannove | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| ninety | nuvanta *num.* | novanta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| ninja | ninja *n. m., pl. ninja* | ninja | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| ninth | nono *n. m., pl. noni* | un nono |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| no | nessün / nesün / nisün † (nessüna) *adj.* | nessuno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| no one | nisun *pron.* | nessuno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| nobody | nisügn *pron.*<br>nisun *pron.* | nessuno<br>nessuno | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| noise | fracass *n. m., pl. fracass*<br>frecass *n. m., pl. frecass*<br>rumur *n. m., pl. rumur* | fracasso, rumore<br>fracasso<br>rumore | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| noisy | rümuros/rümurosa † *adj.* | rumoroso | Rögn | contrario: silenzios (silenzioso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| none | nessün / nesün / nisün † (nessüna) *adj.* | nessuno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| normal | nurmal/nurmala † *adj.* | normale | Rögn | contrario: mia nurmal (anormale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| nose | nas *n. m., pl. nas* | naso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| nostalgia | nustalgia *n. f., pl. nustalgg* | nostalgia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| not even | gnanca *adv.*<br>nanca *adv.* | nemmeno<br>neanche | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| not much | poc / pòch / pooc *adv.* | poco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| note | apunt † *n. m., pl. apunti*<br>fuiett *n. m., pl. fuiitt*<br>nota *n. f., pl. not* | appunto<br>bigliettino<br>nota | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-15-0748-imperativo%2014.4.2025.pdf) |
-| to note | rilevà † *v. (rilevi †, rilevaa †)* | rilevare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| nothing | nagot / nagöta / nagott *pron.*<br>nient / niente *pron.* | niente<br>niente | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to notice | notà † *v. (noti †, notaa)* | notare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| November | nuembar *n. m., pl. nuembar* | novembre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| now | adess / ades / dèss *adv.* | adesso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| nudist | bala biòtt *n. m., pl. bala biòtt* | nudista |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| nuisance | disagi *n. m., pl. disagi*<br>rögna *n. f., pl. rögn* | disagio<br>rogna | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| numbers | nümar *n. m., pl. nümar* | numeri | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| nurse | infermèra *n. f., pl. infermèr* | infermiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| nut croissant | nuschifer *n. m., pl. nuschifer* | cornetto alle noci † | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| oak | rovra (ruvra-rogora) *n. f., pl. rovri* | quercia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to observe | uservà *v. (uservi †, uservaa)* | osservare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to obtain | utegnì † *v. (utegni †, utegnüü)* | ottenere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| obvious | evident/evidenta † *adj.* | evidente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| obviously | uviament *adv.* | ovviamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| occupied | ciapaa/ciapada *adj.*<br>ucüpaa/ucüpada † *adj.* | occupato<br>occupato | Rögn<br>Rögn | contrario: libar (libero) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| October | utobar *n. m., pl. utobar* | ottobre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| of | da *prep.* | di |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| of course | cert / certu *adv.* | certo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| of the | dal *prep.*<br>dala *prep.* | del, dal<br>della, dalla | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| of the Lugano area | luganès/luganèsa † *adj.* | luganese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| of the sky | dal cell *phr.* | del cielo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| off on its own | par cünt sò *adv.* | per conto suo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| to offend | ufend *v. (ufendi †, ufendüü †)* | offendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| offer | uferta *n. f., pl. ufert* | offerta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to offer | ufrì † *v. (ufrisi, ufèrt)* | offrire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| official | üficial/üficiala † *adj.* | ufficiale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| officially | üficialment *adv.* | ufficialmente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| often | scpess / spes / spess *adv.* | spesso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| oil | oli *n. m., pl. oli* | olio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| old | vecc / vec / véce (vegia) *adj.*<br>vecc / vec / véce (vegia) *adj.* | antico<br>vecchio | Rögn<br>Rögn | contrario: mudernu (moderno)<br>contrario: giuin (giovane) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| old fogey | bacücc *n. m., pl. bacücc* | vecchio bacucco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| olive tree | ulif *n. m., pl. ulif* | ulivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| Olympic | ulimpic/ulimpica † *adj.* | olimpico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| on | indöss *adv.* | addosso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| on the | süi *prep.*<br>sül *prep.*<br>süla *prep.* | sui, sugli<br>sul<br>sulla | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| on the contrary | anzi *adv.* | anzi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| on the low walls | süi mùritt *phr.* | sui muretti |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| once and for all | definitivament *adv.* | definitivamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| one | una<br>vün *num.*<br>vüna *pron.* | una<br>uno<br>una | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| one day | dì *n. m., pl. dì* | giorno, |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| onion | scigola *n. f., pl. scigoll* | cipolla | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| only | dumà *adv.*<br>sol †/sola *adj.*<br>ünic †/ünica *adj.* | solo, soltanto<br>solo<br>unico | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| opaque | upac/upaca † *adj.* | opaco | Rögn | contrario: trasparent (trasparente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| open | vèrt/vèrta *adj.* | aperto | Rögn | contrario: seraa (chiuso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to open | vert / vèrt *v. (verdi †, verdüü †)* | aprire | Rögn | Probably from Latin APERIRE (participle APERTUM), with the first a- lost. Not to be confused with vert ‘green’, from Latin VIRIDIS. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| open square | piazzal *n. m., pl. piazzai* | piazzale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to open wide | scgranà † *v. (scgrani †, scgranaa)*<br>scpalancà † *v. (scpalanchi †, scpalancaa)*<br>scplalancà † *v. (scplalanchi †, scplalancaa †)* | sgranare<br>spalancare<br>spalancare | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| opening | inauguraziun *n. f., pl. inauguraziun* | inaugurazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| opinion | parer *n. m., pl. parer*<br>upignun *n. f., pl. upignun* | parere<br>opinione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| opportunity | pussibilitá *n. f., pl. pussibilitá* | possibilità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| to oppose | cuntrasctà *v. (cuntrascti †, cuntrasctaa †)* | contrastare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| opposite | uposct †/uposcta *adj.* | opposto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| opposition | cuntrarietà *n. f., pl. cuntrarietà*<br>upusiziun *n. f., pl. upusiziun* | contrarietà<br>opposizione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| optimist | otimiscta *n. m., pl. otimiscta* | ottimista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| optimistic | uttimiscta/uttimiscta † *adj.* | ottimista | Rögn | contrario: pesimiscta (pessimista) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| or | o *conj.* | o |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| or else | opür *conj.* | oppure | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| orange | aranciun/aranciuna † *adj.* | arancione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| orange tree | aranz *n. m., pl. aranz* | arancio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| orangeade | aranciata *n. f., pl. aranciat* | aranciata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to order | cumandà *v. (cumandi †, cumandaa †)* | comandare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| ordinary | al solit *adv.*<br>urdinari/urdinaria † *adj.* | comune<br>comune | Rögn<br>Rögn | contrario: insolit (insolito) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| organ | organ *n. m., pl. organ* | organo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| organization | urganizzazion *n. f., pl. urganizzazion* | organizzazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to organize | urganizza *v. (urganizzi †, urganizzaa †)* | organizzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| original | uriginal/uriginala † *adj.* | originale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| ostrich | strüzz *n. m., pl. strüzz* | struzzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| other | altra *pron.*<br>altru / altro *pron.* | altra<br>altro | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| others | altri *pron.* | altri | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| the others | ialtri *pron.* | gli altri | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| otherwise | altrimenti *adv.* | altrimenti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| otherworldly | ultratteren †/ultratterena *adj.* | ultraterreno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| our | nos / noss *pron.*<br>nosa / nossa *pron.* | nostro<br>nostra | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| Our Lady | Madona *prop. n.* | Madonna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| out | fö / föö *adv.* | fuori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| outing | gita *n. f., pl. git* | gita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| outside | da föra *adv.*<br>escternu/escterna † *adj.*<br>fö / föö *adv.* | esterno<br>esterno<br>fuori | Rögn<br>Rögn<br>Rögn | contrario: internu / da denta (interno) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| oven | fornu *n. m., pl. forni* | forno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| over | sora *adv.* | sopra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| overalls | salupett *n. f., pl. salupett* | pantaloni da lavoro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| overcoat | suprabit *n. m., pl. suprabit* | soprabito | Basso Ceresio | also: spolverín | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to overcome | süperà *v. (süperi †, süperaa †)* | superare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| own | propri †/propria *adj.* | proprio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| owner | padrun *n. m., pl. padrun*<br>pruprietari *n. m., pl. pruprietari* | padrone<br>proprietario | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| pack | cunfeziun *n. f., pl. cunfeziun* | confezione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| package | pachett *n. m., pl. pachitt* | pacchetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| pain | dulor *n. m., pl. dulor*<br>dulur *n. m., pl. dulur*<br>maa *n. m., pl. maa* | dolore<br>dolore<br>il male | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| pains | maa (malatii) e dulur *n. m., pl. maa e dulur* | malattie / dolori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to paint | pitürà *v. (pitüri †, pitüraa)* | dipingere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| painted | pitüraa/pitürada † *adj.* | dipinta |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| painter | pittrice *n. f., pl. pittrice* | pittrice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| palace | palaz *n. m., pl. palaz*<br>regia *n. f., pl. regg* | palazzo<br>reggia | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| palate | cèl dala boca *n. m., pl. cei dala boca* | palato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| palpable | palpabil/palpabila † *adj.* | palpabile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| panorama | panurama *n. m., pl. panurama* | panorama | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| panoramic | panuramic/panuramica † *adj.* | panoramico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| paper | carta *n. f., pl. cart* | carta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| paper bag | cartocc *n. m., pl. cartocc* | cartoccio | Basso Ceresio | also: scartòzz | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| paper cone | cartocc *n. m., pl. cartocc* | cartoccio | Basso Ceresio | also: scartòzz | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| paradise | paradis *n. m., pl. paradis* | paradiso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| parents | gent / gént *n. m., pl. gent* | genitori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| Paris | Paris *prop. n.* | Parigi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| parish | paruchial/paruchiala † *adj.* | parrocchiale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| park | parco *n. m., pl. parci* | parco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to park | pusctegià † *v. (pusctegi †, pusctegiaa †)* | parcheggiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| part | part *n. f., pl. part* | parte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| participation | partecipaziun *n. f., pl. partecipaziun* | partecipazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| particular | particular/particulara † *adj.* | particolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| particularly | particularment *adv.* | particolarmente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| party | fescta / festa *n. f., pl. fesct* | festa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| to pass | pasà / passà *v. (pasi †, pasaa / passaa)* | passare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| passage | pasagg *n. m., pl. pasagg* | passaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| passion | pasiùn / passiún *n. f., pl. pasiùn* | passione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| passive | pasif/pasiva † *adj.* | passivo | Rögn | contrario: atif (attivo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| pasta | pascta *n. f., pl. pasct* | pasta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| pastry chef | pasticiéé *n. m., pl. pasticiéé* | pasticciere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| pat | paca *n. f., pl. pacc* | pacca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| path | sentee / setée *n. m., pl. sentee* | sentiero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| patience | pazienza *n. f., pl. pazienz* | pazienza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| patient | pazient/pazienta † *adj.* | paziente | Rögn | contrario: impazient (impaziente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to pay | pagà *v. (paghi, pagaa)* | pagare | Rögn | From Latin PACARE ‘pacify’: paying settles the creditor. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| peace | paas *n. f., pl. paas*<br>pas *n. f., pl. pas*<br>tranquilità *n. f., pl. tranquilità* | pace<br>pace<br>tranquillità | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| peach | persic *n. m., pl. persic* | pesca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| peach tree | persic *n. m., pl. persic* | pesco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| pear | pera *n. f., pl. per* | pera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| pear tree | per *n. m., pl. per* | pero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to pedal | pedalà † *v. (pedali †, pedalaa †)* | pedalare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| pedalo | pedalò *n. m., pl. pedalò* | pedalò | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to peep | scbircià † *v. (scbirci †, scbirciaa)* | sbirciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| penance | péniténza *n. f., pl. péniténz* | penitenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| pencil | lapis *n. m., pl. lapis* | matita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| pending | pendent/pendenta † *adj.* | pendente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| penny | ghel *n. m., pl. ghep* | centesimo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| peppers | peverun *n. m., pl. peverun* | peperoni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| perfect | perfett / perfet (perfeta) *adj.* | perfetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| perfection | perfeziun *n. f., pl. perfeziun* | perfezione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| perhaps | forse / forsi *adv.* | forse | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| permanent | permanent/permanenta † *adj.* | permanente | Rögn | contrario: tempuraneo (temporaneo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| permit | autorizzaziun *n. f., pl. autorizzaziun* | autorizzazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| persimmon | caco *n. m., pl. caci* | caco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| person | persona *n. f., pl. personn* | persona | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| personality | personalità *n. f., pl. personalità* | personalità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| personally | persunalment *adv.* | personalmente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| perverse | pervers/perversa † *adj.* | perverso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| pessimistic | pesimiscta/pesimiscta † *adj.* | pessimista | Rögn | contrario: uttimiscta (ottimista) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| petition | petiziun *n. f., pl. petiziun* | petizione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| petticoat | cutin *n. m., pl. cutin* | sottana | Basso Ceresio | also: sottana | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| pheasant | fasan *n. m., pl. fasan* | fagiano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| phenomenon | fenomeno *n. m., pl. fenomeni* | fenomeno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to phone | telefunà † *v. (telefuni †, telefunaa)* | telefonare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| photo | foto *n. f., pl. foto* | foto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to photograph | futugrafà † *v. (futugrafi †, futugrafaa)* | fotografare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| photograph | futugrafia † *n. f., pl. futugrafii* | fotografia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| photographer | futografu *n. m., pl. futografi* | fotografo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| photographic | futugrafic/futugrafica *adj.* | fotografico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| phrase | frase *n. f., pl. frase* | frase | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| physique | fisic *n. m., pl. fisic* | fisico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to pick | catà fö / cata fö *v. (cati fö, catà)*<br>seleziünà *v. (seleziüni †, seleziünaa †)* | scegliere<br>selezionare | Rögn<br>Rögn | duplicate of a sense of cata-fo<br>catà comes from Latin CAPTARE ‘try to catch’ (also the source of French acheter, buy); with fö ‘out’ it means choose, literally ‘take out’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| pickaxe | pic, sapun *n. m., pl. pic, sapun* | piccone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| picnic | picnic *n. m., pl. picnic* | picnic | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| picture | imagin *n. f., pl. imagin* | immagine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| piece of furniture | mobil *n. m., pl. mobii* | mobile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to pierce | sbögià *v. (sbögi, sbögiaa †)* | forare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| pig | pòrch *n. m., pl. pòrch*<br>purcel *n. m., pl. purcei* | porco<br>maiale | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| pigeon | piviun *n. m., pl. piviun* | piccione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| piggy bank | salvadane *n. m., pl. salvadane* | salvadanaio |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| piglet | purcelin *n. m., pl. purcelin* | maialino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| pillow | cüsin *n. m., pl. cüsin; f. cüsina* | cuscino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| pilot | pilota *n. m., pl. pilota* | pilota | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| pincers | tenaia *n. f., pl. tenai* | tenaglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to pinch | pizigà *v. (pizighi †, pizigaa †)* | pizzicare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| pine | pin *n. m., pl. pin* | pino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| pity | pecaa *n. m., pl. pecaa*<br>pietà *n. f., pl. pietà* | peccato<br>pietà | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| pizza | pizza *n. f., pl. pizz* | pizza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| pizzeria | pizzeria *n. f., pl. pizzeri* | pizzeria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| place | lucalità *n. f., pl. lucalità*<br>posct *n. m., pl. posct*<br>post *n. m., pl. post*<br>siit / sit *n. m., pl. siit* | località<br>posto<br>posto<br>luogo, sito | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| placid | pacific/pacifica † *adj.* | pacifico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| plain | pianüra *n. f., pl. pianür* | pianura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| plait | trezzin *n. m., pl. trezzin* | treccina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| plaited loaf | treza *n. f., pl. trez* | treccia (pane) † | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| plant | impiant *n. m., pl. impiant*<br>pianta *n. f., pl. piant* | impianto<br>pianta | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to plant | piantà † *v. (pianti †, piantaa)* | piantare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| plants | piant *n. f., pl. piant* | piante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| plants and flowers | piant e fioo *n. f., pl. piant e fioo* | piante e fiori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| plate | piatt / piat *n. m., pl. piatt* | piatto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| to play | giögà / giügà *v. (giöghi / giüghi, giügaa †)*<br>sunà *v. (suni †, sunaa)* | giocare<br>suonare | Rögn<br>Rögn | From Latin JOCARI; the ö comes from a stressed Latin short O, as in möf, föra, töö. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| pleasant | piacevul †/piacevula *adj.* | piacevole | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to please | piasé *v. (piasi †, piasüü †)* | piacere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| pleased | content/contenta *adj.* | contento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| pleasure | piasé *n. m., pl. piasé* | il piacere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| plot | trama *n. f., pl. tram* | trama | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| plum | brügna *n. f., pl. brügn* | prugna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| plum tree | brügn *n. m., pl. brügn* | prugno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| plumber | trumbéé *n. m., pl. trumbéé* | idraulico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| pocket | sacocia / scarsèla *n. f., pl. sacocc / scarsell* | tasca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| poet | poeta *n. m., pl. poeta*<br>pueta *n. m., pl. pueta* | poeta<br>poeta | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| poetic | puetic/puetica † *adj.* | poetico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to point | indicà † *v. (indichi †, indicaa †)*<br>puntà † *v. (punti †, puntaa †)* | indicare<br>puntare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| point | punta *n. f., pl. punt*<br>punto *n. m., pl. punti* | punta<br>punto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| pole | basctunin *n. m., pl. basctunin* | bastoncino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| polenta | pulenta *n. f., pl. pulent* | polenta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| policeman | puliziot *n. m., pl. puliziot* | poliziotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| polite | educaa/educada † *adj.* | educato | Rögn | contrario: maleducaa (maleducato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| politician | pulitic *n. m., pl. pulitic* | politico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| Ponte Capriasca | Punt Capriasca *prop. n.* | Ponte Capriasca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| poor | poru/pora *adj.* | povero | Rögn | contrario: scior (ricco) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| poor-quality | scadent/scadenta † *adj.* | scadente | Rögn | contrario: pregiaa (pregiato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| poplar | pobbia *n. f., pl. pobbi*<br>pobia *n. f., pl. pobi* | pioppo<br>pioppo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| population | pupulaziun *n. f., pl. pupulaziun* | popolazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| portrait | ritratt *n. m., pl. ritratt* | ritratto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| position | pusiziun *n. f., pl. pusiziun* | posizione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| possibility | pusibilità *n. f., pl. pusibilità* | possibilità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| possible | possibil/possibila † *adj.*<br>pusibil/pusibila † *adj.*<br>pussibil/pussibila † *adj.* | possibile<br>possibile<br>possibile | Rögn<br>Rögn<br>Rögn | contrario: impussibil (impossibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| post | poscta *n. f., pl. posct* | posta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| postcard | cartulina *n. f., pl. cartulin* | cartolina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| poster | cartelun *n. m., pl. cartelun* | cartellone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| posture | posctüra *n. f., pl. posctür* | postura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| pot | pignatt *n. f., pl. pignatt* | pentola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| potato | patata *n. f., pl. patat*<br>patati *n. f., pl. patati* | patata<br>patata | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| potato masher | schiscia patati *n. m., pl. schiscia patati* | schiaccia patate | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| to pour | bütà *v. (büti †, bütaa)* | versare | Rögn | Italian synonym of gettare | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| poverty | miseria *n. f., pl. miseri* | miseria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| powerful | putent †/putenta *adj.* | potente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| practically | praticament *adv.* | praticamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to pray | pregà † *v. (preghi, pregaa †)* | pregare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| prayer | uraziùn *n. f., pl. uraziùn* | preghiera, orazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| precious | prezius/preziusa † *adj.* | prezioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| precipice | precipizi *n. m., pl. precipizi* | precipizio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| precise | precis/precisa † *adj.* | preciso | Rögn | contrario: mia precis (impreciso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| precisely | apunto *adv.* | appunto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to prefer | preferì *v. (preferisi, preferii †)* | preferire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to prepare | preparà *v. (prepari, preparaat)* | preparare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to present | presentà *v. (presenti, presentaa †)* | presentare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| present | sum chì *phr.* | presente | Rögn | contrario: sum mia chì (assente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| pressure | pressiun *n. f., pl. pressiun* | pressione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| priest | prevat *n. m., pl. prevat* | prete | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| princess | principesa *n. f., pl. principes*<br>principessa *n. f., pl. principess* | principessa<br>principessa | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| principle | principi *n. m., pl. principi* | principio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to print | sctampà † *v. (sctampi †, sctampaa)*<br>stampà † *v. (stampi †, stampaa)* | stampare<br>stampare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| prior | priur *n. m., pl. priur* | priore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| prison | galéra *n. f., pl. galér*<br>prison *n. f., pl. prison* | galera<br>prigione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| private | privaa/privada † *adj.*<br>privat/privata † *adj.* | privato<br>privato | Rögn<br>Rögn | contrario: püblic (pubblico) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| prize | premi *n. m., pl. premi* | premio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| problem | problema / prubléma *n. m., pl. problema* | problema | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| procedure | iter *n. m., pl. iter* | iter | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to proceed | nà innanz *v. (vo innanz †, nai †)* | procedere | Rögn | na + innanz ‘forward’ (Latin IN ANTE): go on. It conjugates like na. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to produce | generà † *v. (generi †, generaa †)*<br>prodü / fà *v. (prodüsi †, prodüsüü †)* | generare<br>produrre | Rögn<br>Rögn | From Latin PRODUCERE; the Latin long U becomes ü, as in tradü. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| product | prodot / prudot *n. m., pl. prodot* | prodotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| program | prugrama *n. m., pl. prugrama* | programma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| progress | prugress *n. m., pl. prugress* | progresso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| project | prugett / pruget *n. m., pl. prugitt* | progetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| promise | prumessa *n. f., pl. prumess* | promessa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to promise | prumett † *v. (prumetti †, prumetüü)* | promettere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to protect | tütelà *v. (tüteli †, tütelaa †)* | tutelare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
+| a | una | una | Rögn |  | [↗][34] |
+| to abandon | abandunà *v. (abanduni †, abandunaa)* | abbandonare | Rögn |  | [↗][35] |
+| abnormal | mia nurmal/mia nurmala † *adj.* | anormale | Rögn | contrario: nurmal (normale) | [↗][42] |
+| about | circa *adv.* | circa | Rögn |  | [↗][23] |
+| about ten | dezena † *n. f., pl. dezen* | decina | Rögn |  | [↗][44] |
+| above | sora *adv.*<br>sura *adv.* | sopra<br>sopra | Rögn<br>Rögn |  | [↗][28]<br>[↗][39] |
+| absent | sum mia chì *phr.* | assente | Rögn | contrario: sum chì (presente) | [↗][42] |
+| absent-minded | via cul cò *phr.* | distratto | Rögn | contrario: atent (attento) | [↗][42] |
+| abundant | bundant/bundanta *adj.* | abbondante | Rögn | contrario: scars (scarso) | [↗][42] |
+| to accept | acétá *v. (acéti †, acétaa †)* | accettare | Rögn |  | [↗][28] |
+| to accompany | cumpagnà † *v. (cumpagni †, cumpagnaa †)* | accompagnare | Rögn |  | [↗][44] |
+| according to | secund *prep.* | secondo | Rögn |  | [↗][44] |
+| ace | ass *n. m., pl. ass* | asso | Rögn |  | [↗][33] |
+| aching bones | maa da oss *n. m., pl. maa da oss* | male alle ossa | Rögn |  | [↗][12] |
+| aching legs | maa da gamb *n. m., pl. maa da gamb* | male alle gambe | Rögn |  | [↗][12] |
+| to act | agì *v. (aghi †, aghii †)*<br>recità *v. (reciti †, recitaa †)* | agire<br>recitare | Rögn<br>Rögn |  | [↗][34]<br>[↗][43] |
+| active | atif/ativa *adj.* | attivo | Rögn | contrario: pasif (passivo) | [↗][42] |
+| actively | ativament *adv.* | attivamente | Rögn |  | [↗][34] |
+| activity | attività *n. f., pl. attività* | attività | Rögn |  | [↗][34] |
+| actor | ator *n. m., pl. ator* | attore | Rögn |  | [↗][23] |
+| to add | tacà là *v. (tachi là †, tacaa là †)* | aggiungere | Rögn |  | [↗][46] |
+| address | indirizz *n. m., pl. indirizz* | indirizzo | Rögn |  | [↗][26] |
+| administrative | amministratif/amministrativa † *adj.* | amministrativo | Rögn |  | [↗][34] |
+| to admire | amirà *v. (amiri †, amiraa †)* | ammirare | Rögn |  | [↗][44] |
+| advanced | avanzaa/avanzada † *adj.* | avanzato | Rögn |  | [↗][20] |
+| advantage | vantagg *n. m., pl. vantagg* | vantaggio | Rögn |  | [↗][38] |
+| Advent | Avént *prop. n.* | Avvento | Rögn |  | [↗][13] |
+| adventure | aventüra *n. f., pl. aventür* | avventura | Rögn |  | [↗][43] |
+| to advise | cunsiglià † *v. (cunsigli †, cunsigliaa †)* | consigliare | Rögn |  | [↗][26] |
+| aeroplane | aeroplano *n. m., pl. aeroplani* | aeroplano | Rögn |  | [↗][44] |
+| affectionate | afetuos/afetuosa † *adj.* | affettuoso | Rögn |  | [↗][38] |
+| after | adré *adv.*<br>dopu / dop *adv.* | dietro, dopo<br>dopo | Rögn<br>Rögn |  | [↗][13]<br>[↗][9] |
+| afternoon | dopudiscnà *n. m., pl. dopudiscnà*<br>dopumescdì *n. m., pl. dopumescdì* | pomeriggio<br>pomeriggio | Rögn<br>Rögn |  | [↗][7]<br>[↗][46] |
+| again | ammò *adv.* | ancora | Rögn |  | [↗][34] |
+| against | cuntra / contra *prep.* | contro | Rögn |  | [↗][34] |
+| age | età *n. f., pl. età* | età | Rögn |  | [↗][19] |
+| aged | vegnüü vecc *phr.* | invecchiato | Basso Ceresio | also: invegii | [↗][18] |
+| agenda | tacuin *n. m., pl. tacuin* | taccuino |  |  | [↗][45] |
+| agitated | agitaa/agitada † *adj.* | agitato | Rögn | contrario: seren (sereno) | [↗][42] |
+| agreement | acordi *n. m., pl. acordi* | accordo | Rögn |  | [↗][41] |
+| to aim | puntà † *v. (punti †, puntaa †)* | puntare | Rögn |  | [↗][38] |
+| air | aria *n. f., pl. ari* | aria | Rögn |  | [↗][19] |
+| airport | aeropurt *n. m., pl. aeropurt* | aeroporto | Rögn |  | [↗][44] |
+| alarm clock | scveglia *n. f., pl. scvegli* | sveglia | Rögn |  | [↗][44] |
+| alive | vif/viva *adj.*<br>viv/viva *adj.* | vivo<br>vivo | Rögn<br>Rögn | contrario: mort (morto)<br>From Latin VIVERE; the final -v becomes -f (la vif, but vivum). † | [↗][42]<br>[↗][20] |
+| all | tüta *pron.*<br>tütt *pron.* | tutta<br>tutto | Rögn<br>Rögn |  | [↗][9]<br>[↗][9] |
+| All Souls’ Day | dì di Mort *n. m., pl. dì di Mort* | Giorno dei Morti | Rögn |  | [↗][7] |
+| to allow | permett † *v. (permetti †, permetüü)* | permettere | Rögn |  | [↗][44] |
+| almost | quasi *adv.* | quasi | Rögn |  | [↗][41] |
+| alone | sol †/sola *adj.* | solo | Rögn |  | [↗][19] |
+| alpine | alpin/alpina † *adj.* | alpino | Rögn |  | [↗][41] |
+| already | già *adv.* | già | Rögn |  | [↗][10] |
+| also | anca *adv.*<br>pür *adv.* | anche<br>pure | Rögn<br>Rögn |  | [↗][13]<br>[↗][22] |
+| always | sempru / sempar / sémpru *adv.* | sempre | Rögn |  | [↗][45] |
+| amazed | meravigliaa/meravigliada † *adj.* | meravigliato | Rögn |  | [↗][39] |
+| ambitious | ambizios/ambiziosa † *adj.* | ambizioso | Rögn | contrario: remissiv (remissivo) | [↗][42] |
+| America | America *prop. n.* | America | Rögn |  | [↗][27] |
+| American | american/americana † *adj.* | americano | Rögn |  | [↗][27] |
+| among | tra *prep.* | tra |  | tra da nüm = among us, tra mi e ti = between you and me | [↗][45] |
+| to amuse | divertì *v. (diverti †, divertii †)* | divertire | Rögn |  | [↗][44] |
+| ancient | antic/antica † *adj.*<br>vecc / vec / véce (vegia) *adj.* | antico<br>antico | Rögn<br>Rögn | contrario: mudernu (moderno) | [↗][44]<br>[↗][42] |
+| and | e *conj.* | e |  |  | [↗][45] |
+| angel | angiul *n. m., pl. angiul* | angelo | Rögn |  | [↗][38] |
+| angelic | angelic †/angelica *adj.* | angelico | Rögn |  | [↗][38] |
+| animal | besctia *n. f., pl. bescti* | bestia | Rögn |  | [↗][43] |
+| ankle | canvèla *n. f., pl. canvell* | caviglia | Rögn |  | [↗][3] |
+| annoyingly | fasctidiusament *adv.* | fastidiosamente | Rögn |  | [↗][44] |
+| to answer | rescpond / riscpund *v. (rescpondi †, rescpundüü / riscpundüü)* | rispondere | Rögn |  | [↗][43] |
+| answer | riscposcta † *n. f., pl. riscposct*<br>riscposta *n. f., pl. riscpost* | risposta<br>risposta | Rögn<br>Rögn |  | [↗][20]<br>[↗][44] |
+| ant | furmiga *n. f., pl. furmig* | formica | Rögn |  | [↗][5] |
+| any | qualsiasi/qualsiasia † *adj.*<br>qualunque/qualunque † *adj.* | qualsiasi<br>qualunque | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| anyone | chiunque *pron.* | chiunque | Rögn |  | [↗][20] |
+| anyway | comunque *adv.* | comunque | Rögn |  | [↗][44] |
+| apartment | apartament *n. m., pl. apartament* | appartamento | Rögn |  | [↗][44] |
+| apathetic | apatic/apatica † *adj.* | apatico | Rögn | contrario: vivace (vivace) | [↗][42] |
+| aperitif | aperitif *n. m., pl. aperitif* | aperitivo | Rögn |  | [↗][16] |
+| app | aplicaziun *n. f., pl. aplicaziun* | applicazione | Rögn |  | [↗][31] |
+| to appeal | ricurr *v. (ricurri †, ricurüü)* | ricorrere | Rögn |  | [↗][34] |
+| appeal | ricurs / ricors *n. m., pl. ricurs* | ricorso | Rögn |  | [↗][34] |
+| to appear | cumparì † *v. (cumpari †, cumparii)* | comparire | Rögn |  | [↗][44] |
+| appearance | paré *n. m., pl. paré* | parere, sembianza | Rögn |  | [↗][43] |
+| appellant | ricurent *n. m., pl. ricurent* | ricorrente | Rögn |  | [↗][34] |
+| apple | poma *n. f., pl. pomm* | mela | Rögn |  | [↗][1] |
+| apple tree | poma *n. f., pl. pomm* | melo | Rögn |  | [↗][12] |
+| to appreciate | apprezzà † *v. (apprezzi †, apprezzaa †)* | apprezzare | Rögn |  | [↗][24] |
+| apricot | remignaga *n. f., pl. remagnag* | albicocca † | Rögn |  | [↗][1] |
+| apricot tree | remignag *n. m., pl. remignag* | albicocco | Rögn |  | [↗][12] |
+| apricots | albicocch *n. f., pl. albicocch* | albicocche | Basso Ceresio | also: remignagh | [↗][18] |
+| April | april *n. m., pl. aprii* | aprile | Rögn |  | [↗][5] |
+| apron | scusaa *n. m., pl. scusaa* | grembiule | Rögn |  | [↗][3] |
+| archaeologist | archeologo *n. m., pl. archeologi* | archeologo | Rögn |  | [↗][44] |
+| architect | architett *n. m., pl. archititt* | architetto | Rögn |  | [↗][7] |
+| architecture | architetüra *n. f., pl. architetür* | architettura | Rögn |  | [↗][15] |
+| area | compart *n. m., pl. compart*<br>zona *n. f., pl. zon* | comparto<br>zona | Rögn<br>Rögn |  | [↗][15]<br>[↗][27] |
+| to argue | discüt *v. (discüti †, discütüü)* | discutere | Rögn |  | [↗][44] |
+| armchair | pultrona *n. f., pl. pultron* | poltrona | Rögn |  | [↗][4] |
+| arms | brasc *n. m., pl. brasc* | braccia | Rögn |  | [↗][3] |
+| Arogno | Rögn *prop. n.* | Arogno | Rögn |  | [↗][23] |
+| around | intornu *adv.* | intorno | Rögn |  | [↗][44] |
+| to arrange | sisctemà *v. (sisctemi †, sisctemaa †)* | sistemare | Rögn |  | [↗][44] |
+| arrival | ariv *n. m., pl. ariv* | arrivo | Rögn |  | [↗][43] |
+| to arrive | rivà *v. (rivi †, rivaa)* | arrivare | Rögn |  | [↗][27] |
+| arse | cüü *n. m., pl. cüü* | culo | Basso Ceresio | also: tafanari | [↗][18] |
+| art | arte *n. f., pl. arte* | arte | Rögn |  | [↗][44] |
+| artificial | artificial/artificiala † *adj.* | artificiale | Rögn | contrario: natüral (naturale) | [↗][42] |
+| artist | artiscta *n. m., pl. artiscti* | artista | Rögn |  | [↗][44] |
+| as | cumé / cuma *adv.* | come | Rögn |  | [↗][9] |
+| as far as | fin *prep.*<br>fina *prep.* | fino<br>fino | Rögn<br>Rögn |  | [↗][13]<br>[↗][10] |
+| as long as | finché *conj.* | finché | Rögn |  | [↗][13] |
+| as much as | quant *adv.* | quanto | Rögn |  | [↗][13] |
+| as soon as | pena *adv.* | appena | Rögn |  | [↗][46] |
+| ash tree | frasàn *n. m., pl. frasàn* | frassino | Rögn |  | [↗][12] |
+| to ask | dumandà *v. (dumandi †, dumandaa)* | domandare | Rögn |  | [↗][43] |
+| to assist | assisct † *v. (assiscti †, assisctüü †)* | assistere | Rögn |  | [↗][22] |
+| the Assumption holiday | feragosct *n. m., pl. feragosct* | ferragosto | Rögn |  | [↗][7] |
+| at | a, denta *prep.* | a, in |  |  | [↗][45] |
+| at all | mia *adv.* | per nulla, mica |  |  | [↗][45] |
+| at least | almen / almeno / almenu *adv.* | almeno | Rögn |  | [↗][44] |
+| at once | sübit *adv.* | subito | Rögn |  | [↗][34] |
+| at the beginning | a l'inizi *adv.* | all'inizio | Rögn |  | [↗][46] |
+| athlete | atleta † *n. m., pl. atleti* | atleta | Rögn |  | [↗][43] |
+| atmosphere | atmuscfera *n. f., pl. atmuscfer* | atmosfera | Rögn |  | [↗][44] |
+| to attach | tacà *v. (tachi †, tacaa)* | attaccare | Rögn |  | [↗][32] |
+| to attend | frequentà † *v. (frequenti †, frequentaa)* | frequentare | Rögn |  | [↗][27] |
+| attention | atenziun *n. f., pl. atenziun*<br>tenziun / tenzion *n. f., pl. tenziun* | attenzione<br>attenzione | Rögn<br>Rögn |  | [↗][44]<br>[↗][26] |
+| attentive | atent/atenta † *adj.* | attento | Rögn | contrario: via cul cò (distratto) | [↗][42] |
+| attic | spazzacà *n. m., pl. spazzacà* | soffitta | Rögn |  | [↗][6] |
+| to attract | atirà † *v. (atiri †, atiraa)* | attirare | Rögn |  | [↗][44] |
+| aubergines | melanzan *n. f., pl. melanzan* | melanzane | Rögn |  | [↗][3] |
+| August | agost *n. m., pl. agost* | agosto | Rögn |  | [↗][5] |
+| aunt | zia *n. f., pl. zii; m. ziu* | zia | Rögn |  | [↗][14] |
+| author | autor *n. m., pl. autor* | autore | Rögn |  | [↗][37] |
+| automatic | automatic/automatica † *adj.* | automatico | Rögn |  | [↗][46] |
+| autumn | autün *n. m., pl. autün*<br>autunn *n. m., pl. autunn* | autunno<br>autunno | Rögn<br>Rögn |  | [↗][7]<br>[↗][5] |
+| available | dispunibil/dispunibila † *adj.* | disponibile | Rögn | contrario: mia dispunibil (indisponibile) | [↗][42] |
+| away | via *adv.* | via |  |  | [↗][45] |
+| axe | sügurin *n. m., pl. sügurin* | scure | Rögn |  | [↗][11] |
+| backache | maa da schena *n. m., pl. maa da schena* | mal di schiena | Rögn |  | [↗][12] |
+| bad | catif/cativa *adj.* | cattivo | Rögn | contrario: buon (buono) | [↗][42] |
+| bad weather | brüt temp *n. m., pl. brüt temp* | brutto tempo | Rögn |  | [↗][7] |
+| badger | tass *n. m., pl. tass* | tasso | Rögn |  | [↗][5] |
+| badly | mal *adv.* | male | Rögn |  | [↗][13] |
+| bag | borsa *n. f., pl. bors*<br>sachett / sachet *n. m., pl. sachitt* | borsa<br>sacchetto | Rögn<br>Rögn |  | [↗][43]<br>[↗][39] |
+| baguette | baguette *n. f., pl. baguette* | baguette | Rögn |  | [↗][43] |
+| baker | prestinéé / panetee *n. m., pl. prestinéé / panetee* | panettiere | Rögn |  | [↗][7] |
+| balcony | pogiöö *n. m., pl. pogiöö* | balcone | Basso Ceresio | also: balcon | [↗][18] |
+| bald | peraa/perada † *adj.* | senza capelli | Rögn |  | [↗][3] |
+| ball | balon *n. m., pl. balon* | pallone | Rögn |  | [↗][40] |
+| band | banda *n. f., pl. band* | banda, schiera | Rögn |  | [↗][38] |
+| bank | banca *n. f., pl. banc* | banca | Rögn |  | [↗][23] |
+| banker | banchéé *n. m., pl. banchéé* | banchiere | Rögn |  | [↗][7] |
+| banknote | bigliett *n. m., pl. bigliitt* | biglietto | Rögn |  | [↗][20] |
+| banquet | banchett † *n. m., pl. banchitt* | banchetto | Rögn |  | [↗][39] |
+| baptism | batesim *n. m., pl. batesim* | battesimo | Rögn |  | [↗][38] |
+| barber | barbee *n. m., pl. barbee* | barbiere | Rögn |  | [↗][7] |
+| to bark | bajà † *v. (baji †, bajaa †)* | abbaiare | Rögn |  | [↗][13] |
+| barrel | bot *n. f., pl. bot* | botte | Rögn |  | [↗][33] |
+| base | base *n. f., pl. base* | base | Rögn |  | [↗][34] |
+| basin | cadin *n. m., pl. cadin* | catino | Rögn |  | [↗][4] |
+| basket | cavagna *n. f., pl. cavagn* | cesto | Rögn |  | [↗][11] |
+| bat | mezzarat *n. m., pl. mezzarat*<br>ratatagnöla *n. f., pl. ratatagnöl* | pipistrello<br>pipistrello | Rögn<br>Rögn |  | [↗][5]<br>[↗][5] |
+| bath | bagn *n. m., pl. bagn* | bagno | Rögn |  | [↗][23] |
+| bathtub | vasca *n. f., pl. vasc* | vasca da bagno | Rögn |  | [↗][4] |
+| bay laurel | laur / loiro *n. m., pl. laur / loiri* | alloro | Rögn |  | [↗][12] |
+| to be | stà *v. (sctò, sctai)*<br>ves / véss *v. (sum, stai)* | stare<br>essere | Rögn<br>Rögn | From Latin STARE. Like fà, dà and na it has short forms (sctò, ta sctét) and a participle in -i (sctai); sc marks an s said like sh. †<br>From Latin ESSE (spoken Latin *ESSERE); the initial v- was added before the vowel, as in Milanese vess. † | [↗][16]<br>[↗][1] |
+| to be able to | podé / pudé *v. (podi, pudüü)* | potere | Rögn | From spoken Latin *POTERE (classical POSSE); the -t- between vowels became -d-, as in nodà. † | [↗][1] |
+| to be afraid | vegh pagüra / avech pagüra *v. (gò pagüra †, vüü pagüra †)* | avere paura | Rögn | also: sc’fótiga | [↗][18] |
+| to be born | nass *v. (nassi †, nasüü)* | nascere | Rögn |  | [↗][9] |
+| to be missing | mancà *v. (manchi †, mancaa †)* | mancare | Rögn |  | [↗][26] |
+| be quiet | môcala *phr.*<br>taass *v.* | taci, smettila<br>taci | Basso Ceresio<br>Basso Ceresio | also: tas, smetala<br>also: taci | [↗][18]<br>[↗][18] |
+| to be reflected | scpecià † *v. (scpeci †, scpeciaa †)* | specchiarsi, riflettersi | Rögn |  | [↗][44] |
+| to be silent | tasé *v. (tasi, tasüü)* | tacere | Rögn | From Latin TACERE; the -C- before e became -s-, as in dì (disi). † | [↗][6] |
+| to be worth | valé † *v. (vali †, varuu)* | valere | Rögn |  | [↗][13] |
+| beach | scpiaggia *n. f., pl. scpiaggg*<br>scpiagia *n. f., pl. scpiagg* | spiaggia<br>spiaggia | Rögn<br>Rögn |  | [↗][40]<br>[↗][40] |
+| beach umbrella | umbrelun *n. m., pl. umbrelun* | ombrellone | Rögn |  | [↗][40] |
+| beam | traav *n. m., pl. traav* | trave | Rögn |  | [↗][39] |
+| beans | fasöö *n. m., pl. fasöö* | fagioli | Rögn |  | [↗][3] |
+| bear | ors *n. m., pl. ors*<br>urs *n. m., pl. urs* | orso<br>orso | Rögn<br>Rögn |  | [↗][5]<br>[↗][43] |
+| beard | barba *n. f., pl. barb* | barba | Rögn |  | [↗][38] |
+| beast | besctia *n. f., pl. bescti* | bestia | Rögn |  | [↗][43] |
+| to beat | bastunà † *v. (bastuni †, bastunaa)*<br>batt *v. (batti †, batüü)*<br>pestà *v. (pesti, pestaa †)* | bastonare<br>battere<br>battere | Rögn<br>Rögn<br>Rögn | From Late Latin PISTARE ‘pound in a mortar’. † | [↗][33]<br>[↗][20]<br>[↗][6] |
+| beautiful | bell / bel / bèla (bella) *adj.* | bello | Rögn | contrario: brütt (brutto) | [↗][42] |
+| beauty | béléza / belezza *n. f., pl. béléz* | bellezza | Rögn |  | [↗][13] |
+| because | parché *conj.* | perché |  |  | [↗][45] |
+| to become | diventà *v. (diventi †, diventaa)* | diventare | Rögn |  | [↗][19] |
+| bed | let *n. m., pl. let*<br>lett (lecc) *n. m., pl. litt* | letto<br>letto | Rögn<br>Rögn |  | [↗][20]<br>[↗][4] |
+| bedbug | scimasa *n. f., pl. scimas* | cimice | Rögn |  | [↗][5] |
+| bedside table | cumudin *n. m., pl. cumudin* | comodino | Rögn |  | [↗][4] |
+| bee | vigia *n. f., pl. vigg* | ape | Rögn |  | [↗][5] |
+| beech | fò *n. m., pl. fò* | faggio | Rögn |  | [↗][12] |
+| beech marten | fuin *n. m., pl. fuin* | faina | Rögn |  | [↗][5] |
+| beer | bira *n. f., pl. bir* | birra | Rögn |  | [↗][33] |
+| before | prima, gìa *adv.* | prima, già |  |  | [↗][45] |
+| to beg | pregà † *v. (preghi, pregaa †)* | pregare | Rögn |  | [↗][44] |
+| to begin | cumincià / tacà *v. (incuminci, cuminciaa)* | incominciare | Rögn | From Latin *COMINITIARE (CUM + INITIARE ‘begin’), like Italian cominciare. Also tacà, ‘attach’ (compare Italian attaccare a parlare, ‘start talking’). † | [↗][32] |
+| beginning | inizi *n. m., pl. inizi* | inizio | Rögn |  | [↗][41] |
+| to behave | cumportass † *v. (cumportassi †, cumportassüü †)* | comportarsi | Rögn |  | [↗][16] |
+| behind | adré *adv.*<br>dadrè *adv.* | dietro, dopo<br>dietro | Rögn<br>Rögn |  | [↗][13]<br>[↗][19] |
+| beige | beige/beige † *adj.* | beige | Rögn |  | [↗][1] |
+| to believe | cred *v. (credi, credüü †)* | credere | Rögn | From Latin CREDERE. † | [↗][32] |
+| belly | véntru *n. m., pl. véntri* | ventre | Rögn |  | [↗][13] |
+| below | sott *adv.* | sotto | Rögn |  | [↗][28] |
+| belt | curengia *n. f., pl. curengg*<br>zenta / zentura *n. f., pl. zent* | cintura<br>cintura | Rögn<br>Rögn |  | [↗][3]<br>[↗][3] |
+| to bend down | scgöbass † *v. (scgöbassi †, scgöbassüü †)* | chinarsi | Rögn |  | [↗][43] |
+| besides | sore tut *adv.* | oltretutto |  |  | [↗][45] |
+| best | miglior/migliora *adj.*<br>migliur/migliura *adj.* | migliore<br>migliore | Rögn<br>Rögn |  | [↗][24]<br>[↗][24] |
+| better | mei *adv.*<br>migliur/migliura *adj.* | meglio<br>migliore | Rögn<br>Rögn |  | [↗][13]<br>[↗][24] |
+| bewitched | stregaa †/stregada *adj.* | stregata |  |  | [↗][25] |
+| bicycle | biciclèta / biciclett *n. f., pl. biciclèt* | bicicletta | Rögn |  | [↗][20] |
+| big | grand/granda *adj.*<br>grant/granda *adj.*<br>gross / gros (grosa) *adj.* | grande<br>grande<br>grosso | Rögn<br>Rögn<br>Rögn | contrario: picul / pinin (piccolo) | [↗][9]<br>[↗][42]<br>[↗][10] |
+| a big rock | sass gros *n. m., pl. sass gros* | un grande sasso | Basso Ceresio | also: pelòcch | [↗][18] |
+| bike | bici *n. f., pl. bici* | bici | Rögn |  | [↗][41] |
+| bilberry | canesctrel *n. m., pl. canesctrei*<br>negrisöö *n. m., pl. negrisöö* | mirtillo<br>mirtillo | Rögn<br>Rögn |  | [↗][1]<br>[↗][1] |
+| billboard | cartelun *n. m., pl. cartelun* | cartellone | Rögn |  | [↗][43] |
+| billhook | folc *n. f., pl. folc* | roncola | Rögn |  | [↗][11] |
+| billion | miliard *n. m., pl. miliard* | miliardo |  |  | [↗][45] |
+| billy goat | bec *n. m., pl. bec* | becco | Rögn |  | [↗][5] |
+| binder | classeur *n. m., pl. classeur* | classeur | Rögn |  | [↗][46] |
+| bingo | túmbula *n. f., pl. túmbul* | tombola | Rögn |  | [↗][29] |
+| birch | bedòla *n. f., pl. bedòl* | betulla | Rögn |  | [↗][12] |
+| bird | usèl *n. m., pl. usei* | uccello | Rögn |  | [↗][4] |
+| bird of prey | rapace *n. m., pl. rapace* | rapace | Rögn |  | [↗][41] |
+| birthday | complean *n. m., pl. complean* | compleanno | Rögn |  | [↗][17] |
+| birthday candle | candelin *n. m., pl. candelin* | candelina | Rögn |  | [↗][20] |
+| biscuit | biscot *n. m., pl. biscot*<br>biscott *n. m., pl. biscott* | biscotto<br>biscotto | Rögn<br>Rögn |  | [↗][43]<br>[↗][20] |
+| bishop | vescuf *n. m., pl. vescuf* | vescovo | Rögn |  | [↗][7] |
+| a bit | puu *adv.* | po' | Rögn |  | [↗][9] |
+| bitter | maar/maara † *adj.* | amaro | Rögn | contrario: dolz (dolce) | [↗][42] |
+| black | negru/negra *adj.* | nero | Rögn |  | [↗][1] |
+| blackbird | merlu *n. m., pl. merli* | merlo | Rögn |  | [↗][5] |
+| blacksmith | faree *n. m., pl. faree* | fabbro | Rögn |  | [↗][7] |
+| blame | culpa *n. f., pl. culp* | colpa | Rögn |  | [↗][38] |
+| blanket | cuèrt *n. m., pl. cuèrt* | coperta | Rögn |  | [↗][4] |
+| to bless | benedì *v. (benedi †, benedii †)* | benedire | Rögn |  | [↗][11] |
+| blessed | beat †/béata *adj.* | beato | Rögn |  | [↗][13] |
+| blimey | cribbio *interj.* | cribbio, cavolo | Rögn |  | [↗][26] |
+| blind | ciech †/cieca *adj.* | cieco | Rögn |  | [↗][38] |
+| to block | blucà *v. (bluchi †, blucaa †)* | bloccare | Rögn |  | [↗][34] |
+| blond | biund †/biunda *adj.* | biondo | Rögn |  | [↗][16] |
+| blood | sang *n. m., pl. sang* | sangue | Rögn |  | [↗][38] |
+| blouse | camisetta *n. f., pl. camisett* | camicetta | Rögn |  | [↗][3] |
+| to blow | bofà *v. (bofi †, bofaa †)* | soffiare | Rögn |  | [↗][46] |
+| blow | colp *n. m., pl. colp*<br>stangada *n. f., pl. stangad* | colpo<br>legnata | Rögn<br>Rögn |  | [↗][43]<br>[↗][13] |
+| blue | blö/blö † *adj.* | blu | Rögn |  | [↗][1] |
+| bluebottle | muscun *n. m., pl. muscun* | moscone | Rögn |  | [↗][13] |
+| blunder | cantunada *n. f., pl. cantunad* | cantonata | Rögn |  | [↗][33] |
+| blunt | mõcch/mõcca † *adj.* | spuntato, mozzo | Rögn |  | [↗][9] |
+| boar | purcel *n. m., pl. purcei* | verro | Rögn |  | [↗][5] |
+| board | ass/asett *n. f., pl. ass / asett*<br>cartèll *n. m., pl. cartei*<br>tabelún *n. m., pl. tabelún* | asse<br>cartella, cartellone<br>tabellone | Rögn<br>Rögn<br>Rögn |  | [↗][4]<br>[↗][29]<br>[↗][29] |
+| boat | barca *n. f., pl. barc* | barca | Rögn |  | [↗][19] |
+| body | corp *n. m., pl. corp* | corpo | Rögn |  | [↗][35] |
+| boiled chestnuts | frü *n. f., pl. frü* | castagne bollite | Basso Ceresio | also: casc`tegn büii | [↗][18] |
+| boiling | büient †/büienta *adj.* | bollente | Rögn |  | [↗][33] |
+| bonnet | barèta (scüffia) *n. f., pl. barèt* | cuffia | Rögn |  | [↗][3] |
+| book | libru *n. m., pl. libri* | libro | Rögn |  | [↗][10] |
+| to book | prenutass † *v. (prenutassi †, prenutassüü †)* | prenotarsi | Rögn |  | [↗][39] |
+| bookshop | libreria † *n. f., pl. librerii* | libreria | Rögn |  | [↗][44] |
+| boot | sctivai *n. m., pl. sctivai* | stivale | Rögn |  | [↗][23] |
+| boots | stivaii *n. m., pl. stivaii* | stivali | Rögn |  | [↗][3] |
+| border | cunfin *n. m., pl. cunfin* | confine | Rögn |  | [↗][43] |
+| boring | nüios/nüiosa † *adj.* | noioso | Rögn |  | [↗][46] |
+| boss | cap *n. m., pl. cap* | capo | Rögn |  | [↗][16] |
+| both | tücc e dô *pron.*<br>tücc e düü *pron.* | entrambe<br>entrambi | Rögn<br>Rögn | feminine<br>masculine | [↗][46]<br>[↗][46] |
+| bother | distürbu *n. m., pl. distürbi*<br>fasctidi *n. m., pl. fasctidi* | disturbo<br>fastidio | Rögn<br>Rögn |  | [↗][26]<br>[↗][28] |
+| bottle | butiglia † *n. f., pl. butigli* | bottiglia | Rögn |  | [↗][44] |
+| bottom | fund *n. m., pl. fund* | fondo | Rögn |  | [↗][40] |
+| boulevard | boulevard *n. m., pl. boulevard* | boulevard | Rögn |  | [↗][44] |
+| bowl | scüdéla *n. f., pl. scüdell* | scodella | Basso Ceresio | also: baslótt | [↗][18] |
+| box | scatula *n. f., pl. scatul* | scatola | Rögn |  | [↗][4] |
+| boyfriend | murus *n. m., pl. murus* | fidanzato | Rögn |  | [↗][13] |
+| boys | fiöö *n. m., pl. fiöö* | ragazzi | Basso Ceresio | also: bagaj | [↗][18] |
+| bra | regipetti *n. m., pl. regipetti* | reggiseno | Rögn |  | [↗][3] |
+| braces | tirant *n. m., pl. tirant* | bretelle | Rögn |  | [↗][3] |
+| braggart | fanfarun *n. m., pl. fanfarun* | fanfarone | Rögn |  | [↗][13] |
+| branch | rama *n. f., pl. ram* | ramo | Rögn |  | [↗][13] |
+| brand | marca *n. f., pl. marc* | marca | Rögn |  | [↗][43] |
+| brave | curagios/curagiosa † *adj.* | coraggioso | Rögn | contrario: pagüratt (pauroso) | [↗][42] |
+| bread | pan *n. m., pl. pan* | pane | Rögn |  | [↗][6] |
+| bread knife | curtel dal pan *n. m., pl. curtei dal pan* | coltello del pane | Rögn |  | [↗][4] |
+| bread roll | micheta *n. f., pl. michett* | panino | Rögn |  | [↗][7] |
+| bread soup | pantrid *n. m., pl. pantrid* | pane cotto | Basso Ceresio | also: pan cott | [↗][18] |
+| break | pausa *n. f., pl. paus*<br>rota *n. f., pl. rot* | pausa<br>rotta | Rögn<br>Rögn |  | [↗][41]<br>[↗][10] |
+| to break | romp † *v. (rompi †, rott)* | rompere | Rögn |  | [↗][44] |
+| breakfast | culaziun *n. f., pl. culaziun* | colazione | Rögn |  | [↗][7] |
+| breast | téta *n. f., pl. tét* | tetta | Rögn |  | [↗][13] |
+| breath | fiaa *n. m., pl. fiaa* | fiato | Rögn |  | [↗][20] |
+| to breathe | rescpirà *v. (rescpiri †, rescpiraa †)* | respirare | Rögn |  | [↗][40] |
+| Brescia | Brescia *prop. n.* | Brescia | Rögn |  | [↗][27] |
+| brick | quadrel / quadrell *n. m., pl. quadrei* | mattone | Rögn |  | [↗][19] |
+| bricklayer | müradu *n. m., pl. müradi* | muratore | Rögn |  | [↗][7] |
+| bridal | nüzial/nüziala † *adj.* | nuziale | Rögn |  | [↗][39] |
+| bride | scpusa *n. f., pl. scpus*<br>spusa *n. f., pl. spus* | sposa<br>sposa | Rögn<br>Rögn |  | [↗][39]<br>[↗][13] |
+| bridegroom | scpos *n. m., pl. scpos* | sposo | Rögn |  | [↗][39] |
+| bright | lüminos/lüminosa † *adj.* | luminoso | Rögn | contrario: nocc (buio) | [↗][42] |
+| brilliant | sperlüsent/sperlüsenta † *adj.* | brillante | Basso Ceresio | also: brillant | [↗][18] |
+| to bring | purtà *v. (porti, purtaa)* | portare | Rögn |  | [↗][23] |
+| to bring about | procürà † *v. (procüri †, procüraa †)* | procurare | Rögn |  | [↗][20] |
+| to bring back | ripurtà † *v. (ripurti †, ripurtaa †)* | riportare | Rögn |  | [↗][44] |
+| to bring near | visinà † *v. (visini †, visinaa)* | avvicinare | Rögn |  | [↗][44] |
+| brioche | brioche † *n. f., pl. brioches* | brioche | Rögn |  | [↗][27] |
+| broccoli | brocul vert *n. m., pl. brocui vert* | broccolo | Rögn |  | [↗][3] |
+| broken | rott/rotta *adj.* | rotto | Basso Ceresio | also: sc’ciapá | [↗][18] |
+| brook | riaa *n. m., pl. riaa* | ruscello, torrente | Rögn |  | [↗][41] |
+| broth | bröd / bröö *n. m., pl. bröd* | brodo | Rögn |  | [↗][13] |
+| brother | fredèl *n. m., pl. fredei* | fratello | Rögn |  | [↗][14] |
+| brother-in-law | cügnaa *n. m., pl. cügnaa; f. cügnada* | cognato | Rögn |  | [↗][3] |
+| brown | marunia/marunia † *adj.* | marrone | Rögn |  | [↗][1] |
+| bucket | sedèla *n. f., pl. sedèl* | secchio | Rögn |  | [↗][11] |
+| to build | fa sù *v. (fò sü, fai †)* | costruire | Rögn | fà + sü ‘up’ (Latin SURSUM): build, literally ‘make up’. It conjugates like fà. † | [↗][2] |
+| building | costruzion *n. f., pl. costruzion* | costruzione | Rögn |  | [↗][44] |
+| bull | tor *n. m., pl. tor* | toro | Rögn |  | [↗][5] |
+| buoy | boa *n. f., pl. bo* | boa | Rögn |  | [↗][40] |
+| to burn | brüsà † *v. (brüsi †, brüsaa)* | bruciare | Rögn |  | [↗][41] |
+| to burst | s’ciupà † *v. (s’ciupi †, s’ciupaa †)* | scoppiare | Rögn |  | [↗][13] |
+| bus | autobus *n. m., pl. autobus*<br>bus *n. m., pl. bus* | autobus<br>autobus | Rögn<br>Rögn |  | [↗][16]<br>[↗][44] |
+| business | afari *n. m., pl. afari*<br>business *n. m., pl. business* | affare<br>business | Rögn<br>Rögn |  | [↗][13]<br>[↗][19] |
+| busy | ciapaa/ciapada *adj.*<br>ucüpaa/ucüpada † *adj.* | occupato<br>occupato | Rögn<br>Rögn | contrario: libar (libero) | [↗][42]<br>[↗][42] |
+| but | però *conj.* | però | Rögn |  | [↗][34] |
+| butcher | macelar *n. m., pl. macelar* | macellaio | Rögn |  | [↗][7] |
+| butcher’s shop | maceleria *n. f., pl. maceleri* | macelleria | Rögn |  | [↗][23] |
+| buttocks | ciapp *n. f., pl. ciapp* | natiche | Rögn |  | [↗][3] |
+| button fastening | pata *n. f., pl. pat* | chiusura a bottoni | Rögn |  | [↗][3] |
+| to buy | cumprà † *v. (cumpri †, cumpraa)*<br>töö / tö *v. (töghi †, töi)* | comprare<br>comprare | Rögn<br>Rögn | From Latin TOLLERE, like Italian togliere and the older tòrre; in the north it came to mean ‘take’ and then ‘buy’ (compare old Italian tòrre moglie, ‘take a wife’, and in the course «Chi tö miée da bunura», lesson 15). It conjugates like fà, dà, na: a stem with -g- (töghem, töghendu, tögaria) and a participle in -i (töi, like fai, dai, nai). † | [↗][23]<br>[↗][31] |
+| by now | uramai / ormai / urmai *adv.* | ormai | Rögn |  | [↗][19] |
+| by the sun | dal suu *phr.* | dal sole, |  |  | [↗][25] |
+| by the wind | dal vent *phr.* | dal vento, |  |  | [↗][25] |
+| cabbage | verza *n. f., pl. verz* | cavolo | Rögn |  | [↗][3] |
+| Caiscio | Caiscio *prop. n.* | Caiscio | Rögn |  | [↗][34] |
+| cake | torta *n. f., pl. tort* | torta | Rögn |  | [↗][20] |
+| calendar | tacuin *n. m., pl. tacuin* | taccuino |  |  | [↗][45] |
+| calf | vedel *n. m., pl. vedei* | vitello | Rögn |  | [↗][5] |
+| to call | ciamà *v. (ciami, ciamaa)* | chiamare | Rögn |  | [↗][27] |
+| call | riciam *n. m., pl. riciam* | richiamo, grido | Rögn |  | [↗][38] |
+| calluses | cai / düron *n. m., pl. cai / düron* | calli | Rögn |  | [↗][12] |
+| calm | calmu/calma *adj.*<br>seren/serena † *adj.*<br>tranquil/tranquila *adj.* | calmo<br>sereno<br>tranquillo | Rögn<br>Rögn<br>Rögn | contrario: nervus (nervoso)<br>contrario: agitaa (agitato) | [↗][42]<br>[↗][42]<br>[↗][41] |
+| to calm down | quietass † *v. (quietassi †, quietassüü †)* | quietarsi | Rögn |  | [↗][38] |
+| candle | candela *n. f., pl. candel* | candela | Rögn |  | [↗][13] |
+| canopy | baldüchin *n. m., pl. baldüchin* | baldacchino | Rögn |  | [↗][4] |
+| canteen | mensa *n. f., pl. mens* | mensa | Rögn |  | [↗][23] |
+| canton | cantun *n. m., pl. cantun* | cantone | Rögn |  | [↗][34] |
+| cantonal | cantunal/cantunala † *adj.* | cantonale | Rögn |  | [↗][34] |
+| canvas | tela *n. f., pl. tel* | tela | Rögn |  | [↗][44] |
+| cap | barèta *n. f., pl. barèt* | berretto | Rögn |  | [↗][3] |
+| cape | pastran *n. m., pl. pastran* | pellerina | Rögn |  | [↗][3] |
+| capital | capital / capitaal † *n. f., pl. capitaii* | capitale | Rögn |  | [↗][44] |
+| capon | capun *n. m., pl. capun* | cappone | Rögn |  | [↗][5] |
+| cappuccino | capucino *n. m., pl. capucini* | cappuccino | Rögn |  | [↗][23] |
+| car | machina *n. f., pl. machin* | macchina | Rögn |  | [↗][13] |
+| card | carta *n. f., pl. cart*<br>cartèll *n. m., pl. cartei* | carta<br>cartella, cartellone | Rögn<br>Rögn |  | [↗][19]<br>[↗][29] |
+| cardigan | giachetin *n. m., pl. giachetin* | golfino | Rögn |  | [↗][3] |
+| cardinal | cardinaa *n. m., pl. cardinaa* | cardinale | Rögn |  | [↗][7] |
+| careful | atent/atenta † *adj.*<br>prüdent/prüdenta † *adj.* | attento<br>prudente | Rögn<br>Rögn | contrario: via cul cò (distratto)<br>contrario: imprüdent (imprudente) | [↗][42]<br>[↗][42] |
+| to caress | carezzà † *v. (carezzi †, carezzaa)* | accarezzare | Rögn |  | [↗][43] |
+| caricature | caricatüra † *n. f., pl. caricatür* | caricatura | Rögn |  | [↗][44] |
+| carnival | carnevaa *n. m., pl. carnevaa* | carnevale | Rögn |  | [↗][7] |
+| carpenter | legnamee *n. m., pl. legnamee*<br>teciatt *n. m., pl. teciatt* | falegname<br>carpentiere | Rögn<br>Rögn |  | [↗][7]<br>[↗][7] |
+| carrion | carögna † *n. f., pl. carögn* | carogna | Rögn |  | [↗][13] |
+| carrots | carotul (a) *n. f., pl. carotul (a)* | carote | Rögn |  | [↗][3] |
+| to carry | purtà *v. (porti, purtaa)* | portare | Rögn |  | [↗][23] |
+| to carry out | realizzà † *v. (realizzi †, realizzaa †)* | realizzare | Rögn |  | [↗][15] |
+| cart | car *n. m., pl. car*<br>carel *n. m., pl. carei* | carro<br>carrello | Rögn<br>Rögn |  | [↗][9]<br>[↗][43] |
+| case | cas *n. m., pl. cas* | caso | Rögn |  | [↗][26] |
+| cashier | casèra *n. f., pl. casèr* | cassiera | Rögn |  | [↗][7] |
+| cat | gatt / gat *n. m., pl. gatt* | gatto | Rögn |  | [↗][5] |
+| catapult | tirasass *n. m., pl. tirasass* | fionda | Rögn |  | [↗][11] |
+| catching | cuntagius †/cuntagiosa *adj.* | contagioso | Rögn |  | [↗][43] |
+| caterpillar | bigat *n. m., pl. bigat* | bruco, baco | Rögn |  | [↗][20] |
+| cathedral | dom *n. m., pl. dom* | duomo | Rögn |  | [↗][13] |
+| caught up in work | ciapaa dal lavor *phr.* | preso dal lavoro | Basso Ceresio | also: cataa dal lavor | [↗][18] |
+| cauldron | caldiröö *n. m., pl. caldiröö* | paiolo | Rögn |  | [↗][4] |
+| cauliflower | brocul bianc *n. m., pl. brocui bianc* | cavolfiore | Rögn |  | [↗][3] |
+| cause | causa *n. f., pl. caus* | causa | Rögn |  | [↗][36] |
+| caution | prüdenza *n. f., pl. prüdenz* | prudenza | Rögn |  | [↗][44] |
+| cave | grota † *n. f., pl. grott* | grotta | Rögn |  | [↗][40] |
+| ceiling | plafon *n. m., pl. plafon*<br>plafun *n. m., pl. plafun* | soffitto<br>plafone | Rögn<br>Rögn |  | [↗][39]<br>[↗][6] |
+| celery | zellar *n. m., pl. zellar* | sedano | Rögn |  | [↗][3] |
+| cent | centesim *n. m., pl. centesim* | centesimo |  |  | [↗][45] |
+| centre | centru *n. m., pl. centri* | centro | Rögn |  | [↗][40] |
+| certain | certi *pron.* | certi, alcuni | Rögn |  | [↗][20] |
+| certainly | cert / certu *adv.* | certo | Rögn |  | [↗][26] |
+| chair | cadrèga *n. f., pl. cadrèg* | sedia | Rögn |  | [↗][4] |
+| chamois | camosc *n. m., pl. camosc* | camoscio | Rögn |  | [↗][5] |
+| chance | cas *n. m., pl. cas*<br>pusibilità *n. f., pl. pusibilità* | caso<br>possibilità | Rögn<br>Rögn |  | [↗][26]<br>[↗][44] |
+| to change | cambià *v. (cambi †, cambiaa †)* | cambiare | Rögn |  | [↗][13] |
+| change | ricambi *n. m., pl. ricambi* | ricambio | Rögn |  | [↗][20] |
+| chapter | capitul *n. m., pl. capitui* | capitolo | Rögn |  | [↗][32] |
+| character | carater *n. m., pl. carater* | carattere | Rögn |  | [↗][44] |
+| chard | cost *n. f., pl. cost* | bietole | Rögn |  | [↗][3] |
+| to chase each other | catáss *v. (ma sa cati †, cataa †)* | rincorrersi | Basso Ceresio | also: rincorrersi | [↗][18] |
+| chat | ciaciara † *n. f., pl. ciaciar* | chiacchiera | Rögn |  | [↗][44] |
+| cheap | ecunomic/ecunomica † *adj.* | economico | Rögn | contrario: caar (costoso) | [↗][42] |
+| to cheat | fregà *v. (ma san’ freghi, fregaa)*<br>imbruià † *v. (imbrui †, imbruiaa)* | fregare, imbrogliare<br>imbrogliare | Rögn<br>Rögn |  | [↗][10]<br>[↗][26] |
+| cheated | ciulaa/ciulada † *adj.* | fregato | Rögn |  | [↗][46] |
+| to check | cuntrulà † *v. (cuntruli †, cuntrulaa)*<br>verificà † *v. (verifichi †, verificaa †)* | controllare<br>verificare | Rögn<br>Rögn |  | [↗][44]<br>[↗][31] |
+| cheeks | masèll *n. f., pl. masèll* | guance | Rögn |  | [↗][3] |
+| cheerful | alegru/alegra † *adj.* | allegro | Rögn | contrario: trisct (triste) | [↗][42] |
+| cheerfulness | alégría *n. f., pl. alégrí* | allegria | Rögn |  | [↗][28] |
+| cheese | furmacc *n. m., pl. furmacc*<br>furmagg *n. m., pl. furmagg* | formaggio<br>formaggio | Rögn<br>Rögn |  | [↗][43]<br>[↗][43] |
+| cheesemaker | furmagiatt *n. m., pl. furmagiatt* | casaro | Rögn |  | [↗][7] |
+| cheeses: formagella | furmagela (grasa/magra), formaggio dell’alpe *n. f., pl. furmagela, formaggio dell’alpe* | formaggi: formagella | Rögn | furmacc da l’alp, formaggino; furmagin (da vaca, cavra, pegura / piat, büsciun) gorgonzola; strachin) | [↗][6] |
+| cherry | sciresa *n. f., pl. scires* | ciliegia | Rögn |  | [↗][1] |
+| chest of drawers | cumò *n. m., pl. cumò* | comò | Rögn |  | [↗][4] |
+| chestnut tree | castàn *n. m., pl. castàn* | castagno | Rögn |  | [↗][12] |
+| chestnuts | biröll *n. f., pl. biröll* | castagne | Basso Ceresio | also: castégn | [↗][18] |
+| chick | puiöö *n. m., pl. puiöö* | pulcino | Rögn |  | [↗][5] |
+| chicken | pulasctru † *n. m., pl. pulasctri* | pollo | Rögn |  | [↗][27] |
+| child | bagai † *n. m., pl. bagai* | bambino | Rögn |  | [↗][13] |
+| chimney sweep | spazacamin *n. m., pl. spazacamin* | spazzacamino | Rögn |  | [↗][7] |
+| chisel | scupèll *n. m., pl. scupei* | scalpello | Rögn |  | [↗][11] |
+| chocolate | ciculat *n. m., pl. ciculat* | cioccolato | Rögn |  | [↗][20] |
+| to choose | catà fö / cata fö *v. (cati fö, catà)* | scegliere | Rögn | duplicate of a sense of cata-fo<br>catà comes from Latin CAPTARE ‘try to catch’ (also the source of French acheter, buy); with fö ‘out’ it means choose, literally ‘take out’. † | [↗][1] |
+| Christianity | crisctianesim *n. m., pl. crisctianesim* | cristianesimo | Rögn |  | [↗][38] |
+| Christmas | Natal *n. m., pl. Natai* | Natale | Rögn |  | [↗][7] |
+| chronic | cronic/cronica † *adj.* | cronico | Rögn |  | [↗][34] |
+| church | gèsa *n. f., pl. gès* | chiesa | Rögn |  | [↗][11] |
+| ciabatta | sciavata *n. f., pl. sciavat* | ciabatta (pane) † | Rögn |  | [↗][6] |
+| cigar | sigar *n. m., pl. sigar* | sigaro | Basso Ceresio | also: sc’túmpach | [↗][18] |
+| cinema | cinema *n. m., pl. cinema* | cinema | Rögn |  | [↗][26] |
+| circle | cerc † *n. m., pl. cerc* | cerchio | Rögn |  | [↗][38] |
+| citizen | citadin *n. m., pl. citadin* | cittadino | Rögn |  | [↗][34] |
+| city | cità *n. f., pl. cità*<br>città *n. f., pl. città* | città<br>città | Rögn<br>Rögn |  | [↗][26]<br>[↗][38] |
+| civilization | civiltà *n. f., pl. civiltà* | civiltà | Rögn |  | [↗][43] |
+| classical | clasic †/clasica *adj.* | classico | Rögn |  | [↗][24] |
+| clean | net/neta † *adj.* | pulito | Rögn | contrario: sporc (sporco) | [↗][42] |
+| to clean | netà † *v. (a neti, netaa †)* | pulire | Rögn |  | [↗][23] |
+| clear | ciaar/ciaara † *adj.*<br>ciar †/ciara *adj.*<br>limpid/limpida *adj.* | chiaro<br>chiaro<br>limpido | Rögn<br>Rögn<br>Rögn | contrario: scür (scuro) | [↗][42]<br>[↗][34]<br>[↗][41] |
+| to clear up | sérénass *v. (sérénassi †, sérénassüü †)* | rasserenarsi | Rögn |  | [↗][13] |
+| clever | brav †/brava *adj.* | bravo | Rögn |  | [↗][13] |
+| climb | salida *n. f., pl. salid* | salita | Rögn |  | [↗][43] |
+| clock | urulocc *n. m., pl. urulocc*<br>urulogg *n. m., pl. urulogg* | orologio<br>orologio | Rögn<br>Rögn |  | [↗][3]<br>[↗][26] |
+| to close | serà *v. (seri †, seràa)* | chiudere | Rögn | From Late Latin SERARE, from SERA ‘bolt’ (Italian serrare); in the dialect it is the everyday verb for ‘close’. † | [↗][17] |
+| close | visin/visina *adj.* | vicino | Rögn | contrario: luntan (lontano) | [↗][42] |
+| closed | seraa/serada † *adj.* | chiuso | Rögn | contrario: vèrt (aperto) | [↗][42] |
+| clothes airer | stendin *n. m., pl. stendin* | stendino | Rögn |  | [↗][4] |
+| clothes peg | mulèt di pagn *n. m., pl. mulèt di pagn* | molletta per i panni | Rögn |  | [↗][4] |
+| cloud | niula *n. f., pl. niul* | nuvola | Rögn |  | [↗][41] |
+| clouds | nüri *n. f., pl. nüri* | nuvole | Basso Ceresio | also: nivul | [↗][18] |
+| clumsy person | tarlücc/tarlücia † *adj.* | sciocco, tonto, imbranato | Rögn | insult? https://www.rsi.ch/sport/calcio/Le-cento-cose-da-non-dire-mai-a-un-arbitro-8423026.html | [↗][45] |
+| coach | pulman *n. m., pl. pulman* | pullman, autobus | Rögn |  | [↗][44] |
+| coarse | grusulan/grusulana † *adj.* | grossolano | Rögn | contrario: rafinaa (raffinato) | [↗][42] |
+| coat hook | tacapagn *n. m., pl. tacapagn* | attaccapanni | Rögn |  | [↗][4] |
+| coat stand | tacapagn *n. m., pl. tacapagn* | attaccapanni | Rögn |  | [↗][4] |
+| cobbled paving | risciada *n. f., pl. risciad* | acciottolato | Rögn |  | [↗][44] |
+| coffee | cafè *n. m., pl. cafè* | caffè | Rögn |  | [↗][27] |
+| coffee table | taulin *n. m., pl. taulin* | tavolino | Rögn |  | [↗][4] |
+| colander | cribbiu/scurin *n. m., pl. cribbiu / scurin* | scolapasta | Rögn |  | [↗][4] |
+| cold | frecc *n. m., pl. frecc*<br>frecc/frecia † *adj.*<br>fregg †/fregia *adj.*<br>rafrédoo *n. m., pl. rafrédoo* | freddo<br>freddo<br>freddo<br>raffreddore | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: calt (caldo) | [↗][7]<br>[↗][42]<br>[↗][38]<br>[↗][12] |
+| colic | colic *n. f., pl. colic* | coliche | Rögn |  | [↗][12] |
+| colleague | culega † *n. m., pl. culega* | collega | Rögn |  | [↗][23] |
+| Colosseum | Colosseo *prop. n.* | Colosseo | Rögn |  | [↗][44] |
+| colour | color *n. m., pl. color*<br>culor o culur *n. m., pl. culor o culur* | colore<br>colore | Rögn<br>Rögn |  | [↗][39]<br>[↗][1] |
+| to colour | culurà *v. (culuri †, culuraa)* | colorare | Rögn |  | [↗][23] |
+| colubrid snake | scursun *n. m., pl. scursun* | colubro | Rögn |  | [↗][5] |
+| to combine | cumbinà † *v. (cumbini †, cumbinaa)* | combinare | Rögn |  | [↗][9] |
+| to come | vegnì *v. (vegni, vegnüü)* | venire | Rögn | From Latin VENIRE; gn as in Italian vengo and in tegnì. † | [↗][1] |
+| to come closer | avisinass † *v. (avisinassi †, avisinassüü †)*<br>scvisinass † *v. (scvisinassi †, scvisinassüü †)*<br>visinà † *v. (visini †, visinaa)* | avvicinarsi<br>avvicinarsi<br>avvicinare | Rögn<br>Rögn<br>Rögn |  | [↗][43]<br>[↗][43]<br>[↗][44] |
+| come on | scià, dai *interj.* | dai |  | scia, scia möv es! = come on, move! | [↗][45] |
+| to come round | rinvegnì † *v. (rinvegni †, rinvegnii †)* | rinvenire | Rögn |  | [↗][38] |
+| comedy | cumedia *n. f., pl. cumedi* | commedia | Rögn |  | [↗][20] |
+| to command | cumandà *v. (cumandi †, cumandaa †)* | comandare | Rögn |  | [↗][13] |
+| commitment | impegn *n. m., pl. impegn* | impegno | Rögn |  | [↗][26] |
+| common | al solit *adv.*<br>urdinari/urdinaria † *adj.* | comune<br>comune | Rögn<br>Rögn | contrario: insolit (insolito) | [↗][42]<br>[↗][42] |
+| communication | comunicaziun *n. f., pl. comunicaziun* | comunicazione | Rögn |  | [↗][15] |
+| company | azienda *n. f., pl. aziend*<br>cumpagnia *n. f., pl. cumpagni* | azienda<br>compagnia | Rögn<br>Rögn |  | [↗][16]<br>[↗][9] |
+| competition | cuncors *n. m., pl. cuncors*<br>cuncurs *n. m., pl. cuncurs* | concorso<br>concorso | Rögn<br>Rögn |  | [↗][43]<br>[↗][43] |
+| to complain | lamentass † *v. (ma sa lamenti, lamentassüü †)* | lamentarsi | Rögn |  | [↗][38] |
+| complete | cumplet/cumpleta *adj.* | completo | Rögn | contrario: mia cumplet (incompleto) | [↗][42] |
+| completely | cumpletament *adv.* | completamente | Rögn |  | [↗][40] |
+| complex | dificil/dificila *adj.* | complesso | Rögn | contrario: facil (semplice) | [↗][42] |
+| complicated | cumplicaa †/cumplicada *adj.* | complicato | Rögn |  | [↗][27] |
+| compliment | cumpliment *n. m., pl. cumpliment* | complimento | Rögn |  | [↗][44] |
+| composting | cumpusctacc / cumpustacc *n. m., pl. cumpusctacc* | compostaggio | Rögn |  | [↗][34] |
+| to compromise | cumprumett † *v. (cumprumetti †, cumprumettüü †)* | compromettere | Rögn |  | [↗][34] |
+| computer | computer *n. m., pl. computer* | computer | Rögn |  | [↗][23] |
+| computer science | infurmatica *n. f., pl. infurmaticc* | informatica | Rögn |  | [↗][23] |
+| concert | cuncert *n. m., pl. cuncert* | concerto | Rögn |  | [↗][41] |
+| concrete | cuncret/cuncreta † *adj.* | concreto | Rögn |  | [↗][34] |
+| to confess | cunfessass † *v. (cunfessassi †, cunfessassüü †)* | confessarsi | Rögn |  | [↗][38] |
+| to confirm | cunfermà † *v. (cunfermi †, cunfermaa †)* | confermare | Rögn |  | [↗][19] |
+| confused | confüs †/confüsa *adj.* | confuso | Rögn |  | [↗][43] |
+| congratulations | cumplimenti *interj.* | complimenti | Rögn |  | [↗][43] |
+| connection | cunesion *n. f., pl. cunesion* | connessione | Rögn |  | [↗][31] |
+| conscience | cuscienza *n. f., pl. cuscienz* | coscienza | Rögn |  | [↗][20] |
+| to consider oneself | considerass † *v. (considerassi †, considerassüü †)* | considerarsi | Rögn |  | [↗][24] |
+| constructive | costrütif †/costrütiva *adj.* | costruttivo | Rögn |  | [↗][19] |
+| consulting | consülenza *n. f., pl. consülenz* | consulenza | Rögn |  | [↗][15] |
+| continent | cuntinent *n. m., pl. cuntinent* | continente | Rögn |  | [↗][44] |
+| to continue | cuntinuà † *v. (cuntinui †, cuntinuaa)* | continuare | Rögn |  | [↗][44] |
+| contrarian | basctian *n. m., pl. basctian* | bastian (contrario) | Rögn |  | [↗][33] |
+| contrary | cuntrari/cuntraria † *adj.* | contrario | Rögn |  | [↗][33] |
+| to contribute | cuntribüì † *v. (cuntribüi †, cuntribüii †)* | contribuire | Rögn |  | [↗][44] |
+| conventional | cunvenziunal/cunvenziunala † *adj.* | convenzionale | Rögn | contrario: creatif (creativo) | [↗][42] |
+| conversation | conversaziun *n. f., pl. conversaziun* | conversazione | Rögn |  | [↗][44] |
+| to convince | convinc *v. (convinchi †, convinciüü)* | convincere | Rögn |  | [↗][39] |
+| to cook | cüsinà *v. (fò da mangià, cüsinaa †)* | cucinare | Rögn | From cüsina, Late Latin COCINA (COQUINA) ‘kitchen’. The lessons also say fà da mangià. † | [↗][2] |
+| cooked | cott/cotta † *adj.* | cotto | Rögn |  | [↗][9] |
+| cool | fresc/fresca *adj.*<br>fresch †/fresca *adj.* | fresco<br>fresco | Rögn<br>Rögn |  | [↗][41]<br>[↗][44] |
+| to cool down | vegn frecc *v. (vegni †, vegnüü †)* | raffreddare | Basso Ceresio | also: sóra | [↗][18] |
+| to cooperate | culaburà *v. (culaburi †, culaburaa †)* | collaborare | Rögn |  | [↗][34] |
+| cordial | curdial/curdiala † *adj.* | cordiale | Rögn | contrario: antipatic (ostile) | [↗][42] |
+| corkscrew | cavatapp *n. m., pl. cavatapp* | cavatappi | Basso Ceresio | also: tira busciôn | [↗][18] |
+| corner | canton *n. m., pl. canton*<br>spigul *n. m., pl. spigui* | angolo<br>spigolo | Rögn<br>Rögn |  | [↗][44]<br>[↗][20] |
+| corns | cai / düron *n. m., pl. cai / düron* | calli | Rögn |  | [↗][12] |
+| to correct | curecc *v. (curecchi †, cureccüü †)* | correggere | Rögn |  | [↗][20] |
+| to cost | costà † *v. (costi †, costaa †)* | costare | Rögn |  | [↗][13] |
+| cot | letin *n. m., pl. letin* | lettino | Rögn |  | [↗][4] |
+| cottage | casina *n. f., pl. casin* | casolare | Rögn |  | [↗][39] |
+| cotton | cuton *n. m., pl. cuton* | cotone | Basso Ceresio | also: réff | [↗][18] |
+| cotton wool | bumbás *n. m., pl. bumbás* | ovatta | Basso Ceresio | also: ovatta | [↗][18] |
+| couch | divan *n. m., pl. divan* | divano | Rögn |  | [↗][4] |
+| cough | töss *n. f., pl. töss* | tosse | Rögn |  | [↗][13] |
+| council | cunsigli / cunsigliu *n. m., pl. cunsigli* | consiglio | Rögn |  | [↗][34] |
+| country | paes *n. m., pl. paes* | paese | Rögn |  | [↗][19] |
+| countryside | campagna *n. f., pl. campagn* | campagna | Rögn |  | [↗][19] |
+| courage | curagg / curagiu *n. m., pl. curagg* | coraggio | Rögn |  | [↗][44] |
+| courgettes | züchin *n. m., pl. züchin* | zucchine | Rögn |  | [↗][3] |
+| course | cors / curs *n. m., pl. cors* | corso | Rögn |  | [↗][24] |
+| court | tribünal *n. m., pl. tribünai* | tribunale | Rögn |  | [↗][34] |
+| courteous | curtes †/curtesa *adj.* | cortese | Rögn |  | [↗][38] |
+| courtyard | curtil *n. m., pl. curtii* | cortile | Rögn |  | [↗][44] |
+| cousin | cüsin *n. m., pl. cüsin; f. cüsina*<br>cüsina *n. f., pl. cüsin; m. cüsin* | cugino<br>cugina | Rögn<br>Rögn |  | [↗][3]<br>[↗][14] |
+| to cover | cuprí *v. (cupri †, cuprii †)* | coprire | Basso Ceresio | also: quatà | [↗][18] |
+| cow | vaca *n. f., pl. vacc* | mucca | Rögn |  | [↗][5] |
+| cowardice | viltà *n. f., pl. viltà* | viltà | Rögn |  | [↗][38] |
+| cramp | cramp *n. m., pl. cramp* | crampo | Basso Ceresio | also: ranf | [↗][18] |
+| cream | crema / crem / crème *n. f., pl. crem* | crema | Rögn |  | [↗][20] |
+| to create | creà *v. (crei †, creaa)* | creare | Rögn |  | [↗][44] |
+| creative | creatif/creativa *adj.* | creativo | Rögn | contrario: cunvenziunal (convenzionale) | [↗][42] |
+| cricket | grì *n. m., pl. grì* | grillo | Rögn |  | [↗][33] |
+| crisis | crisi *n. f., pl. crisi* | crisi | Rögn |  | [↗][19] |
+| crisps | patatin *n. f., pl. patatin* | patatine | Rögn |  | [↗][43] |
+| criticism | critica *n. f., pl. criticc* | critica | Rögn |  | [↗][19] |
+| croissant | kifer / chifar / chifer *n. m., pl. kifer* | cornetto | Rögn |  | [↗][46] |
+| crooked | sctort/sctorta *adj.* | storto | Rögn |  | [↗][43] |
+| to cross | traversà † *v. (traversi †, traversaa †)* | attraversare | Rögn |  | [↗][44] |
+| crowd | banda *n. f., pl. band* | banda, schiera | Rögn |  | [↗][38] |
+| cruel | crüdel †/crüdela *adj.* | crudele | Rögn |  | [↗][38] |
+| crumbs | fregüi *n. f., pl. fregüi* | briciole | Basso Ceresio | also: briciul | [↗][18] |
+| to crush | schiscià *v. (schisci, schisciaa †)* | schiacciare | Rögn | Imitative, like Italian schiacciare; Milanese schiscetta, the lunch box, comes from the same root. † | [↗][6] |
+| to cry | piang *v. (pianghi †, piangüü †)* | piangere | Rögn |  | [↗][33] |
+| cuckoo | cucù *n. m., pl. cucù* | cuculo | Rögn |  | [↗][9] |
+| cucumber | cücümar *n. m., pl. cücümar* | cetriolo | Rögn |  | [↗][3] |
+| culinary | cülinari/cülinaria † *adj.* | culinario | Rögn |  | [↗][43] |
+| cunning | fürbi/fürbia † *adj.* | furbo | Rögn |  | [↗][19] |
+| cunning eyes | öcc balòss *n. m., pl. öcc balòss* | occhi furbi, |  |  | [↗][25] |
+| cup | taza *n. f., pl. tazz* | tazza | Rögn |  | [↗][4] |
+| curd | quagiada *n. f., pl. quagiad* | cagliata |  |  | [↗][45] |
+| curiosity | curiosità *n. f., pl. curiosità*<br>curiusità *n. f., pl. curiusità* | curiosità<br>curiosità | Rögn<br>Rögn |  | [↗][20]<br>[↗][44] |
+| curious | curios/curiosa *adj.*<br>curius/curiusa *adj.* | curioso<br>curioso | Rögn<br>Rögn | contrario: indifferent (indifferente) | [↗][42]<br>[↗][39] |
+| to curse | besctemà † *v. (besctemi †, besctemaa †)* | bestemmiare | Rögn |  | [↗][38] |
+| cursed | maledett †/maledeta *adj.* | maledetto | Rögn |  | [↗][38] |
+| curtain | tenda *n. f., pl. tend* | tenda | Rögn |  | [↗][4] |
+| customer | client *n. m., pl. client* | cliente | Rögn |  | [↗][43] |
+| to cut | taià *v. (tai, taiaa)* | tagliare | Rögn | From Late Latin TALEARE (from TALEA ‘cutting’); the gli of Italian tagliare is i here (tai, taium). † | [↗][1] |
+| cut | sfett *n. m., pl. sfitt* | taglio | Basso Ceresio | also: tai | [↗][18] |
+| CV | curriculum *n. m., pl. curriculum* | curriculum | Rögn |  | [↗][26] |
+| daffodil | garland *n. m., pl. garland* | narciso | Rögn |  | [↗][12] |
+| dairy | latticini *n. m., pl. latticini* | latticini | Rögn |  | [↗][43] |
+| damage | dagn *n. m., pl. dagn* | danno | Rögn |  | [↗][13] |
+| damp | ümid/ümida † *adj.* | umido | Rögn | contrario: sec (secco) | [↗][42] |
+| to dance | balà *v. (bali †, balaa †)* | ballare | Rögn |  | [↗][39] |
+| dance | balet *n. m., pl. balit* | balletto, danza | Rögn |  | [↗][39] |
+| dandelion | denc da lèon *n. m., pl. denc da lèon* | dente di leone | Rögn |  | [↗][12] |
+| dangerous | periculos/periculosa *adj.* | pericoloso | Rögn | contrario: sicür (sicuro) | [↗][42] |
+| dangling | dundùn *adv.* | ciondoloni | Rögn |  | [↗][13] |
+| to dare | voscà *v. (voschi, voscaa)* | osare | Rögn |  | [↗][32] |
+| dark | fundent/fundenta † *adj.*<br>nocc / nott *n. f., pl. nocc*<br>scür/scüra *adj.*<br>tenebrus †/tenebrusa *adj.* | fondente<br>buio<br>scuro<br>tenebroso | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: lüminos (luminoso)<br>contrario: ciaar (chiaro) | [↗][43]<br>[↗][42]<br>[↗][42]<br>[↗][38] |
+| date | puntell *n. m., pl. puntei* | appuntamento | Rögn |  | [↗][24] |
+| daughter | tusa / tôsa / tosa *n. f., pl. tusann; m. fiöö* | figlia | Rögn |  | [↗][3] |
+| daughter-in-law | nöra *n. f., pl. nör* | nuora | Rögn |  | [↗][3] |
+| dawn | alba *n. f., pl. alb* | alba | Rögn |  | [↗][40] |
+| day | giurnada *n. f., pl. giurnad / giurnaad* | giornata | Rögn |  | [↗][24] |
+| the day after tomorrow | dopuduman *adv.* | dopodomani | Rögn |  | [↗][7] |
+| day before yesterday | altrèr *adv.* | altroieri | Rögn |  | [↗][7] |
+| dead | mort/morta *adj.* | morto | Rögn | contrario: vif (vivo) | [↗][42] |
+| deadly | murtal †/murtala *adj.* | mortale | Rögn |  | [↗][20] |
+| deal | afari *n. m., pl. afari* | affare | Rögn |  | [↗][13] |
+| to deal with | tratà *v. (trati †, trataa †)* | trattare | Rögn |  | [↗][35] |
+| debt | puff *n. m., pl. puff* | debito | Rögn |  | [↗][10] |
+| decade | decenni *n. m., pl. decenni* | decennio | Rögn |  | [↗][34] |
+| deceit | ingan *n. m., pl. ingan* | inganno | Rögn |  | [↗][26] |
+| to deceive | inganà † *v. (ingani †, inganaa)* | ingannare | Rögn |  | [↗][26] |
+| December | dicembar *n. m., pl. dicembar* | dicembre | Rögn |  | [↗][5] |
+| to decide | decid *v. (decidi †, decidüü)* | decidere | Rögn |  | [↗][34] |
+| decision | decisiun *n. f., pl. decisiun* | decisione | Rögn |  | [↗][34] |
+| to declare | dichiarà † *v. (dichiari †, dichiaraa †)* | dichiarare | Rögn |  | [↗][34] |
+| decoction | décòtt *n. m., pl. décòtt* | decotto | Rögn |  | [↗][13] |
+| to decree | decretà † *v. (decreti †, decretaa †)* | decretare | Rögn |  | [↗][43] |
+| deep | prufund/prufunda † *adj.*<br>prufunt/prufunda † *adj.* | profondo<br>profondo | Rögn<br>Rögn | contrario: süperficial (superficiale) | [↗][38]<br>[↗][42] |
+| deeply | prufundament *adv.* | profondamente | Rögn |  | [↗][31] |
+| deer | cervo *n. m., pl. cervi*<br>cervu *n. m., pl. cervi* | cervo<br>cervo | Rögn<br>Rögn |  | [↗][5]<br>[↗][41] |
+| to defend | difend *v. (difendi †, difendüü †)* | difendere | Rögn |  | [↗][34] |
+| to defend oneself | difendas *v. (ma sa difendi †, difendaa †)* | difendersi | Rögn |  | [↗][44] |
+| to define | definì *v. (defini †, definii †)* | definire | Rögn |  | [↗][34] |
+| delicate | delicaa/delicada † *adj.* | delicato | Rögn | contrario: resisctent (resistente) | [↗][42] |
+| delicious | delizius/deliziusa † *adj.* | delizioso | Rögn |  | [↗][31] |
+| demanding | impegnatif/impegnativa † *adj.* | impegnativo | Rögn |  | [↗][19] |
+| demon | demoni *n. m., pl. demoni* | demonio | Rögn |  | [↗][38] |
+| deodorant | deodurant *n. m., pl. deodurant*<br>deudurant *n. m., pl. deudurant* | deodorante<br>deodorante | Rögn<br>Rögn |  | [↗][43]<br>[↗][43] |
+| department | dipartiment *n. m., pl. dipartiment*<br>reparto *n. m., pl. reparti* | dipartimento<br>reparto | Rögn<br>Rögn |  | [↗][34]<br>[↗][43] |
+| departure | partenza *n. f., pl. partenz* | partenza | Rögn |  | [↗][44] |
+| depressed | depress/depressa † *adj.* | depresso | Rögn |  | [↗][20] |
+| deputy mayor | vicesindic *n. m., pl. vicesindic* | vicesindaco | Rögn |  | [↗][34] |
+| descent | discesa *n. f., pl. disces* | discesa | Rögn |  | [↗][44] |
+| to describe | descriv † *v. (descrivi †, descrivüü †)* | descrivere | Rögn |  | [↗][24] |
+| deserted | desert †/deserta *adj.* | deserto | Rögn |  | [↗][35] |
+| to deserve | meritass † *v. (meritassi †, meritassüü †)* | meritare | Rögn |  | [↗][19] |
+| to desire | désidérà *v. (désidéri †, désidéraa †)* | desiderare | Rögn |  | [↗][13] |
+| desk | scrivania *n. f., pl. scrivani* | scrivania | Rögn |  | [↗][23] |
+| despair | disperaziun *n. f., pl. disperaziun* | disperazione | Rögn |  | [↗][38] |
+| despite | malgradu *prep.* | malgrado | Rögn |  | [↗][43] |
+| destination | desctinaziun *n. f., pl. desctinaziun* | destinazione | Rögn |  | [↗][44] |
+| to destine | desctinà † *v. (desctini †, desctinaa)* | destinare | Rögn |  | [↗][44] |
+| destiny | desctin *n. m., pl. desctin* | destino | Rögn |  | [↗][20] |
+| detail | detail *n. m., pl. detaii* | dettaglio | Rögn |  | [↗][44] |
+| detergent | detersiv *n. m., pl. detersiv* | detersivo | Rögn |  | [↗][43] |
+| determination | determinaziun *n. f., pl. determinaziun* | determinazione | Rögn |  | [↗][34] |
+| to develop | scvilüpà † *v. (scvilüpi †, scvilüpada)* | sviluppare | Rögn |  | [↗][15] |
+| development | scvilupp *n. m., pl. scvilupp* | sviluppo | Rögn |  | [↗][15] |
+| devil | diaul *n. m., pl. diaui* | diavolo | Rögn |  | [↗][33] |
+| dialect | dialet *n. m., pl. dialit* | dialetto | Rögn |  | [↗][7] |
+| dialogue | dialogo *n. m., pl. dialogi* | dialogo | Rögn |  | [↗][34] |
+| dictator | ditaduu *n. m., pl. ditaduu* | dittatore | Rögn |  | [↗][24] |
+| to die | murì *v. (muri †, murii †)* | morire | Rögn |  | [↗][19] |
+| diet | dieta *n. f., pl. diett* | dieta | Rögn |  | [↗][20] |
+| difference | diferenza *n. f., pl. diferenz* | differenza | Rögn |  | [↗][24] |
+| different | diferent / divers † (diferenta) *adj.*<br>mia sctess/mia sctessa *adj.* | diverso, differente<br>diverso | Rögn<br>Rögn | contrario: sctess (uguale) | [↗][44]<br>[↗][42] |
+| difficult | dificil/dificila *adj.* | difficile | Rögn | contrario: facil (facile) | [↗][42] |
+| dignity | dignità *n. f., pl. dignità* | dignità | Rögn |  | [↗][43] |
+| din | bacan *n. m., pl. bacan* | baccano, tumulto | Rögn |  | [↗][38] |
+| dinner | scena *n. f., pl. scen* | cena | Rögn |  | [↗][7] |
+| dinosaur | dinosaur † *n. m., pl. dinosauri* | dinosauro | Rögn |  | [↗][24] |
+| direct | diret †/direta *adj.* | diretto | Rögn |  | [↗][15] |
+| direction | direziun *n. f., pl. direziun*<br>indicaziun *n. f., pl. indicaziun* | direzione<br>indicazione | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| director | diretor *n. m., pl. diretor* | direttore | Rögn |  | [↗][44] |
+| dirt on the hands | cröcc *n. m., pl. cröcc* | sporco sulle mani | Basso Ceresio | also: man sporch | [↗][18] |
+| to dirty | burdegà † *v. (burdeghi †, burdegaa)*<br>scporcà † *v. (scporchi †, scporcaa †)* | imbrattare, sporcare<br>sporcare | Rögn<br>Rögn |  | [↗][39]<br>[↗][39] |
+| dirty | scporc/scporca *adj.*<br>scpurc/scpurca † *adj.*<br>sporc/sporca *adj.* | sporco<br>sporco<br>sporco | Rögn<br>Rögn<br>Rögn | contrario: net (pulito) | [↗][39]<br>[↗][39]<br>[↗][42] |
+| disaster | disasctru / disastru *n. m., pl. disasctri* | disastro | Rögn |  | [↗][41] |
+| disco | discoteca *n. f., pl. discotecc* | discoteca | Rögn |  | [↗][23] |
+| to discover | scuprì *v. (scupri †, scuprii †)* | scoprire | Rögn |  | [↗][40] |
+| to discuss | discüt *v. (discüti †, discütüü)* | discutere | Rögn |  | [↗][44] |
+| discussion | discüssiun *n. f., pl. discüssiun* | discussione | Rögn |  | [↗][44] |
+| dishevelled | spétinaa/spétinada † *adj.* | spettinato | Basso Ceresio | also: scaviaa | [↗][18] |
+| dishonest | disunesct/disunescta † *adj.* | disonesto | Rögn | contrario: unesct (onesto) | [↗][42] |
+| disloyal | mia leal/mia leala † *adj.*<br>scleal/scleala † *adj.* | sleale<br>sleale | Rögn<br>Rögn | contrario: leal (leale) | [↗][42]<br>[↗][42] |
+| display | display *n. m., pl. display*<br>espusiziun *n. f., pl. espusiziun* | display<br>esposizione | Rögn<br>Rögn |  | [↗][44]<br>[↗][43] |
+| dissimilar | mia simil/mia simila *adj.* | dissimile | Rögn | contrario: simil (simile) | [↗][42] |
+| distant | disctant/disctanta † *adj.*<br>distant/distanta † *adj.* | distante<br>distante | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| district | quartièr *n. m., pl. quartièr* | quartiere | Rögn |  | [↗][44] |
+| distrustful | mia fidücios/mia fidüciosa † *adj.* | diffidente | Rögn | contrario: fidücios (fiducioso) | [↗][42] |
+| disturbing | inquietant/inquietanta † *adj.* | inquietante | Rögn |  | [↗][43] |
+| to dive | tüfass *v. (tüfassi †, tüfassüü †)* | tuffarsi | Rögn |  | [↗][40] |
+| divine | divin/divina *adj.* | divino | Rögn |  | [↗][36] |
+| to do | fà / fa *v. (fò, fai)* | fare | Rögn | From Latin FACERE, shortened like Italian fare, fo. Like dà, stà and na it has short forms (fò, ta fé) and a participle in -i (fai). † | [↗][1] |
+| to do the shopping | pruved *v. (pruvedi †, pruvedüü †)* | provvedere, fare la spesa | Rögn |  | [↗][7] |
+| doctor | dutor *n. m., pl. dutor*<br>dutur *n. m., pl. dutur* | medico<br>dottore | Rögn<br>Rögn |  | [↗][7]<br>[↗][13] |
+| document | document *n. m., pl. document* | documento | Rögn |  | [↗][31] |
+| dog | can *n. m., pl. can* | cane | Rögn |  | [↗][5] |
+| dollar | dolar *n. m., pl. dolar* | dollaro | Rögn |  | [↗][19] |
+| to dominate | duminà † *v. (dumini †, duminaa †)* | dominare | Rögn |  | [↗][44] |
+| donkey | asan *n. m., pl. asan; f. asina* | asino | Rögn |  | [↗][5] |
+| door | porta *n. f., pl. port* | porta | Rögn |  | [↗][16] |
+| dormer window | lücernari *n. m., pl. lücernari* | abbaino | Basso Ceresio | also: abain | [↗][18] |
+| dormouse | gira *n. f., pl. gir* | ghiro | Rögn |  | [↗][5] |
+| double | doppi *n. m., pl. doppi*<br>matrimunial/matrimuniala † *adj.* | doppio<br>matrimoniale | Rögn<br>Rögn |  | [↗][19]<br>[↗][39] |
+| doubt | dübi *n. m., pl. dübi* | dubbio | Rögn |  | [↗][31] |
+| dove | culumb *n. m., pl. culumb* | colomba | Rögn |  | [↗][38] |
+| down | giò / giô / giõ *adv.* | giù | Rögn |  | [↗][7] |
+| dowry | döta *n. f., pl. döt* | dote | Rögn |  | [↗][13] |
+| dramatic | dramatic/dramatica † *adj.* | drammatico | Rögn |  | [↗][43] |
+| draughtsman | disegnaduu *n. m., pl. disegnaduu* | disegnatore | Rögn |  | [↗][7] |
+| to draw | disegnà *v. (disegni †, disegnaa †)* | disegnare | Rögn |  | [↗][23] |
+| dream | sögn *n. m., pl. sögn* | sogno | Rögn | plural sögn (sogni, dreams) | [↗][46] |
+| dress | vesctii / visctii *n. m., pl. vesctii*<br>vestii *n. m., pl. vestii* | vestito<br>vestito | Rögn<br>Rögn |  | [↗][26]<br>[↗][3] |
+| to drink | bef / bèf *v. (bevi, bevüü)* | bere | Rögn | From Latin BIBERE, like Italian bere (older bevere); the -v- comes back in bevi, bevum. The final -f is -v made voiceless at the end of a word, as in möf, scrif, vif. † | [↗][1] |
+| drink | drink *n. m., pl. drink* | drink | Rögn |  | [↗][40] |
+| drinking fountain | funtanela *n. f., pl. funtanel* | fontanella | Rögn |  | [↗][39] |
+| drum | tambor *n. m., pl. tambor* | tamburo | Rögn |  | [↗][10] |
+| drums | bateria *n. f., pl. bateri* | batteria | Rögn |  | [↗][23] |
+| drunk | ciocc/ciocia † *adj.* | ubriaco | Rögn |  | [↗][10] |
+| drunkenness | scimmia *n. f., pl. scimmi* | scimmia | Rögn |  | [↗][10] |
+| dry | sec/seca *adj.* | secco | Rögn | contrario: ümid (umido) | [↗][42] |
+| dry earth | tèra seca *n. f., pl. tèr secc* | terra secca |  |  | [↗][25] |
+| dubbing actor | dopiaduu *n. m., pl. dopiaduu* | doppiatore | Rögn |  | [↗][19] |
+| dummy | tarlücc/tarlücia † *adj.* | sciocco, tonto, imbranato | Rögn | insult? https://www.rsi.ch/sport/calcio/Le-cento-cose-da-non-dire-mai-a-un-arbitro-8423026.html | [↗][45] |
+| during | dürant *prep.* | durante | Rögn |  | [↗][27] |
+| dust | pulvura *n. f., pl. pulvur* | polvere | Rögn |  | [↗][20] |
+| duvet | piümin *n. m., pl. piümin* | piumino | Rögn |  | [↗][4] |
+| dynamic | dinamic/dinamica † *adj.* | dinamico | Rögn | contrario: sctatic (statico) | [↗][42] |
+| each | ogni *pron.* | ogni | Rögn |  | [↗][13] |
+| eagle | aquila *n. f., pl. aquil* | aquila | Rögn |  | [↗][33] |
+| earache | maa da urecc *n. m., pl. maa da urecc* | mal d’orecchie | Rögn |  | [↗][12] |
+| early | bunura *adv.*<br>presct / prést *adv.* | presto, di buon’ora<br>presto | Rögn<br>Rögn |  | [↗][13]<br>[↗][10] |
+| earrings | uregin *n. m., pl. uregin* | orecchini | Rögn |  | [↗][3] |
+| ears | urecc *n. f., pl. urecc* | orecchie | Rögn |  | [↗][3] |
+| earth | tèra *n. f., pl. tèr* | terra | Rögn |  | [↗][10] |
+| earthquake | teremot *n. m., pl. teremot* | terremoto | Rögn |  | [↗][7] |
+| earthworm | biot *n. m., pl. biot* | lombrico | Rögn |  | [↗][5] |
+| ease | comud *n. m., pl. comud* | comodo | Rögn |  | [↗][22] |
+| Easter | Pasqua *prop. n.* | Pasqua | Rögn |  | [↗][8] |
+| Easter Monday | Pasquèta *n. f., pl. Pasquèt* | Pasquetta | Rögn |  | [↗][7] |
+| easy | facil/facila *adj.* | facile | Rögn | contrario: dificil (difficile) | [↗][42] |
+| to eat | maià *v. (mai †, maiaa †)*<br>mangià *v. (mangi, mangiaa)* | mangiare<br>mangiare | Rögn<br>Rögn | From Old French mangier, from Latin MANDUCARE ‘chew’; Italian mangiare also comes from French. † | [↗][13]<br>[↗][1] |
+| echo | eco *n. f., pl. eco* | eco | Rögn |  | [↗][41] |
+| to echo | rimbumbà † *v. (rimbumbi †, rimbumbaa †)* | rimbombare | Rögn |  | [↗][41] |
+| economical | ecunomic/ecunomica † *adj.* | economico | Rögn | contrario: caar (costoso) | [↗][42] |
+| economics | ecunumia *n. f., pl. ecunumi* | economia | Rögn |  | [↗][27] |
+| ecstasy | esctasi *n. f., pl. esctasi* | estasi | Rögn |  | [↗][43] |
+| effect | efet *n. m., pl. efit*<br>efett *n. m., pl. efitt* | effetto<br>effetto | Rögn<br>Rögn |  | [↗][44]<br>[↗][40] |
+| effort | fadiga *n. f., pl. fadig* | fatica | Rögn |  | [↗][43] |
+| egg | ööv *n. m., pl. ööv* | uovo |  |  | [↗][45] |
+| eight | uott *num.*<br>vot *num.* | otto<br>otto | Rögn<br>Rögn |  | [↗][1]<br>[↗][33] |
+| eighteen | discdot *num.*<br>discdott *num.* | diciotto<br>diciotto | Rögn<br>Rögn |  | [↗][1]<br>[↗][20] |
+| eighth | utav *n. m., pl. utav* | un ottavo |  |  | [↗][45] |
+| eighty | vutant / vutan *num.* | ottanta | Rögn |  | [↗][20] |
+| elbow | gumbat *n. m., pl. gumbat* | gomito | Rögn |  | [↗][3] |
+| elbow pain | maa da gumbat *n. m., pl. maa da gumbat* | male al gomito | Rögn |  | [↗][12] |
+| electronic | eletronic †/eletronica *adj.* | elettronico | Rögn |  | [↗][26] |
+| elegant | ben visctii/ben visctida † *adj.*<br>elegant/eleganta *adj.* | elegante<br>elegante | Rögn<br>Rögn | contrario: trasandaa / cunsc da trà via (trasandato) | [↗][42]<br>[↗][42] |
+| eleven | vüdas *num.*<br>vündas *num.* | undici<br>undici | Rögn<br>Rögn |  | [↗][1]<br>[↗][19] |
+| embers | brasa *n. f., pl. bras* | brace | Rögn |  | [↗][33] |
+| emotion | emuziun *n. f., pl. emuziun* | emozione | Rögn |  | [↗][44] |
+| emperor | imperaduu *n. m., pl. imperaduu* | imperatore | Rögn |  | [↗][37] |
+| to empty | scvöscdà † *v. (scvöscdi †, scvöscdaa)* | svuotare | Rögn |  | [↗][39] |
+| empty | vöi/vöia *adj.*<br>vösct/vöscta † *adj.* | vuoto<br>vuoto | Rögn<br>Rögn | contrario: pien (pieno) | [↗][42]<br>[↗][42] |
+| enchanted | incantaa †/incantada *adj.* | incantato | Rögn |  | [↗][43] |
+| enemy | nemis *n. m., pl. nemis* | nemico | Rögn |  | [↗][20] |
+| energetic | energic/energica † *adj.* | energico | Rögn |  | [↗][44] |
+| energy | energia † *n. f., pl. energii* | energia | Rögn |  | [↗][41] |
+| engineer | ingegner *n. m., pl. ingegner* | ingegnere | Rögn |  | [↗][7] |
+| England | Inghiltera *prop. n.* | Inghilterra | Rögn |  | [↗][23] |
+| English | ingles/inglesa † *adj.* | inglese | Rögn |  | [↗][27] |
+| to enjoy again | rigüsctass *v. (rigüsctassi †, rigüsctassüü †)* | rigustarsi, godersi di nuovo | Rögn |  | [↗][20] |
+| enough | abasctanza *adv.*<br>assee / asée *adv.*<br>bascta *adv.* | abbastanza<br>abbastanza<br>basta, purché | Rögn<br>Rögn<br>Rögn |  | [↗][44]<br>[↗][44]<br>[↗][34] |
+| enthusiasm | entüsiascmo / entüsiascmu / entüsiasmo *n. m., pl. entüsiascmi* | entusiasmo | Rögn |  | [↗][44] |
+| entire | intregh †/intrega *adj.* | intera | Rögn |  | [↗][46] |
+| entrance | entrada *n. f., pl. entrad* | entrata | Rögn |  | [↗][38] |
+| entranced | rapii †/rapìda *adj.* | rapito | Rögn |  | [↗][43] |
+| envious | invidius/invidiusa † *adj.* | invidioso | Rögn |  | [↗][38] |
+| environment | ambient *n. m., pl. ambient* | ambiente | Rögn |  | [↗][43] |
+| envy | invidia *n. f., pl. invidi* | invidia | Rögn |  | [↗][13] |
+| to escape | scampà *v. (scampi †, scampaa †)* | scampare | Rögn |  | [↗][37] |
+| eternal | eternu/eterna *adj.* | eterno | Rögn |  | [↗][38] |
+| eternally | eternament *adv.* | eternamente | Rögn |  | [↗][38] |
+| euro | euro *n. m., pl. euro* | euro | Rögn |  | [↗][26] |
+| even | adiritüra *adv.* | addirittura, persino | Rögn |  | [↗][43] |
+| evening | sira *n. f., pl. sir*<br>sirada *n. f., pl. sirad* | sera<br>serata | Rögn<br>Rögn |  | [↗][7]<br>[↗][40] |
+| every | ogni *pron.* | ogni | Rögn |  | [↗][13] |
+| everything | tütt *pron.* | tutto | Rögn |  | [↗][9] |
+| evil | malign †/maligna *adj.* | maligno | Rögn |  | [↗][38] |
+| evocative | sügesctif/sügesctiva † *adj.* | suggestivo | Rögn |  | [↗][44] |
+| exactly | esatament *adv.* | esattamente | Rögn |  | [↗][43] |
+| to exaggerate | esagerà † *v. (esageri †, esageraa †)* | esagerare | Rögn |  | [↗][44] |
+| exam | esam *n. m., pl. esam* | esame | Rögn |  | [↗][16] |
+| example | esempi *n. m., pl. esempi* | esempio | Rögn |  | [↗][23] |
+| excellent | otim †/otima *adj.* | ottimo | Rögn |  | [↗][41] |
+| except | salvo *prep.* | salvo, tranne | Rögn |  | [↗][19] |
+| exception | eceziun *n. f., pl. eceziun* | eccezione | Rögn |  | [↗][19] |
+| to exchange | scambiass † *v. (scambiassi †, scambiassüü †)* | scambiarsi | Rögn |  | [↗][39] |
+| excited | emuziunaa/emuziunada † *adj.* | emozionato | Rögn |  | [↗][23] |
+| exciting | interessant/interessanta *adj.* | interessante † | Rögn |  | [↗][46] |
+| to exclaim | esclamà † *v. (esclami †, esclamaa)*<br>vosà o vusà / vôsà o vusà *v. (vosi / vôsi, vusaa)* | esclamare<br>esclamare | Rögn<br>Rögn | From vos ‘voice’ (Latin VOX), like Italian vociare. † | [↗][44]<br>[↗][46] |
+| excuse | scüsa *n. f., pl. scüs* | scusa | Rögn |  | [↗][26] |
+| to excuse | scüsà *v. (scüsi †, scüsaa †)* | scusare | Rögn |  | [↗][16] |
+| executive | esecütif *n. m., pl. esecütif* | esecutivo | Rögn |  | [↗][34] |
+| exit | uscida *n. f., pl. uscid* | uscita | Rögn |  | [↗][46] |
+| expedition | scpediziun *n. f., pl. scpediziun* | spedizione | Rögn |  | [↗][44] |
+| expense | scpesa *n. f., pl. scpes* | spesa | Rögn |  | [↗][31] |
+| expensive | caar/caara † *adj.* | costoso | Rögn | contrario: ecunomic (economico) | [↗][42] |
+| experience | escperienza / esperienza *n. f., pl. escperienz* | esperienza | Rögn |  | [↗][44] |
+| expert | escpert *n. m., pl. escpert* | esperto | Rögn |  | [↗][44] |
+| to explain | scpiegà *v. (scpieghi †, scpiegaa)* | spiegare | Rögn |  | [↗][27] |
+| to explore | escplurà *v. (escpluri †, escpluraa †)* | esplorare | Rögn |  | [↗][40] |
+| expression | escpressiun / espressiun *n. f., pl. escpressiun* | espressione | Rögn |  | [↗][43] |
+| exquisite | scquisii/scquisida † *adj.* | squisito | Rögn |  | [↗][20] |
+| external | da föra *adv.*<br>escternu/escterna † *adj.* | esterno<br>esterno | Rögn<br>Rögn | contrario: internu / da denta (interno) | [↗][42]<br>[↗][42] |
+| extra | süpplementar/süpplementara † *adj.* | supplementare | Rögn |  | [↗][20] |
+| extraordinary | sctraurdinari/sctraurdinaria *adj.* | straordinario | Rögn |  | [↗][44] |
+| eyes | öcc *n. m., pl. öcc* | occhi | Rögn |  | [↗][3] |
+| face | facia *n. f., pl. facc* | viso | Rögn |  | [↗][3] |
+| facility | impiant *n. m., pl. impiant* | impianto | Rögn |  | [↗][34] |
+| faculty | facultà / facoltà *n. f., pl. facultà* | facoltà | Rögn |  | [↗][27] |
+| to faint | scvegnì *v. (scvegni †, scvegnii †)* | svenire | Rögn |  | [↗][44] |
+| fair | giüsct/giüsta *adj.* | giusto | Rögn |  | [↗][26] |
+| fairly | equament *adv.* | equamente | Rögn |  | [↗][31] |
+| faith | feed *n. f., pl. feed* | fede | Rögn |  | [↗][20] |
+| to fall | bürlà *v. (bürli, bürlaa)* | cascare | Rögn |  | [↗][1] |
+| to fall down | bürlà giò / bürlà giô *v. (bürli giò / bürli giô, bürlaa)* | cadere | Rögn | duplicate of a sense of burla-gio | [↗][21] |
+| to fall for it | bürlà denta *v. (bürli denta †, bürlaa denta)* | cascarci | Rögn |  | [↗][8] |
+| to fall in | bürlà denta *v. (bürli denta †, bürlaa denta)* | cascarci | Rögn |  | [↗][8] |
+| to fall in love | innamurass † *v. (innamurassi †, innamurassüü †)* | innamorarsi | Rögn |  | [↗][38] |
+| falling in love | inamuramént *n. m., pl. inamuramént* | innamoramento | Rögn |  | [↗][13] |
+| false | busard/busarda † *adj.*<br>fals/falsa † *adj.* | bugiardo<br>falso | Rögn<br>Rögn | contrario: sincèr (sincero) | [↗][36]<br>[↗][42] |
+| fame | nomea *n. f., pl. nome* | fama | Rögn |  | [↗][38] |
+| family | famiglia *n. f., pl. famigli* | famiglia | Rögn |  | [↗][26] |
+| famous | celebre/celebre † *adj.*<br>famus / famos (famusa) *adj.* | celebre<br>famoso | Rögn<br>Rögn |  | [↗][44]<br>[↗][41] |
+| far | distant/distanta † *adj.*<br>lontan/lontana † *adj.*<br>luntan/luntana † *adj.* | distante<br>lontano<br>lontano | Rögn<br>Rögn<br>Rögn | contrario: visin (vicino) | [↗][44]<br>[↗][38]<br>[↗][42] |
+| farewell | adio *interj.* | addio | Rögn |  | [↗][43] |
+| farmer | paesan *n. m., pl. paesan* | contadino | Rögn |  | [↗][7] |
+| fascinating | fascinant/fascinanta † *adj.* | affascinante | Rögn |  | [↗][44] |
+| fashion | moda *n. f., pl. mod* | moda | Rögn |  | [↗][23] |
+| fast | impresa / impressa *adv.*<br>svelt/svelta † *adj.* | veloce, in fretta<br>veloce | Rögn<br>Rögn | contrario: lent (lento) | [↗][20]<br>[↗][42] |
+| fate | sort *n. f., pl. sort* | sorte | Rögn |  | [↗][38] |
+| father | pà *n. m., pl. pà* | padre | Rögn |  | [↗][3] |
+| father-in-law | sösar *n. m., pl. sösar; f. sösara, f. sösura* | suocero | Rögn |  | [↗][3] |
+| fatigue | fadiga *n. f., pl. fadig* | fatica | Rögn |  | [↗][43] |
+| to fatten | ingrasà *v. (ingrasi †, ingrasaa †)* | ingrassare | Rögn |  | [↗][20] |
+| fault | culpa *n. f., pl. culp* | colpa | Rögn |  | [↗][38] |
+| fear | pagüra *n. f., pl. pagür* | paura | Rögn |  | [↗][33] |
+| fearful | pagüratt/pagüratta † *adj.* | pauroso | Rögn | contrario: curagios (coraggioso) | [↗][42] |
+| February | febrar *n. m., pl. febrar* | febbraio | Rögn |  | [↗][5] |
+| federal | federal / federale (federala †) *adj.* | federale | Rögn |  | [↗][34] |
+| to feel | sentì *v. (senti, sentüü)* | sentire | Rögn |  | [↗][11] |
+| feeling | sensazion *n. f., pl. sensazion* | sensazione | Rögn |  | [↗][20] |
+| female donkey | asina *n. f., pl. asan; m. asan* | asina | Rögn |  | [↗][5] |
+| female mule | müla *n. f., pl. mül; m. mül* | mula | Rögn |  | [↗][5] |
+| fennel | fenöcc *n. m., pl. fenöcc* | finocchio | Rögn |  | [↗][3] |
+| fever | fébra *n. f., pl. fébri* | febbre | Rögn |  | [↗][13] |
+| fifteen | quindas *num.* | quindici | Rögn |  | [↗][1] |
+| fifth | quint *n. m., pl. quint* | un quinto |  |  | [↗][45] |
+| fifty | cinquanta *num.* | cinquanta | Rögn |  | [↗][43] |
+| fig tree | fic *n. m., pl. fic* | fico | Rögn |  | [↗][11] |
+| figure | figüra *n. f., pl. figür* | figura | Rögn |  | [↗][13] |
+| to fill | impienì *v. (impieni †, impienii †)* | riempire | Rögn |  | [↗][44] |
+| film | film *n. m., pl. film* | film | Rögn |  | [↗][19] |
+| final | definitiv †/definitiva *adj.*<br>final/finala † *adj.* | definitivo<br>finale | Rögn<br>Rögn |  | [↗][34]<br>[↗][32] |
+| finally | finalment *adv.* | finalmente | Rögn |  | [↗][40] |
+| to find | truà *v. (trövi, truaa †)* | trovare | Rögn | From spoken Latin *TROPARE ‘invent’ (compare troubadour), like Italian trovare; where the stress falls the o becomes ö (trövi). † | [↗][2] |
+| to find again | ritruà *v. (ritrui †, ritruaa)* | ritrovare | Rögn |  | [↗][35] |
+| to find oneself | truas *v. (ma sa trui †, truaa †)* | trovarsi | Rögn |  | [↗][27] |
+| fine | mülta *n. f., pl. mült*<br>pregiaa/pregiada † *adj.* | multa<br>pregiato | Rögn<br>Rögn | contrario: scadent (scadente) | [↗][26]<br>[↗][42] |
+| fingers | dii *n. m., pl. dii* | dita | Rögn |  | [↗][3] |
+| to finish | finì *v. (finisi †, finii)* | finire | Rögn |  | [↗][20] |
+| fire | föc *n. m., pl. föc* | fuoco | Rögn |  | [↗][33] |
+| fireplace | camin *n. m., pl. camin* | camino | Rögn |  | [↗][4] |
+| firewood | legna *n. f., pl. legn* | legna | Rögn |  | [↗][7] |
+| firm | ditta *n. f., pl. ditt* | ditta | Rögn |  | [↗][10] |
+| first | prim/prima *adj.* | primo | Rögn |  | [↗][13] |
+| fish | pes / pess *n. m., pl. pes* | pesce | Rögn |  | [↗][17] |
+| fishing line | sedál *n. m., pl. sedál* | filo da pesca | Basso Ceresio | also: fil da pescà | [↗][18] |
+| fishmonger | pesat *n. m., pl. pesat* | pescivendolo | Rögn |  | [↗][7] |
+| fishmonger’s | pessat *n. m., pl. pessat* | pescheria | Rögn |  | [↗][17] |
+| fist | pügn *n. m., pl. pügn* | pugno | Rögn |  | [↗][38] |
+| fit to burst | crepapel *adv.* | crepapelle | Rögn |  | [↗][39] |
+| five | cinc *num.* | cinque | Rögn |  | [↗][1] |
+| five hundred | cinccent *num.* | cinquecento | Rögn |  | [↗][44] |
+| flat | apartament *n. m., pl. apartament*<br>in pian *adv.* | appartamento<br>pianeggiante | Rögn<br>Rögn | contrario: ripid / in pee (ripido) | [↗][44]<br>[↗][42] |
+| flavour | güsct / güst *n. m., pl. güsct* | gusto | Rögn |  | [↗][43] |
+| flea | püras *n. m., pl. püras* | pulce | Rögn |  | [↗][5] |
+| flexible | flessibil/flessibila † *adj.* | flessibile | Rögn | contrario: rigit (rigido) | [↗][42] |
+| flight of steps | scalinada *n. f., pl. scalinad* | scalinata | Rögn |  | [↗][44] |
+| floor | söl *n. m., pl. söi* | pavimento | Rögn |  | [↗][6] |
+| Florence | Firenze *prop. n.* | Firenze | Rögn |  | [↗][17] |
+| florist | fiuriscta *n. m., pl. fiuriscta* | fiorista | Rögn |  | [↗][7] |
+| flour | farina *n. f., pl. farin* | farina | Rögn |  | [↗][33] |
+| to flow | scorr *v. (scorri †, scorrüü †)* | scorrere | Rögn |  | [↗][15] |
+| flower | fiur *n. m., pl. fiur* | fiore | Rögn |  | [↗][13] |
+| flower vase | vas da fioo/fiuu *n. m., pl. vas da fioo / fiuu* | vaso da fiori | Rögn |  | [↗][4] |
+| flu | influenza (grippe) *n. f., pl. influenz* | influenza | Rögn |  | [↗][12] |
+| to fly | gurà † *v. (guri †, guraa †)*<br>vulà † *v. (vuli †, vulaa)* | volare<br>volare | Rögn<br>Rögn |  | [↗][41]<br>[↗][19] |
+| fly | mosca *n. f., pl. mòsch* | mosca | Rögn |  | [↗][10] |
+| fog | nebia *n. f., pl. nebi* | nebbia | Rögn |  | [↗][7] |
+| to follow | seguì † *v. (segui †, seguii †)* | seguire | Rögn |  | [↗][31] |
+| food mill | passvit *n. m., pl. passvit* | passa verdura | Rögn |  | [↗][4] |
+| fool | tarlücc/tarlücia † *adj.*<br>taröch *n. m., pl. taröch* | sciocco, tonto, imbranato<br>stupido | Rögn<br>Rögn | insult? https://www.rsi.ch/sport/calcio/Le-cento-cose-da-non-dire-mai-a-un-arbitro-8423026.html | [↗][45]<br>[↗][13] |
+| foolish | matt / mat (mata) *adj.* | sciocco | Rögn | contrario: savio (saggio) | [↗][42] |
+| foot | pè / pé / pée / pee *n. m., pl. pè* | piede | Rögn |  | [↗][3] |
+| football | fotbal *n. m., pl. fotbai* | calcio | Rögn |  | [↗][19] |
+| for | par *prep.* | per | Rögn |  | [↗][34] |
+| for the | pai *prep.* | per i | Rögn |  | [↗][9] |
+| forecast | previsiun *n. f., pl. previsiun* | previsione | Rögn |  | [↗][17] |
+| forecourt | piazzal *n. m., pl. piazzai* | piazzale | Rögn |  | [↗][44] |
+| to foresee | prevedé † *v. (prevedi †, previsct)* | prevedere | Rögn |  | [↗][43] |
+| forest | bosc *n. m., pl. bosc*<br>furescta *n. f., pl. furesct*<br>selva *n. f., pl. selv* | bosco<br>foresta<br>selva | Rögn<br>Rögn<br>Rögn |  | [↗][43]<br>[↗][43]<br>[↗][35] |
+| to forget | discmentigà / dismentiga † *v. (discmentighi †, discmentigaa)* | dimenticare | Rögn |  | [↗][43] |
+| to forgive | perdunà † *v. (perduni †, perdunaa †)* | perdonare | Rögn |  | [↗][13] |
+| fork | furchèta *n. f., pl. furchett* | forchetta | Rögn |  | [↗][4] |
+| forty | quaranta *num.* | quaranta |  |  | [↗][45] |
+| forty-eight | quarantott *num.* | quarantotto | Rögn |  | [↗][23] |
+| forty-five | quarantacinc *num.* | quarantacinque | Rögn |  | [↗][23] |
+| four | quatar *num.*<br>quatru *num.* | quattro<br>quattro | Rögn<br>Rögn |  | [↗][1]<br>[↗][44] |
+| four-pronged fork | rastru *n. m., pl. rastri* | quattrodenti | Rögn |  | [↗][11] |
+| fourteen | quatordas *num.* | quattordici | Rögn |  | [↗][1] |
+| fourth | quart *num.* | quarto | Rögn |  | [↗][13] |
+| fox | golp *n. f., pl. golp* | volpe | Rögn |  | [↗][5] |
+| fragile | debul/debula † *adj.* | fragile | Rögn | contrario: fort (forte) | [↗][42] |
+| franc | franc *n. m., pl. franc* | franco | Rögn |  | [↗][27] |
+| France | Francia *prop. n.* | Francia | Rögn |  | [↗][44] |
+| free | libar/libara † *adj.*<br>liber †/libera *adj.* | libero<br>libero | Rögn<br>Rögn | contrario: ucüpaa / ciapaa (occupato) | [↗][42]<br>[↗][34] |
+| to free | liberà † *v. (liberi †, liberaa)* | liberare | Rögn |  | [↗][39] |
+| French | francès/francèsa † *adj.* | francese | Rögn |  | [↗][44] |
+| frequent | da scpess *adv.* | frequente | Rögn | contrario: da raar (raro) | [↗][42] |
+| fresh | fresch †/fresca *adj.* | fresco | Rögn |  | [↗][44] |
+| Friday | venerdi *n. m., pl. venerdi* | venerdì | Rögn |  | [↗][5] |
+| fridge | frigo/refrigèrant *n. m., pl. frigi / refrigèrant* | frigorifero | Rögn |  | [↗][4] |
+| friend | amis *n. m., pl. amis*<br>amisa *n. f., pl. amis*<br>soci *n. m., pl. soci* | amico<br>amica<br>amico, compagno | Rögn<br>Rögn<br>Rögn |  | [↗][26]<br>[↗][23]<br>[↗][27] |
+| friendly | amichevul/amichevula † *adj.*<br>curdial/curdiala † *adj.* | amichevole<br>cordiale | Rögn<br>Rögn | contrario: mia amichevul (inamichevole)<br>contrario: antipatic (ostile) | [↗][42]<br>[↗][42] |
+| friendship | amicizia † *n. f., pl. amicizi* | amicizia | Rögn |  | [↗][24] |
+| frog | rana *n. f., pl. ran* | rana | Rögn |  | [↗][5] |
+| from | da *prep.* | di/da/dal/dalla |  | lü l'è da Lügan = he's from Lugano, al ven da Lügan = he came from Lugano | [↗][45] |
+| from the | dal *prep.*<br>dala *prep.* | del, dal<br>della, dalla | Rögn<br>Rögn |  | [↗][34]<br>[↗][9] |
+| fruit | früta *n. f., pl. früt* | frutta | Rögn |  | [↗][1] |
+| frying pan | padèla *n. f., pl. padell* | padella | Rögn |  | [↗][4] |
+| full | pien/piena *adj.* | pieno | Rögn | contrario: vösct / vöi (vuoto) | [↗][42] |
+| fun | divertent/divertenta *adj.*<br>divertiment *n. m., pl. divertiment* | divertente<br>divertimento | Rögn<br>Rögn |  | [↗][20]<br>[↗][38] |
+| funnel | pedriöö *n. m., pl. pedriöö* | imbuto | Rögn |  | [↗][11] |
+| funny | divertent/divertenta *adj.* | divertente | Rögn |  | [↗][20] |
+| fur | peer / pei *n. m., pl. peer* | pelo | Rögn |  | [↗][36] |
+| fury | füria *n. f., pl. füri* | furia | Rögn |  | [↗][36] |
+| gaiters | ghett / ghet *n. f., pl. ghett* | ghette | Rögn |  | [↗][3] |
+| game | giöc *n. m., pl. giöc*<br>giöch *n. m., pl. giöch* | gioco<br>gioco | Rögn<br>Rögn |  | [↗][20]<br>[↗][13] |
+| garage | garage *n. m., pl. garage* | garage | Rögn |  | [↗][27] |
+| garden | giardin *n. m., pl. giardin* | giardino | Rögn |  | [↗][19] |
+| garlic | ai *n. m., pl. ai* | aglio | Rögn |  | [↗][46] |
+| gate | cancell *n. m., pl. cancei* | cancello | Rögn |  | [↗][26] |
+| to gather | tirà sü *v. (tiri sü †, tiraa sü †)* | raccogliere | Basso Ceresio | also: catà sü | [↗][18] |
+| to gaze back at | rimirà *v. (rimiri †, rimiraa †)* | rimirare | Rögn |  | [↗][35] |
+| generous | generus/generusa † *adj.* | generoso | Rögn | contrario: piöcc / brascin / tirex (avaro) | [↗][42] |
+| generous measure | grand/granda *adj.* | misura abbondante | Basso Ceresio | also: agius | [↗][18] |
+| gentleman | sciur / scioor *n. m., pl. sciur*<br>signur / Signor *n. m., pl. signur* | signore, ricco<br>signore | Rögn<br>Rögn |  | [↗][20]<br>[↗][13] |
+| geranium | gerani *n. m., pl. gerani* | geranio | Rögn |  | [↗][12] |
+| to get away | sctacà *v. (sctachi †, sctacaa †)* | staccare | Rögn |  | [↗][41] |
+| to get bored | sctüfiss *v. (sctüfissi †, sctüfissüü †)* | annoiarsi | Rögn |  | [↗][44] |
+| to get dressed | vesctiss *v. (ma sa vesctisi, vesctissüü †)* | vestirsi | Rögn |  | [↗][19] |
+| to get into a mess | infögnass † *v. (infögnassi †, infögnassüü †)* | inguaiarsi | Rögn |  | [↗][13] |
+| to get lost | perdas *v. (ma sa perdi †, perdaa †)* | perdersi | Rögn |  | [↗][44] |
+| to get married | maridass *v. (maridassi †, maridassüü †)*<br>spusass *v. (spusassi †, spusassüü †)* | sposarsi<br>sposarsi | Rögn<br>Rögn |  | [↗][13]<br>[↗][13] |
+| to get on | truas *v. (ma sa trui †, truaa †)* | trovarsi | Rögn |  | [↗][27] |
+| to get out of the way | töss fö *v. (ma sa töghi fö †, töi)* | togliersi di torno | Rögn | The reflexive of töö with fö (‘get out of the way’); it conjugates like töö. † | [↗][31] |
+| to get tired | sctracass † *v. (ma sa sctrachi, sctracassüü †)* | stancarsi | Rögn |  | [↗][40] |
+| to get up to | cumbinà † *v. (cumbini †, cumbinaa)* | combinare | Rögn |  | [↗][9] |
+| to get wrong | sbaià / sbaglià † *v. (sbai, sbaiada / sbagliáa / scbaiaa)* | sbagliare | Rögn |  | [↗][44] |
+| gigantic | gigantesch †/gigantesca *adj.* | gigantesco | Rögn |  | [↗][44] |
+| girl | tusa / tôsa / tosa *n. f., pl. tusann; m. fiöö* | ragazza | Rögn | the singular of i tusann, which the teacher translates as le ragazze (owner, 2026-10-28) | [↗][13] |
+| girlfriend | murosa *n. f., pl. muros* | fidanzata | Rögn |  | [↗][29] |
+| to give | dà *v. (dò / do, dai)*<br>regalà † *v. (regali †, regalaa †)* | dare<br>regalare | Rögn<br>Rögn | From Latin DARE. Like fà, stà and na it has short forms (dò, ta de, la da) and a participle in -i (dai). † | [↗][1]<br>[↗][19] |
+| to give a lift | strepp *v. (streppi †, streppüü †)* | dare un passaggio | Basso Ceresio | also: dam un pasacc | [↗][18] |
+| gladly | vulentèra *adv.* | volentieri | Rögn |  | [↗][17] |
+| glance | ögiada *n. f., pl. ögiad* | occhiata | Rögn |  | [↗][26] |
+| glass | bicèr *n. m., pl. bicèr*<br>védar *n. m., pl. védar*<br>vedru *n. m., pl. vedri* | bicchiere<br>vetro<br>vetro | Rögn<br>Rögn<br>Rögn |  | [↗][4]<br>[↗][13]<br>[↗][44] |
+| glasses | ögiaa *n. m., pl. ögiaa*<br>ugiaa (ügiaa) *n. m., pl. ugiaa (ügiaa)* | occhiali<br>occhiali | Rögn<br>Rögn |  | [↗][40]<br>[↗][3] |
+| global | glubal/glubala † *adj.* | globale | Rögn | contrario: lucal (locale) | [↗][42] |
+| to go | na / nà *v. (vo, nai)* | andare | Rögn | Like Italian andare / vado it mixes two verbs: na (andare without an-) and the forms of Latin VADERE (vo, ta ve, la va). † | [↗][1] |
+| go ahead | pür *adv.* | pure | Rögn |  | [↗][22] |
+| to go around | girà *v. (giri †, giraa)* | girare | Rögn |  | [↗][27] |
+| go away | vann *v.* | vattene | Basso Ceresio | also: disfescià | [↗][18] |
+| to go down | na giò / na giô *v. (vo giò / vo giô, nai)* | scendere | Rögn | na + giò ‘down’ (Latin DEORSUM): go down. It conjugates like na, with the auxiliary ves. † | [↗][1] |
+| to go mad | impazzì † *v. (impazzi †, impazzii †)* | impazzire | Rögn |  | [↗][20] |
+| to go on foot | nà a pè *v. (vo a pè †, nai a pè †)* | andare a piedi | Basso Ceresio | also: pesciana | [↗][18] |
+| to go out | na föra *v. (vo föra, nai †)* | uscire | Rögn | na + föra ‘out’ (Latin FORAS): go out. It conjugates like na, with the auxiliary ves. † | [↗][2] |
+| to go up | na sù *v. (vo sü, nai †)* | salire | Rögn | na + sü ‘up’ (Latin SURSUM): go up. It conjugates like na, with the auxiliary ves. † | [↗][2] |
+| goat | cavara *n. f., pl. cavar*<br>cavra *n. f., pl. cavri* | capra<br>capra | Rögn<br>Rögn |  | [↗][5]<br>[↗][33] |
+| God | dio *n. m., pl. dio* | dio | Rögn |  | [↗][38] |
+| godfather | güdazz *n. m., pl. güdazz* | padrino | Basso Ceresio | also: padrin | [↗][18] |
+| golden | duraa/durada † *adj.* | dorato | Rögn |  | [↗][44] |
+| good | brav †/brava *adj.*<br>bun / bon (bona) *adj.*<br>buon/buona *adj.* | bravo<br>buono<br>buono | Rögn<br>Rögn<br>Rögn | contrario: catif (cattivo) | [↗][13]<br>[↗][13]<br>[↗][42] |
+| good evening | bóna sirada *interj.* | buona serata |  |  | [↗][45] |
+| good weather | bel temp *n. m., pl. bei temp* | bel tempo | Rögn |  | [↗][7] |
+| goodbye | arivedes *interj.*<br>ciao *interj.* | arrivederci<br>ciao | Rögn<br>Rögn |  | [↗][27]<br>[↗][10] |
+| good-for-nothing | barlafüss *n. m., pl. barlafüss* | buono a niente | Rögn |  | [↗][9] |
+| good-natured fellow | bunascion *n. m., pl. bunascion* | bonaccione | Basso Ceresio | also: paciaròtt | [↗][18] |
+| goodness | buntà *n. f., pl. buntà* | bontà | Rögn |  | [↗][13] |
+| gorgonzola | gurgunzöla *n. m., pl. gurgunzöla* | gorgonzola | Basso Ceresio | also: strachin | [↗][18] |
+| to govern | guvérnà *v. (guvérni †, guvérnaa †)* | governare | Rögn |  | [↗][13] |
+| grace | grazia *n. f., pl. grazi* | grazia | Rögn |  | [↗][28] |
+| gracious | grazius †/graziusa *adj.* | grazioso | Rögn |  | [↗][38] |
+| gram | gramm *n. m., pl. gramm* | grammo | Rögn |  | [↗][44] |
+| grandchildren | neut *n. m., pl. neut; f. neuda* | nipoti | Rögn |  | [↗][14] |
+| granddaughter | neuda *n. f., pl. neut; m. neut* | nipote | Rögn |  | [↗][14] |
+| grandfather | nonu *n. m., pl. noni; f. nona* | nonno | Rögn |  | [↗][3] |
+| grandmother | nona *n. f., pl. noni; m. nonu* | nonna | Rögn |  | [↗][14] |
+| grandparents | noni *n. m., pl. noni* | nonni | Rögn |  | [↗][14] |
+| grandson | neut *n. m., pl. neut; f. neuda* | nipote | Rögn |  | [↗][14] |
+| grass | erba *n. f., pl. erb* | erba | Rögn |  | [↗][19] |
+| grass snake | bisa *n. f., pl. biss* | biscia | Rögn |  | [↗][5] |
+| grasshopper | saltarot *n. m., pl. saltarot* | cavalletta | Rögn |  | [↗][5] |
+| gravedigger | bechin *n. m., pl. bechin* | becchino | Rögn |  | [↗][7] |
+| greasy | vunc †/vuncia *adj.* | unto | Rögn |  | [↗][38] |
+| great | gran/grana † *adj.*<br>grand/granda *adj.* | gran, grande<br>grande | Rögn<br>Rögn |  | [↗][9]<br>[↗][9] |
+| greater | magiur / magior (magiura †) *adj.* | maggiore | Rögn |  | [↗][44] |
+| great-grandfather | biscnonu *n. m., pl. biscnoni; f. biscnona* | bisnonno | Rögn |  | [↗][14] |
+| great-grandmother | biscnona *n. f., pl. biscnoni; m. biscnonu* | bisnonna | Rögn |  | [↗][14] |
+| great-grandparents | biscnoni *n. m., pl. biscnoni* | bisnonni | Rögn |  | [↗][14] |
+| greedy | brascin/brascina † *adj.*<br>piöcc/piöcia † *adj.*<br>tirex *n. m., pl. tirex* | avaro<br>avaro<br>avaro | Rögn<br>Rögn<br>Rögn | contrario: generus (generoso) | [↗][42]<br>[↗][42]<br>[↗][42] |
+| green | vert / vèrt (verda) *adj.* | verde | Rögn |  | [↗][1] |
+| green beans | curnitt *n. m., pl. curnitt* | fagiolini | Rögn |  | [↗][3] |
+| green lizard | ghezz *n. m., pl. ghezz* | ramarro | Rögn |  | [↗][5] |
+| greengrocer | urtulan *n. m., pl. urtulan* | fruttivendolo | Rögn |  | [↗][7] |
+| to greet | salüdà † *v. (salüdi †, salüdaa †)* | salutare | Rögn |  | [↗][43] |
+| grey | gris/grisa *adj.* | grigio | Rögn |  | [↗][1] |
+| grill | griglia *n. f., pl. grigli* | griglia | Rögn |  | [↗][27] |
+| groceries | cumesctibil *n. m., pl. cumesctibii* | alimentari, commestibili | Rögn |  | [↗][23] |
+| grouch | risibiatt *n. m., pl. risibiatt* | attaccabrighe | Rögn |  | [↗][11] |
+| ground | tèra *n. f., pl. tèr* | terra | Rögn |  | [↗][10] |
+| group | grüpp / grüp *n. m., pl. grüpp* | gruppo | Rögn |  | [↗][44] |
+| to grow fond | afezionass † *v. (afezionassi †, afezionassüü †)* | affezionarsi | Rögn |  | [↗][19] |
+| to grow longer | sclungass † *v. (sclungassi †, sclungassüü †)* | allungarsi | Rögn |  | [↗][19] |
+| to grow old | invegià *v. (invegi †, invegiaa †)* | invecchiare | Rögn |  | [↗][20] |
+| to guarantee | garantì *v. (garanti †, garantida)* | garantire | Rögn |  | [↗][34] |
+| guardian | guardian *n. m., pl. guardian* | guardiano | Rögn |  | [↗][43] |
+| guest | oscpit *n. m., pl. oscpit* | ospite | Rögn |  | [↗][33] |
+| guide | guida *n. f., pl. guid* | guida | Rögn |  | [↗][38] |
+| guts | fidig *n. m., pl. fidig* | fegato | Rögn |  | [↗][33] |
+| gym | palèsctra *n. f., pl. palèsctri* | palestra | Rögn |  | [↗][17] |
+| hail | tempesta *n. f., pl. tempest* | grandine | Rögn |  | [↗][7] |
+| hair | cavii *n. m., pl. cavii*<br>cis *n. m., pl. cis*<br>peel *n. m., pl. peei*<br>peer / pei *n. m., pl. peer* | capelli<br>capelli<br>pelo<br>pelo | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][3]<br>[↗][3]<br>[↗][33]<br>[↗][36] |
+| hairdresser | barbèra *n. f., pl. barbèr* | parrucchiera | Rögn |  | [↗][7] |
+| hairpin bend | cürva a gômbatt *n. f., pl. cürv a gômbatt* | curva a gomito | Basso Ceresio | also: turnichè | [↗][18] |
+| half | mez/meza † *adj.* | mezzo/a/metà |  |  | [↗][45] |
+| hall | salun *n. m., pl. salun* | salone | Rögn |  | [↗][39] |
+| ham | giambun *n. m., pl. giambun* | prosciutto | Rögn |  | [↗][7] |
+| hammer | martèll *n. m., pl. martei* | martello | Rögn |  | [↗][11] |
+| hand | man *n. f., pl. man* | mano | Rögn |  | [↗][46] |
+| hand lathe | girabachin *n. m., pl. girabachin* | tornio manuale | Rögn |  | [↗][11] |
+| hand towel | salvièta *n. f., pl. salvièt* | salvietta | Rögn |  | [↗][4] |
+| handle | manic *n. m., pl. manic* | manico | Rögn |  | [↗][33] |
+| hands | man *n. f., pl. man* | mani | Rögn |  | [↗][25] |
+| to hang | tacà sü *v. (tachi sü †, tacaa sü)* | appendere | Rögn | tacà ‘attach’ + sü ‘up’: hang up. tacà also means ‘begin’ (see cumincià). † | [↗][32] |
+| to happen | capità *v. (capiti †, capitaa †)*<br>süced *v. (sücedi †, sücedüü)* | capitare<br>succedere | Rögn<br>Rögn |  | [↗][20]<br>[↗][26] |
+| happiness | felicità *n. f., pl. felicità* | felicità | Rögn |  | [↗][20] |
+| happy | content/contenta *adj.*<br>cuntent/cuntenta *adj.*<br>felice/felice † *adj.* | contento<br>felice<br>felice | Rögn<br>Rögn<br>Rögn | contrario: mia cuntent (infelice) | [↗][16]<br>[↗][42]<br>[↗][20] |
+| hard | dür/düra *adj.*<br>dürament *adv.* | duro<br>duramente | Rögn<br>Rögn | contrario: murisin (morbido) | [↗][42]<br>[↗][43] |
+| hare | legura *n. f., pl. legur* | lepre | Rögn |  | [↗][5] |
+| harm | maa *n. m., pl. maa* | il male | Rögn |  | [↗][10] |
+| has gone | l’è nai *phr.* | è andato |  |  | [↗][25] |
+| hat | capél / capèl *n. m., pl. capei*<br>capell *n. m., pl. capei* | cappello<br>cappello | Rögn<br>Rögn |  | [↗][3]<br>[↗][13] |
+| haughty | süperbo/süperba † *adj.* | superbo | Rögn | contrario: ümil (umile) | [↗][42] |
+| to have | vegh / vee / veg / végh *v. (gò, vüü)* | avere | Rögn | From Latin HABERE. The -gh is the ci of Italian ci ho: the dialect always says gò, ta ghé, la ga, and the infinitive vegh is (a)vé + ghe. † | [↗][1] |
+| to have dinner | scenà † *v. (sceni †, scenàa)* | cenare | Rögn |  | [↗][17] |
+| to have lunch | discnà *v. (a discni, discnaa †)* | pranzare | Rögn |  | [↗][23] |
+| to have to | dué *v. (devi †, duvüü)*<br>tucà *v. (tuchi †, tucaa)* | dovere<br>toccare | Rögn<br>Rögn | From Latin DEBERE, which has lost its -b-; a -v- comes back in ta devat, duvüü. † | [↗][16]<br>[↗][26] |
+| hay | fen *n. m., pl. fen* | fieno | Rögn |  | [↗][39] |
+| hazel | nisciöla *n. f., pl. nisciöl* | nocciolo | Rögn |  | [↗][12] |
+| he has | lü al ghe *phr.* | lui ha |  |  | [↗][45] |
+| head | tescta *n. f., pl. tesct*<br>testa *n. f., pl. test* | testa<br>testa | Rögn<br>Rögn |  | [↗][33]<br>[↗][43] |
+| headache | maa da cò *n. m., pl. maa da cò* | mal di testa | Rögn |  | [↗][12] |
+| health | salüd / salüt *n. f., pl. salüd* | salute | Rögn |  | [↗][19] |
+| healthy | san/sana *adj.* | sano | Rögn | contrario: maraa (malato) | [↗][42] |
+| heap | mücc *n. m., pl. mücc*<br>scfraca *n. f., pl. scfracc* | mucchio<br>sacco, gran quantità | Rögn<br>Rögn |  | [↗][16]<br>[↗][20] |
+| to hear | sentì *v. (senti, sentüü)* | sentire | Rögn |  | [↗][11] |
+| heart | cöör / cör *n. m., pl. cöör* | cuore | Rögn |  | [↗][3] |
+| hearth | fuculaa *n. m., pl. fuculaa* | focolaio | Basso Ceresio | also: fuguraa | [↗][18] |
+| heat | cald *n. m., pl. cald* | caldo | Rögn |  | [↗][7] |
+| heating | riscaldament *n. m., pl. riscaldament* | riscaldamento | Rögn |  | [↗][43] |
+| heavily | fort/forta *adj.* | forte | Rögn | contrario: debul (debole) | [↗][42] |
+| heavy | pesant/pesanta *adj.* | pesante | Rögn | contrario: legèr (leggero) | [↗][42] |
+| hedgehog | risc *n. m., pl. risc* | riccio | Rögn |  | [↗][5] |
+| heel | tac *n. m., pl. tac* | tacco | Rögn |  | [↗][23] |
+| hell | inferno *n. m., pl. inferni*<br>infernu *n. m., pl. inferni* | inferno<br>inferno | Rögn<br>Rögn |  | [↗][38]<br>[↗][38] |
+| hello | ciao *interj.* | ciao | Rögn |  | [↗][10] |
+| to help | iütà † *v. (iüti / üti, ütáa)* | aiutare | Rögn |  | [↗][26] |
+| hen | galina *n. f., pl. galin* | gallina | Rögn | coccodee | [↗][5] |
+| her | lee *pron.*<br>sua *pron.* | lei<br>sua | Rögn<br>Rögn |  | [↗][13]<br>[↗][13] |
+| here | chì *adv.* | qui | Rögn |  | [↗][27] |
+| here is | ecu / eccu *adv.* | ecco | Rögn |  | [↗][44] |
+| here you go | sciapa, tegn *interj.* | ecco qui |  |  | [↗][45] |
+| hereditary | ereditari †/ereditaria *adj.* | ereditario | Rögn |  | [↗][20] |
+| hero | eroe *n. m., pl. eroe* | eroe | Rögn |  | [↗][43] |
+| hey | ehi *interj.* | ehi | Rögn |  | [↗][43] |
+| to hide | scund *v. (scundi †, scundüü)* | nascondere | Rögn |  | [↗][43] |
+| high | alt/alta *adj.* | alto | Rögn | contrario: bass (basso) | [↗][42] |
+| hiker | escürsioniscta *n. m., pl. escürsioniscti* | escursionista | Rögn |  | [↗][43] |
+| hill | culina *n. f., pl. culin* | collina | Rögn |  | [↗][35] |
+| hip pain | maa d’anca *n. m., pl. maa d’anca* | male all’anca | Rögn |  | [↗][12] |
+| to hire | nulegià *v. (nulegi †, nulegiaa †)* | noleggiare | Rögn |  | [↗][40] |
+| his | sua *pron.* | sua | Rögn |  | [↗][13] |
+| historian | sctoric *n. m., pl. sctoric* | storico | Rögn |  | [↗][44] |
+| to hit | picà *v. (pichi / meni, ti ta menat, lü/ la/al mena, nüm menum, vialtri menuf, lur i mena, picaa †)* | picchiare | Rögn | Imitates the sound of a blow, like Italian picchiare. The lessons also have menà. † | [↗][6] |
+| hit | bôta *n. f., pl. bôt* | colpo | Basso Ceresio | also: colp | [↗][18] |
+| hmm | mmmh *interj.* | mmm | Rögn |  | [↗][23] |
+| hoe | sapa *n. f., pl. sap* | zappa | Rögn |  | [↗][11] |
+| to hold | tegnì *v. (tegni †, tegnüü †)* | tenere | Rögn | From Latin TENERE, moved into -ì; gn as in Italian tengo and in vegnì. † | [↗][16] |
+| hole | böcc *n. m., pl. böcc* | buco | Rögn |  | [↗][33] |
+| holiday | fescta / festa *n. f., pl. fesct*<br>vacanza *n. f., pl. vacanz* | festa<br>vacanza | Rögn<br>Rögn |  | [↗][28]<br>[↗][16] |
+| homeland | patria *n. f., pl. patri* | patria | Rögn |  | [↗][36] |
+| homework | compit *n. m., pl. compit* | compito | Rögn |  | [↗][31] |
+| honest | unesct/unescta † *adj.* | onesto | Rögn | contrario: disunesct (disonesto) | [↗][42] |
+| honour | unur *n. m., pl. unur* | onore | Rögn |  | [↗][39] |
+| to honour | unurà *v. (unori †, unuraa †)* | onorare | Rögn | From Latin HONORARE; an unstressed o often becomes u (unurà, duprà / doprà). † | [↗][32] |
+| to hope | scperà / sperà *v. (scperi, scperaa †)* | sperare | Rögn |  | [↗][38] |
+| hope | scperanza *n. f., pl. scperanz* | speranza | Rögn |  | [↗][20] |
+| horizon | urizunt *n. m., pl. urizunt* | orizzonte | Rögn |  | [↗][44] |
+| horoscope | uroscup *n. m., pl. uroscup* | oroscopo | Rögn |  | [↗][20] |
+| horrible | uribil/uribila † *adj.* | orribile | Rögn |  | [↗][20] |
+| horse | caval *n. m., pl. cavai; f. cavala* | cavallo | Rögn |  | [↗][5] |
+| horsefly | tavan *n. m., pl. tavan* | tafano | Rögn |  | [↗][13] |
+| hospitality | uscpitalità *n. f., pl. uscpitalità* | ospitalità | Rögn |  | [↗][39] |
+| hostile | antipatic/antipatica *adj.* | ostile | Rögn | contrario: curdial (cordiale) | [↗][42] |
+| hot | calt/calda *adj.* | caldo | Rögn | contrario: frecc (freddo) | [↗][42] |
+| hotel | albergo *n. m., pl. albergi* | albergo | Rögn |  | [↗][44] |
+| hour | ura / uur *n. f., pl. ur* | ora | Rögn |  | [↗][27] |
+| house | cà *n. f., pl. cà* | casa |  |  | [↗][45] |
+| house painter | pitor *n. m., pl. pitor* | imbianchino | Rögn |  | [↗][7] |
+| housewife | dona da cà *n. f., pl. donn da cà* | casalinga | Rögn |  | [↗][7] |
+| how | cumé / cuma *adv.* | come | Rögn |  | [↗][9] |
+| how many | quanti *pron.* | quanti | Rögn |  | [↗][24] |
+| how much | quant *adv.*<br>quantu *adv.* | quanto<br>quanto | Rögn<br>Rögn |  | [↗][13]<br>[↗][26] |
+| however | però *conj.*<br>tütavia *adv.* | però<br>tuttavia | Rögn<br>Rögn |  | [↗][34]<br>[↗][34] |
+| hue | scfümadüra † *n. f., pl. scfümadür* | sfumatura | Rögn |  | [↗][44] |
+| to hug | brascià *v. (brasci †, brasciaa)* | abbracciare | Rögn |  | [↗][43] |
+| huge | enorme/enorme † *adj.* | enorme | Rögn |  | [↗][40] |
+| human | uman †/umana *adj.* | umano | Rögn |  | [↗][38] |
+| humble | ümil/ümila *adj.* | umile | Rögn | contrario: süperbo (superbo) | [↗][42] |
+| humidity | ümidità *n. f., pl. ümidità* | umidità | Rögn |  | [↗][19] |
+| hundred | cént *num.* | cento | Rögn |  | [↗][13] |
+| hundredth | centesim *n. m., pl. centesim* | centesimo |  |  | [↗][45] |
+| hunger | fam *n. f., pl. fam* | fame | Rögn |  | [↗][13] |
+| hurry | presa *n. f., pl. pres* | fretta | Rögn |  | [↗][10] |
+| husband | marì *n. m., pl. marì* | marito | Rögn |  | [↗][39] |
+| hydrangea | urtensia *n. f., pl. urtensi* | ortensia | Rögn |  | [↗][12] |
+| I | mi *pron.* | io |  |  | [↗][45] |
+| I agree | sum d'acordi *phr.* | sono d'accordo | Rögn |  | [↗][46] |
+| I am able to | sum bon (a) da *phr.*<br>sum in grado da *phr.* | sono capace a / di<br>sono in grado di | Rögn<br>Rögn | Another teacher of the course, answering how to say "io sono in grado di" | [↗][7]<br>[↗][46] |
+| I am afraid | gò pagüra *phr.* | ho paura | Basso Ceresio | also: aver paura | [↗][18] |
+| I am capable of | sum bun da *phr.* | sono capace di | Rögn | Another teacher of the course, answering how to say "io sono in grado di" | [↗][46] |
+| I can | a podi *phr.* | posso | Rögn | Another teacher of the course, answering how to say "io sono in grado di" | [↗][46] |
+| idea | idea *n. f., pl. ide* | idea | Rögn |  | [↗][41] |
+| ideal | ideal †/ideala *adj.* | ideale | Rögn |  | [↗][20] |
+| idiot | idiota *n. m., pl. idiota* | idiota | Rögn |  | [↗][20] |
+| if | qualura *conj.* | qualora | Rögn |  | [↗][20] |
+| ignorant | ignurant/ignuranta † *adj.* | ignorante | Rögn |  | [↗][13] |
+| to ignore | ignurà † *v. (ignuri †, ignurada)* | ignorare | Rögn |  | [↗][34] |
+| ill | maraa/marada † *adj.* | malato | Rögn | contrario: san (sano) | [↗][42] |
+| illegal | ilegal †/ilegala *adj.*<br>illegal/illegala † *adj.* | illegale<br>illegale | Rögn<br>Rögn | contrario: legal (legale) | [↗][34]<br>[↗][42] |
+| illness | malatia *n. f., pl. malati* | malattia | Rögn |  | [↗][20] |
+| illnesses | maa (malatii) e dulur *n. m., pl. maa e dulur* | malattie / dolori | Rögn |  | [↗][12] |
+| image | imagin *n. f., pl. imagin* | immagine | Rögn |  | [↗][44] |
+| imagination | immaginaziun *n. f., pl. immaginaziun* | immaginazione | Rögn |  | [↗][20] |
+| to imagine | immaginà † *v. (immagini †, immaginaa)* | immaginare | Rögn |  | [↗][44] |
+| immature | brogg/brogga † *adj.* | immaturo | Rögn |  | [↗][20] |
+| immediately | immediatament *adv.* | immediatamente | Rögn |  | [↗][44] |
+| immense | immens †/immensa *adj.* | immenso | Rögn |  | [↗][44] |
+| impatient | impazient/impazienta † *adj.* | impaziente | Rögn | contrario: pazient (paziente) | [↗][42] |
+| impolite | maleducaa/maleducada † *adj.* | maleducato | Rögn | contrario: educaa (educato) | [↗][42] |
+| importance | impurtanza *n. f., pl. impurtanz* | importanza | Rögn |  | [↗][34] |
+| important | important/importanta † *adj.*<br>impurtant/impurtanta *adj.* | importante<br>importante | Rögn<br>Rögn |  | [↗][20]<br>[↗][19] |
+| impossible | impusibil/impusibila † *adj.*<br>impussibil/impussibila † *adj.* | impossibile<br>impossibile | Rögn<br>Rögn | contrario: pussibil (possibile) | [↗][44]<br>[↗][42] |
+| imprecise | mia precis/mia precisa † *adj.* | impreciso | Rögn | contrario: precis (preciso) | [↗][42] |
+| to improve | migliurà † *v. (migliuri †, migliuraa)* | migliorare | Rögn |  | [↗][23] |
+| imprudent | imprüdent/imprüdenta † *adj.* | imprudente | Rögn | contrario: prüdent (prudente) | [↗][42] |
+| in | denta *adv.* | in |  |  | [↗][45] |
+| in a bad way | cunsc/cunsca † *adj.* | conciato, malridotto | Rögn |  | [↗][9] |
+| in agreement | dacordi *adv.* | d’accordo | Rögn |  | [↗][9] |
+| in debt | pien debat *phr.* | indebitato | Basso Ceresio | also: pufatt | [↗][18] |
+| in fact | infatti *adv.* | infatti | Rögn |  | [↗][44] |
+| in flower | fiurii/fiurida † *adj.* | fiorito | Rögn |  | [↗][43] |
+| in front | dananz *adv.*<br>davanti *adv.* | davanti, dinanzi<br>davanti | Rögn<br>Rögn |  | [↗][27]<br>[↗][23] |
+| in hand | in man *adv.* | in mano |  |  | [↗][25] |
+| in order to | par *prep.* | per | Rögn |  | [↗][34] |
+| in principle | pregiüdizial/pregiüdiziala † *adj.* | pregiudiziale | Rögn |  | [↗][34] |
+| in short | insôma *adv.* | insomma | Rögn |  | [↗][34] |
+| in summer | d’estaa *adv.* | d’estate |  |  | [↗][25] |
+| in the | nal *prep.*<br>nala *prep.*<br>ni *prep.* | nel<br>nella<br>nei, nelle | Rögn<br>Rögn<br>Rögn |  | [↗][26]<br>[↗][24]<br>[↗][44] |
+| incomplete | mia cumplet/mia cumpleta *adj.* | incompleto | Rögn | contrario: cumplet (completo) | [↗][42] |
+| incorrigible | incuregibil/incuregibila † *adj.* | incorreggibile | Rögn |  | [↗][43] |
+| incredible | incredibil/incredibila *adj.* | incredibile | Rögn |  | [↗][44] |
+| Indian | indian/indiana † *adj.* | indiano | Rögn |  | [↗][17] |
+| indifferent | indifferent/indifferenta † *adj.* | indifferente | Rögn | contrario: curios (curioso) | [↗][42] |
+| industry | indüscstria † *n. f., pl. indüsctri* | industria | Rögn |  | [↗][15] |
+| infamy | infamia *n. f., pl. infami* | infamia | Rögn |  | [↗][38] |
+| infernal | infernal †/infernala *adj.* | infernale | Rögn |  | [↗][38] |
+| infinitely | infinitament *adv.* | infinitamente | Rögn |  | [↗][20] |
+| initiative | iniziativa *n. f., pl. iniziativ* | iniziativa | Rögn |  | [↗][24] |
+| injustice | ingiüstizia *n. f., pl. ingiüstizi* | ingiustizia | Rögn |  | [↗][24] |
+| inn | usctería *n. f., pl. uscterí* | osteria | Rögn |  | [↗][29] |
+| innkeeper | osct *n. m., pl. osct* | oste | Rögn |  | [↗][7] |
+| insecure | mia sicür/mia sicüra *adj.* | insicuro | Rögn | contrario: sicür (sicuro) | [↗][42] |
+| insensitive | insensibil/insensibila † *adj.* | insensibile | Rögn | contrario: sensibil (sensibile) | [↗][42] |
+| inside | da denta *adv.*<br>dent *adv.*<br>internu/interna † *adj.* | interno<br>dentro<br>interno | Rögn<br>Rögn<br>Rögn | contrario: escternu / da föra (esterno) | [↗][42]<br>[↗][10]<br>[↗][42] |
+| instalment | rata *n. f., pl. rat* | rata | Rögn |  | [↗][20] |
+| instead | invece *adv.*<br>inveci *adv.* | invece<br>invece | Rögn<br>Rögn |  | [↗][23]<br>[↗][34] |
+| instead of | al posct *adv.* | invece |  |  | [↗][45] |
+| intellect | intelett *n. m., pl. intelitt* | intelletto | Rögn |  | [↗][38] |
+| intelligent | inteligent/inteligenta † *adj.* | intelligente | Rögn | contrario: sctüpid (stupido) | [↗][42] |
+| intense | intens †/intensa *adj.* | intenso | Rögn |  | [↗][44] |
+| intention | intenziun *n. f., pl. intenziun* | intenzione | Rögn |  | [↗][44] |
+| interest | interes *n. m., pl. interes* | interesse | Rögn |  | [↗][34] |
+| to interest | interesà † *v. (interesi †, interesaa †)* | interessare | Rögn |  | [↗][20] |
+| interesting | interesant/interesanta *adj.*<br>interessant/interessanta *adj.* | interessante<br>interessante † | Rögn<br>Rögn |  | [↗][27]<br>[↗][46] |
+| inter-municipal | sovracomünal/sovracomünala † *adj.* | sovracomunale | Rögn |  | [↗][34] |
+| internal | da denta *adv.*<br>internu/interna † *adj.* | interno<br>interno | Rögn<br>Rögn | contrario: escternu / da föra (esterno) | [↗][42]<br>[↗][42] |
+| internet | internet *n. m., pl. internit* | internet | Rögn |  | [↗][26] |
+| intervention | intervent *n. m., pl. intervent* | intervento | Rögn |  | [↗][34] |
+| intolerant | intulerant/intuleranta † *adj.* | intollerante | Rögn | contrario: tulerant (tollerante) | [↗][42] |
+| to introduce | presentà *v. (presenti, presentaa †)* | presentare | Rögn |  | [↗][23] |
+| to invent | inventà † *v. (inventi †, inventaa †)* | inventare | Rögn |  | [↗][43] |
+| investment | invesctiment *n. m., pl. invesctiment* | investimento | Rögn |  | [↗][19] |
+| to invite | invidà † *v. (invidi †, invidaa)* | invitare | Rögn |  | [↗][23] |
+| iron | fèr *n. m., pl. fèr*<br>fèr da stir *n. m., pl. fèr da stir* | ferro<br>ferro da stiro | Rögn<br>Rögn |  | [↗][33]<br>[↗][4] |
+| to iron | stirá *v. (stiri †, stiraa †)* | stirare | Basso Ceresio | also: supresá | [↗][18] |
+| iron bar | livera *n. f., pl. liver* | palo di ferro | Rögn |  | [↗][11] |
+| ironic | ironic †/ironica *adj.* | ironico | Rögn |  | [↗][43] |
+| ironing board | as da stir *n. f., pl. as da stir* | asse da stiro | Rögn |  | [↗][4] |
+| irregular | irregular/irregulara † *adj.*<br>mia regular/mia regulara † *adj.* | irregolare<br>irregolare | Rögn<br>Rögn | contrario: regular (regolare) | [↗][16]<br>[↗][42] |
+| irresponsible | mia respunsabil/mia respunsabila † *adj.* | irresponsabile | Rögn | contrario: respunsabil (responsabile) | [↗][42] |
+| it is damp | l’è ümid *phr.* | è umido | Rögn |  | [↗][7] |
+| it is drizzling | al gota *phr.* | pioviggina | Rögn |  | [↗][7] |
+| it is dry | l’è sücc (l’è sec) *phr.* | è asciutto | Rögn |  | [↗][7] |
+| it is necessary | bisögna *phr.* | bisogna | Rögn |  | [↗][26] |
+| it is raining | al piöf *phr.* | piove | Rögn |  | [↗][7] |
+| it lacks salt | fatt/fatta *adj.* | manca di sale | Basso Ceresio | also: manca da saa | [↗][18] |
+| Italian | italian / itaglian (italiana) *adj.*<br>taglian/tagliana † *adj.* | italiano<br>italiano | Rögn<br>Rögn |  | [↗][16]<br>[↗][16] |
+| Italy | Italia *prop. n.* | Italia | Rögn |  | [↗][26] |
+| jacket | giaca *n. f., pl. giacc*<br>giübot *n. m., pl. giübot* | giacca<br>giubbotto | Rögn<br>Rögn |  | [↗][23]<br>[↗][31] |
+| jam | cunfitüra *n. f., pl. cunfitür* | marmellata | Rögn |  | [↗][23] |
+| January | genar *n. m., pl. genar*<br>génée *n. m., pl. génée* | gennaio<br>gennaio | Rögn<br>Rögn |  | [↗][5]<br>[↗][13] |
+| jay | sgagia *n. f., pl. sgac* | ghiandaia | Rögn |  | [↗][5] |
+| jewel | giuiel *n. m., pl. giuiel* | gioiello | Rögn |  | [↗][43] |
+| jog | cursèta *n. f., pl. cursèt* | corsetta | Rögn |  | [↗][23] |
+| to join | met insema *v. (meti insema, metüü †)* | unire | Rögn | met + insema ‘together’ (Latin IN SIMUL): join. It conjugates like met. † | [↗][2] |
+| joke | scherz *n. m., pl. scherz* | scherzo | Rögn |  | [↗][44] |
+| to joke | scherzà † *v. (scherzi †, scherzaa)* | scherzare | Rögn |  | [↗][44] |
+| journalist | giornalista *n. m., pl. giornalista* | giornalista | Rögn |  | [↗][23] |
+| journey | viagg *n. m., pl. viagg* | viaggio | Rögn |  | [↗][26] |
+| joy | gioia *n. f., pl. gioi* | gioia | Rögn |  | [↗][36] |
+| to judge | giüdicà *v. (giüdichi †, giüdicaa †)* | giudicare | Rögn |  | [↗][38] |
+| juice | giüs *n. m., pl. giüs* | succo | Rögn |  | [↗][43] |
+| July | lüi *n. m., pl. lüi* | luglio | Rögn |  | [↗][5] |
+| jump | salt *n. m., pl. salt* | salto | Rögn |  | [↗][39] |
+| to jump | saltà *v. (salti †, saltaa)* | saltare | Rögn |  | [↗][11] |
+| jumper | pulover *n. m., pl. pulover* | pullover | Rögn |  | [↗][23] |
+| June | giügn *n. m., pl. giügn* | giugno | Rögn |  | [↗][5] |
+| junk | strafüsari *n. m., pl. strafüsari* | cianfrusaglie | Rögn |  | [↗][11] |
+| just | giüsst/giüssta † *adj.*<br>pena *adv.*<br>propi / propri *adv.* | giusto<br>appena<br>proprio | Rögn<br>Rögn<br>Rögn |  | [↗][38]<br>[↗][46]<br>[↗][9] |
+| justice | giüsctizia / giüstizia *n. f., pl. giüsctizi* | giustizia | Rögn |  | [↗][38] |
+| to keep | manté / mantégnì *v. (manti †, mantüü †)* | mantenere | Rögn |  | [↗][13] |
+| to keep on | sità † *v. (a siti, sitaa †)* | continuare | Rögn |  | [↗][44] |
+| key | ciaf *n. f., pl. ciaf* | chiave | Rögn |  | [↗][26] |
+| kid | cavrett *n. m., pl. cavritt* | capretto | Rögn |  | [↗][5] |
+| kids | fiöö *n. m., pl. fiöö* | ragazzi | Basso Ceresio | also: bagaj | [↗][18] |
+| to kill | mazzà *v. (mazi / copi, mazzaa †)* | uccidere | Rögn | From mazza ‘club’ (Latin *MATTEA): ‘kill with a club’, like Italian ammazzare. The lessons also have copà. † | [↗][32] |
+| kind | benign †/benigna *adj.*<br>gentil/gentila *adj.*<br>sort *n. f., pl. sort*<br>tipo *n. m., pl. tipi* | benigno<br>gentile<br>sorte<br>tipo | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: rübesctic (scortese) | [↗][38]<br>[↗][42]<br>[↗][38]<br>[↗][24] |
+| kindly | gentilment *adv.* | gentilmente | Rögn |  | [↗][20] |
+| kingdom | regno *n. m., pl. regni* | regno | Rögn |  | [↗][39] |
+| to kiss | basà † *v. (basi †, basaa)* | baciare | Rögn |  | [↗][43] |
+| kiss | basin *n. m., pl. basin* | bacio | Rögn |  | [↗][13] |
+| kitten | gatin *n. m., pl. gatin* | gattino | Rögn |  | [↗][43] |
+| kitty | minin *n. m., pl. minin* | gattino, micio | Rögn |  | [↗][10] |
+| knee | ginöcc (genöcc) *n. m., pl. ginöcc* | ginocchio | Rögn |  | [↗][3] |
+| knee pain | maa da ginöcc *n. m., pl. maa da ginöcc* | male al ginocchio | Rögn |  | [↗][12] |
+| knife | curtel *n. m., pl. curtei* | coltello | Rögn |  | [↗][4] |
+| knight | cavalièr *n. m., pl. cavalièr* | cavaliere | Rögn |  | [↗][38] |
+| to know | cugnoss / cugnöss / cunoss *v. (cugnossi †, cugnusüü)*<br>savé *v. (so, savüü †)* | conoscere<br>sapere | Rögn<br>Rögn | From Latin SAPERE ‘taste, be wise’; the -p- became -v-. The forms so, ta set, la sa are short like Italian so, sa. † | [↗][23]<br>[↗][16] |
+| label | etichetta † *n. f., pl. etichett* | etichetta | Rögn |  | [↗][43] |
+| labourer | magütt *n. m., pl. magütt* | manovale | Basso Ceresio | also: manual | [↗][18] |
+| laden | caric †/carica *adj.* | carico | Rögn |  | [↗][36] |
+| lady | dama † *n. f., pl. dam*<br>sciura *n. f., pl. sciur* | dama<br>signora, ricca | Rögn<br>Rögn |  | [↗][13]<br>[↗][13] |
+| lake | laag *n. m., pl. laag*<br>lag *n. m., pl. lag* | lago<br>lago | Rögn<br>Rögn |  | [↗][41]<br>[↗][43] |
+| lamb | agnell *n. m., pl. agnei*<br>barin *n. m., pl. barin* | agnello<br>agnello | Rögn<br>Rögn |  | [↗][5]<br>[↗][5] |
+| lamp | lampada *n. f., pl. lampad*<br>lùm *n. m., pl. lùm* | lampada<br>lume | Rögn<br>Rögn |  | [↗][4]<br>[↗][13] |
+| landscape | paesagg *n. m., pl. paesagg* | paesaggio | Rögn |  | [↗][15] |
+| language | lingua *n. f., pl. lingu* | lingua | Rögn |  | [↗][13] |
+| larch | laras *n. m., pl. laras* | larice | Rögn |  | [↗][12] |
+| large | grant/granda *adj.* | grande | Rögn | contrario: picul / pinin (piccolo) | [↗][42] |
+| larger | magiur / magior (magiura †) *adj.* | maggiore | Rögn |  | [↗][44] |
+| lasagna | lasagna † *n. f., pl. lasagn* | lasagna | Rögn |  | [↗][43] |
+| to last | dürà *v. (düri †, düraa †)* | durare | Rögn |  | [↗][44] |
+| last | ültim/ültima *adj.* | ultimo | Rögn |  | [↗][26] |
+| late | tardi *adv.* | tardi | Rögn |  | [↗][26] |
+| laugh | ghignada † *n. f., pl. ghignaad*<br>ridüda *n. f., pl. ridüd* | risata<br>risata | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| to laugh | rid *v. (ridi †, ridüü)* | ridere | Rögn |  | [↗][43] |
+| laundry basket | cèsta di pagn *n. f., pl. cèst di pagn* | cesta dei panni | Rögn |  | [↗][4] |
+| Laveggio | Lavegg *prop. n.* | Laveggio | Rögn |  | [↗][15] |
+| lavender | lavanda *n. f., pl. lavand* | lavanda | Rögn |  | [↗][43] |
+| law | legg *n. f., pl. legg* | legge | Rögn |  | [↗][37] |
+| laws | lécc *n. f., pl. lécc* | leggi | Rögn |  | [↗][46] |
+| lawyer | avucat *n. m., pl. avucat* | avvocato | Rögn |  | [↗][7] |
+| lazy | pigru/pigra *adj.* | pigro | Rögn |  | [↗][40] |
+| to lead | menà *v. (meni, menaa †)* | condurre | Rögn | From Latin MINARE ‘drive (cattle)’; like Italian menare it means both lead and hit (see picà). † | [↗][16] |
+| to lean | pugià † *v. (pugi †, pugiaa †)* | appoggiare | Rögn |  | [↗][43] |
+| leap | bisèst/bisèsta † *adj.* | bisestile | Rögn |  | [↗][13] |
+| leap year | an bisesct *n. m., pl. an bisesct* | anno bisestile | Rögn |  | [↗][7] |
+| to learn | imparà *v. (impari †, imparaa)* | imparare | Rögn |  | [↗][28] |
+| leather | curam *n. m., pl. curam* | cuoio | Rögn |  | [↗][3] |
+| to leave | lasà *v. (lasi †, lasaa)*<br>partì *v. (partisi †, partii)*<br>piantà † *v. (pianti †, piantaa)* | lasciare<br>partire<br>piantare | Rögn<br>Rögn<br>Rögn | From Latin PARTIRE ‘divide’, then ‘part, leave’. † | [↗][43]<br>[↗][16]<br>[↗][38] |
+| leek | por *n. m., pl. por* | porro | Rögn |  | [↗][3] |
+| left | sinisctra *n. f., pl. sinisctri* | sinistra | Rögn |  | [↗][23] |
+| leg | gamba *n. f., pl. gamb* | gamba | Rögn |  | [↗][33] |
+| legal | legal/legala † *adj.* | legale | Rögn | contrario: illegal (illegale) | [↗][42] |
+| legs | gamb *n. f., pl. gamb* | gambe | Rögn |  | [↗][3] |
+| leisure | scvag *n. m., pl. scvag* | svago | Rögn |  | [↗][15] |
+| lemon | limon *n. m., pl. limon* | limone | Rögn |  | [↗][20] |
+| lemonade | limunada *n. f., pl. limunad* | limonata | Rögn |  | [↗][20] |
+| Lent | Quarescma *n. f., pl. Quarescm* | Quaresima | Rögn |  | [↗][7] |
+| less | men *adv.* | meno | Rögn |  | [↗][9] |
+| lesson | leziun *n. f., pl. leziun* | lezione | Rögn |  | [↗][27] |
+| to let | lasà *v. (lasi †, lasaa)* | lasciare | Rögn |  | [↗][43] |
+| letter | letra *n. f., pl. letri*<br>lettra *n. f., pl. lettri* | lettera<br>lettera | Rögn<br>Rögn |  | [↗][23]<br>[↗][23] |
+| level | in pian *adv.*<br>livel *n. m., pl. livei*<br>quota *n. f., pl. quot* | pianeggiante<br>livello<br>quota | Rögn<br>Rögn<br>Rögn | contrario: ripid / in pee (ripido) | [↗][42]<br>[↗][20]<br>[↗][44] |
+| library | biblioteca *n. f., pl. bibliotecc* | biblioteca | Rögn |  | [↗][23] |
+| lid | büsciöön *n. m., pl. büsciöön* | tappo-coperchio | Basso Ceresio | also: tapp-cuverc | [↗][18] |
+| lie | busia † *n. f., pl. busii* | bugia | Rögn |  | [↗][13] |
+| life | vita *n. f., pl. vit* | vita | Rögn |  | [↗][13] |
+| life-saving | salvavita/salvavita † *adj.* | salvavita | Rögn |  | [↗][43] |
+| lift | pasagg *n. m., pl. pasagg*<br>sctrepp *n. m., pl. sctrepp* | passaggio<br>passaggio (in macchina) | Rögn<br>Rögn |  | [↗][26]<br>[↗][26] |
+| to lift | tirà sü *v. (tiri sü †, tiraa sü †)* | alzare | Rögn |  | [↗][46] |
+| light | ciaar/ciaara † *adj.*<br>legèr/legera *adj.*<br>lùm *n. m., pl. lùm*<br>lüs / lüüs *n. f., pl. lüs* | chiaro<br>leggero<br>lume<br>luce | Rögn<br>Rögn<br>Rögn<br>Rögn | contrario: scür (scuro)<br>contrario: pesant (pesante) | [↗][42]<br>[↗][42]<br>[↗][13]<br>[↗][44] |
+| to light | pizzà † *v. (pizzi †, pizzaa)* | accendere | Rögn |  | [↗][44] |
+| light blue | celesct †/celescta *adj.* | celeste | Rögn |  | [↗][23] |
+| to light up | illüminà † *v. (illümini †, illüminaa)*<br>ilüminà † *v. (ilümini †, ilüminada)*<br>pizzass *v. (pizzassi †, pizzassüü †)*<br>risciarà † *v. (risciari †, risciaraa)* | illuminare<br>illuminare<br>accendersi<br>rischiarare | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][44]<br>[↗][44]<br>[↗][44]<br>[↗][39] |
+| lightning | stralüsc *n. m., pl. stralüsc* | fulmine | Rögn |  | [↗][7] |
+| like | cumé / cuma *adv.* | come | Rögn |  | [↗][9] |
+| to like | piasé *v. (piasi †, piasüü †)* | piacere | Rögn |  | [↗][27] |
+| like this | inscì *adv.* | così | Rögn |  | [↗][34] |
+| likewise | altretant *adv.* | altrettanto | Rögn |  | [↗][26] |
+| limbo | limbo *n. m., pl. limbi* | limbo | Rögn |  | [↗][38] |
+| limit | limit *n. m., pl. limit* | limite | Rögn |  | [↗][19] |
+| linen | biancheria *n. f., pl. biancheri* | biancheria | Rögn |  | [↗][20] |
+| lion | leon *n. m., pl. leon*<br>leun *n. m., pl. leun* | leone<br>leone | Rögn<br>Rögn |  | [↗][36]<br>[↗][5] |
+| lips | labri *n. m., pl. labri* | labbra | Rögn |  | [↗][3] |
+| lira | lira † *n. f., pl. lir* | lira | Rögn |  | [↗][9] |
+| list | liscta *n. f., pl. lisct* | lista | Rögn |  | [↗][31] |
+| to listen | scoltà o scultà *v. (scolti /sculti(?) / i scolti, scultaa †)* | ascoltare | Rögn | From Latin AUSCULTARE, with the first vowel lost (Italian ascoltare). † | [↗][2] |
+| little | poc / pòch / pooc *adv.* | poco | Rögn |  | [↗][24] |
+| a little | zicch / zica *n. m., pl. zicch* | un po’ | Rögn |  | [↗][28] |
+| little animal | besctin *n. m., pl. besctin*<br>besctiöö † *n. m., pl. besctiöö* | animaletto<br>animaletto | Rögn<br>Rögn |  | [↗][39]<br>[↗][39] |
+| little bag | sachetin *n. m., pl. sachetin* | sacchettino | Rögn |  | [↗][43] |
+| little bit | pézzétt *n. m., pl. pézzétt* | pezzetto | Rögn |  | [↗][28] |
+| little dog | cagnèta *n. f., pl. cagnèt* | cagnetta | Rögn |  | [↗][23] |
+| little girl | tusanell *n. f., pl. tusanell*<br>tuseta *n. f., pl. tusett* | femminuccia<br>ragazzina | Rögn<br>Rögn |  | [↗][19]<br>[↗][39] |
+| little head | crapin *n. m., pl. crapin* | testolina |  |  | [↗][25] |
+| little man | umétt *n. m., pl. umétt* | ometto | Rögn |  | [↗][13] |
+| little note | fuieet *n. m., pl. fuieit* | bigliettino | Rögn |  | [↗][46] |
+| little owl | scigueta *n. f., pl. sciguett* | civetta | Rögn |  | [↗][5] |
+| little restaurant | riscturantin *n. m., pl. riscturantin* | ristorantino | Rögn |  | [↗][40] |
+| a little something | quaicusurina *pron.* | qualcosina | Rögn |  | [↗][12] |
+| little street | sctradina † *n. f., pl. sctradin* | stradina | Rögn |  | [↗][44] |
+| little toe | didin *n. m., pl. didin* | ditino (del piede) | Rögn |  | [↗][20] |
+| little vice | viziett *n. m., pl. viziitt* | vizietto | Rögn |  | [↗][13] |
+| to live | vif *v. (vivi †, visüü)* | vivere | Rögn | From Latin VIVERE; the final -v becomes -f (la vif, but vivum). † | [↗][16] |
+| lively | vivace/vivace † *adj.* | vivace | Rögn | same word in Italian and dialect, so the parser skipped it; contrario: apatic (apatico) | [↗][42] |
+| liver | fidic *n. m., pl. fidic*<br>fidig *n. m., pl. fidig* | fegato<br>fegato | Rögn<br>Rögn |  | [↗][3]<br>[↗][33] |
+| lizard | lüserta *n. f., pl. lüsert* | lucertola | Rögn |  | [↗][5] |
+| loaf | mica *n. f., pl. micc*<br>pagnota *n. f., pl. pagnot* | pagnotta †<br>pagnotta † | Rögn<br>Rögn |  | [↗][6]<br>[↗][6] |
+| loan | presctit *n. m., pl. presctit* | prestito | Rögn |  | [↗][20] |
+| local | lucal/lucala † *adj.*<br>nusctran/nusctrana † *adj.* | locale<br>nostrano | Rögn<br>Rögn | contrario: glubal (globale) | [↗][42]<br>[↗][27] |
+| location | übicaziun *n. f., pl. übicaziun* | ubicazione | Rögn |  | [↗][34] |
+| loft | sulee *n. m., pl. sulee* | solaio | Basso Ceresio | also: tebiaa | [↗][18] |
+| Lombard | lumbard/lumbarda † *adj.* | lombardo | Rögn |  | [↗][36] |
+| London | Lundra *prop. n.* | Londra | Rögn |  | [↗][23] |
+| long | lung/lunga *adj.* | lungo | Rögn | contrario: cürt (corto) | [↗][42] |
+| to long for | bramà *v. (brami †, bramaa †)* | bramare | Rögn | Like Italian bramare, of Germanic origin. † | [↗][32] |
+| look | aria *n. f., pl. ari* | aria | Rögn |  | [↗][19] |
+| to look | vardà *v. (vardi †, vardaa †)* | guardare | Rögn |  | [↗][44] |
+| to look at | guardà *v. (guardi, guardaa)* | guardare | Rögn | Of Germanic origin (*wardōn ‘keep watch’), like Italian guardare, French garder and English ward. † | [↗][2] |
+| to look at each other | guardas *v. (ma sa guardi †, guardaa)* | guardarsi | Rögn | The reflexive of guardà (guardà + sa), like Italian guardarsi: look at oneself, or look at each other (Quand guardass in di öcc…, San Martin). It conjugates like guardà and lavas. † | [↗][46] |
+| to look at oneself | guardas *v. (ma sa guardi †, guardaa)* | guardarsi | Rögn | The reflexive of guardà (guardà + sa), like Italian guardarsi: look at oneself, or look at each other (Quand guardass in di öcc…, San Martin). It conjugates like guardà and lavas. † | [↗][46] |
+| to look for | cercà *v. (cerchi, cercaa †)* | cercare | Rögn | From Late Latin CIRCARE ‘go around’, from CIRCA. † | [↗][2] |
+| lord | signur / Signor *n. m., pl. signur* | signore | Rögn |  | [↗][13] |
+| lorry driver | camiuniscta *n. m., pl. camiuniscta* | camionista | Rögn |  | [↗][19] |
+| to lose | perd *v. (perdi †, perdüü †)* | perdere | Rögn |  | [↗][13] |
+| to lose out | rimett *v. (rimetti †, rimettüü †)* | rimettere | Rögn |  | [↗][19] |
+| to lose weight | dimagrì *v. (dimagri †, dimagrii †)* | dimagrire | Rögn |  | [↗][20] |
+| a lot | moltu / multo / multu *adv.*<br>sac *n. m., pl. sac*<br>tant *adv.* | molto<br>sacco<br>tanto | Rögn<br>Rögn<br>Rögn |  | [↗][31]<br>[↗][33]<br>[↗][13] |
+| lot | scfraca *n. f., pl. scfracc* | sacco, gran quantità | Rögn |  | [↗][20] |
+| louse | piöcc *n. m., pl. piöcc* | pidocchio | Rögn |  | [↗][5] |
+| lout | vilan *n. m., pl. vilan* | villano | Rögn |  | [↗][13] |
+| to love | amà *v. (ami †, amaa)* | amare | Rögn |  | [↗][13] |
+| love | amur *n. m., pl. amur* | amore | Rögn |  | [↗][13] |
+| to love each other | vöras ben *v. (ma sa vöri ben †, vurüü †)* | amarsi | Rögn | vöré + sa + ben: love each other (Italian volersi bene). It conjugates like vöré. † | [↗][32] |
+| lover | amante *n. m., pl. amante* | amante | Rögn |  | [↗][38] |
+| low | bass/basa *adj.* | basso | Rögn | contrario: alt (alto) | [↗][42] |
+| to lower | scbasà † *v. (scbasi †, scbasaa)* | abbassare | Rögn |  | [↗][44] |
+| loyal | leal/leala † *adj.* | leale | Rögn | contrario: scleal / mia leal (sleale) | [↗][42] |
+| luck | fortuna *n. f., pl. fortun*<br>furtüna *n. f., pl. furtün* | fortuna<br>fortuna | Rögn<br>Rögn |  | [↗][43]<br>[↗][20] |
+| lucky | beat †/béata *adj.*<br>furtünaa/furtünada *adj.* | beato<br>fortunato | Rögn<br>Rögn |  | [↗][13]<br>[↗][29] |
+| Lugano | Lügan *prop. n.* | Lugano | Rögn |  | [↗][27] |
+| lukewarm | tevid/tevida † *adj.* | tiepido | Rögn |  | [↗][7] |
+| lunch | discnaa *n. m., pl. discnaa* | pranzo | Rögn |  | [↗][7] |
+| luxury | lüsu *n. m., pl. lüsi* | lusso | Rögn |  | [↗][39] |
+| lying | busard/busarda † *adj.* | bugiardo | Rögn |  | [↗][36] |
+| machinery | machinari *n. m., pl. machinari* | macchinario | Rögn |  | [↗][31] |
+| magic | magic †/magica *adj.* | magico | Rögn |  | [↗][44] |
+| magnet | calamita † *n. f., pl. calamit* | calamita | Rögn |  | [↗][44] |
+| magnetic | magnetic/magnetica † *adj.* | magnetico | Rögn |  | [↗][44] |
+| magnificent | magnific/magnifica *adj.* | magnifico | Rögn |  | [↗][44] |
+| maid | serva *n. f., pl. serv* | serva | Rögn |  | [↗][24] |
+| to maintain | manté / mantégnì *v. (manti †, mantüü †)* | mantenere | Rögn |  | [↗][13] |
+| to make | fà / fa *v. (fò, fai)*<br>rend † *v. (rendi †, rendüü †)* | fare<br>rendere | Rögn<br>Rögn | From Latin FACERE, shortened like Italian fare, fo. Like dà, stà and na it has short forms (fò, ta fé) and a participle in -i (fai). † | [↗][1]<br>[↗][40] |
+| to make a mess | pastrügnà *v. (pastrügni, pastrügnaa †)* | pasticciare | Rögn |  | [↗][2] |
+| to make a mistake | sbagliaa *v. (sbagli †, sbagliaa)* | sbagliare | Basso Ceresio | also: ratà | [↗][18] |
+| to make fall in love | inamurà *v. (inamuri †, inamuraa †)* | innamorare | Rögn |  | [↗][44] |
+| to make oneself comfortable | comudass † *v. (comudassi †, comudassüü †)* | accomodarsi | Rögn |  | [↗][22] |
+| male | masct *n. m., pl. masct* | maschio | Rögn |  | [↗][19] |
+| to manage | riess † *v. (ga riesi / riessi, riüsii)* | riuscire | Rögn |  | [↗][20] |
+| mandarin tree | mandarin *n. m., pl. mandarin* | mandarino | Rögn |  | [↗][12] |
+| mandarins | portüghai *n. m., pl. portüghai* | mandarini | Basso Ceresio | also: mandarin | [↗][18] |
+| manner | manèra *n. f., pl. manèr*<br>mudalità *n. f., pl. mudalità* | maniera, modo<br>modalità | Rögn<br>Rögn |  | [↗][34]<br>[↗][46] |
+| Mantuan | mantuvan / mantovana (mantuvana †) *adj.* | mantovano | Rögn |  | [↗][36] |
+| manual | manuel/manuela *adj.* | manuale | Rögn |  | [↗][46] |
+| many | tanti *pron.* | tanti | Rögn |  | [↗][28] |
+| map | cartina *n. f., pl. cartin* | cartina, mappa | Rögn |  | [↗][43] |
+| marble | marmu *n. m., pl. marmi* | marmo | Rögn |  | [↗][9] |
+| March | marz *n. m., pl. marz* | marzo | Rögn |  | [↗][5] |
+| mare | cavala *n. f., pl. cavall; m. caval* | cavalla | Rögn |  | [↗][5] |
+| market | mercaa *n. m., pl. mercaa* | mercato | Rögn |  | [↗][40] |
+| marmot | varoza *n. f., pl. varoz* | marmotta | Rögn |  | [↗][41] |
+| to marry | maridà *v. (maridi †, maridaa †)*<br>scpusà † *v. (scpusi †, scpusaa)* | maritare, sposare<br>sposare | Rögn<br>Rögn |  | [↗][13]<br>[↗][39] |
+| mass | mésa *n. f., pl. més* | messa | Rögn |  | [↗][11] |
+| master | padron *n. m., pl. padron*<br>padrun *n. m., pl. padrun* | padrone<br>padrone | Rögn<br>Rögn |  | [↗][8]<br>[↗][19] |
+| matches | fiamífar *n. m., pl. fiamífar* | fiammiferi | Basso Ceresio | also: Zufranei | [↗][18] |
+| mate | soci *n. m., pl. soci* | amico, compagno | Rögn |  | [↗][27] |
+| maternal | maternu/materna † *adj.* | materno | Rögn |  | [↗][13] |
+| mathematics | matematica *n. f., pl. matematicc* | matematica | Rögn |  | [↗][27] |
+| matter | facenda *n. f., pl. facend*<br>quesctiun *n. f., pl. quesctiun* | faccenda, vicenda<br>questione | Rögn<br>Rögn |  | [↗][34]<br>[↗][34] |
+| mattress | materazz *n. m., pl. materazz* | materasso | Rögn |  | [↗][4] |
+| May | magg *n. m., pl. magg* | maggio | Rögn |  | [↗][5] |
+| maybe | magari *adv.* | magari | Rögn |  | [↗][27] |
+| mayor | sindic *n. m., pl. sindic* | sindaco | Rögn |  | [↗][7] |
+| meaning | sens / senso / sensu *n. m., pl. sens*<br>significaa *n. m., pl. significaa* | senso<br>significato | Rögn<br>Rögn |  | [↗][20]<br>[↗][24] |
+| meanwhile | intant *adv.* | intanto | Rögn |  | [↗][32] |
+| measure | misüra *n. f., pl. misür* | misura | Rögn |  | [↗][13] |
+| meat | carn *n. f., pl. carn* | carne | Rögn |  | [↗][33] |
+| medicine | médésina † *n. f., pl. médésin* | medicina | Rögn |  | [↗][13] |
+| medium | medi †/media *adj.* | medio | Rögn |  | [↗][27] |
+| to meet | cugnoss / cugnöss / cunoss *v. (cugnossi †, cugnusüü)*<br>incuntrà † *v. (incuntri †, incuntráa)* | conoscere<br>incontrare | Rögn<br>Rögn |  | [↗][23]<br>[↗][28] |
+| meeting | sedüda *n. f., pl. sedüd* | seduta | Rögn |  | [↗][34] |
+| meeting place | ritröv *n. m., pl. ritröv* | ritrovo | Rögn |  | [↗][27] |
+| melodramatic | meludrammatic †/meludrammatica *adj.* | melodrammatico | Rögn |  | [↗][43] |
+| melody | melodia *n. f., pl. melodi* | melodia | Rögn |  | [↗][44] |
+| memory | memoria *n. f., pl. memori*<br>regord *n. m., pl. regord* | memoria<br>ricordo | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| Mendrisio | Mendris *prop. n.* | Mendrisio | Rögn |  | [↗][23] |
+| Mendrisiotto | Mendrisiott *prop. n.* | Mendrisiotto | Rögn |  | [↗][15] |
+| menu | menù *n. m., pl. menù* | menù | Rögn |  | [↗][27] |
+| merciful | pietuus/pietuusa † *adj.* | pietoso | Rögn |  | [↗][19] |
+| mercy | misericordia *n. f., pl. misericordi* | misericordia | Rögn |  | [↗][38] |
+| merit | merit *n. m., pl. merit* | merito | Rögn |  | [↗][38] |
+| mess | paciüg *n. m., pl. paciüg*<br>pastrügn *n. m., pl. pastrügn* | pasticcio<br>pasticcio | Rögn<br>Rögn |  | [↗][11]<br>[↗][13] |
+| message | mesagg *n. m., pl. mesagg* | messaggio | Rögn |  | [↗][26] |
+| to miaow | mögnà † *v. (mögni †, mögnaa †)* | miagolare | Rögn |  | [↗][13] |
+| miaow | mugnada *n. f., pl. mugnad* | miagolata | Rögn |  | [↗][43] |
+| midday | mescdì *n. m., pl. mescdì* | mezzogiorno | Rögn |  | [↗][7] |
+| middle | mezz *n. m., pl. mezz* | mezzo | Rögn |  | [↗][29] |
+| midnight | mezzanocc *n. f., pl. mezzanocc* | mezzanotte | Rögn |  | [↗][7] |
+| midwife | cumãa *n. f., pl. cumã* | levatrice | Basso Ceresio |  | [↗][18] |
+| Milan | Milan *prop. n.* | Milano | Rögn |  | [↗][26] |
+| milk | lacc / latt *n. m., pl. lacc* | latte | Rögn |  | [↗][26] |
+| million | miliun / milion *n. m., pl. miliun* | milione | Rögn |  | [↗][20] |
+| mind | animo *n. m., pl. animi*<br>ment *n. f., pl. ment* | animo<br>mente | Rögn<br>Rögn |  | [↗][35]<br>[↗][40] |
+| minute | minüt *n. m., pl. minüt* | minuto | Rögn |  | [↗][26] |
+| miracle | miracul *n. m., pl. miracui* | miracolo | Rögn |  | [↗][20] |
+| mirror | specc *n. m., pl. specc* | specchio | Rögn |  | [↗][4] |
+| miser | tacagn *n. m., pl. tacagn* | tirchio | Rögn |  | [↗][11] |
+| miserable | gram/grama † *adj.*<br>miserabil †/miserabila *adj.* | gramo<br>miserabile | Rögn<br>Rögn |  | [↗][9]<br>[↗][38] |
+| to miss | mancà *v. (manchi †, mancaa †)* | mancare | Rögn |  | [↗][26] |
+| mistake | errur *n. m., pl. errur*<br>scbagli *n. m., pl. scbagli* | errore<br>sbaglio, errore | Rögn<br>Rögn |  | [↗][20]<br>[↗][44] |
+| to mix | miscià † *v. (misci †, misciaa †)*<br>trüsà / rügà *v. (rüghi/trüsi, trüsaa †)*<br>trüsà o rügà *v. (rüghi/trüsi †, trüsaa †)* | mischiare<br>mescolare<br>mescolare | Rögn<br>Rögn<br>Rögn |  | [↗][38]<br>[↗][2]<br>[↗][2] |
+| mobile phone | natel *n. m., pl. natei* | cellulare | Rögn |  | [↗][26] |
+| mode | mudalità *n. f., pl. mudalità* | modalità | Rögn |  | [↗][46] |
+| model | mudell *n. m., pl. mudei* | modello | Rögn |  | [↗][44] |
+| modern | muderno/muderno † *adj.*<br>mudernu/muderna *adj.* | moderno<br>moderno | Rögn<br>Rögn | contrario: vecc (antico) | [↗][19]<br>[↗][42] |
+| moka coffee pot | cafetèra *n. f., pl. cafetèr* | Caffettiera Moka | Rögn |  | [↗][4] |
+| mole | trapüscee *n. m., pl. trapüscee* | talpa | Rögn |  | [↗][5] |
+| mom | mama *n. f., pl. mam* | mamma | Rögn |  | [↗][13] |
+| moment | atim *n. m., pl. atim*<br>boff *n. m., pl. boff*<br>moment *n. m., pl. moment*<br>mument *n. m., pl. mument* | attimo, istante<br>soffio, attimo<br>momento<br>momento | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][44]<br>[↗][10]<br>[↗][20]<br>[↗][24] |
+| Monday | lünedi / lünedì *n. m., pl. lünedi* | lunedì | Rögn |  | [↗][5] |
+| money | danee *n. m., pl. danee* | soldi, denaro | Rögn |  | [↗][13] |
+| monkey | scimmia *n. f., pl. scimmi* | scimmia | Rögn |  | [↗][10] |
+| month | mees *n. m., pl. mees*<br>mès *n. m., pl. mès* | mese<br>mese | Rögn<br>Rögn |  | [↗][44]<br>[↗][7] |
+| monument | monument *n. m., pl. monument*<br>munüment *n. m., pl. munüment* | monumento<br>monumento | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| moon | lüna *n. f., pl. lün* | luna | Rögn |  | [↗][43] |
+| more | piü *adv.*<br>püsee / püssee *adv.* | più<br>più | Rögn<br>Rögn |  | [↗][13]<br>[↗][10] |
+| moreover | e pö *adv.* | inoltre |  |  | [↗][45] |
+| morning | matina *n. f., pl. matin* | mattino | Rögn |  | [↗][7] |
+| mother | mamm / mam *n. f., pl. mamm* | madre | Rögn |  | [↗][3] |
+| mother-in-law | sösara *n. f., pl. sösar; m. sösar*<br>sösura *n. f., pl. sösar; m. sösar* | suocera<br>suocera | Rögn<br>Rögn |  | [↗][3]<br>[↗][14] |
+| Mother’s Day | Festa dala Mamm *n. f., pl. Fest dala Mamm* | Festa della Mamma | Rögn |  | [↗][7] |
+| motionless | immobil/immobila † *adj.* | immobile | Rögn |  | [↗][44] |
+| motorbike | moto *n. f., pl. moto* | moto | Rögn |  | [↗][26] |
+| mould | müfa *n. f., pl. müf* | muffa | Rögn |  | [↗][13] |
+| mountain | munt *n. m., pl. munt*<br>muntagna *n. f., pl. muntagn* | monte<br>montagna | Rögn<br>Rögn |  | [↗][36]<br>[↗][23] |
+| mountain hut | baita *n. f., pl. bait* | baita, rifugio | Rögn |  | [↗][41] |
+| mouse | rat *n. m., pl. rat*<br>ratt *n. m., pl. ratt* | topo<br>topo | Rögn<br>Rögn |  | [↗][5]<br>[↗][10] |
+| moustache | barbiis / barbis *n. m., pl. barbiis* | baffi | Rögn |  | [↗][3] |
+| mouth | boca *n. f., pl. boc*<br>foce *n. f., pl. foce* | bocca<br>foce | Rögn<br>Rögn |  | [↗][3]<br>[↗][15] |
+| to move | möf *v. (mövi, mövüü †)*<br>mövas *v. (ma sa mövi †, mövüü †)* | muovere<br>muoversi | Rögn<br>Rögn | From Latin MOVERE: the stressed short O becomes ö, the final -v becomes -f (möf, but mövi). †<br>The reflexive of möf (möv- + sa). † | [↗][2]<br>[↗][32] |
+| move | mossa † *n. f., pl. moss*<br>trascloc *n. m., pl. trascloc* | mossa<br>trasloco | Rögn<br>Rögn |  | [↗][39]<br>[↗][26] |
+| much | parecch *adv.* | parecchio |  |  | [↗][45] |
+| much worse | ammò peg *adv.* | molto peggio | Rögn |  | [↗][46] |
+| muggy | sòfich/sòfica † *adj.* | afoso | Rögn |  | [↗][10] |
+| mule | mül *n. m., pl. müi; f. müla*<br>mull *n. m., pl. mui* | mulo<br>mulo | Rögn<br>Rögn |  | [↗][5]<br>[↗][10] |
+| municipal | cumünal/cumünala † *adj.* | comunale | Rögn |  | [↗][34] |
+| municipality | comün / cumün *n. m., pl. comün* | comune | Rögn |  | [↗][34] |
+| to murmur | murmurà † *v. (murmuri †, murmuraa †)* | mormorare | Rögn |  | [↗][43] |
+| museum | museo *n. m., pl. museo* | museo | Rögn |  | [↗][44] |
+| mushroom | func *n. m., pl. func*<br>fung † *n. m., pl. funcc* | fungo<br>fungo | Rögn<br>Rögn |  | [↗][3]<br>[↗][43] |
+| music | müsica *n. f., pl. müsicc* | musica | Rögn |  | [↗][26] |
+| musician | müsiciscta † *n. m., pl. müsiciscti* | musicista | Rögn |  | [↗][44] |
+| my | mè *pron.* | mio, mia | Rögn |  | [↗][44] |
+| my week | mia setimana *n. f., pl. mi setiman* | mia settimana | Rögn |  | [↗][23] |
+| mysterious | miscterius/miscteriusa † *adj.* | misterioso | Rögn |  | [↗][43] |
+| nail | cioo *n. m., pl. cioo*<br>ungia *n. f., pl. uncc* | chiodo<br>unghia | Rögn<br>Rögn |  | [↗][11]<br>[↗][3] |
+| naked | biòtt/biòtta † *adj.* | nudo | Rögn |  | [↗][9] |
+| name | nom *n. m., pl. nom* | nome | Rögn |  | [↗][34] |
+| to name | nominà *v. (nomini †, nominaa †)* | nominare | Rögn | From Latin NOMINARE, from NOMEN ‘name’. † | [↗][32] |
+| nap | sögnett *n. m., pl. sögnitt* | sonnellino | Rögn |  | [↗][26] |
+| nape | coll *n. m., pl. coi* | collo-nuca | Basso Ceresio | also: cupin | [↗][18] |
+| napkin | tuaiöö (mantin) *n. m., pl. tuaiöö* | tovagliolo | Rögn |  | [↗][4] |
+| narrow | sctrecc/sctrecia † *adj.* | stretto | Rögn | contrario: larg (largo) | [↗][42] |
+| nasty | catif/cativa *adj.* | cattivo | Rögn | contrario: buon (buono) | [↗][42] |
+| nasty person | ambrotula *n. f., pl. ambrotul* | verme, persona cattiva | Rögn |  | [↗][33] |
+| nation | naziun / nazion *n. f., pl. naziun* | nazione | Rögn |  | [↗][19] |
+| national holiday | fescta naziunal (1° agosto) *n. f., pl. fesct naziunal* | festa nazionale | Rögn |  | [↗][7] |
+| natural | natüral/natürala † *adj.* | naturale | Rögn | contrario: artificial (artificiale) | [↗][42] |
+| naturally | natüralment *adv.* | naturalmente | Rögn |  | [↗][44] |
+| nature | natüra *n. f., pl. natür* | natura | Rögn |  | [↗][31] |
+| nearness | prossimità *n. f., pl. prossimità* | prossimità | Rögn |  | [↗][15] |
+| necessary | necesari/necesaria † *adj.*<br>necessari/necessaria † *adj.* | necessario<br>necessario | Rögn<br>Rögn | contrario: da pü / che cress (superfluo) | [↗][34]<br>[↗][42] |
+| neck | col *n. m., pl. coi* | collo | Rögn |  | [↗][10] |
+| necklace | culana *n. f., pl. culan* | collana | Rögn |  | [↗][23] |
+| need | bisögn *n. m., pl. bisögn*<br>necessità *n. f., pl. necessità* | bisogno<br>necessità | Rögn<br>Rögn |  | [↗][26]<br>[↗][15] |
+| neighbourhood | quartièr *n. m., pl. quartièr* | quartiere | Rögn |  | [↗][44] |
+| neither | né *conj.* | né |  |  | [↗][45] |
+| nephew | neut *n. m., pl. neut; f. neuda* | nipote | Rögn |  | [↗][14] |
+| nephews and nieces | neut *n. m., pl. neut; f. neuda* | nipoti | Rögn |  | [↗][14] |
+| nervous | nervus/nervusa † *adj.* | nervoso | Rögn | contrario: calmu (calmo) | [↗][42] |
+| never | mai *adv.* | mai | Rögn |  | [↗][34] |
+| new | nöf / neuf (növa) *adj.* | nuovo | Rögn | contrario: vecc (vecchio) | [↗][42] |
+| next | prosim †/prosima *adj.*<br>prossim/prossima *adj.* | prossimo<br>prossimo | Rögn<br>Rögn |  | [↗][41]<br>[↗][15] |
+| to nibble | mangiucá *v. (mangiuchi †, mangiucaa †)* | mangiucchiare | Basso Ceresio | also: bucunà | [↗][18] |
+| nice | bell / bel / bèla (bella) *adj.* | bello | Rögn | contrario: brütt (brutto) | [↗][42] |
+| nicked | ciulaa/ciulada † *adj.* | fregato | Rögn |  | [↗][46] |
+| niece | neuda *n. f., pl. neut; m. neut* | nipote | Rögn |  | [↗][14] |
+| night | nocc / nott *n. f., pl. nocc* | notte | Rögn |  | [↗][7] |
+| nightmare | sögnasc *n. m., pl. sögnasc* | incubo |  |  | [↗][45] |
+| nine | növ *num.* | nove | Rögn |  | [↗][1] |
+| nine hundred | nöfcent / növcent *num.* | novecento | Rögn |  | [↗][44] |
+| nineteen | discnöv *num.* | diciannove | Rögn |  | [↗][1] |
+| ninety | nuvanta *num.* | novanta | Rögn |  | [↗][29] |
+| ninja | ninja *n. m., pl. ninja* | ninja | Rögn |  | [↗][43] |
+| ninth | nono *n. m., pl. noni* | un nono |  |  | [↗][45] |
+| no | nessün / nesün / nisün † (nessüna) *adj.* | nessuno | Rögn |  | [↗][19] |
+| no one | nisun *pron.* | nessuno | Rögn |  | [↗][20] |
+| nobody | nisügn *pron.*<br>nisun *pron.* | nessuno<br>nessuno | Rögn<br>Rögn |  | [↗][13]<br>[↗][20] |
+| noise | fracass *n. m., pl. fracass*<br>frecass *n. m., pl. frecass*<br>rumur *n. m., pl. rumur* | fracasso, rumore<br>fracasso<br>rumore | Rögn<br>Rögn<br>Rögn |  | [↗][34]<br>[↗][24]<br>[↗][40] |
+| noisy | rümuros/rümurosa † *adj.* | rumoroso | Rögn | contrario: silenzios (silenzioso) | [↗][42] |
+| none | nessün / nesün / nisün † (nessüna) *adj.* | nessuno | Rögn |  | [↗][19] |
+| normal | nurmal/nurmala † *adj.* | normale | Rögn | contrario: mia nurmal (anormale) | [↗][42] |
+| nose | nas *n. m., pl. nas* | naso | Rögn |  | [↗][3] |
+| nostalgia | nustalgia *n. f., pl. nustalgg* | nostalgia | Rögn |  | [↗][39] |
+| not even | gnanca *adv.*<br>nanca *adv.* | nemmeno<br>neanche | Rögn<br>Rögn |  | [↗][44]<br>[↗][10] |
+| not much | poc / pòch / pooc *adv.* | poco | Rögn |  | [↗][24] |
+| note | apunt † *n. m., pl. apunti*<br>fuiett *n. m., pl. fuiitt*<br>nota *n. f., pl. not* | appunto<br>bigliettino<br>nota | Rögn<br>Rögn<br>Rögn |  | [↗][27]<br>[↗][43]<br>[↗][30] |
+| to note | rilevà † *v. (rilevi †, rilevaa †)* | rilevare | Rögn |  | [↗][34] |
+| nothing | nagot / nagöta / nagott *pron.*<br>nient / niente *pron.* | niente<br>niente | Rögn<br>Rögn |  | [↗][26]<br>[↗][13] |
+| to notice | notà † *v. (noti †, notaa)* | notare | Rögn |  | [↗][20] |
+| November | nuembar *n. m., pl. nuembar* | novembre | Rögn |  | [↗][5] |
+| now | adess / ades / dèss *adv.* | adesso | Rögn |  | [↗][10] |
+| nudist | bala biòtt *n. m., pl. bala biòtt* | nudista |  |  | [↗][45] |
+| nuisance | disagi *n. m., pl. disagi*<br>rögna *n. f., pl. rögn* | disagio<br>rogna | Rögn<br>Rögn |  | [↗][34]<br>[↗][13] |
+| numbers | nümar *n. m., pl. nümar* | numeri | Rögn |  | [↗][1] |
+| nurse | infermèra *n. f., pl. infermèr* | infermiera | Rögn |  | [↗][7] |
+| nut croissant | nuschifer *n. m., pl. nuschifer* | cornetto alle noci † | Rögn |  | [↗][6] |
+| oak | rovra (ruvra-rogora) *n. f., pl. rovri* | quercia | Rögn |  | [↗][12] |
+| to observe | uservà *v. (uservi †, uservaa)* | osservare | Rögn |  | [↗][44] |
+| to obtain | utegnì † *v. (utegni †, utegnüü)* | ottenere | Rögn |  | [↗][34] |
+| obvious | evident/evidenta † *adj.* | evidente | Rögn |  | [↗][34] |
+| obviously | uviament *adv.* | ovviamente | Rögn |  | [↗][20] |
+| occupied | ciapaa/ciapada *adj.*<br>ucüpaa/ucüpada † *adj.* | occupato<br>occupato | Rögn<br>Rögn | contrario: libar (libero) | [↗][42]<br>[↗][42] |
+| October | utobar *n. m., pl. utobar* | ottobre | Rögn |  | [↗][5] |
+| of | da *prep.* | di |  |  | [↗][45] |
+| of course | cert / certu *adv.* | certo | Rögn |  | [↗][26] |
+| of the | dal *prep.*<br>dala *prep.* | del, dal<br>della, dalla | Rögn<br>Rögn |  | [↗][34]<br>[↗][9] |
+| of the Lugano area | luganès/luganèsa † *adj.* | luganese | Rögn |  | [↗][34] |
+| of the sky | dal cell *phr.* | del cielo |  |  | [↗][25] |
+| off on its own | par cünt sò *adv.* | per conto suo |  |  | [↗][25] |
+| to offend | ufend *v. (ufendi †, ufendüü †)* | offendere | Rögn |  | [↗][39] |
+| offer | uferta *n. f., pl. ufert* | offerta | Rögn |  | [↗][26] |
+| to offer | ufrì † *v. (ufrisi, ufèrt)* | offrire | Rögn |  | [↗][27] |
+| official | üficial/üficiala † *adj.* | ufficiale | Rögn |  | [↗][44] |
+| officially | üficialment *adv.* | ufficialmente | Rögn |  | [↗][40] |
+| often | scpess / spes / spess *adv.* | spesso | Rögn |  | [↗][23] |
+| oil | oli *n. m., pl. oli* | olio | Rögn |  | [↗][9] |
+| old | vecc / vec / véce (vegia) *adj.*<br>vecc / vec / véce (vegia) *adj.* | antico<br>vecchio | Rögn<br>Rögn | contrario: mudernu (moderno)<br>contrario: giuin (giovane) | [↗][42]<br>[↗][42] |
+| old fogey | bacücc *n. m., pl. bacücc* | vecchio bacucco | Rögn |  | [↗][9] |
+| olive tree | ulif *n. m., pl. ulif* | ulivo | Rögn |  | [↗][12] |
+| Olympic | ulimpic/ulimpica † *adj.* | olimpico | Rögn |  | [↗][43] |
+| on | indöss *adv.* | addosso | Rögn |  | [↗][13] |
+| on the | süi *prep.*<br>sül *prep.*<br>süla *prep.* | sui, sugli<br>sul<br>sulla | Rögn<br>Rögn<br>Rögn |  | [↗][27]<br>[↗][24]<br>[↗][33] |
+| on the contrary | anzi *adv.* | anzi | Rögn |  | [↗][20] |
+| on the low walls | süi mùritt *phr.* | sui muretti |  |  | [↗][25] |
+| once and for all | definitivament *adv.* | definitivamente | Rögn |  | [↗][34] |
+| one | una<br>vün *num.*<br>vüna *pron.* | una<br>uno<br>una | Rögn<br>Rögn<br>Rögn |  | [↗][34]<br>[↗][1]<br>[↗][9] |
+| one day | dì *n. m., pl. dì* | giorno, |  |  | [↗][25] |
+| onion | scigola *n. f., pl. scigoll* | cipolla | Rögn |  | [↗][3] |
+| only | dumà *adv.*<br>sol †/sola *adj.*<br>ünic †/ünica *adj.* | solo, soltanto<br>solo<br>unico | Rögn<br>Rögn<br>Rögn |  | [↗][34]<br>[↗][19]<br>[↗][28] |
+| opaque | upac/upaca † *adj.* | opaco | Rögn | contrario: trasparent (trasparente) | [↗][42] |
+| open | vèrt/vèrta *adj.* | aperto | Rögn | contrario: seraa (chiuso) | [↗][42] |
+| to open | vert / vèrt *v. (verdi †, verdüü †)* | aprire | Rögn | Probably from Latin APERIRE (participle APERTUM), with the first a- lost. Not to be confused with vert ‘green’, from Latin VIRIDIS. † | [↗][32] |
+| open square | piazzal *n. m., pl. piazzai* | piazzale | Rögn |  | [↗][44] |
+| to open wide | scgranà † *v. (scgrani †, scgranaa)*<br>scpalancà † *v. (scpalanchi †, scpalancaa)*<br>scplalancà † *v. (scplalanchi †, scplalancaa †)* | sgranare<br>spalancare<br>spalancare | Rögn<br>Rögn<br>Rögn |  | [↗][44]<br>[↗][44]<br>[↗][43] |
+| opening | inauguraziun *n. f., pl. inauguraziun* | inaugurazione | Rögn |  | [↗][15] |
+| opinion | parer *n. m., pl. parer*<br>upignun *n. f., pl. upignun* | parere<br>opinione | Rögn<br>Rögn |  | [↗][34]<br>[↗][19] |
+| opportunity | pussibilitá *n. f., pl. pussibilitá* | possibilità | Rögn |  | [↗][28] |
+| to oppose | cuntrasctà *v. (cuntrascti †, cuntrasctaa †)* | contrastare | Rögn |  | [↗][34] |
+| opposite | uposct †/uposcta *adj.* | opposto | Rögn |  | [↗][44] |
+| opposition | cuntrarietà *n. f., pl. cuntrarietà*<br>upusiziun *n. f., pl. upusiziun* | contrarietà<br>opposizione | Rögn<br>Rögn |  | [↗][34]<br>[↗][34] |
+| optimist | otimiscta *n. m., pl. otimiscta* | ottimista | Rögn |  | [↗][20] |
+| optimistic | uttimiscta/uttimiscta † *adj.* | ottimista | Rögn | contrario: pesimiscta (pessimista) | [↗][42] |
+| or | o *conj.* | o |  |  | [↗][45] |
+| or else | opür *conj.* | oppure | Rögn |  | [↗][44] |
+| orange | aranciun/aranciuna † *adj.* | arancione | Rögn |  | [↗][1] |
+| orange tree | aranz *n. m., pl. aranz* | arancio | Rögn |  | [↗][12] |
+| orangeade | aranciata *n. f., pl. aranciat* | aranciata | Rögn |  | [↗][12] |
+| to order | cumandà *v. (cumandi †, cumandaa †)* | comandare | Rögn |  | [↗][13] |
+| ordinary | al solit *adv.*<br>urdinari/urdinaria † *adj.* | comune<br>comune | Rögn<br>Rögn | contrario: insolit (insolito) | [↗][42]<br>[↗][42] |
+| organ | organ *n. m., pl. organ* | organo | Rögn |  | [↗][10] |
+| organization | urganizzazion *n. f., pl. urganizzazion* | organizzazione | Rögn |  | [↗][44] |
+| to organize | urganizza *v. (urganizzi †, urganizzaa †)* | organizzare | Rögn |  | [↗][44] |
+| original | uriginal/uriginala † *adj.* | originale | Rögn |  | [↗][19] |
+| ostrich | strüzz *n. m., pl. strüzz* | struzzo | Rögn |  | [↗][5] |
+| other | altra *pron.*<br>altru / altro *pron.* | altra<br>altro | Rögn<br>Rögn |  | [↗][9]<br>[↗][13] |
+| others | altri *pron.* | altri | Rögn |  | [↗][24] |
+| the others | ialtri *pron.* | gli altri | Rögn |  | [↗][44] |
+| otherwise | altrimenti *adv.* | altrimenti | Rögn |  | [↗][23] |
+| otherworldly | ultratteren †/ultratterena *adj.* | ultraterreno | Rögn |  | [↗][20] |
+| our | nos / noss *pron.*<br>nosa / nossa *pron.* | nostro<br>nostra | Rögn<br>Rögn |  | [↗][24]<br>[↗][34] |
+| Our Lady | Madona *prop. n.* | Madonna | Rögn |  | [↗][11] |
+| out | fö / föö *adv.* | fuori | Rögn |  | [↗][41] |
+| outing | gita *n. f., pl. git* | gita | Rögn |  | [↗][44] |
+| outside | da föra *adv.*<br>escternu/escterna † *adj.*<br>fö / föö *adv.* | esterno<br>esterno<br>fuori | Rögn<br>Rögn<br>Rögn | contrario: internu / da denta (interno) | [↗][42]<br>[↗][42]<br>[↗][41] |
+| oven | fornu *n. m., pl. forni* | forno | Rögn |  | [↗][4] |
+| over | sora *adv.* | sopra | Rögn |  | [↗][28] |
+| overalls | salupett *n. f., pl. salupett* | pantaloni da lavoro | Rögn |  | [↗][3] |
+| overcoat | suprabit *n. m., pl. suprabit* | soprabito | Basso Ceresio | also: spolverín | [↗][18] |
+| to overcome | süperà *v. (süperi †, süperaa †)* | superare | Rögn |  | [↗][38] |
+| own | propri †/propria *adj.* | proprio | Rögn |  | [↗][34] |
+| owner | padrun *n. m., pl. padrun*<br>pruprietari *n. m., pl. pruprietari* | padrone<br>proprietario | Rögn<br>Rögn |  | [↗][19]<br>[↗][43] |
+| pack | cunfeziun *n. f., pl. cunfeziun* | confezione | Rögn |  | [↗][43] |
+| package | pachett *n. m., pl. pachitt* | pacchetto | Rögn |  | [↗][43] |
+| pain | dulor *n. m., pl. dulor*<br>dulur *n. m., pl. dulur*<br>maa *n. m., pl. maa* | dolore<br>dolore<br>il male | Rögn<br>Rögn<br>Rögn |  | [↗][29]<br>[↗][13]<br>[↗][10] |
+| pains | maa (malatii) e dulur *n. m., pl. maa e dulur* | malattie / dolori | Rögn |  | [↗][12] |
+| to paint | pitürà *v. (pitüri †, pitüraa)* | dipingere | Rögn |  | [↗][23] |
+| painted | pitüraa/pitürada † *adj.* | dipinta |  |  | [↗][25] |
+| painter | pittrice *n. f., pl. pittrice* | pittrice | Rögn |  | [↗][23] |
+| palace | palaz *n. m., pl. palaz*<br>regia *n. f., pl. regg* | palazzo<br>reggia | Rögn<br>Rögn |  | [↗][39]<br>[↗][39] |
+| palate | cèl dala boca *n. m., pl. cei dala boca* | palato | Rögn |  | [↗][3] |
+| palpable | palpabil/palpabila † *adj.* | palpabile | Rögn |  | [↗][44] |
+| panorama | panurama *n. m., pl. panurama* | panorama | Rögn |  | [↗][41] |
+| panoramic | panuramic/panuramica † *adj.* | panoramico | Rögn |  | [↗][44] |
+| paper | carta *n. f., pl. cart* | carta | Rögn |  | [↗][19] |
+| paper bag | cartocc *n. m., pl. cartocc* | cartoccio | Basso Ceresio | also: scartòzz | [↗][18] |
+| paper cone | cartocc *n. m., pl. cartocc* | cartoccio | Basso Ceresio | also: scartòzz | [↗][18] |
+| paradise | paradis *n. m., pl. paradis* | paradiso | Rögn |  | [↗][13] |
+| parents | gent / gént *n. m., pl. gent* | genitori | Rögn |  | [↗][3] |
+| Paris | Paris *prop. n.* | Parigi | Rögn |  | [↗][44] |
+| parish | paruchial/paruchiala † *adj.* | parrocchiale | Rögn |  | [↗][34] |
+| park | parco *n. m., pl. parci* | parco | Rögn |  | [↗][23] |
+| to park | pusctegià † *v. (pusctegi †, pusctegiaa †)* | parcheggiare | Rögn |  | [↗][43] |
+| part | part *n. f., pl. part* | parte | Rögn |  | [↗][33] |
+| participation | partecipaziun *n. f., pl. partecipaziun* | partecipazione | Rögn |  | [↗][15] |
+| particular | particular/particulara † *adj.* | particolare | Rögn |  | [↗][44] |
+| particularly | particularment *adv.* | particolarmente | Rögn |  | [↗][44] |
+| party | fescta / festa *n. f., pl. fesct* | festa | Rögn |  | [↗][28] |
+| to pass | pasà / passà *v. (pasi †, pasaa / passaa)* | passare | Rögn |  | [↗][19] |
+| passage | pasagg *n. m., pl. pasagg* | passaggio | Rögn |  | [↗][26] |
+| passion | pasiùn / passiún *n. f., pl. pasiùn* | passione | Rögn |  | [↗][13] |
+| passive | pasif/pasiva † *adj.* | passivo | Rögn | contrario: atif (attivo) | [↗][42] |
+| pasta | pascta *n. f., pl. pasct* | pasta | Rögn |  | [↗][26] |
+| pastry chef | pasticiéé *n. m., pl. pasticiéé* | pasticciere | Rögn |  | [↗][7] |
+| pat | paca *n. f., pl. pacc* | pacca | Rögn |  | [↗][44] |
+| path | sentee / setée *n. m., pl. sentee* | sentiero | Rögn |  | [↗][41] |
+| patience | pazienza *n. f., pl. pazienz* | pazienza | Rögn |  | [↗][13] |
+| patient | pazient/pazienta † *adj.* | paziente | Rögn | contrario: impazient (impaziente) | [↗][42] |
+| to pay | pagà *v. (paghi, pagaa)* | pagare | Rögn | From Latin PACARE ‘pacify’: paying settles the creditor. † | [↗][16] |
+| peace | paas *n. f., pl. paas*<br>pas *n. f., pl. pas*<br>tranquilità *n. f., pl. tranquilità* | pace<br>pace<br>tranquillità | Rögn<br>Rögn<br>Rögn |  | [↗][38]<br>[↗][13]<br>[↗][40] |
+| peach | persic *n. m., pl. persic* | pesca | Rögn |  | [↗][1] |
+| peach tree | persic *n. m., pl. persic* | pesco | Rögn |  | [↗][12] |
+| pear | pera *n. f., pl. per* | pera | Rögn |  | [↗][1] |
+| pear tree | per *n. m., pl. per* | pero | Rögn |  | [↗][12] |
+| to pedal | pedalà † *v. (pedali †, pedalaa †)* | pedalare | Rögn |  | [↗][19] |
+| pedalo | pedalò *n. m., pl. pedalò* | pedalò | Rögn |  | [↗][40] |
+| to peep | scbircià † *v. (scbirci †, scbirciaa)* | sbirciare | Rögn |  | [↗][44] |
+| penance | péniténza *n. f., pl. péniténz* | penitenza | Rögn |  | [↗][13] |
+| pencil | lapis *n. m., pl. lapis* | matita | Rögn |  | [↗][46] |
+| pending | pendent/pendenta † *adj.* | pendente | Rögn |  | [↗][34] |
+| penny | ghel *n. m., pl. ghep* | centesimo |  |  | [↗][45] |
+| peppers | peverun *n. m., pl. peverun* | peperoni | Rögn |  | [↗][3] |
+| perfect | perfett / perfet (perfeta) *adj.* | perfetto | Rögn |  | [↗][41] |
+| perfection | perfeziun *n. f., pl. perfeziun* | perfezione | Rögn |  | [↗][39] |
+| perhaps | forse / forsi *adv.* | forse | Rögn |  | [↗][44] |
+| permanent | permanent/permanenta † *adj.* | permanente | Rögn | contrario: tempuraneo (temporaneo) | [↗][42] |
+| permit | autorizzaziun *n. f., pl. autorizzaziun* | autorizzazione | Rögn |  | [↗][34] |
+| persimmon | caco *n. m., pl. caci* | caco | Rögn |  | [↗][12] |
+| person | persona *n. f., pl. personn* | persona | Rögn |  | [↗][26] |
+| personality | personalità *n. f., pl. personalità* | personalità | Rögn |  | [↗][24] |
+| personally | persunalment *adv.* | personalmente | Rögn |  | [↗][44] |
+| perverse | pervers/perversa † *adj.* | perverso | Rögn |  | [↗][38] |
+| pessimistic | pesimiscta/pesimiscta † *adj.* | pessimista | Rögn | contrario: uttimiscta (ottimista) | [↗][42] |
+| petition | petiziun *n. f., pl. petiziun* | petizione | Rögn |  | [↗][34] |
+| petticoat | cutin *n. m., pl. cutin* | sottana | Basso Ceresio | also: sottana | [↗][18] |
+| pheasant | fasan *n. m., pl. fasan* | fagiano | Rögn |  | [↗][5] |
+| phenomenon | fenomeno *n. m., pl. fenomeni* | fenomeno | Rögn |  | [↗][44] |
+| to phone | telefunà † *v. (telefuni †, telefunaa)* | telefonare | Rögn |  | [↗][17] |
+| photo | foto *n. f., pl. foto* | foto | Rögn |  | [↗][44] |
+| to photograph | futugrafà † *v. (futugrafi †, futugrafaa)* | fotografare | Rögn |  | [↗][44] |
+| photograph | futugrafia † *n. f., pl. futugrafii* | fotografia | Rögn |  | [↗][44] |
+| photographer | futografu *n. m., pl. futografi* | fotografo | Rögn |  | [↗][44] |
+| photographic | futugrafic/futugrafica *adj.* | fotografico | Rögn |  | [↗][41] |
+| phrase | frase *n. f., pl. frase* | frase | Rögn |  | [↗][44] |
+| physique | fisic *n. m., pl. fisic* | fisico | Rögn |  | [↗][20] |
+| to pick | catà fö / cata fö *v. (cati fö, catà)*<br>seleziünà *v. (seleziüni †, seleziünaa †)* | scegliere<br>selezionare | Rögn<br>Rögn | duplicate of a sense of cata-fo<br>catà comes from Latin CAPTARE ‘try to catch’ (also the source of French acheter, buy); with fö ‘out’ it means choose, literally ‘take out’. † | [↗][1]<br>[↗][43] |
+| pickaxe | pic, sapun *n. m., pl. pic, sapun* | piccone | Rögn |  | [↗][11] |
+| picnic | picnic *n. m., pl. picnic* | picnic | Rögn |  | [↗][40] |
+| picture | imagin *n. f., pl. imagin* | immagine | Rögn |  | [↗][44] |
+| piece of furniture | mobil *n. m., pl. mobii* | mobile | Rögn |  | [↗][31] |
+| to pierce | sbögià *v. (sbögi, sbögiaa †)* | forare | Rögn |  | [↗][2] |
+| pig | pòrch *n. m., pl. pòrch*<br>purcel *n. m., pl. purcei* | porco<br>maiale | Rögn<br>Rögn |  | [↗][13]<br>[↗][5] |
+| pigeon | piviun *n. m., pl. piviun* | piccione | Rögn |  | [↗][5] |
+| piggy bank | salvadane *n. m., pl. salvadane* | salvadanaio |  |  | [↗][45] |
+| piglet | purcelin *n. m., pl. purcelin* | maialino | Rögn |  | [↗][5] |
+| pillow | cüsin *n. m., pl. cüsin; f. cüsina* | cuscino | Rögn |  | [↗][4] |
+| pilot | pilota *n. m., pl. pilota* | pilota | Rögn |  | [↗][7] |
+| pincers | tenaia *n. f., pl. tenai* | tenaglia | Rögn |  | [↗][11] |
+| to pinch | pizigà *v. (pizighi †, pizigaa †)* | pizzicare | Rögn |  | [↗][13] |
+| pine | pin *n. m., pl. pin* | pino | Rögn |  | [↗][12] |
+| pity | pecaa *n. m., pl. pecaa*<br>pietà *n. f., pl. pietà* | peccato<br>pietà | Rögn<br>Rögn |  | [↗][13]<br>[↗][38] |
+| pizza | pizza *n. f., pl. pizz* | pizza | Rögn |  | [↗][27] |
+| pizzeria | pizzeria *n. f., pl. pizzeri* | pizzeria | Rögn |  | [↗][44] |
+| place | lucalità *n. f., pl. lucalità*<br>posct *n. m., pl. posct*<br>post *n. m., pl. post*<br>siit / sit *n. m., pl. siit* | località<br>posto<br>posto<br>luogo, sito | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][34]<br>[↗][16]<br>[↗][13]<br>[↗][26] |
+| placid | pacific/pacifica † *adj.* | pacifico | Rögn |  | [↗][9] |
+| plain | pianüra *n. f., pl. pianür* | pianura | Rögn |  | [↗][15] |
+| plait | trezzin *n. m., pl. trezzin* | treccina | Rögn |  | [↗][23] |
+| plaited loaf | treza *n. f., pl. trez* | treccia (pane) † | Rögn |  | [↗][6] |
+| plant | impiant *n. m., pl. impiant*<br>pianta *n. f., pl. piant* | impianto<br>pianta | Rögn<br>Rögn |  | [↗][34]<br>[↗][13] |
+| to plant | piantà † *v. (pianti †, piantaa)* | piantare | Rögn |  | [↗][38] |
+| plants | piant *n. f., pl. piant* | piante | Rögn |  | [↗][4] |
+| plants and flowers | piant e fioo *n. f., pl. piant e fioo* | piante e fiori | Rögn |  | [↗][12] |
+| plate | piatt / piat *n. m., pl. piatt* | piatto | Rögn |  | [↗][4] |
+| to play | giögà / giügà *v. (giöghi / giüghi, giügaa †)*<br>sunà *v. (suni †, sunaa)* | giocare<br>suonare | Rögn<br>Rögn | From Latin JOCARI; the ö comes from a stressed Latin short O, as in möf, föra, töö. † | [↗][2]<br>[↗][23] |
+| pleasant | piacevul †/piacevula *adj.* | piacevole | Rögn |  | [↗][44] |
+| to please | piasé *v. (piasi †, piasüü †)* | piacere | Rögn |  | [↗][27] |
+| pleased | content/contenta *adj.* | contento | Rögn |  | [↗][16] |
+| pleasure | piasé *n. m., pl. piasé* | il piacere | Rögn |  | [↗][13] |
+| plot | trama *n. f., pl. tram* | trama | Rögn |  | [↗][20] |
+| plum | brügna *n. f., pl. brügn* | prugna | Rögn |  | [↗][1] |
+| plum tree | brügn *n. m., pl. brügn* | prugno | Rögn |  | [↗][12] |
+| plumber | trumbéé *n. m., pl. trumbéé* | idraulico | Rögn |  | [↗][7] |
+| pocket | sacocia / scarsèla *n. f., pl. sacocc / scarsell* | tasca | Rögn |  | [↗][3] |
+| poet | poeta *n. m., pl. poeta*<br>pueta *n. m., pl. pueta* | poeta<br>poeta | Rögn<br>Rögn |  | [↗][38]<br>[↗][38] |
+| poetic | puetic/puetica † *adj.* | poetico | Rögn |  | [↗][44] |
+| to point | indicà † *v. (indichi †, indicaa †)*<br>puntà † *v. (punti †, puntaa †)* | indicare<br>puntare | Rögn<br>Rögn |  | [↗][44]<br>[↗][38] |
+| point | punta *n. f., pl. punt*<br>punto *n. m., pl. punti* | punta<br>punto | Rögn<br>Rögn |  | [↗][9]<br>[↗][44] |
+| pole | basctunin *n. m., pl. basctunin* | bastoncino | Rögn |  | [↗][41] |
+| polenta | pulenta *n. f., pl. pulent* | polenta | Rögn |  | [↗][43] |
+| policeman | puliziot *n. m., pl. puliziot* | poliziotto | Rögn |  | [↗][7] |
+| polite | educaa/educada † *adj.* | educato | Rögn | contrario: maleducaa (maleducato) | [↗][42] |
+| politician | pulitic *n. m., pl. pulitic* | politico | Rögn |  | [↗][19] |
+| Ponte Capriasca | Punt Capriasca *prop. n.* | Ponte Capriasca | Rögn |  | [↗][34] |
+| poor | poru/pora *adj.* | povero | Rögn | contrario: scior (ricco) | [↗][42] |
+| poor-quality | scadent/scadenta † *adj.* | scadente | Rögn | contrario: pregiaa (pregiato) | [↗][42] |
+| poplar | pobbia *n. f., pl. pobbi*<br>pobia *n. f., pl. pobi* | pioppo<br>pioppo | Rögn<br>Rögn |  | [↗][12]<br>[↗][10] |
+| population | pupulaziun *n. f., pl. pupulaziun* | popolazione | Rögn |  | [↗][34] |
+| portrait | ritratt *n. m., pl. ritratt* | ritratto | Rögn |  | [↗][44] |
+| position | pusiziun *n. f., pl. pusiziun* | posizione | Rögn |  | [↗][34] |
+| possibility | pusibilità *n. f., pl. pusibilità* | possibilità | Rögn |  | [↗][44] |
+| possible | possibil/possibila † *adj.*<br>pusibil/pusibila † *adj.*<br>pussibil/pussibila † *adj.* | possibile<br>possibile<br>possibile | Rögn<br>Rögn<br>Rögn | contrario: impussibil (impossibile) | [↗][20]<br>[↗][27]<br>[↗][42] |
+| post | poscta *n. f., pl. posct* | posta | Rögn |  | [↗][26] |
+| postcard | cartulina *n. f., pl. cartulin* | cartolina | Rögn |  | [↗][40] |
+| poster | cartelun *n. m., pl. cartelun* | cartellone | Rögn |  | [↗][43] |
+| posture | posctüra *n. f., pl. posctür* | postura | Rögn |  | [↗][31] |
+| pot | pignatt *n. f., pl. pignatt* | pentola | Rögn |  | [↗][4] |
+| potato | patata *n. f., pl. patat*<br>patati *n. f., pl. patati* | patata<br>patata | Rögn<br>Rögn |  | [↗][33]<br>[↗][3] |
+| potato masher | schiscia patati *n. m., pl. schiscia patati* | schiaccia patate | Rögn |  | [↗][4] |
+| to pour | bütà *v. (büti †, bütaa)* | versare | Rögn | Italian synonym of gettare | [↗][33] |
+| poverty | miseria *n. f., pl. miseri* | miseria | Rögn |  | [↗][38] |
+| powerful | putent †/putenta *adj.* | potente | Rögn |  | [↗][41] |
+| practically | praticament *adv.* | praticamente | Rögn |  | [↗][20] |
+| to pray | pregà † *v. (preghi, pregaa †)* | pregare | Rögn |  | [↗][44] |
+| prayer | uraziùn *n. f., pl. uraziùn* | preghiera, orazione | Rögn |  | [↗][13] |
+| precious | prezius/preziusa † *adj.* | prezioso | Rögn |  | [↗][44] |
+| precipice | precipizi *n. m., pl. precipizi* | precipizio | Rögn |  | [↗][38] |
+| precise | precis/precisa † *adj.* | preciso | Rögn | contrario: mia precis (impreciso) | [↗][42] |
+| precisely | apunto *adv.* | appunto | Rögn |  | [↗][34] |
+| to prefer | preferì *v. (preferisi, preferii †)* | preferire | Rögn |  | [↗][27] |
+| to prepare | preparà *v. (prepari, preparaat)* | preparare | Rögn |  | [↗][44] |
+| to present | presentà *v. (presenti, presentaa †)* | presentare | Rögn |  | [↗][23] |
+| present | sum chì *phr.* | presente | Rögn | contrario: sum mia chì (assente) | [↗][42] |
+| pressure | pressiun *n. f., pl. pressiun* | pressione | Rögn |  | [↗][16] |
+| priest | prevat *n. m., pl. prevat* | prete | Rögn |  | [↗][7] |
+| princess | principesa *n. f., pl. principes*<br>principessa *n. f., pl. principess* | principessa<br>principessa | Rögn<br>Rögn |  | [↗][39]<br>[↗][39] |
+| principle | principi *n. m., pl. principi* | principio | Rögn |  | [↗][34] |
+| to print | sctampà † *v. (sctampi †, sctampaa)*<br>stampà † *v. (stampi †, stampaa)* | stampare<br>stampare | Rögn<br>Rögn |  | [↗][44]<br>[↗][10] |
+| prior | priur *n. m., pl. priur* | priore | Rögn |  | [↗][13] |
+| prison | galéra *n. f., pl. galér*<br>prison *n. f., pl. prison* | galera<br>prigione | Rögn<br>Rögn |  | [↗][13]<br>[↗][39] |
+| private | privaa/privada † *adj.*<br>privat/privata † *adj.* | privato<br>privato | Rögn<br>Rögn | contrario: püblic (pubblico) | [↗][42]<br>[↗][34] |
+| prize | premi *n. m., pl. premi* | premio | Rögn |  | [↗][10] |
+| problem | problema / prubléma *n. m., pl. problema* | problema | Rögn |  | [↗][19] |
+| procedure | iter *n. m., pl. iter* | iter | Rögn |  | [↗][34] |
+| to proceed | nà innanz *v. (vo innanz †, nai †)* | procedere | Rögn | na + innanz ‘forward’ (Latin IN ANTE): go on. It conjugates like na. † | [↗][32] |
+| to produce | generà † *v. (generi †, generaa †)*<br>prodü / fà *v. (prodüsi †, prodüsüü †)* | generare<br>produrre | Rögn<br>Rögn | From Latin PRODUCERE; the Latin long U becomes ü, as in tradü. † | [↗][34]<br>[↗][16] |
+| product | prodot / prudot *n. m., pl. prodot* | prodotto | Rögn |  | [↗][43] |
+| program | prugrama *n. m., pl. prugrama* | programma | Rögn |  | [↗][20] |
+| progress | prugress *n. m., pl. prugress* | progresso | Rögn |  | [↗][44] |
+| project | prugett / pruget *n. m., pl. prugitt* | progetto | Rögn |  | [↗][15] |
+| promise | prumessa *n. f., pl. prumess* | promessa | Rögn |  | [↗][39] |
+| to promise | prumett † *v. (prumetti †, prumetüü)* | promettere | Rögn |  | [↗][43] |
+| to protect | tütelà *v. (tüteli †, tütelaa †)* | tutelare | Rögn |  | [↗][34] |
 | to protest | prutesctà *v. (prutescti †, prutesctaa)* | protestare | Rögn |  |  |
-| proud | süperbo/süperba † *adj.*<br>superbu/superba † *adj.* | superbo<br>superbo | Rögn<br>Rögn | contrario: ümil (umile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| to provide | pruved *v. (pruvedi †, pruvedüü †)* | provvedere, fare la spesa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| provided that | bascta *adv.* | basta, purché | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| providence | pruvidenza *n. f., pl. pruvidenz* | provvidenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| prudent | prüdent/prüdenta † *adj.* | prudente | Rögn | contrario: imprüdent (imprudente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| public | püblic/püblica † *adj.* | pubblico | Rögn | contrario: privaa (privato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| puff | boff *n. m., pl. boff* | soffio, attimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| to puff up | scgunfià † *v. (scgunfi †, scgunfiaa †)* | gonfiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to pull | tirà *v. (tiri †, tiraa)* | tirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| pulpit | pülpit *n. m., pl. pülpit* | pulpito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| pumpkin | züca *n. f., pl. zücc* | zucca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| punch | cazzott *n. m., pl. cazzott*<br>sc’cüfiòtt *n. m., pl. sc’cüfiòtt*<br>scganasôn *n. m., pl. scganasôn* | cazzotto<br>cazzotto<br>cazzotto | Basso Ceresio<br>Basso Ceresio<br>Basso Ceresio | also: sclavadenc<br>also: cazzott | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| purpose | pruposit *n. m., pl. pruposit* | proposito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to push | rüzà *v. (rüzi †, rüzaa †)* | spingere | Basso Ceresio | also: scp’inc | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to put | met / mett *v. (meti, metüü †)* | mettere | Rögn | From Latin MITTERE ‘send’, which in spoken Latin came to mean ‘put’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to put down | pusà *v. (possi, pusaa †)* | posare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| to put on | met sü *v. (meti sü, metüü †)* | indossare | Rögn | met + sü ‘on, up’: put on (clothes), literally ‘put up’. It conjugates like met. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to put together | muntà *v. (munti, muntaa †)* | montare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| pyramid | piramide *n. f., pl. piramide* | piramide | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| quail | quaia *n. f., pl. quai* | quaglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| quality | qualità *n. f., pl. qualità* | qualità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| quarrel | barüfa *n. f., pl. barüf*<br>lit *n. f., pl. lit* | baruffa<br>lite | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| quarter | cuntrada † *n. f., pl. cuntrad* | contrada | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| question | dumanda *n. f., pl. dumand*<br>quesctiun *n. f., pl. quesctiun*<br>question / quéstiun *n. f., pl. question* | domanda<br>questione<br>questione | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| queue | coa *n. f., pl. co*<br>fila *n. f., pl. fil* | coda<br>fila | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| quick | scvelt/scvelta *adj.*<br>scveltu/scvelta *adj.* | veloce<br>rapido | Rögn<br>Rögn | contrario: lent (lento) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| quick-witted person | intevist *n. m., pl. intevist* | tipo sveglio | Basso Ceresio | also: sveltu | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| quiet | silenzios/silenziosa † *adj.*<br>tranquil/tranquila *adj.* | silenzioso<br>tranquillo | Rögn<br>Rögn | contrario: rümuros (rumoroso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| quietly | adasi *adv.* | piano |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| quite | abasctanza *adv.* | abbastanza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| quota | quota *n. f., pl. quot* | quota | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| rabbit | cünili *n. m., pl. cünili* | coniglio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| race | gara *n. f., pl. gar* | gara | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| racket | bacan *n. m., pl. bacan*<br>frecass *n. m., pl. frecass* | baccano, tumulto<br>fracasso | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| radishes | ravanel *n. m., pl. ravanei* | rapanelli | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| rag | strascc *n. m., pl. strascc* | straccio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| rag-and-bone man | strascée *n. m., pl. strascée* | straccivendolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| raging | rabius †/rabiosa *adj.* | rabbioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| railing | ringhièra *n. f., pl. ringhièr* | ringhiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| railway | feruvia *n. f., pl. feruvi* | ferrovia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to rain | piööf *v. (piööfi †, piööfüü †)* | piovere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| to raise | alzà † *v. (alzi †, alzaa)*<br>levà † *v. (levi, levaa †)*<br>tirà sü *v. (tiri sü †, tiraa sü †)* | alzare<br>alzare (levà sü: alzarsi)<br>alzare | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| raisin | ügheta *n. f., pl. üghett* | uvetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| rake | restell *n. m., pl. restei* | rastrello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| ram | bar *n. m., pl. bar* | ariete | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| ranks | schiera *n. f., pl. schier* | schiera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| rare | da raar *adv.* | raro | Rögn | contrario: da scpess (frequente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| rascal | balòss *n. m., pl. balòss*<br>barabitt / barabit *n. m., pl. barabitt* | furbo, birbante<br>monello | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| rat | ratt *n. m., pl. ratt* | topo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| rather | anzi *adv.* | anzi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| ravenous | famelic/famelica † *adj.* | famelico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| raw | crü/crüda † *adj.* | crudo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| ray | ragg *n. m., pl. ragg* | raggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| to react | reagì † *v. (reaghi †, reaghii †)* | reagire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to read | lecc o lencc *v. (lecchi †, leccüü †)*<br>lenc *v. (le(n)gi / a legi, lengiüü)* | leggere<br>leggere | Rögn<br>Rögn | From Latin LEGERE. The -n- (lenc, lengiüü) is local; the lessons write le(n)gi, that is, with or without the n. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| reading | letüra *n. f., pl. letür* | lettura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| ready | prunt/prunta *adj.* | pronto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to reaffirm | ribadì † *v. (ribadi †, ribadii †)* | ribadire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| real | real/reala † *adj.* | reale | Rögn | contrario: mia real (irreale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| reality | realtà *n. f., pl. realtà* | realtà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| realization | realizzaziun / realizaziun *n. f., pl. realizzaziun* | realizzazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| really | dabon *adv.*<br>davera *adv.*<br>propi / propri *adv.*<br>verament *adv.* | davvero<br>davvero<br>proprio<br>veramente | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| reason | motif *n. m., pl. motif*<br>rasòn *n. f., pl. rasòn*<br>rasun *n. f., pl. rasun*<br>resun *n. f., pl. resun* | motivo<br>ragione<br>ragione<br>ragione | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to reason | rasonà † *v. (rasoni †, rasonaa †)* | ragionare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| to rebel | ribelass † *v. (ribelassi †, ribelassüü †)* | ribellarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| to recharge | ricaricà *v. (ricarichi †, ricaricaa †)* | ricaricare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| recipe | riceta *n. f., pl. ricett* | ricetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| red | ros / ross (rossa) *adj.* | rosso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| redevelopment | riqualifica *n. f., pl. riqualificc* | riqualificazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| to rediscover | riscuprì *v. (riscupri †, riscuprii †)* | riscoprire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| refined | rafinaa/rafinada † *adj.* | raffinato | Rögn | contrario: grusulan (grossolano) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to reflect | riflet *v. (rifleti †, rifletüü †)* | riflettere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| reform | riforma † *n. f., pl. riformi* | riforma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to refuse | refüdà / rifüdà *v. (refüdi †, refüdaa †)* | rifiutare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| regional | regiunal/regiunala † *adj.* | regionale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| regular | regular/regulara † *adj.* | regolare | Rögn | contrario: mia regular (irregolare) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to reign | regnà † *v. (regni †, regnaa †)* | regnare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| to reject | rescping † *v. (rescpinghi †, rescpingiüü)* | respingere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| relative | parent *n. m., pl. parent* | parente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to relax | rilasass *v. (rilasassi †, rilasassüü †)* | rilassarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| relaxing | rilasant / rilassant (rilasanta †) *adj.* | rilassante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to remark | cumentà † *v. (cumenti †, cumentaa)* | commentare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| remedy | rimedi *n. m., pl. rimedi* | rimedio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to remember | regordas / regurdas *v. (ma regordi, regurdaa †)*<br>regurdà *v. (regurdi †, regurdaa †)* | ricordarsi<br>ricordare | Rögn<br>Rögn | From Latin RECORDARI (from COR ‘heart’); the -c- between vowels became -g- (Italian ricordarsi). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| remote | scperdüü †/scperdüda *adj.* | sperduto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| remote control | telecumand *n. m., pl. telecumand* | telecomando | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to remove | tirà via *v. (tiri via †, tiraa †)* | togliere | Rögn | tirà ‘pull’ + via ‘away’: take off, remove, literally ‘pull away’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| renaturation | rinaturaziun *n. f., pl. rinaturaziun* | rinaturazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| to render | rend † *v. (rendi †, rendüü †)* | rendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to rent | fità *v. (fiti †, fitaa †)* | affittare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to repeat | ripet *v. (ripeti †, ripetüü)* | ripetere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to reply | replicà † *v. (replichi †, replicaa †)* | replicare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| representative | rapresentant *n. m., pl. rapresentant* | rappresentante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| repulsive | ripügnant/ripügnanta † *adj.* | ripugnante | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| resident | resident *n. m., pl. resident* | residente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| resistant | resisctent/resisctenta † *adj.* | resistente | Rögn | contrario: delicaa (delicato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to resound | risunà † *v. (risuni †, risunaa †)* | risuonare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| resource | risorsa † *n. f., pl. risors* | risorsa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| respect | riscpet *n. m., pl. riscpit*<br>riscpett *n. m., pl. riscpitt* | rispetto<br>rispetto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to respect | riscpetà † *v. (riscpeti †, riscpetaa)* | rispettare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| responsible | respunsabil/respunsabila † *adj.* | responsabile | Rögn | contrario: mia respunsabil (irresponsabile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to rest | pusà *v. (possi, pusaa †)*<br>pusà *v. (possi, pusaa †)* | posare<br>riposare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| rest | rest *n. m., pl. rest*<br>ripos *n. m., pl. ripos* | resto<br>riposo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| restaurant | riscturant *n. m., pl. riscturant*<br>risturant *n. m., pl. risturant* | ristorante<br>ristorante | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| result | risültaa *n. m., pl. risültaa* | risultato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| to return | ricambià *v. (ricambi †, ricambiaa †)*<br>turna o torna indré *v. (torni in dré / turni, turnaa)* | ricambiare<br>ritornare | Rögn<br>Rögn | turnà ‘return’ (Latin TORNARE ‘turn on a lathe’) + indré ‘back’ (Latin IN DE RETRO). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| ribbon | nasctru *n. m., pl. nasctri* | nastro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| rich | scior/sciora † *adj.* | ricco | Rögn | contrario: poru (povero) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| rich man | sciur / scioor *n. m., pl. sciur* | signore, ricco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| rich woman | sciura *n. f., pl. sciur* | signora, ricca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| ride | pasagg *n. m., pl. pasagg* | passaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| right | desctra *n. f., pl. desctri*<br>giüsct/giüsta *adj.* | destra<br>giusto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| righteous | giüsst/giüssta † *adj.* | giusto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| rigid | rigit/rigida † *adj.* | rigido | Rögn | contrario: flessibil (flessibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| ring | drin *n. m., pl. drin* | squillo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to ring | sunà *v. (suni †, sunaa)* | suonare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| ripe | marü/marüda *adj.* | maturo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| rip-off | fregadüra *n. f., pl. fregadür* | fregatura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| ripped off | ciulaa/ciulada † *adj.* | fregato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to rise | inalzà † *v. (inalzi †, inalzaa †)* | innalzarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to risk | riscià † *v. (risci †, risciaa †)* | rischiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| Riva San Vitale | Riva San Vidaa *prop. n.* | Riva San Vitale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| river | fiüm / fiümm *n. m., pl. fiüm* | fiume | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| road | sctrada / sctráda / stràda *n. f., pl. sctrad* | strada | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| roadside marker stone | picöc *n. m., pl. picöc* | paracarro | Basso Ceresio | also: paracar | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to roar | mügià † *v. (mügi †, mügiaa †)* | muggire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| roast | rosct *n. m., pl. rosct* | arrosto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| roast chestnuts | castegn *n. f., pl. castegn* | caldarroste | Basso Ceresio | also: mundèll | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| robin | picet *n. m., pl. picit* | pettirosso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| rock | rocia *n. f., pl. rocc* | roccia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| rocking horse | cavalin *n. m., pl. cavalin* | cavallino (a dondolo) | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| roe deer | cavriöö *n. m., pl. cavriöö* | capriolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to roll | rotulà † *v. (a rotuli, rotulaa †)* | rotolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| Roman | roman †/romana *adj.*<br>ruman †/rumana *adj.* | romano<br>romano | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| romantic | rumantic/rumantica *adj.* | romantico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| Rome | Roma *prop. n.* | Roma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| roof | tecc *n. m., pl. tecc* | tetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| room | ambient *n. m., pl. ambient*<br>sctanza *n. f., pl. sctanz* | ambiente<br>stanza | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| roomy | scpaziüs †/scpaziüsa *adj.* | spazioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| rooster | gal *n. m., pl. gai* | gallo | Rögn | canta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| root | radis *n. f., pl. radis* | radice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| rose | rösa *n. f., pl. rös* | rosa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| rotter | carögna † *n. f., pl. carögn* | carogna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| round | rudund †/rudunda *adj.* | rotondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| route | percurs *n. m., pl. percurs* | percorso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| rubbish bin | sedèla dal rüüt *n. f., pl. sedèl dal rüüt* | secchio della spazzatura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| rude | maleducaa/maleducada † *adj.*<br>rübesctic/rübesctica † *adj.* | maleducato<br>scortese | Rögn<br>Rögn | contrario: educaa (educato)<br>contrario: gentil (gentile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| rug | tapee *n. m., pl. tapee* | tappeto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| rule | regula *n. f., pl. regul* | regola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to run | cor / côr *v. (cori / côri, curüü / corüü)* | correre | Rögn | From Latin CURRERE, with the final vowel lost, as in cred, met, vif. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| run | cursa *n. f., pl. curs* | corsa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to run away | scapà *v. (scapi †, scapaa †)* | scappare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| rustic | rüsctic/rüsctica *adj.* | rustico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| sack | sac *n. m., pl. sac* | sacco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| to sacrifice | sacrificà † *v. (sacrifichi †, sacrificaa)* | sacrificare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| sad | trisct/triscta *adj.* | triste | Rögn | contrario: alegru (allegro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| sadness | trisctezza *n. f., pl. trisctezz* | tristezza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| safe | sicür/sicüra *adj.* | sicuro | Rögn | contrario: periculos (pericoloso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| saint | sant *n. m., pl. sant* | santo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| salad | insalata *n. f., pl. insalat* | insalata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| salads | insalat *n. f., pl. insalat* | insalate | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| salamander | rösa marina *n. f., pl. rös marin* | salamandra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| salami | salam *n. m., pl. salam* | salame | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| salt | saa *n. m., pl. saa* | sale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| salty | saraa/sarada † *adj.* | salato | Rögn | contrario: che al sa da nagott (insipido) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| same | medesim/medesima *adj.*<br>sctess / stess (sctesa) *adj.* | medesimo<br>uguale | Rögn<br>Rögn | contrario: mia Sctess (diverso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| sand | sabbia *n. f., pl. sabbi* | sabbia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| sandwich | senvic *n. m., pl. senvic* | panino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| satisfied | sodiscfaa/sodiscfada † *adj.* | soddisfatto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| Saturday | sabat *n. m., pl. sabat* | sabato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| sauce | salsa *n. f., pl. sals*<br>sugo *n. m., pl. sugi* | salsa<br>sugo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| saucer | piatin *n. m., pl. piatin* | piattino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| sausage | lüganiga † *n. f., pl. lüganig* | luganiga | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to save | salvà † *v. (salvi †, salvaa †)* | salvare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to save oneself | salvas / salvass *v. (ma sa salvi †, salvaa †)* | salvarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| saw | resèga *n. f., pl. resèg* | sega | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to saw | resegà *v. (resèghi, resegaa †)* | segare | Rögn | From Latin RESECARE ‘cut’, also the source of resega, a saw; the -c- between vowels became -g-. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| sawdust | resegadüsc *n. m., pl. resegadüsc* | segatura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to say | dì *v. (disi, dii)* | dire | Rögn | From Latin DICERE: the -s- of disi, al diseva continues the Latin -C- (as in Italian dicevo). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| scabies | rögna *n. f., pl. rögn* | rogna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| scarce | scars/scarsa † *adj.* | scarso | Rögn | contrario: bundant (abbondante) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| scarf | sciarpa *n. f., pl. sciarp* | sciarpa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| scent | profüm *n. m., pl. profüm*<br>prufüm *n. m., pl. prufüm* | profumo<br>profumo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| school | scöla *n. f., pl. scöl* | scuola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| scissors | forbis *n. f., pl. forbis* | forbici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| scorpion | scurpiun *n. m., pl. scurpiun* | scorpione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| scourge | flagéll † *n. m., pl. flagéi* | flagello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to scratch | gratà *v. (grati †, grataa †)* | grattare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| scratch | sgraffirala *v.* | graffiare |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| scratched | sgafrignaa/sgafrignada † *adj.* | graffiato | Basso Ceresio | also: sgarbelaa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| screen | schermu *n. m., pl. schermi* | schermo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| screening | pruieziun *n. f., pl. pruieziun* | proiezione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| screwdriver | casciavit *n. m., pl. casciavit* | cacciavite | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| scruffy | cunsc da trà via *phr.*<br>trasandaa/trasandada † *adj.* | trasandato<br>trasandato | Rögn<br>Rögn | contrario: elegant / ben visctii (elegante) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to sculpt | sculpì *v. (sculpisi †, sculpii †)* | scolpire | Rögn | From Latin SCULPERE, moved into the -ire conjugation like Italian scolpire. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| scythe | ranza *n. f., pl. ranz* | falce per l’erba | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| sea | mar *n. m., pl. mar* | mare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx) |
-| season | sctagiun *n. f., pl. sctagiun*<br>stagiòn *n. f., pl. stagiòn* | stagione<br>stagione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| seat | posct *n. m., pl. posct*<br>post *n. m., pl. post* | posto<br>posto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| second | segund/segunda *adj.* | secondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| secondary school | liceo *n. m., pl. liceo* | liceo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| secret | segret/segreta † *adj.* | segreto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| secretary | segretari *n. m., pl. segretari* | segretario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| secretly | nascundun *adv.* | di nascosto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to see | vedé *v. (vedi, visct)* | vedere | Rögn | From Latin VIDERE; participle visct (Italian visto), with sc for the s as in sctà. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to seem | sumeà *v. (sumei †, sumeaa †)* | sembrare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| Seine | Senna *prop. n.* | Senna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to seize | catà *v. (cati, catà)* | cogliere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| selection | seleziun *n. f., pl. seleziun* | selezione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to sell | vend *v. (vendi †, vendüü †)* | vendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| semester | semester *n. m., pl. semester* | semestre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to send | mandà *v. (mandi, mandaa †)* | mandare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| to send back | rimandà † *v. (rimandi †, rimandaa †)* | rimandare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| sense | sens / senso / sensu *n. m., pl. sens* | senso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| sensible | giüdiziôs/giüdiziôsa † *adj.* | giudizioso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| sensitive | sensibil/sensibila † *adj.* | sensibile | Rögn | contrario: insensibil (insensibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| sentence | frase *n. f., pl. frase* | frase | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| September | setembar *n. m., pl. setembar* | settembre | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| serene | seren/serena † *adj.* | sereno | Rögn | contrario: agitaa (agitato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| serious | seri †/seria *adj.* | serio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| sermon | predica *n. f., pl. predicc* | predica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to serve | servì † *v. (servi †, servii)* | servire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| serving dish | piatt da purtada *n. m., pl. piatt da purtada* | piatto da portata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| to set off | inviass † *v. (inviassi †, inviassüü †)* | avviarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to set off again | ripartì *v. (riparti †, ripartii)* | ripartire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| to settle | adagias *v. (ma sa adagi †, adagiaa †)* | adagiarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| seven | sett *num.* | sette | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| seventeen | dersett *num.* | diciassette | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| seventh | settim *n. m., pl. settim* | un settimo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| seventy | settanta *num.* | settanta |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to sew | cüsì *v. (cüsisi, cüsii †)* | cucire | Rögn | From Latin CONSUERE (spoken Latin *COSIRE), like Italian cucire. Like capì it takes -is- (cüsisi). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| sexual | sessual/sessuala † *adj.* | sessuale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| shade | scfümadüra † *n. f., pl. scfümadür* | sfumatura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| shadow | umbra *n. f., pl. umbri*<br>umbria *n. f., pl. umbri* | ombra<br>ombra | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| to shake | scurlà † *v. (scurli †, scurlaa)* | scuotere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| shallow | süperficial/süperficiala † *adj.* | superficiale | Rögn | contrario: prufunt (profondo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| shame | pecàa *n. m., pl. pecàa* | peccato |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| shape | forma *n. f., pl. form* | forma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to share | cundivid *v. (cundividi †, cundividüü †)* | condividere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to share out | scpartì † *v. (scpartisi, scpartii)* | ripartire, condividere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| sharp | intevist *n. m., pl. intevist* | tipo sveglio | Basso Ceresio | also: sveltu | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| sharpened | güzaa/güzada † *adj.* | appuntite |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| she | lee *pron.* | lei | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| she-cat | gata *n. f., pl. gat* | gatta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| sheep | pegura *n. f., pl. pegur* | pecora | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| sheet | lenzöö *n. m., pl. lenzöö* | lenzuolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| shelf | ripian *n. m., pl. ripian* | ripiano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| shell | cunchiglia *n. f., pl. cunchigli* | conchiglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| shelving | scafaa *n. m., pl. scafaa* | scaffale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| shepherd | pastoo *n. m., pl. pastoo* | pastore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| she-wolf | lupa *n. f., pl. lup* | lupa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| to shine | brilà † *v. (brili †, brilaa †)*<br>lüsì † *v. (lüsi †, lüsii †)* | brillare<br>luccicare, brillare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| shiny | sperlüsent/sperlüsenta † *adj.* | brillante | Basso Ceresio | also: brillant | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| shirt | camisa *n. f., pl. camis* | camicia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| shit | merda *n. f., pl. merd* | merda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| shoddy | scadent/scadenta † *adj.* | scadente | Rögn | contrario: pregiaa (pregiato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| shoe | scarp *n. f., pl. scarp* | scarpa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| shoemaker | bagat / sciavatin *n. m., pl. bagat / sciavatin* | calzolaio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| shoes | scarp *n. f., pl. scarp* | scarpe | Basso Ceresio | also: sciavatt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| shop | butega † *n. f., pl. butegh*<br>negozi *n. m., pl. negozi* | bottega<br>negozio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| shop assistant | cumess *n. m., pl. cumess* | commesso, addetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| shop window | vedrin *n. f., pl. vedrin* | vetrina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| shopping | scpesa *n. f., pl. scpes*<br>shopping *n. m., pl. shopping* | spesa<br>shopping | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| short | bass/basa *adj.*<br>cürt/cürta *adj.* | basso<br>corto | Rögn<br>Rögn | contrario: alt (alto)<br>contrario: lung (lungo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| short cut | scortiröö *n. m., pl. scortiröö* | scorciatoia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| short steep climb | strapétt *n. m., pl. strapétt* | salita corta | Basso Ceresio | also: salita corta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| shot | tir *n. m., pl. tir* | tiro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| shotgun | ciöpp *n. m., pl. ciöpp* | schioppo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| should | qualura *conj.* | qualora | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| shoulder | scpala *n. f., pl. scpall* | spalla | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| shoulder pain | maa da spal *n. m., pl. maa da spal* | male alla spalla | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to shout | vosà o vusà / vôsà o vusà *v. (vosi / vôsi, vusaa)* | gridare | Rögn | From vos ‘voice’ (Latin VOX), like Italian vociare. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| shovel | pala *n. f., pl. pal* | badile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to show | dimosctrà † *v. (dimosctri †, dimosctraa †)*<br>indicà † *v. (indichi †, indicaa †)* | dimostrare<br>indicare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| show | scpetacul *n. m., pl. scpetacui* | spettacolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| shower | docia *n. f., pl. docc* | doccia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| shut | seraa/serada † *adj.* | chiuso | Rögn | contrario: vèrt (aperto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| shutters | persian *n. f., pl. persian* | persiane | Basso Ceresio | also: gerusii | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| sick | maraa/marada † *adj.* | malato | Rögn | contrario: san (sano) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| sickle | segez, falcet *n. m., pl. segez, falcit* | falcetta |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| sickle for reaping | seghezz *n. m., pl. seghezz* | mezzaluna per mietere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| side | culateral/culaterala † *adj.*<br>fianc *n. m., pl. fianc*<br>part *n. f., pl. part* | collaterale<br>fianco<br>parte | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| side dish | cuntornu *n. m., pl. cuntorni* | contorno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| sigh | suscpir / suspir *n. m., pl. suscpir* | sospiro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to sigh | suscpirà † *v. (suscpiri †, suscpiraa)* | sospirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| sight | scpetacul *n. m., pl. scpetacui* | spettacolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| sign | indicaziun *n. f., pl. indicaziun*<br>segn *n. m., pl. segn*<br>segnal *n. m., pl. segnai* | indicazione<br>segno<br>segnale | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| signature | firma † *n. f., pl. firmi* | firma | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| silence | silenziu *n. m., pl. silenziu* | silenzio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| silent | silenzios/silenziosa † *adj.* | silenzioso | Rögn | contrario: rümuros (rumoroso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| silly | ciõla/ciõla † *adj.*<br>matt / mat (mata) *adj.* | sciocco<br>sciocco | Rögn<br>Rögn | contrario: savio (saggio) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| silver | argent *n. m., pl. argent* | argento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| similar | simil/simila *adj.* | simile | Rögn | contrario: mia simil (dissimile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| simple | facil/facila *adj.*<br>semplice/semplice † *adj.* | semplice<br>semplice | Rögn<br>Rögn | contrario: dificil (complesso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| simply | semplicement *adv.* | semplicemente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| sin | pecaa *n. m., pl. pecaa* | peccato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| sincere | sincèr/sincèra † *adj.* | sincero | Rögn | contrario: fals (falso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| sincerity | sincerità *n. f., pl. sincerità* | sincerità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to sing | cantà *v. (canti, cantaa)* | cantare | Rögn | From Latin CANTARE; like nearly all verbs in -à it continues the Latin first conjugation in -ARE. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| single | ünic †/ünica *adj.* | unico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| sink | lavandin *n. m., pl. lavandin* | lavandino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| sip | bevüda *n. f., pl. bevüd* | sorso | Basso Ceresio | also: gurada | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| sister | surèla / surela *n. f., pl. surell* | sorella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| sister-in-law | cügnada *n. f., pl. cügnad; m. cügnaa* | cognata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| to sit down | setas giò / setas giô *v. (ma sa seti giò / ma sa seti giô, setaa)* | sedersi | Rögn | Reflexive with giò ‘down’: literally ‘sit oneself down’. Probably from the root of Latin SEDERE; the exact origin is uncertain. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| site foreman | capcantee *n. m., pl. capcantee* | capocantiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| situation | situaziun / situazion *n. f., pl. situaziun* | situazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| six | ses *num.* | sei | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| sixteen | sedas *num.* | sedici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| sixth | sesct *n. m., pl. sesct* | un sesto |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| sixty | sesanta *num.* | sessanta |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| size | grandezza *n. f., pl. grandezz* | grandezza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| skill | abilità *n. f., pl. abilità* | abilità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| skimmer | scervisc *n. f., pl. scervisc* | schiumarola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| skin | pel *n. f., pl. pel*<br>pell *n. f., pl. pell* | pelle<br>pelle | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| skirt | pedagn *n. m., pl. pedagn* | gonna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| sky | ciel *n. m., pl. ciei* | cielo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| to slam | scbat / scbatt *v. (scbati, scbatüü †)* | sbattere | Rögn | s- + bat ‘beat’ (Latin BATTUERE). The spelling sc before a consonant (scbat, sctà) marks an s said like English sh, typical of Ticino. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| sledge | sclitta † *n. f., pl. sclitt* | slitta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| to sleep | dörmi / durmì *v. (dormi, dörmii)* | dormire | Rögn | From Latin DORMIRE. Unlike capì it does not take -is- (dormi, ta dormat). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| sleep | sögn *n. m., pl. sögn* | sonno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| sleet | parpaia *n. m., pl. parpaia* | nevischio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| slice | feta *n. f., pl. fett* | fetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| slightly | legerment *adv.* | leggermente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| slingshot | tirasass *n. m., pl. tirasass* | fionda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to slip | scbrisigà *v. (scrisighi / scbrisighi, scbrisigaa)* | scivolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| to slip into | infilass † *v. (infilassi †, infilassüü †)* | infilarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| slippers | sciavatt (ziblett o sibrett) *n. f., pl. sciavatt (ziblett o sibrett)* | ciabatte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| slippery | scbrisighent/scbrisighenta † *adj.* | scivoloso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| slow | lent/lenta † *adj.* | lento | Rögn | contrario: svelt (veloce) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to slow down | ralentà *v. (ralenti †, ralentaa †)* | rallentare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| slow worm | urbisöla *n. f., pl. urbisöl* | orbettino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| slowly | adasi *adv.* | adagio, piano, lentamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| slug | nerc *n. m., pl. nerc* | lumacone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| slush | granita *n. f., pl. granit* | granita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| small | picul/picula *adj.*<br>pinin/pinina *adj.* | piccolo<br>piccolo | Rögn<br>Rögn | contrario: grant (grande) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| small basket | cavagnöö *n. m., pl. cavagnöö* | cestino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| small bed | letin *n. m., pl. letin* | lettino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| small bottle | pestunín *n. m., pl. pestunín* | piccola bottiglia | Basso Ceresio | also: buteglieta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| small cane | canéta *n. f., pl. canét* | cannetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| small fork | furchin *n. m., pl. furchin* | forchino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| small frying pan | padelin *n. m., pl. padelin* | padellino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| small gift | pensierin *n. m., pl. pensierin* | pensierino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| small glass | bicerin *n. m., pl. bicerin* | piccolo bicchiere | Basso Ceresio | also: cichétt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| small heap | mügiett *n. m., pl. mügiitt* | mucchietto, gruzzolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| small nails | ciudin *n. m., pl. ciudin* | chiodi piccoli | Basso Ceresio | also: stachett | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| small sickle | fulcin *n. m., pl. fulcin* | falcetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| small table | tavulín *n. m., pl. tavulín* | tavolino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| to smear | burdegà † *v. (burdeghi †, burdegaa)* | imbrattare, sporcare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to smell | prufümà † *v. (prufümi †, prufümaa †)* | profumare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| smell | udor † *n. m., pl. udoo* | odore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to smile | surid † *v. (suridi †, suridüü)* | sorridere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| smoke | fümm / füm *n. m., pl. fümm* | fumo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| smooth | lisch/lisca † *adj.* | liscio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| smuggler | cuntrabandee *n. m., pl. cuntrabandee* | contrabbandiere | Basso Ceresio | also: sfrusaduu | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| snack | bucunà *n. m., pl. bucunà*<br>ciügnada † *n. f., pl. ciügnad*<br>merendina † *n. f., pl. merendin* | spuntino<br>snack<br>merendina | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| snail | lümaga *n. f., pl. lümac* | lumaca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to snarl | ringhià † *v. (ringhi †, ringhiaa †)* | ringhiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to snow | fiucà † *v. (fiuchi †, fiucaa)* | nevicare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| snow | neef *n. f., pl. neef*<br>nef / fioca *n. f., pl. nef / fiocc* | neve<br>neve | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| snowfall | fiucada † *n. f., pl. fiucaat* | nevicata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| snowplough | spazzanev *n. m., pl. spazzanev* | spazzaneve | Basso Ceresio | also: cala | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| so | dunque / dunca *conj.*<br>inscì *adv.*<br>quindi *conj.* | dunque<br>così<br>quindi | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| so much | tant *adv.*<br>tantu *adv.* | tanto<br>tanto, molto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| soap | savon *n. m., pl. savon* | sapone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| society | sucietà / società *n. f., pl. sucietà* | società | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| socks | calzett *n. m., pl. calzett* | calze | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| sofa | sofà *n. m., pl. sofà* | sofà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| soft | morbid/morbida † *adj.*<br>murisin/murisina † *adj.* | morbido<br>morbido | Rögn<br>Rögn | contrario: dür (duro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| soldier | suldaa *n. m., pl. suldaa* | soldato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| solution | soluziun / soliziun *n. f., pl. soluziun* | soluzione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-15-0748-imperativo%2014.4.2025.pdf) |
-| to solve | risolv *v. (risolvi †, risolvüü †)* | risolvere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| some | certi *pron.* | certi, alcuni | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| someone | quaidün *pron.* | qualcuno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| something | quaicos *pron.* | qualcosa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| sometimes | divolt *adv.* | a volte | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| son | fiöö / fiö *n. m., pl. fiöö; f. tusa* | figlio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| song | canzun / canzon *n. f., pl. canzun* | canzone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| son-in-law | genar *n. m., pl. genar*<br>gener *n. m., pl. gener* | genero<br>genero | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| soon | presct / prést *adv.* | presto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| sorcerer | stregón *n. m., pl. stregón* | stregone |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| sore fingers | maa da dii *n. m., pl. maa da dii* | male alle dita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| sore foot | maa da pé *n. m., pl. maa da pé* | male al piede | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| sore hand | maa da man *n. m., pl. maa da man* | male alla mano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| sore throat | maa da gura o gora *n. m., pl. maa da gura o gora* | mal di gola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| sorrowful | dulent/dulenta † *adj.* | dolente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| sorry | pentii/pentida † *adj.* | pentito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| soul | anima *n. f., pl. anim* | anima | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| sound | son / sun *n. m., pl. son* | suono | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| soup | süpa *n. f., pl. süp* | zuppa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| soup plate | fundina *n. f., pl. fundin* | piatto fondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| sour | acid/acida † *adj.* | acido | Rögn | contrario: dolz (dolce) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| souvenir | regord *n. m., pl. regord*<br>souvenir *n. m., pl. souvenir* | ricordo<br>souvenir | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| sow | lögia *n. f., pl. lög* | scrofa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| spaghetti | scpagheti *n. m., pl. scpagheti* | spaghetti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| sparrow | pasar *n. m., pl. pasar* | passero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to speak | parlà *v. (parli, parlaa)* | parlare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| special | special/speciala † *adj.* | speciale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| specialist | specialiscta *n. m., pl. specialiscta* | specialista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| speciality | scpecialità *n. f., pl. scpecialità* | specialità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| species | specie *n. f., pl. specie* | specie | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| specific | specific/specifica † *adj.* | specifico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to specify | precisà † *v. (precisi †, precisaa †)* | precisare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| spectacular | scpetacular/scpetaculara † *adj.* | spettacolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| speech | discurs *n. m., pl. discurs* | discorso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| speedwell | öcc dala Madonna *n. m., pl. öcc dala Madonna* | Occhi della Madonna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to spend | pasà / passà *v. (pasi †, pasaa / passaa)*<br>scpend / spent *v. (scpendi †, scpendüü †)* | passare<br>spendere | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| sperm | spermatozoo *n. m., pl. spermatozoo* | spermatozoo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| spice | scpezi *n. f., pl. scpezi* | spezia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| spider | ragn *n. m., pl. ragn* | ragno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to spill | bütà *v. (büti †, bütaa)* | versare | Rögn | Italian synonym of gettare | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| spinach | spinaz *n. m., pl. spinaz* | spinacio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| spirit | animo *n. m., pl. animi*<br>scpirit *n. m., pl. scpirit* | animo<br>spirito | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to spit | scpüdà *v. (scpüdi †, scpüdaa †)* | sputare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| splendid | scplendid †/scplendida *adj.* | splendido | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to split | scpacà *v. (scpachi †, scpacada)* | spaccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| sponger | pufatt *n. m., pl. pufatt* | scroccone | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| spoon | cügiaa *n. m., pl. cügiaa* | cucchiaio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| sport | sport *n. m., pl. sport* | sport | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| sporty | scpurtif †/scpurtiva *adj.* | sportivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| spot | punto *n. m., pl. punti* | punto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| spring | primavera *n. f., pl. primaver*<br>surgent *n. f., pl. surgent* | primavera<br>sorgente | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| spruce | pescia *n. f., pl. pescc* | peccia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to squabble | zacagnà *v. (zacagni †, zacagnaa †)* | bisticciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| square | piazza *n. f., pl. piazz*<br>quadraa †/quadrada *adj.* | piazza<br>quadrato | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| squirrel | cüsa *n. f., pl. cüs* | scoiattolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| Stabio | Stabi *prop. n.* | Stabio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| stable | sctala *n. f., pl. sctal*<br>scüderia † *n. f., pl. scüderii*<br>stabil/stabila † *adj.* | stalla<br>scuderia<br>stabile | Rögn<br>Rögn<br>Rögn | contrario: insctabil (instabile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| stage | tapa *n. f., pl. tap* | tappa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| stairs | scara *n. f., pl. scar* | scala | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
-| stake | palétt *n. m., pl. palétt* | paletto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| stall | bancarèla *n. f., pl. bancarell* | bancarella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to stand | suportà † *v. (supporti, suportaa †)* | sopportare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| star | sctela / sctèla / stell † *n. f., pl. sctell* | stella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to stare at | fissà † *v. (fissi †, fissaa †)* | fissare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| stars | stell *n. f., pl. stell* | stelle |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| to start | tacà *v. (tachi †, tacaa)* | attaccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to start again | ricumincià † *v. (ricuminci †, ricuminciaa)* | ricominciare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| state | sctaat *n. m., pl. sctaat* | stato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| static | sctatic/sctatica † *adj.* | statico | Rögn | contrario: dinamic (dinamico) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| station | sctazion / sctaziun / staziun *n. f., pl. sctazion*<br>stazion *n. f., pl. stazion* | stazione<br>stazione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| statistical | sctatisctic/sctatisctica *adj.* | statistico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to stay | restà *v. (resti †, resctaa)*<br>stà *v. (sctò, sctai)* | rimanere<br>stare | Rögn<br>Rögn | From Latin RESTARE ‘stay behind’. †<br>From Latin STARE. Like fà, dà and na it has short forms (sctò, ta sctét) and a participle in -i (sctai); sc marks an s said like sh. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| steak | biscteca *n. f., pl. bisctecc* | bistecca | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to steal | rubà *v. (rôbi †, rubaa †)* | rubare | Rögn | Of Germanic origin (*raubōn), like Italian rubare and English rob. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| steep | in pee *adv.*<br>ripid/ripida † *adj.* | ripido<br>ripido | Rögn<br>Rögn | contrario: in pian (pianeggiante) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| steer | manz *n. m., pl. manz* | manzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| step | pass *n. m., pl. pass*<br>scarin *n. m., pl. scarin* | passo<br>gradino | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| stick | basctunin *n. m., pl. basctunin* | bastoncino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to stick | tacà *v. (tachi †, tacaa)* | attaccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| stiff | rigit/rigida † *adj.* | rigido | Rögn | contrario: flessibil (flessibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to stiffen | irrigidiss † *v. (irrigidissi †, irrigidissüü †)* | irrigidirsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| still | ammò *adv.*<br>fermu/ferma *adj.* | ancora<br>fermo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| stink | scpüza *n. f., pl. scpüz* | puzza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| to stink | scpüzzà *v. (scpüzzi †, scpüzzaa †)* | puzzare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| stink bug | scimasa *n. f., pl. scimas* | cimice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| stinking | scpüzzulent/scpüzzulenta † *adj.* | puzzolente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| stomach | stomic / sctomic *n. m., pl. stomic* | stomaco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| stomach ache | maa da panza *n. m., pl. maa da panza*<br>maa da stomic *n. m., pl. maa da stomic* | mal di pancia<br>mal di stomaco | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| stone | sass *n. m., pl. sass* | sasso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| stone slab | pioda *n. f., pl. piod* | pioda, lastra di pietra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| stool | sgabell *n. m., pl. sgabei* | sgabello | Basso Ceresio | also: scagnèl | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to stop | fermà *v. (fermi †, fermaa)* | fermare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| stop | fermada *n. f., pl. fermad* | fermata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| stop it | môcala *phr.* | taci, smettila | Basso Ceresio | also: tas, smetala | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| stopped | fermu/ferma *adj.* | fermo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| stopper | büsciöön *n. m., pl. büsciöön* | tappo-coperchio | Basso Ceresio | also: tapp-cuverc | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| storm | büfèra *n. f., pl. büfèr*<br>tempescta *n. f., pl. tempesct* | bufera<br>tempesta | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| story | sctoria *n. f., pl. sctori* | storia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| stove | stüa *n. f., pl. stü* | stufa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| straight | drizz *adv.* | dritto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| straw | paia *n. f., pl. pai* | paglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| straw bed | paiazz *n. m., pl. paiazz* | pagliericcio, giaciglio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| strawberries | magiôstri *n. f., pl. magiôstri* | fragole | Basso Ceresio | also: fragul | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| strawberry | magiosctra *n. f., pl. magiosctri* | fragola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| stream | riaa *n. m., pl. riaa* | ruscello, torrente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| street | sctrada / sctráda / stràda *n. f., pl. sctrad* | strada | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| street sweeper | spazzin *n. m., pl. spazzin* | spazzino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| strength | fòrza *n. f., pl. fòrz* | forza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| to stress | sutulineà † *v. (sutulinei †, sutulineaa †)* | sottolineare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to stretch | sctiracchiass † *v. (sctiracchiassi †, sctiracchiassüü †)* | stiracchiarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to stretch out | sctend † *v. (sctendi †, sctendüü †)* | stendersi, estendersi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| stretched herself out | s’è sctiracchiadda *phr.* | s’è stiracchiato/a | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| stretched himself out | s’è sctiracchiadda *phr.* | s’è stiracchiato/a | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| stretches out | sa slunga *phr.* | si allunga |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| strictly | rigorsament *adv.* | rigorosamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to stroke | carezà † *v. (carezi †, carezaa †)*<br>carezzà † *v. (carezzi †, carezzaa)* | accarezzare<br>accarezzare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to stroll | pasegià *v. (pasegi †, pasegiaa †)* | passeggiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| structure | sctrütüra *n. f., pl. sctrütür* | struttura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| student | sctüdent *n. m., pl. sctüdent* | studente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to study | sctudià / stüdià / studià *v. (stüdi / sctüdi, sctudiaa)* | studiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| stuff | roba *n. f., pl. rob* | roba, cose | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to stuff oneself | ingosass † *v. (ingosassi †, ingosassüü †)* | ingozzarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| stunner | gnoca *n. f., pl. gnocc* | bella donna (vulgar) | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx) |
-| stupid | sctüpid/sctüpida † *adj.*<br>stüpid/stüpida † *adj.* | stupido<br>stupido | Rögn<br>Rögn | contrario: inteligent (intelligente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| sturdy | rubüsct/rubüscta † *adj.* | robusto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| style | sctil *n. m., pl. sctii* | stile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| subject | argument *n. m., pl. argument* | argomento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| submissive | remissiv/remissiva † *adj.* | remissivo | Rögn | contrario: ambizios (ambizioso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to succeed | riess † *v. (ga riesi / riessi, riüsii)* | riuscire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| success | succèss *n. m., pl. succèss* | successo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| sudden | impruvis †/impruvisa *adj.* | improvviso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| to suggest | propunì † *v. (propuni †, propunüü)*<br>sügerì *v. (sügeri †, sügerii †)* | proporre<br>suggerire | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| suit | vesctii / visctii *n. m., pl. vesctii*<br>vestii *n. m., pl. vestii* | vestito<br>vestito | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| suitcase | valiis / valisa *n. f., pl. valiis* | valigia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| the sultry heat | l’è sofic *phr.* | l’afa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| to sum up | riassüm † *v. (riassümi †, riassümüü †)* | riassumere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| summer | esctaa *n. f., pl. escta*<br>istaa / isctaa *n. f., pl. ista* | estate<br>estate | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| summit | scima *n. f., pl. scim* | cima | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| sun | soo *n. m., pl. soo*<br>suu *n. m., pl. suu* | sole<br>sole | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| Sunday | dumeniga *n. f., pl. dumenig* | domenica | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| Sunday best | vestii dala festa *n. m., pl. vestii dala festa* | abito della festa | Basso Ceresio | also: vestimenta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| superficial | süperficial/süperficiala † *adj.* | superficiale | Rögn | contrario: prufunt (profondo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| superfluous | che cress *phr.*<br>da pü *adv.* | superfluo<br>superfluo | Rögn<br>Rögn | contrario: necessari (necessario) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| supermarket | süpermercaa / supermercaat *n. m., pl. süpermercaa* | supermercato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| support | sustegn *n. m., pl. sustegn* | sostegno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| sure | sicür/sicüra *adj.* | sicuro | Rögn | contrario: periculos (pericoloso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| surely | sicürament *adv.* | sicuramente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| surprise | supresa † *n. f., pl. supres*<br>surpresa *n. f., pl. surpres* | sorpresa<br>sorpresa | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to surprise | surprend † *v. (surprendi †, surprendüü †)* | sorprendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to surround | circundà † *v. (circundi †, circundada)* | circondare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| suspicion | suscpett *n. m., pl. suscpitt* | sospetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| sustainable | susctenibil †/susctenibila *adj.* | sostenibile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to swallow | manda giò *v. (mandi giò, mandaa †)* | ingerire | Rögn | mandà ‘send’ (Latin MANDARE ‘entrust’) + giò ‘down’: send down, swallow, as in Italian mandar giù. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| swallow | rundula *n. f., pl. rundul* | rondine | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to sweat | sudà *v. (südi, sudaa †)* | sudare | Rögn | From Latin SUDARE; the Latin long U becomes ü (la süda). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| sweat | süduu *n. m., pl. süduu* | sudore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| sweet | dolz/dolza *adj.*<br>dulz/dulza † *adj.* | dolce<br>dolce | Rögn<br>Rögn | contrario: maar (amaro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| sweets | caramell *n. f., pl. caramell* | caramelle | Basso Ceresio | also: bum bon | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to swim | nodà *v. (nodi, nodaa †)*<br>nudà *v. (nudi †, nudaa †)* | nuotare<br>nuotare | Rögn<br>Rögn | From Latin NATARE, spoken Latin *NOTARE (Italian nuotare); the -t- between vowels became -d-, as often in the north. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| swindle | imbroi *n. m., pl. imbroi*<br>trüfa *n. f., pl. trüf* | imbroglio<br>truffa | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to swindle | trüfà † *v. (trüfi †, trüfaa)* | truffare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| Swiss | scvizzar/scvizzara † *adj.* | svizzero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| to switch off | scmurzà † *v. (scmurzi †, scmurzaa †)* | spegnere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to switch on | pizzà † *v. (pizzi †, pizzaa)* | accendere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| Switzerland | Scvizera / Scvizzera *prop. n.* | Svizzera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| synchrony | sincrunia *n. f., pl. sincruni* | sincronia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| table | taul *n. m., pl. taui*<br>taula / tavula *n. f., pl. taul*<br>tavul *n. m., pl. tavui* | tavolo<br>tavola<br>tavolo | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| tablecloth | tuaia *n. f., pl. tuai* | tovaglia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| tail | coa *n. f., pl. co*<br>cua *n. f., pl. cu* | coda<br>coda | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to take | ciapà *v. (ciapí / ciapi, ciapaa)*<br>töö / tö *v. (töghi †, töi)* | prendere<br>prendere | Rögn<br>Rögn | Italian synonym of comprare<br>Like Italian acchiappare, of disputed origin. It is the everyday verb for ‘take’; töö mostly means ‘buy’. †<br>From Latin TOLLERE, like Italian togliere and the older tòrre; in the north it came to mean ‘take’ and then ‘buy’ (compare old Italian tòrre moglie, ‘take a wife’, and in the course «Chi tö miée da bunura», lesson 15). It conjugates like fà, dà, na: a stem with -g- (töghem, töghendu, tögaria) and a participle in -i (töi, like fai, dai, nai). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| take | ciapàr = take myself *v.* | prendere |  | ciapàmm, ciapàtt, ciapàll, ciapànn, ciapàv, ciapài | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to take advantage | prufità † *v. (prufiti †, prufitaa)* | approfittare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to take off | tiras via *v. (ma sa tiri via †, tiraa †)* | togliersi | Rögn | The reflexive of tirà via (tirà + sa). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to take out of the oven | sfurnà † *v. (sfurni †, sfurnaa)* | sfornare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to take part | partecipà *v. (partecipi †, partecipaa)* | partecipare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| talent | talent *n. m., pl. talent* | talento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| tall | alt/alta *adj.* | alto | Rögn | contrario: bass (basso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| tap | culpet *n. m., pl. culpit*<br>rübinet *n. m., pl. rübinit* | colpetto<br>rubinetto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| to taste | güsctà *v. (güscti †, güsctaa †)* | gustare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| tasteless | che al sa da nagott *phr.* | insipido | Rögn | contrario: saraa (salato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| tasty | saurii/saurida † *adj.* | saporito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| Taverne | Taverne *prop. n.* | Taverne | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| Taverne-Torricella | Taverne-Turesèla *prop. n.* | Taverne-Torricella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| tawny owl | uroc *n. m., pl. uroc* | allocco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| tax collector | esatur / tasadu *n. m., pl. esatur / tasadi* | esattore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| taxi | taxi *n. m., pl. taxi* | taxi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| to teach | insegnà † *v. (insegni, insegnaa †)* | insegnare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| teacher | maesctru / maestru *n. m., pl. maesctri* | maestro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| team | scquadra *n. f., pl. scquadri*<br>squadra *n. f., pl. squadri* | squadra<br>squadra | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| tear | lagrima *n. f., pl. lagrim* | lacrima | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| teaspoon | cügiarin *n. m., pl. cügiarin* | cucchiaino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| telephone | telefun *n. m., pl. telefun* | telefono | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| television | television *n. f., pl. television*<br>televisiun *n. f., pl. televisiun* | televisione<br>televisione | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| to tell | cüntà *v. (cünti †, cüntaa †)* | raccontare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| temporary | tempuraneo/tempuranea † *adj.* | temporaneo | Rögn | contrario: permanent (permanente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| tempted | tentaa/tentada † *adj.* | tentato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| ten | des *num.* | dieci | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| tenacity | tenacia *n. f., pl. tenacc* | tenacia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| tenth | decim *n. m., pl. decim* | un decimo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| terminal | terminal *n. m., pl. terminai* | terminal | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| territory | teritori *n. m., pl. teritori*<br>territori *n. m., pl. territori* | territorio<br>territorio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx) |
-| thank you | grazie *interj.* | grazie | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| that | che *conj.*<br>chel *pron.*<br>quel / quéll *pron.*<br>quela *pron.* | che<br>quello, questo<br>quello<br>quella | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| that is | ecu / eccu *adv.* | ecco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| that one | quel / quéll *pron.*<br>quela *pron.* | quello<br>quella | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| that there is | se gh’è *phr.* | che c’è | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to thaw | disgélà † *v. (disgéli †, disgélaa †)* | sgelare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| theatre | teatru *n. m., pl. teatri* | teatro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| theatrical | teatral/teatrala † *adj.* | teatrale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| them | lor / lur / luur *pron.* | loro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| then | dopu / dop *adv.*<br>pöö *adv.* | dopo<br>poi | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| there | lì *adv.* | lì | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| therefore | pertantu *adv.*<br>quindi *conj.* | pertanto<br>quindi | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| these | quiscti *pron.* | questi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| they | lor / lur / luur *pron.* | loro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx) |
-| they put down | punda giò *v.* | posarono | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| thief | ladru *n. m., pl. ladri* | ladro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| things | roba *n. f., pl. rob* | roba, cose | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to think | pensà *v. (pensi, pensaa †)*<br>riflet *v. (rifleti †, rifletüü †)* | pensare<br>riflettere | Rögn<br>Rögn | From Latin PENSARE ‘weigh’, then ‘weigh in the mind’. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| thinness | magrezza *n. f., pl. magrezz* | magrezza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx) |
-| third | tèrz *num.* | terzo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| thirteen | tredas *num.* | tredici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| thirty | trenta *num.* | trenta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| thirty-five | trentacinc *num.* | trentacinque | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| thirty-one | trentün *num.* | trentuno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| thirty-seven | trentasett *num.* | trentasette | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| this | chel *pron.*<br>quesct *pron.*<br>quescta *pron.*<br>quesctu / quescto / questu *pron.* | quello, questo<br>questo<br>questa<br>questo | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| this evening | sctasira / stasira *adv.* | stasera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| this morning | sctamatina *adv.* | stamattina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| this one | quescta *pron.*<br>quesctu / quescto / questu *pron.* | questa<br>questo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| thorn | scpina *n. f., pl. scpin* | spina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| those | chii *pron.*<br>quii *pron.* | quelli, coloro<br>quelli | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| thought | pensee *n. m., pl. pensee* | pensiero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| thousand | mila *num.* | mille | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| thousandth | milesim *n. m., pl. milesim* | un millesimo |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| three | tre *num.*<br>tri / trii *num.* | tre<br>tre | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| throne | trono *n. m., pl. troni* | trono | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to throw | bütà *v. (büti †, bütaa)*<br>bütà *v. (büti †, bütaa)*<br>tirà *v. (tiri †, tiraa)*<br>trà *v. (trò †, trai †)*<br>trà *v. (trò †, trai †)* | buttare<br>gettare<br>tirare<br>buttare<br>gettare | Rögn<br>Rögn<br>Rögn<br>Rögn<br>Rögn | Italian synonym of gettare<br>Italian synonym of buttare<br>From Latin TRAHERE ‘pull’, like Italian trarre: in the dialect it means throw (trà via, throw away; trà sü, throw up). It conjugates like fà: the forms on this page are worked out from fà and Milanese trà. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| to throw away | disfesciàs *v. (ma sa disfesci †, disfesciaa †)* | buttare via | Basso Ceresio | also: butà via | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| thunder | trun *n. m., pl. trun* | tuono | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| thunderstorm | tempural *n. m., pl. tempurai* | temporale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| Thursday | giuedi *n. m., pl. giuedi* | giovedì | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| thus | insci *adv.* | cosi |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| Ticinese | ticinés †/ticinesa *adj.* | ticinese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| Ticino | Tisin *prop. n.* | Ticino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| ticket | bigliett *n. m., pl. bigliitt* | biglietto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| tickle | ghilitiga *n. f., pl. ghilitig* | solletico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| tickling | suletic *n. m., pl. suletic* | solletico | Basso Ceresio | also: ghilitiga | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to tidy | sisctemà *v. (sisctemi †, sisctemaa †)* | sistemare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| tidy | urdinaa/urdinada † *adj.* | ordinato | Rögn | contrario: disurdinaa (disordinato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| tight | sctrecc/sctrecia † *adj.* | stretto | Rögn | contrario: larg (largo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| time | ora *n. f., pl. or*<br>temp *n. m., pl. temp*<br>volta *n. f., pl. volt* | ora<br>tempo<br>volta | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| tinker | magnan *n. m., pl. magnan* | stagnino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| tinsmith | latunéé *n. m., pl. latunéé* | lattoniere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| tiny | minüdru/minüdra † *adj.* | minuto, piccolo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| tip | punta *n. f., pl. punt* | punta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| tired | sctrac / straca / stracc (sctraca) *adj.* | stanco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| toad | roscpu *n. m., pl. roscpi*<br>sciat *n. m., pl. sciat* | rospo<br>rospo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| tobacco | tabach *n. m., pl. tabach* | tabacco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| today | incöö / incö *adv.* | oggi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| together | inséma *adv.* | insieme |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| toilet | gabinèt *n. m., pl. gabinèt* | gabinetto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| toilet cistern | casèta da l’acqua *n. f., pl. casèt da l’acqua* | cassetta dell’acqua | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| tolerant | tulerant/tuleranta † *adj.* | tollerante | Rögn | contrario: intulerant (intollerante) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| tomato | tumatas *n. f., pl. tumatas* | pomodoro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| tomatoes | tumatis *n. m., pl. tumatis* | pomodori | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| tombola | túmbula *n. f., pl. túmbul* | tombola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| tomorrow | duman *adv.* | domani | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| tongue | lengua *n. f., pl. lengu*<br>lingua *n. f., pl. lingu* | lingua<br>lingua | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| tonight | sctasira / stasira *adv.* | stasera | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| too | anca *adv.*<br>tropp / trop *adv.* | anche<br>troppo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| too much | tropp / trop *adv.* | troppo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| tooth | denc / dencc *n. m., pl. denc* | dente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| toothbrush | spazetin *n. m., pl. spazetin* | spazzolino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| top | scima *n. f., pl. scim* | cima | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| to torment | mulesctà † *v. (mulescti †, mulesctaa †)*<br>turmentà † *v. (turmenti †, turmentaa †)* | molestare<br>tormentare | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| torment | turmént *n. m., pl. turmént* | tormento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| Torricella | Turesèla *prop. n.* | Torricella | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to touch | tucà *v. (tuchi †, tucaa)* | toccare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| tough | resisctent/resisctenta † *adj.*<br>tösct †/tösta *adj.* | resistente<br>tosto | Rögn<br>Rögn | contrario: delicaa (delicato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| tourism | türiscmo *n. m., pl. türiscmi* | turismo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| tourist | türiscta † *n. m., pl. türiscti* | turista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| towards | vers *prep.* | verso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| towel | sügaman *n. m., pl. sügaman* | asciugamano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| town | cità *n. f., pl. cità* | città | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| town council | municipi *n. m., pl. municipi* | municipio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| town hall | municipi *n. m., pl. municipi* | municipio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| trade | mesctée / mestee / misctée *n. m., pl. mesctée* | mestiere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| traffic | trafic *n. m., pl. trafic* | traffico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| traffic lights | semafur *n. m., pl. semafur* | semaforo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| tragedy | tragedia *n. f., pl. tragedi* | tragedia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| tragic | tragic †/tragica *adj.* | tragico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| trail | sentee / setée *n. m., pl. sentee* | sentiero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| train | tren *n. m., pl. tren* | treno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| traitor | traditur *n. m., pl. traditur* | traditore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to transfer | trascferì *v. (trascferi †, trascferii †)* | trasferire | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to transform | trascfurmà † *v. (trascfurmi †, trascfurmaa)* | trasformare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to translate | tradü *v. (tradüsi †, tradüsüü †)* | tradurre | Rögn | From Latin TRADUCERE ‘carry across’; the Latin long U becomes ü, as in prodü. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| translated | tradott/tradotta † *adj.* | tradotto |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| to transmit | trascmett *v. (trascmetti †, trascmettüü †)* | trasmettere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| transparent | trascparent †/trascparenta *adj.*<br>trasparent/trasparenta † *adj.* | trasparente<br>trasparente | Rögn<br>Rögn | contrario: upac (opaco) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to travel | viagià † *v. (viagi †, viagiaa †)* | viaggiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| traveller | viagiadoo *n. m., pl. viagiadoo* | viaggiatore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to treat | tratà *v. (trati †, trataa †)* | trattare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx) |
-| tree | pianta *n. f., pl. piant* | pianta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to tremble | tremà *v. (tremi †, tremaa †)* | tremare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| triangular | triangular/triangulara † *adj.* | triangolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| trip | gita *n. f., pl. git*<br>viagg *n. m., pl. viagg* | gita<br>viaggio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to trip | scarpüscià *v. (scarpüsci, scarpüsciaa)* | inciampare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| triple | tripli/triplia † *adj.* | triplo/a/triplice |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| trolley | carel *n. m., pl. carei* | carrello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| tropical | trupical †/trupicala *adj.* | tropicale | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| trouser leg | calzón *n. m., pl. calzón* | calzone | Basso Ceresio | also: bràgh | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| trousers | braga † *n. f., pl. brag*<br>calzon / braag *n. m., pl. calzon / braag* | pantaloni<br>pantaloni | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| trowel | cazzöla *n. f., pl. cazzöl* | cazzuola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| true | veru/vera *adj.* | vero | Rögn | contrario: fals (falso) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to trust | fidass *v. (fidassi †, fidassüü †)* | fidarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| trust | fidücia *n. f., pl. fidücc* | fiducia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| trusting | fidücios/fidüciosa † *adj.* | fiducioso | Rögn | contrario: mia fidücios (diffidente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| truth | verità *n. f., pl. verità* | verità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to try | pruà *v. (prövi, pruaa †)* | provare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| to try hard | impegnass † *v. (impegnassi †, impegnassüü †)* | impegnarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| T-shirt | maièta *n. f., pl. maièt* | maglietta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| Tuesday | martedi *n. m., pl. martedi* | martedì | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| tuft | ciüff *n. m., pl. ciüff* | ciuffo | Basso Ceresio | also: züff | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| tulip | tülipan *n. m., pl. tülipan* | tulipano | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to tumble | bürlà *v. (bürli, bürlaa)* | cascare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| tumble dryer | machina da sügà *n. f., pl. machin da sügà* | asciugatrice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| tunnel | galeria *n. f., pl. galeri* | galleria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| turkey | tachin *n. m., pl. tachin* | tacchino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| to turn | girà *v. (giri †, giraa)* | girare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| to turn into | trasfurmass † *v. (trasfurmassi †, trasfurmassüü †)* | trasformarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to turn over | rivultà † *v. (rivulti †, rivultaa †)* | rivoltare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to turn round | vultas *v. (ma sa vulti †, vultaa)* | voltarsi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to turn to | rivulgias † *v. (ma sa rivulgi †, rivulgiaa †)* | rivolgersi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| turnip | rava *n. f., pl. rav* | rapa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| twelve | dodas *num.* | dodici | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| twenty | vint *num.* | venti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| twenty-one | vintün *num.* | ventuno |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| twenty-three | vinditre *num.* | ventitré |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| twenty-two | vintidü *num.* | ventidue |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| twirl | giravolta † *n. f., pl. giravolt* | giravolta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| twirls | giravòlt *n. f., pl. giravòlt* | giravolte, |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| two | dü / düü *num.* | due | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| two thousand | domila *num.* | duemila | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| two-wheeled cart | charaban *n. m., pl. charaban* | carro a due ruote | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| type | tipo *n. m., pl. tipi* | tipo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| typical | tipic/tipica † *adj.* | tipico | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| ugly | brütt / brüt (brüta) *adj.* | brutto | Rögn | contrario: bell (bello) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| umbrella | umbrèla / umbrela *n. f., pl. umbrell* | ombrello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| unavailable | mia dispunibil/mia dispunibila † *adj.* | indisponibile | Rögn | contrario: dispunibil (disponibile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| uncle | ziu *n. m., pl. zii; f. zia* | zio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| uncles and aunts | zii *n. m., pl. zii* | zii | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx) |
-| under | sôta / sot *prep.*<br>sott *adv.* | sotto<br>sotto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| to underestimate | sotovalütà † *v. (sotovalüti †, sotovalütaa †)* | sottovalutare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| underpants | müdant *n. f., pl. müdant* | mutande | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| undershirt | gipunin *n. m., pl. gipunin* | maglietta | Basso Ceresio | also: maglietta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| to understand | capì *v. (capisi, capii)* | capire | Rögn | From Latin CAPERE ‘take, hold’, moved into the -ire conjugation; like Italian capisco it takes -is- (capisi, ta capissat). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| underwear | biancheria *n. f., pl. biancheri* | biancheria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to undo | discfà *v. (discfi †, discfaa †)* | disfare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| unforgettable | indimenticabil †/indimenticabila *adj.* | indimenticabile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| unfortunately | purtropp / pürtrop *adv.* | purtroppo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| unfriendly | mia amichevul/mia amichevula † *adj.* | inamichevole | Rögn | contrario: amichevul (amichevole) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| unhappy | mia cuntent/mia cuntenta *adj.* | infelice | Rögn | contrario: cuntent (felice) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| uniform | muntüra *n. f., pl. muntür* | divisa | Basso Ceresio | also: divisa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| university | università *n. f., pl. università* | università | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| unlawful | abüsif/abüsiva † *adj.* | abusivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| unlawful building | abusivismo *n. m., pl. abusivismi* | abusivismo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| unlikely | imprubabil/imprubabila † *adj.* | improbabile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| unlucky | sc’furtünaa/sc’furtünada *adj.* | sfortunato | Basso Ceresio | also: scarugnàä | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| unmistakable | incunfundibil †/incunfundibila *adj.* | inconfondibile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to unpack | discfà *v. (discfi †, discfaa †)* | disfare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| unpretentious | ala bôna *adv.* | alla buona | Basso Ceresio | also: andant | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| unreal | mia real/mia reala † *adj.* | irreale | Rögn | contrario: real (reale) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| unripe | brocc/broccia † *adj.* | immaturo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| unstable | insctabil/insctabila † *adj.* | instabile | Rögn | contrario: stabil (stabile) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| unsure | mia sicür/mia sicüra *adj.* | insicuro | Rögn | contrario: sicür (sicuro) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| untidy | disurdinaa/disurdinada † *adj.* | disordinato | Rögn | contrario: urdinaa (ordinato) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| until | fin *prep.*<br>fina *prep.*<br>finché *conj.* | fino<br>fino<br>finché | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| unusual | insolit/insolita † *adj.* | insolito | Rögn | contrario: al solit / urdinari (comune) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| uphill | salida *n. f., pl. salid* | salita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| upstairs | sura *adv.* | sopra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| upwards | inzü *adv.* | in su | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| urgent | ürgent/ürgenta † *adj.* | urgente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| us | nümm / nüm / numm *pron.* | noi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| USB stick | ciaveta *n. f., pl. ciavett* | chiavetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| to use | duprà / doprà *v. (dopri / duperi, dupraa)*<br>duprà / doprà *v. (dopri / duperi, dupraa)* | adoperare<br>usare | Rögn<br>Rögn | Italian synonym of adoperare<br>Like Italian adoperare, from OPERA ‘work’. The stem is long where the stress falls (al dupera) and short elsewhere (duprà, dupraa). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| use | utilizzaziun *n. f., pl. utilizzaziun* | utilizzazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| useful | ütil / utila (ütila †) *adj.* | utile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| useless | inütil/inütila † *adj.* | inutile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| usual | solit/solita † *adj.* | solito | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| Valcolla | Valcola *prop. n.* | Valcolla | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| valley | val *n. f., pl. val* | valle | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| valuable | pregiaa/pregiada † *adj.* | pregiato | Rögn | contrario: scadent (scadente) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| vanity | vanità *n. f., pl. vanità* | vanità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| various | vari/varia *adj.* | vario | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| vegetable garden | löch *n. m., pl. löch* | orto | Basso Ceresio | also: ort | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| vegetables | verdüra *n. f., pl. verdür* | verdura | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| vein | vena † *n. f., pl. ven* | vena | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| velvet | velü *n. m., pl. velü* | velluto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| verb | verb † *n. m., pl. verbi* | verbo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| vermouth | vermut *n. m., pl. vermut* | vermut | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| very | moltu / multo / multu *adv.*<br>tantu *adv.* | molto<br>tanto, molto | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx) |
-| very badly | malissim *adv.* | malissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| very beautiful | belissim / belisim (belissima) *adj.* | bellissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| very expensive | carisim/carisima † *adj.* | carissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| very good | bonisim/bonisima † *adj.* | buonissima |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| very hot | caldissim †/caldissima *adj.* | caldissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| very little | puchisimm *adv.* | pochissimo | Basso Ceresio | also: zichinin | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| very much | tantissim *adv.* | tantissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| very tall | altissim/altissima † *adj.* | altissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| very well | benissim *adv.* | benissimo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| vest | gipunin *n. m., pl. gipunin* | maglietta | Basso Ceresio | also: maglietta | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| vice | vizi *n. m., pl. vizi* | vizio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| victory | vitoria *n. f., pl. vitori* | vittoria | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| view | panurama *n. m., pl. panurama*<br>viscta *n. f., pl. visct* | panorama<br>vista | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| Viganello | Viganel *prop. n.* | Viganello | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| village | paes *n. m., pl. paes* | paese | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| vine | vit *n. f., pl. vit* | vite | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| violence | viulenza *n. f., pl. viulenz* | violenza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| violent | viulent †/viulénta *adj.* | violento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| violet | viöla *n. f., pl. viöl* | viola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| violinist | viuliniscta *n. m., pl. viuliniscta* | violinista | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| virtue | virtü *n. f., pl. virtü* | virtù | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to visit | visità † *v. (visiti †, visitaa)* | visitare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| visit | visita *n. f., pl. visit* | visita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to wait | scpetà *v. (scpeti †, scpetaa †)* | aspettare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to wake up | disedà *v. (disedi †, disedaa)*<br>scvegliass *v. (scvegliassi †, scvegliassüü †)* | svegliare<br>svegliarsi | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to walk | caminà *v. (camini †, caminaa)* | camminare | Rögn | From camin ‘way’, Late Latin CAMMINUS, a word of Celtic origin. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| walk | pasegiada *n. f., pl. pasegiad* | passeggiata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| to walk fast | tapasciá *v. (tapasci †, tapasciaa †)* | camminare veloce | Basso Ceresio | also: caminà svelt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| wall | miir *n. m., pl. miir*<br>mür *n. m., pl. mür* | muro<br>muro | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| walnut tree | nus – nos *n. f., pl. nus – nos* | noce | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to want | vöré *v. (vöri, vurüü)* | volere | Rögn | From spoken Latin *VOLERE (classical VELLE); the stressed O becomes ö (vöri, la vö) and the -l- between vowels became -r-. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| war | guèra *n. f., pl. guèr* | guerra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf) |
-| wardrobe | vesctee *n. m., pl. vesctee* | armadio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| warm | calt/calda *adj.* | caldo | Rögn | contrario: frecc (freddo) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| warmly | calurosament *adv.* | calorosamente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| to wash | lavà *v. (lavi †, lavaa †)* | lavare | Rögn | From Latin LAVARE. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf) |
-| to wash oneself | lavas *v. (ma sa lavi, lavaa)* | lavarsi | Rögn | The reflexive of lavà: the pronoun sa is joined to the infinitive (lavà + sa), as in Italian lavarsi. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| washing machine | machina da lavà *n. f., pl. machin da lavà* | lavatrice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| washing powder | lisiva *n. f., pl. lisiv* | detersivo (lisciva) | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| wasp | vespa *n. f., pl. vesp* | vespa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| wasps | vesp *n. f., pl. vesp* | vespe | Basso Ceresio | also: avicc-vigia | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| watch | urulocc *n. m., pl. urulocc*<br>urulogg *n. m., pl. urulogg* | orologio<br>orologio | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| to watch | uservà *v. (uservi †, uservaa)* | osservare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| watchmaker | urulugee *n. m., pl. urulugee* | orologiaio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| water | acqua / aqua *n. f., pl. acqu* | acqua | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| to water | bagnà † *v. (bagni †, bagnaa †)* | bagnare, annaffiare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| waterfall | cascada *n. f., pl. cascad* | cascata | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| wave | unda / únda † *n. f., pl. und* | onda | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx) |
-| way | manèra *n. f., pl. manèr*<br>mudalità *n. f., pl. mudalità* | maniera, modo<br>modalità | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| way out | uscida *n. f., pl. uscid* | uscita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| we | nümm / nüm / numm *pron.* | noi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| weak | debul/debula † *adj.* | debole | Rögn | contrario: fort (forte) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to wear | met sü *v. (meti sü, metüü †)* | indossare | Rögn | met + sü ‘on, up’: put on (clothes), literally ‘put up’. It conjugates like met. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| weasel | bèlula *n. f., pl. bèlul* | donnola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| weather | temp *n. m., pl. temp* | tempo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| wedding | matrimoni *n. m., pl. matrimoni* | matrimonio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| Wednesday | merculdi *n. m., pl. merculdi* | mercoledì | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| week | setimana *n. f., pl. setiman* | settimana | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| weeping | piangiüt *n. m., pl. piangiüt* | pianto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| to weigh | pesà *v. (pesi †, pesaa †)* | pesare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| welcome | benvegnüü *interj.* | benvenuti | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| welcoming | acuglient †/acuglienta *adj.* | accogliente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| well | beh *interj.* | beh | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| well-being | benesser *n. m., pl. benesser* | benessere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| wet | bagnaa †/bagnada *adj.* | bagnato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| what | cusé *pron.* | cosa, che cosa | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| wheel | röda *n. f., pl. röd* | ruota | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| wheelbarrow | carèta *n. f., pl. carèt* | carriola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx) |
-| when | quand *conj.* | quando | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| where | indua *adv.* | dove | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| whereas | intant *adv.* | mentre |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| which | che *conj.*<br>qual / quaa *pron.* | che<br>quale | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx) |
-| which there is | se gh’è *phr.* | che c’è | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| to whine | caragnà *v. (caragni †, caragnaa †)* | piagnucolare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| to whistle | fischiá *v. (fischi †, fischiaa †)* | fischiare | Basso Ceresio | also: cifulá | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| white | bianc/bianca *adj.* | bianco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| who | che *conj.*<br>chi *pron.* | che<br>chi | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| who knows | chissà / chisà *adv.* | chissà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| whole | intreg / intreeg (intrega) *adj.*<br>intregh †/intrega *adj.* | intero<br>intera | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
-| why | perché *conj.* | perché |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| wicked | malvagg †/malvagia *adj.* | malvagio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| wide | larg/larga † *adj.* | largo | Rögn | contrario: sctrecc (stretto) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| to widen | sclargà *v. (sclarghi †, sclargaa †)* | ampliare, allargare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| widowed | véduv/véduva † *adj.* | vedovo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| wife | miée / mié *n. f., pl. miée*<br>spusa *n. f., pl. spus* | moglie<br>sposa | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| wild | selvadig †/selvadiga *adj.* | selvaggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| wild beast | belva *n. f., pl. belv* | belva | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| will | vuluntà *n. f., pl. vuluntà* | volontà | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| willingly | volentera *adv.* | volentieri |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| willingness | dispunibilità *n. f., pl. dispunibilità* | disponibilità | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to win | vinc *v. (vinchi †, vinciüü)* | vincere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
-| win | vincita *n. f., pl. vincit* | vincita | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| wind | vent *n. m., pl. vent* | vento | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| window | finesctra *n. f., pl. finesctri*<br>finesctrin *n. m., pl. finesctrin*<br>finèstra *n. f., pl. finèstri* | finestra<br>finestrino<br>finestra | Rögn<br>Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| windowsill | davanzal *n. m., pl. davanzai* | davanzale | Basso Ceresio | also: scoss | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| wine | vin *n. m., pl. vin* | vino | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| winner | vinciduu *n. m., pl. vinciduu* | vincitore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| winter | invernu *n. m., pl. inverni* | inverno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| wise | savio/savia † *adj.* | saggio | Rögn | contrario: matt (sciocco) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| wise man | savi *n. m., pl. savi* | saggio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| with | cun / cunt *prep.* | con | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx) |
-| with the | cui *prep.*<br>cul *prep.* | coi, con i<br>col, con il | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| to withdraw | ritirà *v. (ritiri †, ritiraa †)* | ritirare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| without | senza *prep.* | senza | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
-| without stars | senza stell *phr.* | senza stelle |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| wobbly | scanchignaa/scanchignada † *adj.* | traballante | Basso Ceresio | also: trabala | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| woe betide | guai *interj.* | guai | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx) |
-| woken up | svegliaa †/svegliada *adj.* | svegliata |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| wolf | lüf *n. m., pl. lüf* | lupo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |
-| woman | dòna *n. f., pl. donn* | donna | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| woman’s suit | taillöör *n. m., pl. taillöör* | tailleur | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| wonderful | sctüpend †/sctüpenda *adj.* | stupendo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) |
-| wood | bosc *n. m., pl. bosc* | bosco | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| wood shavings | trüciol *n. m., pl. trüciol* | trucioli | Basso Ceresio | also: büscaj | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| wooden spoons | cugiää da legn *n. m., pl. cugiää da legn* | cucchiai di legno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx) |
-| woodworm | cariöö *n. m., pl. cariöö* | tarlo, legno tarlato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| woollen socks | scalfarot *n. m., pl. scalfarot* | calze di lana | Basso Ceresio | also: calzett da lana | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| woollen vest | gipunin da lana *n. m., pl. gipunin da lana* | canottiera di lana | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| woolly hat | barèta (scüffia) *n. f., pl. barèt* | cuffia | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| word | parola *n. f., pl. parol* | parola | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
-| work | laur / laor / lavór / lavur *n. m., pl. laur*<br>opera † *n. f., pl. opèr* | lavoro<br>opera | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to work | lavurà / laurà *v. (lavri, lavuraa †)* | lavorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| work smock | blusc *n. f., pl. blusc* | blusa (da lavoro) | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| work trousers | salupett *n. f., pl. salupett* | pantaloni da lavoro | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| workshop | butega † *n. f., pl. butegh* | bottega | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| world | mund *n. m., pl. mund* | mondo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| worm | ambrotula *n. f., pl. ambrotul* | verme, persona cattiva | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf) |
-| worm-eaten wood | cariöö *n. m., pl. cariöö* | tarlo, legno tarlato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| worn out | cott/cotta † *adj.* | cotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| worried | preucüpaa †/preucüpada *adj.* | preoccupato | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| worry | fasctidi *n. m., pl. fasctidi* | fastidio | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf) |
-| worse | pegg *adv.*<br>pegiur/pegiura † *adj.* | peggio<br>peggiore | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| to worship | adurà † *v. (aduri †, aduraa)* | adorare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| worth | valor *n. m., pl. valor* | valore | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| worthy | degn †/degna *adj.* | degno | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx) |
-| wretched | miser †/misera *adj.* | misero | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf) |
-| wrinkled | strofinaa †/strofinada *adj.* | rugoso |  | strofinada = wrinkled shirt | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| wrist | puls (pols) *n. m., pl. puls* | polso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| wrist pain | maa da puls *n. m., pl. maa da puls* | male al polso | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx) |
-| to write | scrif *v. (scrivi, scrivüü)* | scrivere | Rögn | From Latin SCRIBERE; the -v- of scrivi becomes -f at the end of a word. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx) |
-| writer | scrittrice *n. f., pl. scrittrice* | scrittrice | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| wrong | tort *n. m., pl. tort* | torto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| to yawn | scbradagià † *v. (scbradagi †, scbradagiaa †)* | sbadigliare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx) |
-| year | an *n. m., pl. an*<br>ann *n. m., pl. ann* | anno<br>anno | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
-| to yell | vosà o vusà / vôsà o vusà *v. (vosi / vôsi, vusaa)* | urlare | Rögn | Italian synonym of gridare<br>From vos ‘voice’ (Latin VOX), like Italian vociare. † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| yellow | giald/gialda *adj.*<br>giall/gialla *adj.* | giallo<br>giallo | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
-| yes | sì *adv.* | sì |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx) |
-| yesterday | ier / ièr *adv.* | ieri | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx) |
-| yoga | yoga *n. m., pl. yoga* | yoga | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| yoghurt | yogurt *n. m., pl. yogurt* | yogurt | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| you | vialtri *pron.* | voi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| young | giuin/giuina *adj.* | giovane | Rögn | contrario: vecc (vecchio) | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) |
-| young bride | scpusina *n. f., pl. scpusin* | sposina | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| young man | giuinott *n. m., pl. giuinott* | giovanotto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
-| your | tua *pron.*<br>vos *pron.* | tua<br>vostro | Rögn<br>Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf) |
-| your prison | tua presón *phr.* | tua prigione |  |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx) |
-| zabaglione | rüsümada *n. f., pl. rüsümad* | zabaione | Basso Ceresio | also: zabaion | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
-| zip | eclère *n. f., pl. eclère* | chiusura lampo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx) |
-| zone | zona *n. f., pl. zon* | zona | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
-| zoo | zoo *n. m., pl. zoo* | zoo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
-| Zurich | Züric *prop. n.* | Zurigo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx) |
+| proud | süperbo/süperba † *adj.*<br>superbu/superba † *adj.* | superbo<br>superbo | Rögn<br>Rögn | contrario: ümil (umile) | [↗][42]<br>[↗][36] |
+| to provide | pruved *v. (pruvedi †, pruvedüü †)* | provvedere, fare la spesa | Rögn |  | [↗][7] |
+| provided that | bascta *adv.* | basta, purché | Rögn |  | [↗][34] |
+| providence | pruvidenza *n. f., pl. pruvidenz* | provvidenza | Rögn |  | [↗][29] |
+| prudent | prüdent/prüdenta † *adj.* | prudente | Rögn | contrario: imprüdent (imprudente) | [↗][42] |
+| public | püblic/püblica † *adj.* | pubblico | Rögn | contrario: privaa (privato) | [↗][42] |
+| puff | boff *n. m., pl. boff* | soffio, attimo | Rögn |  | [↗][10] |
+| to puff up | scgunfià † *v. (scgunfi †, scgunfiaa †)* | gonfiare | Rögn |  | [↗][43] |
+| to pull | tirà *v. (tiri †, tiraa)* | tirare | Rögn |  | [↗][32] |
+| pulpit | pülpit *n. m., pl. pülpit* | pulpito | Rögn |  | [↗][11] |
+| pumpkin | züca *n. f., pl. zücc* | zucca | Rögn |  | [↗][3] |
+| punch | cazzott *n. m., pl. cazzott*<br>sc’cüfiòtt *n. m., pl. sc’cüfiòtt*<br>scganasôn *n. m., pl. scganasôn* | cazzotto<br>cazzotto<br>cazzotto | Basso Ceresio<br>Basso Ceresio<br>Basso Ceresio | also: sclavadenc<br>also: cazzott | [↗][18]<br>[↗][18]<br>[↗][18] |
+| purpose | pruposit *n. m., pl. pruposit* | proposito | Rögn |  | [↗][23] |
+| to push | rüzà *v. (rüzi †, rüzaa †)* | spingere | Basso Ceresio | also: scp’inc | [↗][18] |
+| to put | met / mett *v. (meti, metüü †)* | mettere | Rögn | From Latin MITTERE ‘send’, which in spoken Latin came to mean ‘put’. † | [↗][2] |
+| to put down | pusà *v. (possi, pusaa †)* | posare | Rögn |  | [↗][35] |
+| to put on | met sü *v. (meti sü, metüü †)* | indossare | Rögn | met + sü ‘on, up’: put on (clothes), literally ‘put up’. It conjugates like met. † | [↗][7] |
+| to put together | muntà *v. (munti, muntaa †)* | montare | Rögn |  | [↗][31] |
+| pyramid | piramide *n. f., pl. piramide* | piramide | Rögn |  | [↗][44] |
+| quail | quaia *n. f., pl. quai* | quaglia | Rögn |  | [↗][5] |
+| quality | qualità *n. f., pl. qualità* | qualità | Rögn |  | [↗][26] |
+| quarrel | barüfa *n. f., pl. barüf*<br>lit *n. f., pl. lit* | baruffa<br>lite | Rögn<br>Rögn |  | [↗][13]<br>[↗][23] |
+| quarter | cuntrada † *n. f., pl. cuntrad* | contrada | Rögn |  | [↗][29] |
+| question | dumanda *n. f., pl. dumand*<br>quesctiun *n. f., pl. quesctiun*<br>question / quéstiun *n. f., pl. question* | domanda<br>questione<br>questione | Rögn<br>Rögn<br>Rögn |  | [↗][26]<br>[↗][34]<br>[↗][19] |
+| queue | coa *n. f., pl. co*<br>fila *n. f., pl. fil* | coda<br>fila | Rögn<br>Rögn |  | [↗][26]<br>[↗][26] |
+| quick | scvelt/scvelta *adj.*<br>scveltu/scvelta *adj.* | veloce<br>rapido | Rögn<br>Rögn | contrario: lent (lento) | [↗][44]<br>[↗][42] |
+| quick-witted person | intevist *n. m., pl. intevist* | tipo sveglio | Basso Ceresio | also: sveltu | [↗][18] |
+| quiet | silenzios/silenziosa † *adj.*<br>tranquil/tranquila *adj.* | silenzioso<br>tranquillo | Rögn<br>Rögn | contrario: rümuros (rumoroso) | [↗][42]<br>[↗][41] |
+| quietly | adasi *adv.* | piano |  |  | [↗][45] |
+| quite | abasctanza *adv.* | abbastanza | Rögn |  | [↗][44] |
+| quota | quota *n. f., pl. quot* | quota | Rögn |  | [↗][44] |
+| rabbit | cünili *n. m., pl. cünili* | coniglio | Rögn |  | [↗][5] |
+| race | gara *n. f., pl. gar* | gara | Rögn |  | [↗][40] |
+| racket | bacan *n. m., pl. bacan*<br>frecass *n. m., pl. frecass* | baccano, tumulto<br>fracasso | Rögn<br>Rögn |  | [↗][38]<br>[↗][24] |
+| radishes | ravanel *n. m., pl. ravanei* | rapanelli | Rögn |  | [↗][3] |
+| rag | strascc *n. m., pl. strascc* | straccio | Rögn |  | [↗][8] |
+| rag-and-bone man | strascée *n. m., pl. strascée* | straccivendolo | Rögn |  | [↗][9] |
+| raging | rabius †/rabiosa *adj.* | rabbioso | Rögn |  | [↗][36] |
+| railing | ringhièra *n. f., pl. ringhièr* | ringhiera | Rögn |  | [↗][4] |
+| railway | feruvia *n. f., pl. feruvi* | ferrovia | Rögn |  | [↗][20] |
+| to rain | piööf *v. (piööfi †, piööfüü †)* | piovere | Rögn |  | [↗][16] |
+| to raise | alzà † *v. (alzi †, alzaa)*<br>levà † *v. (levi, levaa †)*<br>tirà sü *v. (tiri sü †, tiraa sü †)* | alzare<br>alzare (levà sü: alzarsi)<br>alzare | Rögn<br>Rögn<br>Rögn |  | [↗][39]<br>[↗][20]<br>[↗][46] |
+| raisin | ügheta *n. f., pl. üghett* | uvetta | Rögn |  | [↗][20] |
+| rake | restell *n. m., pl. restei* | rastrello | Rögn |  | [↗][11] |
+| ram | bar *n. m., pl. bar* | ariete | Rögn |  | [↗][5] |
+| ranks | schiera *n. f., pl. schier* | schiera | Rögn |  | [↗][38] |
+| rare | da raar *adv.* | raro | Rögn | contrario: da scpess (frequente) | [↗][42] |
+| rascal | balòss *n. m., pl. balòss*<br>barabitt / barabit *n. m., pl. barabitt* | furbo, birbante<br>monello | Rögn<br>Rögn |  | [↗][13]<br>[↗][9] |
+| rat | ratt *n. m., pl. ratt* | topo | Rögn |  | [↗][10] |
+| rather | anzi *adv.* | anzi | Rögn |  | [↗][20] |
+| ravenous | famelic/famelica † *adj.* | famelico | Rögn |  | [↗][38] |
+| raw | crü/crüda † *adj.* | crudo | Rögn |  | [↗][11] |
+| ray | ragg *n. m., pl. ragg* | raggio | Rögn |  | [↗][35] |
+| to react | reagì † *v. (reaghi †, reaghii †)* | reagire | Rögn |  | [↗][44] |
+| to read | lecc o lencc *v. (lecchi †, leccüü †)*<br>lenc *v. (le(n)gi / a legi, lengiüü)* | leggere<br>leggere | Rögn<br>Rögn | From Latin LEGERE. The -n- (lenc, lengiüü) is local; the lessons write le(n)gi, that is, with or without the n. † | [↗][2]<br>[↗][2] |
+| reading | letüra *n. f., pl. letür* | lettura | Rögn |  | [↗][38] |
+| ready | prunt/prunta *adj.* | pronto | Rögn |  | [↗][41] |
+| to reaffirm | ribadì † *v. (ribadi †, ribadii †)* | ribadire | Rögn |  | [↗][34] |
+| real | real/reala † *adj.* | reale | Rögn | contrario: mia real (irreale) | [↗][42] |
+| reality | realtà *n. f., pl. realtà* | realtà | Rögn |  | [↗][23] |
+| realization | realizzaziun / realizaziun *n. f., pl. realizzaziun* | realizzazione | Rögn |  | [↗][34] |
+| really | dabon *adv.*<br>davera *adv.*<br>propi / propri *adv.*<br>verament *adv.* | davvero<br>davvero<br>proprio<br>veramente | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][40]<br>[↗][44]<br>[↗][9]<br>[↗][24] |
+| reason | motif *n. m., pl. motif*<br>rasòn *n. f., pl. rasòn*<br>rasun *n. f., pl. rasun*<br>resun *n. f., pl. resun* | motivo<br>ragione<br>ragione<br>ragione | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][19]<br>[↗][20]<br>[↗][13]<br>[↗][44] |
+| to reason | rasonà † *v. (rasoni †, rasonaa †)* | ragionare | Rögn |  | [↗][8] |
+| to rebel | ribelass † *v. (ribelassi †, ribelassüü †)* | ribellarsi | Rögn |  | [↗][37] |
+| to recharge | ricaricà *v. (ricarichi †, ricaricaa †)* | ricaricare | Rögn |  | [↗][41] |
+| recipe | riceta *n. f., pl. ricett* | ricetta | Rögn |  | [↗][32] |
+| red | ros / ross (rossa) *adj.* | rosso | Rögn |  | [↗][1] |
+| redevelopment | riqualifica *n. f., pl. riqualificc* | riqualificazione | Rögn |  | [↗][15] |
+| to rediscover | riscuprì *v. (riscupri †, riscuprii †)* | riscoprire | Rögn |  | [↗][15] |
+| refined | rafinaa/rafinada † *adj.* | raffinato | Rögn | contrario: grusulan (grossolano) | [↗][42] |
+| to reflect | riflet *v. (rifleti †, rifletüü †)* | riflettere | Rögn |  | [↗][44] |
+| reform | riforma † *n. f., pl. riformi* | riforma | Rögn |  | [↗][19] |
+| to refuse | refüdà / rifüdà *v. (refüdi †, refüdaa †)* | rifiutare | Rögn |  | [↗][39] |
+| regional | regiunal/regiunala † *adj.* | regionale | Rögn |  | [↗][15] |
+| regular | regular/regulara † *adj.* | regolare | Rögn | contrario: mia regular (irregolare) | [↗][42] |
+| to reign | regnà † *v. (regni †, regnaa †)* | regnare | Rögn |  | [↗][37] |
+| to reject | rescping † *v. (rescpinghi †, rescpingiüü)* | respingere | Rögn |  | [↗][34] |
+| relative | parent *n. m., pl. parent* | parente | Rögn |  | [↗][13] |
+| to relax | rilasass *v. (rilasassi †, rilasassüü †)* | rilassarsi | Rögn |  | [↗][40] |
+| relaxing | rilasant / rilassant (rilasanta †) *adj.* | rilassante | Rögn |  | [↗][23] |
+| to remark | cumentà † *v. (cumenti †, cumentaa)* | commentare | Rögn |  | [↗][44] |
+| remedy | rimedi *n. m., pl. rimedi* | rimedio | Rögn |  | [↗][19] |
+| to remember | regordas / regurdas *v. (ma regordi, regurdaa †)*<br>regurdà *v. (regurdi †, regurdaa †)* | ricordarsi<br>ricordare | Rögn<br>Rögn | From Latin RECORDARI (from COR ‘heart’); the -c- between vowels became -g- (Italian ricordarsi). † | [↗][31]<br>[↗][27] |
+| remote | scperdüü †/scperdüda *adj.* | sperduto | Rögn |  | [↗][39] |
+| remote control | telecumand *n. m., pl. telecumand* | telecomando | Rögn |  | [↗][20] |
+| to remove | tirà via *v. (tiri via †, tiraa †)* | togliere | Rögn | tirà ‘pull’ + via ‘away’: take off, remove, literally ‘pull away’. † | [↗][32] |
+| renaturation | rinaturaziun *n. f., pl. rinaturaziun* | rinaturazione | Rögn |  | [↗][15] |
+| to render | rend † *v. (rendi †, rendüü †)* | rendere | Rögn |  | [↗][40] |
+| to rent | fità *v. (fiti †, fitaa †)* | affittare | Rögn |  | [↗][40] |
+| to repeat | ripet *v. (ripeti †, ripetüü)* | ripetere | Rögn |  | [↗][44] |
+| to reply | replicà † *v. (replichi †, replicaa †)* | replicare | Rögn |  | [↗][39] |
+| representative | rapresentant *n. m., pl. rapresentant* | rappresentante | Rögn |  | [↗][9] |
+| repulsive | ripügnant/ripügnanta † *adj.* | ripugnante | Rögn |  | [↗][38] |
+| resident | resident *n. m., pl. resident* | residente | Rögn |  | [↗][34] |
+| resistant | resisctent/resisctenta † *adj.* | resistente | Rögn | contrario: delicaa (delicato) | [↗][42] |
+| to resound | risunà † *v. (risuni †, risunaa †)* | risuonare | Rögn |  | [↗][38] |
+| resource | risorsa † *n. f., pl. risors* | risorsa | Rögn |  | [↗][44] |
+| respect | riscpet *n. m., pl. riscpit*<br>riscpett *n. m., pl. riscpitt* | rispetto<br>rispetto | Rögn<br>Rögn |  | [↗][19]<br>[↗][20] |
+| to respect | riscpetà † *v. (riscpeti †, riscpetaa)* | rispettare | Rögn |  | [↗][34] |
+| responsible | respunsabil/respunsabila † *adj.* | responsabile | Rögn | contrario: mia respunsabil (irresponsabile) | [↗][42] |
+| to rest | pusà *v. (possi, pusaa †)*<br>pusà *v. (possi, pusaa †)* | posare<br>riposare | Rögn<br>Rögn |  | [↗][35]<br>[↗][46] |
+| rest | rest *n. m., pl. rest*<br>ripos *n. m., pl. ripos* | resto<br>riposo | Rögn<br>Rögn |  | [↗][13]<br>[↗][23] |
+| restaurant | riscturant *n. m., pl. riscturant*<br>risturant *n. m., pl. risturant* | ristorante<br>ristorante | Rögn<br>Rögn |  | [↗][27]<br>[↗][17] |
+| result | risültaa *n. m., pl. risültaa* | risultato | Rögn |  | [↗][33] |
+| to return | ricambià *v. (ricambi †, ricambiaa †)*<br>turna o torna indré *v. (torni in dré / turni, turnaa)* | ricambiare<br>ritornare | Rögn<br>Rögn | turnà ‘return’ (Latin TORNARE ‘turn on a lathe’) + indré ‘back’ (Latin IN DE RETRO). † | [↗][38]<br>[↗][2] |
+| ribbon | nasctru *n. m., pl. nasctri* | nastro | Rögn |  | [↗][44] |
+| rich | scior/sciora † *adj.* | ricco | Rögn | contrario: poru (povero) | [↗][42] |
+| rich man | sciur / scioor *n. m., pl. sciur* | signore, ricco | Rögn |  | [↗][20] |
+| rich woman | sciura *n. f., pl. sciur* | signora, ricca | Rögn |  | [↗][13] |
+| ride | pasagg *n. m., pl. pasagg* | passaggio | Rögn |  | [↗][26] |
+| right | desctra *n. f., pl. desctri*<br>giüsct/giüsta *adj.* | destra<br>giusto | Rögn<br>Rögn |  | [↗][23]<br>[↗][26] |
+| righteous | giüsst/giüssta † *adj.* | giusto | Rögn |  | [↗][38] |
+| rigid | rigit/rigida † *adj.* | rigido | Rögn | contrario: flessibil (flessibile) | [↗][42] |
+| ring | drin *n. m., pl. drin* | squillo | Rögn |  | [↗][26] |
+| to ring | sunà *v. (suni †, sunaa)* | suonare | Rögn |  | [↗][23] |
+| ripe | marü/marüda *adj.* | maturo | Rögn |  | [↗][46] |
+| rip-off | fregadüra *n. f., pl. fregadür* | fregatura | Rögn |  | [↗][26] |
+| ripped off | ciulaa/ciulada † *adj.* | fregato | Rögn |  | [↗][46] |
+| to rise | inalzà † *v. (inalzi †, inalzaa †)* | innalzarsi | Rögn |  | [↗][44] |
+| to risk | riscià † *v. (risci †, risciaa †)* | rischiare | Rögn |  | [↗][44] |
+| Riva San Vitale | Riva San Vidaa *prop. n.* | Riva San Vitale | Rögn |  | [↗][15] |
+| river | fiüm / fiümm *n. m., pl. fiüm* | fiume | Rögn |  | [↗][44] |
+| road | sctrada / sctráda / stràda *n. f., pl. sctrad* | strada | Rögn |  | [↗][43] |
+| roadside marker stone | picöc *n. m., pl. picöc* | paracarro | Basso Ceresio | also: paracar | [↗][18] |
+| to roar | mügià † *v. (mügi †, mügiaa †)* | muggire | Rögn |  | [↗][38] |
+| roast | rosct *n. m., pl. rosct* | arrosto | Rögn |  | [↗][33] |
+| roast chestnuts | castegn *n. f., pl. castegn* | caldarroste | Basso Ceresio | also: mundèll | [↗][18] |
+| robin | picet *n. m., pl. picit* | pettirosso | Rögn |  | [↗][5] |
+| rock | rocia *n. f., pl. rocc* | roccia | Rögn |  | [↗][43] |
+| rocking horse | cavalin *n. m., pl. cavalin* | cavallino (a dondolo) | Rögn |  | [↗][4] |
+| roe deer | cavriöö *n. m., pl. cavriöö* | capriolo | Rögn |  | [↗][5] |
+| to roll | rotulà † *v. (a rotuli, rotulaa †)* | rotolare | Rögn |  | [↗][40] |
+| Roman | roman †/romana *adj.*<br>ruman †/rumana *adj.* | romano<br>romano | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| romantic | rumantic/rumantica *adj.* | romantico | Rögn |  | [↗][43] |
+| Rome | Roma *prop. n.* | Roma | Rögn |  | [↗][33] |
+| roof | tecc *n. m., pl. tecc* | tetto | Rögn |  | [↗][6] |
+| room | ambient *n. m., pl. ambient*<br>sctanza *n. f., pl. sctanz* | ambiente<br>stanza | Rögn<br>Rögn |  | [↗][43]<br>[↗][23] |
+| roomy | scpaziüs †/scpaziüsa *adj.* | spazioso | Rögn |  | [↗][23] |
+| rooster | gal *n. m., pl. gai* | gallo | Rögn | canta | [↗][5] |
+| root | radis *n. f., pl. radis* | radice | Rögn |  | [↗][41] |
+| rose | rösa *n. f., pl. rös* | rosa | Rögn |  | [↗][12] |
+| rotter | carögna † *n. f., pl. carögn* | carogna | Rögn |  | [↗][13] |
+| round | rudund †/rudunda *adj.* | rotondo | Rögn |  | [↗][20] |
+| route | percurs *n. m., pl. percurs* | percorso | Rögn |  | [↗][41] |
+| rubbish bin | sedèla dal rüüt *n. f., pl. sedèl dal rüüt* | secchio della spazzatura | Rögn |  | [↗][4] |
+| rude | maleducaa/maleducada † *adj.*<br>rübesctic/rübesctica † *adj.* | maleducato<br>scortese | Rögn<br>Rögn | contrario: educaa (educato)<br>contrario: gentil (gentile) | [↗][42]<br>[↗][42] |
+| rug | tapee *n. m., pl. tapee* | tappeto | Rögn |  | [↗][4] |
+| rule | regula *n. f., pl. regul* | regola | Rögn |  | [↗][20] |
+| to run | cor / côr *v. (cori / côri, curüü / corüü)* | correre | Rögn | From Latin CURRERE, with the final vowel lost, as in cred, met, vif. † | [↗][1] |
+| run | cursa *n. f., pl. curs* | corsa | Rögn |  | [↗][39] |
+| to run away | scapà *v. (scapi †, scapaa †)* | scappare | Rögn |  | [↗][35] |
+| rustic | rüsctic/rüsctica *adj.* | rustico | Rögn |  | [↗][43] |
+| sack | sac *n. m., pl. sac* | sacco | Rögn |  | [↗][33] |
+| to sacrifice | sacrificà † *v. (sacrifichi †, sacrificaa)* | sacrificare | Rögn |  | [↗][15] |
+| sad | trisct/triscta *adj.* | triste | Rögn | contrario: alegru (allegro) | [↗][42] |
+| sadness | trisctezza *n. f., pl. trisctezz* | tristezza | Rögn |  | [↗][39] |
+| safe | sicür/sicüra *adj.* | sicuro | Rögn | contrario: periculos (pericoloso) | [↗][42] |
+| saint | sant *n. m., pl. sant* | santo | Rögn |  | [↗][9] |
+| salad | insalata *n. f., pl. insalat* | insalata | Rögn |  | [↗][27] |
+| salads | insalat *n. f., pl. insalat* | insalate | Rögn |  | [↗][3] |
+| salamander | rösa marina *n. f., pl. rös marin* | salamandra | Rögn |  | [↗][5] |
+| salami | salam *n. m., pl. salam* | salame | Rögn |  | [↗][13] |
+| salt | saa *n. m., pl. saa* | sale | Rögn |  | [↗][31] |
+| salty | saraa/sarada † *adj.* | salato | Rögn | contrario: che al sa da nagott (insipido) | [↗][42] |
+| same | medesim/medesima *adj.*<br>sctess / stess (sctesa) *adj.* | medesimo<br>uguale | Rögn<br>Rögn | contrario: mia Sctess (diverso) | [↗][27]<br>[↗][42] |
+| sand | sabbia *n. f., pl. sabbi* | sabbia | Rögn |  | [↗][39] |
+| sandwich | senvic *n. m., pl. senvic* | panino | Rögn |  | [↗][46] |
+| satisfied | sodiscfaa/sodiscfada † *adj.* | soddisfatto | Rögn |  | [↗][44] |
+| Saturday | sabat *n. m., pl. sabat* | sabato | Rögn |  | [↗][5] |
+| sauce | salsa *n. f., pl. sals*<br>sugo *n. m., pl. sugi* | salsa<br>sugo | Rögn<br>Rögn |  | [↗][43]<br>[↗][43] |
+| saucer | piatin *n. m., pl. piatin* | piattino | Rögn |  | [↗][4] |
+| sausage | lüganiga † *n. f., pl. lüganig* | luganiga | Rögn |  | [↗][23] |
+| to save | salvà † *v. (salvi †, salvaa †)* | salvare | Rögn |  | [↗][13] |
+| to save oneself | salvas / salvass *v. (ma sa salvi †, salvaa †)* | salvarsi | Rögn |  | [↗][33] |
+| saw | resèga *n. f., pl. resèg* | sega | Rögn |  | [↗][11] |
+| to saw | resegà *v. (resèghi, resegaa †)* | segare | Rögn | From Latin RESECARE ‘cut’, also the source of resega, a saw; the -c- between vowels became -g-. † | [↗][2] |
+| sawdust | resegadüsc *n. m., pl. resegadüsc* | segatura | Rögn |  | [↗][11] |
+| to say | dì *v. (disi, dii)* | dire | Rögn | From Latin DICERE: the -s- of disi, al diseva continues the Latin -C- (as in Italian dicevo). † | [↗][32] |
+| scabies | rögna *n. f., pl. rögn* | rogna | Rögn |  | [↗][13] |
+| scarce | scars/scarsa † *adj.* | scarso | Rögn | contrario: bundant (abbondante) | [↗][42] |
+| scarf | sciarpa *n. f., pl. sciarp* | sciarpa | Rögn |  | [↗][23] |
+| scent | profüm *n. m., pl. profüm*<br>prufüm *n. m., pl. prufüm* | profumo<br>profumo | Rögn<br>Rögn |  | [↗][41]<br>[↗][41] |
+| school | scöla *n. f., pl. scöl* | scuola | Rögn |  | [↗][28] |
+| scissors | forbis *n. f., pl. forbis* | forbici | Rögn |  | [↗][11] |
+| scorpion | scurpiun *n. m., pl. scurpiun* | scorpione | Rögn |  | [↗][5] |
+| scourge | flagéll † *n. m., pl. flagéi* | flagello | Rögn |  | [↗][13] |
+| to scratch | gratà *v. (grati †, grataa †)* | grattare | Rögn |  | [↗][13] |
+| scratch | sgraffirala *v.* | graffiare |  |  | [↗][45] |
+| scratched | sgafrignaa/sgafrignada † *adj.* | graffiato | Basso Ceresio | also: sgarbelaa | [↗][18] |
+| screen | schermu *n. m., pl. schermi* | schermo | Rögn |  | [↗][44] |
+| screening | pruieziun *n. f., pl. pruieziun* | proiezione | Rögn |  | [↗][44] |
+| screwdriver | casciavit *n. m., pl. casciavit* | cacciavite | Rögn |  | [↗][11] |
+| scruffy | cunsc da trà via *phr.*<br>trasandaa/trasandada † *adj.* | trasandato<br>trasandato | Rögn<br>Rögn | contrario: elegant / ben visctii (elegante) | [↗][42]<br>[↗][42] |
+| to sculpt | sculpì *v. (sculpisi †, sculpii †)* | scolpire | Rögn | From Latin SCULPERE, moved into the -ire conjugation like Italian scolpire. † | [↗][32] |
+| scythe | ranza *n. f., pl. ranz* | falce per l’erba | Rögn |  | [↗][11] |
+| sea | mar *n. m., pl. mar* | mare | Rögn |  | [↗][17] |
+| season | sctagiun *n. f., pl. sctagiun*<br>stagiòn *n. f., pl. stagiòn* | stagione<br>stagione | Rögn<br>Rögn |  | [↗][29]<br>[↗][19] |
+| seat | posct *n. m., pl. posct*<br>post *n. m., pl. post* | posto<br>posto | Rögn<br>Rögn |  | [↗][16]<br>[↗][13] |
+| second | segund/segunda *adj.* | secondo | Rögn |  | [↗][13] |
+| secondary school | liceo *n. m., pl. liceo* | liceo | Rögn |  | [↗][23] |
+| secret | segret/segreta † *adj.* | segreto | Rögn |  | [↗][38] |
+| secretary | segretari *n. m., pl. segretari* | segretario | Rögn |  | [↗][7] |
+| secretly | nascundun *adv.* | di nascosto | Rögn |  | [↗][43] |
+| to see | vedé *v. (vedi, visct)* | vedere | Rögn | From Latin VIDERE; participle visct (Italian visto), with sc for the s as in sctà. † | [↗][2] |
+| to seem | sumeà *v. (sumei †, sumeaa †)* | sembrare | Rögn |  | [↗][34] |
+| Seine | Senna *prop. n.* | Senna | Rögn |  | [↗][44] |
+| to seize | catà *v. (cati, catà)* | cogliere | Rögn |  | [↗][1] |
+| selection | seleziun *n. f., pl. seleziun* | selezione | Rögn |  | [↗][44] |
+| to sell | vend *v. (vendi †, vendüü †)* | vendere | Rögn |  | [↗][23] |
+| semester | semester *n. m., pl. semester* | semestre | Rögn |  | [↗][7] |
+| to send | mandà *v. (mandi, mandaa †)* | mandare | Rögn |  | [↗][2] |
+| to send back | rimandà † *v. (rimandi †, rimandaa †)* | rimandare | Rögn |  | [↗][36] |
+| sense | sens / senso / sensu *n. m., pl. sens* | senso | Rögn |  | [↗][20] |
+| sensible | giüdiziôs/giüdiziôsa † *adj.* | giudizioso | Rögn |  | [↗][19] |
+| sensitive | sensibil/sensibila † *adj.* | sensibile | Rögn | contrario: insensibil (insensibile) | [↗][42] |
+| sentence | frase *n. f., pl. frase* | frase | Rögn |  | [↗][44] |
+| September | setembar *n. m., pl. setembar* | settembre | Rögn |  | [↗][5] |
+| serene | seren/serena † *adj.* | sereno | Rögn | contrario: agitaa (agitato) | [↗][42] |
+| serious | seri †/seria *adj.* | serio | Rögn |  | [↗][20] |
+| sermon | predica *n. f., pl. predicc* | predica | Rögn |  | [↗][11] |
+| to serve | servì † *v. (servi †, servii)* | servire | Rögn |  | [↗][22] |
+| serving dish | piatt da purtada *n. m., pl. piatt da purtada* | piatto da portata | Rögn |  | [↗][4] |
+| to set off | inviass † *v. (inviassi †, inviassüü †)* | avviarsi | Rögn |  | [↗][43] |
+| to set off again | ripartì *v. (riparti †, ripartii)* | ripartire | Rögn |  | [↗][35] |
+| to settle | adagias *v. (ma sa adagi †, adagiaa †)* | adagiarsi | Rögn |  | [↗][33] |
+| seven | sett *num.* | sette | Rögn |  | [↗][1] |
+| seventeen | dersett *num.* | diciassette | Rögn |  | [↗][1] |
+| seventh | settim *n. m., pl. settim* | un settimo |  |  | [↗][45] |
+| seventy | settanta *num.* | settanta |  |  | [↗][45] |
+| to sew | cüsì *v. (cüsisi, cüsii †)* | cucire | Rögn | From Latin CONSUERE (spoken Latin *COSIRE), like Italian cucire. Like capì it takes -is- (cüsisi). † | [↗][2] |
+| sexual | sessual/sessuala † *adj.* | sessuale | Rögn |  | [↗][20] |
+| shade | scfümadüra † *n. f., pl. scfümadür* | sfumatura | Rögn |  | [↗][44] |
+| shadow | umbra *n. f., pl. umbri*<br>umbria *n. f., pl. umbri* | ombra<br>ombra | Rögn<br>Rögn |  | [↗][33]<br>[↗][8] |
+| to shake | scurlà † *v. (scurli †, scurlaa)* | scuotere | Rögn |  | [↗][44] |
+| shallow | süperficial/süperficiala † *adj.* | superficiale | Rögn | contrario: prufunt (profondo) | [↗][42] |
+| shame | pecàa *n. m., pl. pecàa* | peccato |  |  | [↗][45] |
+| shape | forma *n. f., pl. form* | forma | Rögn |  | [↗][41] |
+| to share | cundivid *v. (cundividi †, cundividüü †)* | condividere | Rögn |  | [↗][31] |
+| to share out | scpartì † *v. (scpartisi, scpartii)* | ripartire, condividere | Rögn |  | [↗][29] |
+| sharp | intevist *n. m., pl. intevist* | tipo sveglio | Basso Ceresio | also: sveltu | [↗][18] |
+| sharpened | güzaa/güzada † *adj.* | appuntite |  |  | [↗][25] |
+| she | lee *pron.* | lei | Rögn |  | [↗][13] |
+| she-cat | gata *n. f., pl. gat* | gatta | Rögn |  | [↗][10] |
+| sheep | pegura *n. f., pl. pegur* | pecora | Rögn |  | [↗][5] |
+| sheet | lenzöö *n. m., pl. lenzöö* | lenzuolo | Rögn |  | [↗][4] |
+| shelf | ripian *n. m., pl. ripian* | ripiano | Rögn |  | [↗][4] |
+| shell | cunchiglia *n. f., pl. cunchigli* | conchiglia | Rögn |  | [↗][40] |
+| shelving | scafaa *n. m., pl. scafaa* | scaffale | Rögn |  | [↗][4] |
+| shepherd | pastoo *n. m., pl. pastoo* | pastore | Rögn |  | [↗][7] |
+| she-wolf | lupa *n. f., pl. lup* | lupa | Rögn |  | [↗][36] |
+| to shine | brilà † *v. (brili †, brilaa †)*<br>lüsì † *v. (lüsi †, lüsii †)* | brillare<br>luccicare, brillare | Rögn<br>Rögn |  | [↗][38]<br>[↗][43] |
+| shiny | sperlüsent/sperlüsenta † *adj.* | brillante | Basso Ceresio | also: brillant | [↗][18] |
+| shirt | camisa *n. f., pl. camis* | camicia | Rögn |  | [↗][4] |
+| shit | merda *n. f., pl. merd* | merda | Rögn |  | [↗][20] |
+| shoddy | scadent/scadenta † *adj.* | scadente | Rögn | contrario: pregiaa (pregiato) | [↗][42] |
+| shoe | scarp *n. f., pl. scarp* | scarpa | Rögn |  | [↗][3] |
+| shoemaker | bagat / sciavatin *n. m., pl. bagat / sciavatin* | calzolaio | Rögn |  | [↗][7] |
+| shoes | scarp *n. f., pl. scarp* | scarpe | Basso Ceresio | also: sciavatt | [↗][18] |
+| shop | butega † *n. f., pl. butegh*<br>negozi *n. m., pl. negozi* | bottega<br>negozio | Rögn<br>Rögn |  | [↗][44]<br>[↗][23] |
+| shop assistant | cumess *n. m., pl. cumess* | commesso, addetto | Rögn |  | [↗][43] |
+| shop window | vedrin *n. f., pl. vedrin* | vetrina | Rögn |  | [↗][23] |
+| shopping | scpesa *n. f., pl. scpes*<br>shopping *n. m., pl. shopping* | spesa<br>shopping | Rögn<br>Rögn |  | [↗][31]<br>[↗][23] |
+| short | bass/basa *adj.*<br>cürt/cürta *adj.* | basso<br>corto | Rögn<br>Rögn | contrario: alt (alto)<br>contrario: lung (lungo) | [↗][42]<br>[↗][42] |
+| short cut | scortiröö *n. m., pl. scortiröö* | scorciatoia | Rögn |  | [↗][10] |
+| short steep climb | strapétt *n. m., pl. strapétt* | salita corta | Basso Ceresio | also: salita corta | [↗][18] |
+| shot | tir *n. m., pl. tir* | tiro | Rögn |  | [↗][10] |
+| shotgun | ciöpp *n. m., pl. ciöpp* | schioppo | Rögn |  | [↗][10] |
+| should | qualura *conj.* | qualora | Rögn |  | [↗][20] |
+| shoulder | scpala *n. f., pl. scpall* | spalla | Rögn |  | [↗][44] |
+| shoulder pain | maa da spal *n. m., pl. maa da spal* | male alla spalla | Rögn |  | [↗][12] |
+| to shout | vosà o vusà / vôsà o vusà *v. (vosi / vôsi, vusaa)* | gridare | Rögn | From vos ‘voice’ (Latin VOX), like Italian vociare. † | [↗][1] |
+| shovel | pala *n. f., pl. pal* | badile | Rögn |  | [↗][11] |
+| to show | dimosctrà † *v. (dimosctri †, dimosctraa †)*<br>indicà † *v. (indichi †, indicaa †)* | dimostrare<br>indicare | Rögn<br>Rögn |  | [↗][34]<br>[↗][44] |
+| show | scpetacul *n. m., pl. scpetacui* | spettacolo | Rögn |  | [↗][44] |
+| shower | docia *n. f., pl. docc* | doccia | Rögn |  | [↗][23] |
+| shut | seraa/serada † *adj.* | chiuso | Rögn | contrario: vèrt (aperto) | [↗][42] |
+| shutters | persian *n. f., pl. persian* | persiane | Basso Ceresio | also: gerusii | [↗][18] |
+| sick | maraa/marada † *adj.* | malato | Rögn | contrario: san (sano) | [↗][42] |
+| sickle | segez, falcet *n. m., pl. segez, falcit* | falcetta |  |  | [↗][45] |
+| sickle for reaping | seghezz *n. m., pl. seghezz* | mezzaluna per mietere | Rögn |  | [↗][11] |
+| side | culateral/culaterala † *adj.*<br>fianc *n. m., pl. fianc*<br>part *n. f., pl. part* | collaterale<br>fianco<br>parte | Rögn<br>Rögn<br>Rögn |  | [↗][44]<br>[↗][33]<br>[↗][33] |
+| side dish | cuntornu *n. m., pl. cuntorni* | contorno | Rögn |  | [↗][27] |
+| sigh | suscpir / suspir *n. m., pl. suscpir* | sospiro | Rögn |  | [↗][43] |
+| to sigh | suscpirà † *v. (suscpiri †, suscpiraa)* | sospirare | Rögn |  | [↗][44] |
+| sight | scpetacul *n. m., pl. scpetacui* | spettacolo | Rögn |  | [↗][44] |
+| sign | indicaziun *n. f., pl. indicaziun*<br>segn *n. m., pl. segn*<br>segnal *n. m., pl. segnai* | indicazione<br>segno<br>segnale | Rögn<br>Rögn<br>Rögn |  | [↗][44]<br>[↗][43]<br>[↗][34] |
+| signature | firma † *n. f., pl. firmi* | firma | Rögn |  | [↗][34] |
+| silence | silenziu *n. m., pl. silenziu* | silenzio | Rögn |  | [↗][44] |
+| silent | silenzios/silenziosa † *adj.* | silenzioso | Rögn | contrario: rümuros (rumoroso) | [↗][42] |
+| silly | ciõla/ciõla † *adj.*<br>matt / mat (mata) *adj.* | sciocco<br>sciocco | Rögn<br>Rögn | contrario: savio (saggio) | [↗][10]<br>[↗][42] |
+| silver | argent *n. m., pl. argent* | argento | Rögn |  | [↗][44] |
+| similar | simil/simila *adj.* | simile | Rögn | contrario: mia simil (dissimile) | [↗][42] |
+| simple | facil/facila *adj.*<br>semplice/semplice † *adj.* | semplice<br>semplice | Rögn<br>Rögn | contrario: dificil (complesso) | [↗][42]<br>[↗][44] |
+| simply | semplicement *adv.* | semplicemente | Rögn |  | [↗][26] |
+| sin | pecaa *n. m., pl. pecaa* | peccato | Rögn |  | [↗][13] |
+| sincere | sincèr/sincèra † *adj.* | sincero | Rögn | contrario: fals (falso) | [↗][42] |
+| sincerity | sincerità *n. f., pl. sincerità* | sincerità | Rögn |  | [↗][44] |
+| to sing | cantà *v. (canti, cantaa)* | cantare | Rögn | From Latin CANTARE; like nearly all verbs in -à it continues the Latin first conjugation in -ARE. † | [↗][1] |
+| single | ünic †/ünica *adj.* | unico | Rögn |  | [↗][28] |
+| sink | lavandin *n. m., pl. lavandin* | lavandino | Rögn |  | [↗][4] |
+| sip | bevüda *n. f., pl. bevüd* | sorso | Basso Ceresio | also: gurada | [↗][18] |
+| sister | surèla / surela *n. f., pl. surell* | sorella | Rögn |  | [↗][14] |
+| sister-in-law | cügnada *n. f., pl. cügnad; m. cügnaa* | cognata | Rögn |  | [↗][3] |
+| to sit down | setas giò / setas giô *v. (ma sa seti giò / ma sa seti giô, setaa)* | sedersi | Rögn | Reflexive with giò ‘down’: literally ‘sit oneself down’. Probably from the root of Latin SEDERE; the exact origin is uncertain. † | [↗][1] |
+| site foreman | capcantee *n. m., pl. capcantee* | capocantiere | Rögn |  | [↗][7] |
+| situation | situaziun / situazion *n. f., pl. situaziun* | situazione | Rögn |  | [↗][34] |
+| six | ses *num.* | sei | Rögn |  | [↗][1] |
+| sixteen | sedas *num.* | sedici | Rögn |  | [↗][1] |
+| sixth | sesct *n. m., pl. sesct* | un sesto |  |  | [↗][45] |
+| sixty | sesanta *num.* | sessanta |  |  | [↗][45] |
+| size | grandezza *n. f., pl. grandezz* | grandezza | Rögn |  | [↗][38] |
+| skill | abilità *n. f., pl. abilità* | abilità | Rögn |  | [↗][44] |
+| skimmer | scervisc *n. f., pl. scervisc* | schiumarola | Rögn |  | [↗][4] |
+| skin | pel *n. f., pl. pel*<br>pell *n. f., pl. pell* | pelle<br>pelle | Rögn<br>Rögn |  | [↗][39]<br>[↗][13] |
+| skirt | pedagn *n. m., pl. pedagn* | gonna | Rögn |  | [↗][3] |
+| sky | ciel *n. m., pl. ciei* | cielo | Rögn |  | [↗][16] |
+| to slam | scbat / scbatt *v. (scbati, scbatüü †)* | sbattere | Rögn | s- + bat ‘beat’ (Latin BATTUERE). The spelling sc before a consonant (scbat, sctà) marks an s said like English sh, typical of Ticino. † | [↗][6] |
+| sledge | sclitta † *n. f., pl. sclitt* | slitta | Rögn |  | [↗][29] |
+| to sleep | dörmi / durmì *v. (dormi, dormii)* | dormire | Rögn | From Latin DORMIRE. Unlike capì it does not take -is- (dormi, ta dormat). † | [↗][1] |
+| sleep | sögn *n. m., pl. sögn* | sonno | Rögn |  | [↗][26] |
+| sleet | parpaia *n. m., pl. parpaia* | nevischio | Rögn |  | [↗][7] |
+| slice | feta *n. f., pl. fett* | fetta | Rögn |  | [↗][41] |
+| slightly | legerment *adv.* | leggermente | Rögn |  | [↗][44] |
+| slingshot | tirasass *n. m., pl. tirasass* | fionda | Rögn |  | [↗][11] |
+| to slip | scbrisigà *v. (scrisighi / scbrisighi, scbrisigaa)* | scivolare | Rögn |  | [↗][1] |
+| to slip into | infilass † *v. (infilassi †, infilassüü †)* | infilarsi | Rögn |  | [↗][39] |
+| slippers | sciavatt (ziblett o sibrett) *n. f., pl. sciavatt (ziblett o sibrett)* | ciabatte | Rögn |  | [↗][3] |
+| slippery | scbrisighent/scbrisighenta † *adj.* | scivoloso | Rögn |  | [↗][41] |
+| slow | lent/lenta † *adj.* | lento | Rögn | contrario: svelt (veloce) | [↗][42] |
+| to slow down | ralentà *v. (ralenti †, ralentaa †)* | rallentare | Rögn |  | [↗][44] |
+| slow worm | urbisöla *n. f., pl. urbisöl* | orbettino | Rögn |  | [↗][5] |
+| slowly | adasi *adv.* | adagio, piano, lentamente | Rögn |  | [↗][16] |
+| slug | nerc *n. m., pl. nerc* | lumacone | Rögn |  | [↗][5] |
+| slush | granita *n. f., pl. granit* | granita | Rögn |  | [↗][40] |
+| small | picul/picula *adj.*<br>pinin/pinina *adj.* | piccolo<br>piccolo | Rögn<br>Rögn | contrario: grant (grande) | [↗][42]<br>[↗][42] |
+| small basket | cavagnöö *n. m., pl. cavagnöö* | cestino | Rögn |  | [↗][11] |
+| small bed | letin *n. m., pl. letin* | lettino | Rögn |  | [↗][4] |
+| small bottle | pestunín *n. m., pl. pestunín* | piccola bottiglia | Basso Ceresio | also: buteglieta | [↗][18] |
+| small cane | canéta *n. f., pl. canét* | cannetta | Rögn |  | [↗][13] |
+| small fork | furchin *n. m., pl. furchin* | forchino | Rögn |  | [↗][11] |
+| small frying pan | padelin *n. m., pl. padelin* | padellino | Rögn |  | [↗][4] |
+| small gift | pensierin *n. m., pl. pensierin* | pensierino | Rögn |  | [↗][43] |
+| small glass | bicerin *n. m., pl. bicerin* | piccolo bicchiere | Basso Ceresio | also: cichétt | [↗][18] |
+| small heap | mügiett *n. m., pl. mügiitt* | mucchietto, gruzzolo | Rögn |  | [↗][39] |
+| small nails | ciudin *n. m., pl. ciudin* | chiodi piccoli | Basso Ceresio | also: stachett | [↗][18] |
+| small sickle | fulcin *n. m., pl. fulcin* | falcetto | Rögn |  | [↗][11] |
+| small table | tavulín *n. m., pl. tavulín* | tavolino | Rögn |  | [↗][29] |
+| to smear | burdegà † *v. (burdeghi †, burdegaa)* | imbrattare, sporcare | Rögn |  | [↗][39] |
+| to smell | prufümà † *v. (prufümi †, prufümaa †)* | profumare | Rögn |  | [↗][43] |
+| smell | udor † *n. m., pl. udoo* | odore | Rögn |  | [↗][34] |
+| to smile | surid † *v. (suridi †, suridüü)* | sorridere | Rögn |  | [↗][44] |
+| smoke | fümm / füm *n. m., pl. fümm* | fumo | Rögn |  | [↗][11] |
+| smooth | lisch/lisca † *adj.* | liscio | Rögn |  | [↗][9] |
+| smuggler | cuntrabandee *n. m., pl. cuntrabandee* | contrabbandiere | Basso Ceresio | also: sfrusaduu | [↗][18] |
+| snack | bucunà *n. m., pl. bucunà*<br>ciügnada † *n. f., pl. ciügnad*<br>merendina † *n. f., pl. merendin* | spuntino<br>snack<br>merendina | Rögn<br>Rögn<br>Rögn |  | [↗][7]<br>[↗][43]<br>[↗][43] |
+| snail | lümaga *n. f., pl. lümac* | lumaca | Rögn |  | [↗][5] |
+| to snarl | ringhià † *v. (ringhi †, ringhiaa †)* | ringhiare | Rögn |  | [↗][38] |
+| to snow | fiucà † *v. (fiuchi †, fiucaa)* | nevicare | Rögn |  | [↗][29] |
+| snow | neef *n. f., pl. neef*<br>nef / fioca *n. f., pl. nef / fiocc* | neve<br>neve | Rögn<br>Rögn |  | [↗][38]<br>[↗][7] |
+| snowfall | fiucada † *n. f., pl. fiucaat* | nevicata | Rögn |  | [↗][19] |
+| snowplough | spazzanev *n. m., pl. spazzanev* | spazzaneve | Basso Ceresio | also: cala | [↗][18] |
+| so | dunque / dunca *conj.*<br>inscì *adv.*<br>quindi *conj.* | dunque<br>così<br>quindi | Rögn<br>Rögn<br>Rögn |  | [↗][34]<br>[↗][34]<br>[↗][27] |
+| so much | tant *adv.*<br>tantu *adv.* | tanto<br>tanto, molto | Rögn<br>Rögn |  | [↗][13]<br>[↗][16] |
+| soap | savon *n. m., pl. savon* | sapone | Rögn |  | [↗][4] |
+| society | sucietà / società *n. f., pl. sucietà* | società | Rögn |  | [↗][24] |
+| socks | calzett *n. m., pl. calzett* | calze | Rögn |  | [↗][3] |
+| sofa | sofà *n. m., pl. sofà* | sofà | Rögn |  | [↗][4] |
+| soft | morbid/morbida † *adj.*<br>murisin/murisina † *adj.* | morbido<br>morbido | Rögn<br>Rögn | contrario: dür (duro) | [↗][43]<br>[↗][42] |
+| soldier | suldaa *n. m., pl. suldaa* | soldato | Rögn |  | [↗][29] |
+| solution | soluziun / soliziun *n. f., pl. soluziun* | soluzione | Rögn |  | [↗][30] |
+| to solve | risolv *v. (risolvi †, risolvüü †)* | risolvere | Rögn |  | [↗][34] |
+| some | certi *pron.* | certi, alcuni | Rögn |  | [↗][20] |
+| someone | quaidün *pron.* | qualcuno | Rögn |  | [↗][20] |
+| something | quaicos *pron.* | qualcosa | Rögn |  | [↗][20] |
+| sometimes | divolt *adv.* | a volte | Rögn |  | [↗][23] |
+| son | fiöö / fiö *n. m., pl. fiöö; f. tusa* | figlio | Rögn |  | [↗][3] |
+| song | canzun / canzon *n. f., pl. canzun* | canzone | Rögn |  | [↗][24] |
+| son-in-law | genar *n. m., pl. genar*<br>gener *n. m., pl. gener* | genero<br>genero | Rögn<br>Rögn |  | [↗][3]<br>[↗][14] |
+| soon | presct / prést *adv.* | presto | Rögn |  | [↗][10] |
+| sorcerer | stregón *n. m., pl. stregón* | stregone |  |  | [↗][25] |
+| sore fingers | maa da dii *n. m., pl. maa da dii* | male alle dita | Rögn |  | [↗][12] |
+| sore foot | maa da pé *n. m., pl. maa da pé* | male al piede | Rögn |  | [↗][12] |
+| sore hand | maa da man *n. m., pl. maa da man* | male alla mano | Rögn |  | [↗][12] |
+| sore throat | maa da gura o gora *n. m., pl. maa da gura o gora* | mal di gola | Rögn |  | [↗][12] |
+| sorrowful | dulent/dulenta † *adj.* | dolente | Rögn |  | [↗][37] |
+| sorry | pentii/pentida † *adj.* | pentito | Rögn |  | [↗][39] |
+| soul | anima *n. f., pl. anim* | anima | Rögn |  | [↗][19] |
+| sound | son / sun *n. m., pl. son* | suono | Rögn |  | [↗][20] |
+| soup | süpa *n. f., pl. süp* | zuppa | Rögn |  | [↗][10] |
+| soup plate | fundina *n. f., pl. fundin* | piatto fondo | Rögn |  | [↗][4] |
+| sour | acid/acida † *adj.* | acido | Rögn | contrario: dolz (dolce) | [↗][42] |
+| souvenir | regord *n. m., pl. regord*<br>souvenir *n. m., pl. souvenir* | ricordo<br>souvenir | Rögn<br>Rögn |  | [↗][44]<br>[↗][44] |
+| sow | lögia *n. f., pl. lög* | scrofa | Rögn |  | [↗][5] |
+| spaghetti | scpagheti *n. m., pl. scpagheti* | spaghetti | Rögn |  | [↗][43] |
+| sparrow | pasar *n. m., pl. pasar* | passero | Rögn |  | [↗][5] |
+| to speak | parlà *v. (parli, parlaa)* | parlare | Rögn |  | [↗][27] |
+| special | special/speciala † *adj.* | speciale | Rögn |  | [↗][44] |
+| specialist | specialiscta *n. m., pl. specialiscta* | specialista | Rögn |  | [↗][20] |
+| speciality | scpecialità *n. f., pl. scpecialità* | specialità | Rögn |  | [↗][27] |
+| species | specie *n. f., pl. specie* | specie | Rögn |  | [↗][38] |
+| specific | specific/specifica † *adj.* | specifico | Rögn |  | [↗][23] |
+| to specify | precisà † *v. (precisi †, precisaa †)* | precisare | Rögn |  | [↗][39] |
+| spectacular | scpetacular/scpetaculara † *adj.* | spettacolare | Rögn |  | [↗][41] |
+| speech | discurs *n. m., pl. discurs* | discorso | Rögn |  | [↗][44] |
+| speedwell | öcc dala Madonna *n. m., pl. öcc dala Madonna* | Occhi della Madonna | Rögn |  | [↗][12] |
+| to spend | pasà / passà *v. (pasi †, pasaa / passaa)*<br>scpend / spent *v. (scpendi †, scpendüü †)* | passare<br>spendere | Rögn<br>Rögn |  | [↗][19]<br>[↗][22] |
+| sperm | spermatozoo *n. m., pl. spermatozoo* | spermatozoo | Rögn |  | [↗][20] |
+| spice | scpezi *n. f., pl. scpezi* | spezia | Rögn |  | [↗][27] |
+| spider | ragn *n. m., pl. ragn* | ragno | Rögn |  | [↗][5] |
+| to spill | bütà *v. (büti †, bütaa)* | versare | Rögn | Italian synonym of gettare | [↗][33] |
+| spinach | spinaz *n. m., pl. spinaz* | spinacio | Rögn |  | [↗][3] |
+| spirit | animo *n. m., pl. animi*<br>scpirit *n. m., pl. scpirit* | animo<br>spirito | Rögn<br>Rögn |  | [↗][35]<br>[↗][38] |
+| to spit | scpüdà *v. (scpüdi †, scpüdaa †)* | sputare | Rögn |  | [↗][33] |
+| splendid | scplendid †/scplendida *adj.* | splendido | Rögn |  | [↗][40] |
+| to split | scpacà *v. (scpachi †, scpacada)* | spaccare | Rögn |  | [↗][33] |
+| sponger | pufatt *n. m., pl. pufatt* | scroccone | Rögn |  | [↗][9] |
+| spoon | cügiaa *n. m., pl. cügiaa* | cucchiaio | Rögn |  | [↗][4] |
+| sport | sport *n. m., pl. sport* | sport | Rögn |  | [↗][19] |
+| sporty | scpurtif †/scpurtiva *adj.* | sportivo | Rögn |  | [↗][40] |
+| spot | punto *n. m., pl. punti* | punto | Rögn |  | [↗][44] |
+| spring | primavera *n. f., pl. primaver*<br>surgent *n. f., pl. surgent* | primavera<br>sorgente | Rögn<br>Rögn |  | [↗][5]<br>[↗][39] |
+| spruce | pescia *n. f., pl. pescc* | peccia | Rögn |  | [↗][12] |
+| to squabble | zacagnà *v. (zacagni †, zacagnaa †)* | bisticciare | Rögn |  | [↗][11] |
+| square | piazza *n. f., pl. piazz*<br>quadraa †/quadrada *adj.* | piazza<br>quadrato | Rögn<br>Rögn |  | [↗][44]<br>[↗][20] |
+| squirrel | cüsa *n. f., pl. cüs* | scoiattolo | Rögn |  | [↗][5] |
+| Stabio | Stabi *prop. n.* | Stabio | Rögn |  | [↗][15] |
+| stable | sctala *n. f., pl. sctal*<br>scüderia † *n. f., pl. scüderii*<br>stabil/stabila † *adj.* | stalla<br>scuderia<br>stabile | Rögn<br>Rögn<br>Rögn | contrario: insctabil (instabile) | [↗][39]<br>[↗][39]<br>[↗][42] |
+| stage | tapa *n. f., pl. tap* | tappa | Rögn |  | [↗][46] |
+| stairs | scara *n. f., pl. scar* | scala | Rögn |  | [↗][6] |
+| stake | palétt *n. m., pl. palétt* | paletto | Rögn |  | [↗][13] |
+| stall | bancarèla *n. f., pl. bancarell* | bancarella | Rögn |  | [↗][44] |
+| to stand | suportà † *v. (supporti, suportaa †)* | sopportare | Rögn |  | [↗][24] |
+| star | sctela / sctèla / stell † *n. f., pl. sctell* | stella | Rögn |  | [↗][39] |
+| to stare at | fissà † *v. (fissi †, fissaa †)* | fissare | Rögn |  | [↗][43] |
+| stars | stell *n. f., pl. stell* | stelle |  |  | [↗][25] |
+| to start | tacà *v. (tachi †, tacaa)* | attaccare | Rögn |  | [↗][32] |
+| to start again | ricumincià † *v. (ricuminci †, ricuminciaa)* | ricominciare | Rögn |  | [↗][44] |
+| state | sctaat *n. m., pl. sctaat* | stato | Rögn |  | [↗][34] |
+| static | sctatic/sctatica † *adj.* | statico | Rögn | contrario: dinamic (dinamico) | [↗][42] |
+| station | sctazion / sctaziun / staziun *n. f., pl. sctazion*<br>stazion *n. f., pl. stazion* | stazione<br>stazione | Rögn<br>Rögn |  | [↗][44]<br>[↗][16] |
+| statistical | sctatisctic/sctatisctica *adj.* | statistico | Rögn |  | [↗][44] |
+| to stay | restà *v. (resti †, resctaa)*<br>stà *v. (sctò, sctai)* | rimanere<br>stare | Rögn<br>Rögn | From Latin RESTARE ‘stay behind’. †<br>From Latin STARE. Like fà, dà and na it has short forms (sctò, ta sctét) and a participle in -i (sctai); sc marks an s said like sh. † | [↗][16]<br>[↗][16] |
+| steak | biscteca *n. f., pl. bisctecc* | bistecca | Rögn |  | [↗][27] |
+| to steal | rubà *v. (rôbi †, rubaa †)* | rubare | Rögn | Of Germanic origin (*raubōn), like Italian rubare and English rob. † | [↗][32] |
+| steep | in pee *adv.*<br>ripid/ripida † *adj.* | ripido<br>ripido | Rögn<br>Rögn | contrario: in pian (pianeggiante) | [↗][42]<br>[↗][42] |
+| steer | manz *n. m., pl. manz* | manzo | Rögn |  | [↗][5] |
+| step | pass *n. m., pl. pass*<br>scarin *n. m., pl. scarin* | passo<br>gradino | Rögn<br>Rögn |  | [↗][33]<br>[↗][44] |
+| stick | basctunin *n. m., pl. basctunin* | bastoncino | Rögn |  | [↗][41] |
+| to stick | tacà *v. (tachi †, tacaa)* | attaccare | Rögn |  | [↗][32] |
+| stiff | rigit/rigida † *adj.* | rigido | Rögn | contrario: flessibil (flessibile) | [↗][42] |
+| to stiffen | irrigidiss † *v. (irrigidissi †, irrigidissüü †)* | irrigidirsi | Rögn |  | [↗][43] |
+| still | ammò *adv.*<br>fermu/ferma *adj.* | ancora<br>fermo | Rögn<br>Rögn |  | [↗][34]<br>[↗][35] |
+| stink | scpüza *n. f., pl. scpüz* | puzza | Rögn |  | [↗][33] |
+| to stink | scpüzzà *v. (scpüzzi †, scpüzzaa †)* | puzzare | Rögn |  | [↗][33] |
+| stink bug | scimasa *n. f., pl. scimas* | cimice | Rögn |  | [↗][5] |
+| stinking | scpüzzulent/scpüzzulenta † *adj.* | puzzolente | Rögn |  | [↗][39] |
+| stomach | stomic / sctomic *n. m., pl. stomic* | stomaco | Rögn |  | [↗][33] |
+| stomach ache | maa da panza *n. m., pl. maa da panza*<br>maa da stomic *n. m., pl. maa da stomic* | mal di pancia<br>mal di stomaco | Rögn<br>Rögn |  | [↗][12]<br>[↗][12] |
+| stone | sass *n. m., pl. sass* | sasso | Rögn |  | [↗][41] |
+| stone slab | pioda *n. f., pl. piod* | pioda, lastra di pietra | Rögn |  | [↗][8] |
+| stool | sgabell *n. m., pl. sgabei* | sgabello | Basso Ceresio | also: scagnèl | [↗][18] |
+| to stop | fermà *v. (fermi †, fermaa)* | fermare | Rögn |  | [↗][43] |
+| stop | fermada *n. f., pl. fermad* | fermata | Rögn |  | [↗][44] |
+| stop it | môcala *phr.* | taci, smettila | Basso Ceresio | also: tas, smetala | [↗][18] |
+| stopped | fermu/ferma *adj.* | fermo | Rögn |  | [↗][35] |
+| stopper | büsciöön *n. m., pl. büsciöön* | tappo-coperchio | Basso Ceresio | also: tapp-cuverc | [↗][18] |
+| storm | büfèra *n. f., pl. büfèr*<br>tempescta *n. f., pl. tempesct* | bufera<br>tempesta | Rögn<br>Rögn |  | [↗][38]<br>[↗][38] |
+| story | sctoria *n. f., pl. sctori* | storia | Rögn |  | [↗][24] |
+| stove | stüa *n. f., pl. stü* | stufa | Rögn |  | [↗][4] |
+| straight | drizz *adv.* | dritto | Rögn |  | [↗][35] |
+| straw | paia *n. f., pl. pai* | paglia | Rögn |  | [↗][33] |
+| straw bed | paiazz *n. m., pl. paiazz* | pagliericcio, giaciglio | Rögn |  | [↗][39] |
+| strawberries | magiôstri *n. f., pl. magiôstri* | fragole | Basso Ceresio | also: fragul | [↗][18] |
+| strawberry | magiosctra *n. f., pl. magiosctri* | fragola | Rögn |  | [↗][1] |
+| stream | riaa *n. m., pl. riaa* | ruscello, torrente | Rögn |  | [↗][41] |
+| street | sctrada / sctráda / stràda *n. f., pl. sctrad* | strada | Rögn |  | [↗][43] |
+| street sweeper | spazzin *n. m., pl. spazzin* | spazzino | Rögn |  | [↗][7] |
+| strength | fòrza *n. f., pl. fòrz* | forza | Rögn |  | [↗][28] |
+| to stress | sutulineà † *v. (sutulinei †, sutulineaa †)* | sottolineare | Rögn |  | [↗][34] |
+| to stretch | sctiracchiass † *v. (sctiracchiassi †, sctiracchiassüü †)* | stiracchiarsi | Rögn |  | [↗][43] |
+| to stretch out | sctend † *v. (sctendi †, sctendüü †)* | stendersi, estendersi | Rögn |  | [↗][44] |
+| stretched herself out | s’è sctiracchiadda *phr.* | s’è stiracchiato/a | Rögn |  | [↗][46] |
+| stretched himself out | s’è sctiracchiadda *phr.* | s’è stiracchiato/a | Rögn |  | [↗][46] |
+| stretches out | sa slunga *phr.* | si allunga |  |  | [↗][25] |
+| strictly | rigorsament *adv.* | rigorosamente | Rögn |  | [↗][23] |
+| to stroke | carezà † *v. (carezi †, carezaa †)*<br>carezzà † *v. (carezzi †, carezzaa)* | accarezzare<br>accarezzare | Rögn<br>Rögn |  | [↗][13]<br>[↗][43] |
+| to stroll | pasegià *v. (pasegi †, pasegiaa †)* | passeggiare | Rögn |  | [↗][44] |
+| structure | sctrütüra *n. f., pl. sctrütür* | struttura | Rögn |  | [↗][44] |
+| student | sctüdent *n. m., pl. sctüdent* | studente | Rögn |  | [↗][44] |
+| to study | sctudià / stüdià / studià *v. (stüdi / sctüdi, sctudiaa)* | studiare | Rögn |  | [↗][27] |
+| stuff | roba *n. f., pl. rob* | roba, cose | Rögn |  | [↗][44] |
+| to stuff oneself | ingosass † *v. (ingosassi †, ingosassüü †)* | ingozzarsi | Rögn |  | [↗][13] |
+| stunner | gnoca *n. f., pl. gnocc* | bella donna (vulgar) | Rögn |  | [↗][8] |
+| stupid | sctüpid/sctüpida † *adj.*<br>stüpid/stüpida † *adj.* | stupido<br>stupido | Rögn<br>Rögn | contrario: inteligent (intelligente) | [↗][42]<br>[↗][20] |
+| sturdy | rubüsct/rubüscta † *adj.* | robusto | Rögn |  | [↗][43] |
+| style | sctil *n. m., pl. sctii* | stile | Rögn |  | [↗][37] |
+| subject | argument *n. m., pl. argument* | argomento | Rögn |  | [↗][27] |
+| submissive | remissiv/remissiva † *adj.* | remissivo | Rögn | contrario: ambizios (ambizioso) | [↗][42] |
+| to succeed | riess † *v. (ga riesi / riessi, riüsii)* | riuscire | Rögn |  | [↗][20] |
+| success | succèss *n. m., pl. succèss* | successo | Rögn |  | [↗][15] |
+| sudden | impruvis †/impruvisa *adj.* | improvviso | Rögn |  | [↗][9] |
+| to suggest | propunì † *v. (propuni †, propunüü)*<br>sügerì *v. (sügeri †, sügerii †)* | proporre<br>suggerire | Rögn<br>Rögn |  | [↗][39]<br>[↗][39] |
+| suit | vesctii / visctii *n. m., pl. vesctii*<br>vestii *n. m., pl. vestii* | vestito<br>vestito | Rögn<br>Rögn |  | [↗][26]<br>[↗][3] |
+| suitcase | valiis / valisa *n. f., pl. valiis* | valigia | Rögn |  | [↗][43] |
+| the sultry heat | l’è sofic *phr.* | l’afa | Rögn |  | [↗][7] |
+| to sum up | riassüm † *v. (riassümi †, riassümüü †)* | riassumere | Rögn |  | [↗][20] |
+| summer | esctaa *n. f., pl. escta*<br>istaa / isctaa *n. f., pl. ista* | estate<br>estate | Rögn<br>Rögn |  | [↗][19]<br>[↗][5] |
+| summit | scima *n. f., pl. scim* | cima | Rögn |  | [↗][41] |
+| sun | soo *n. m., pl. soo*<br>suu *n. m., pl. suu* | sole<br>sole | Rögn<br>Rögn |  | [↗][9]<br>[↗][13] |
+| Sunday | dumeniga *n. f., pl. dumenig* | domenica | Rögn |  | [↗][5] |
+| Sunday best | vestii dala festa *n. m., pl. vestii dala festa* | abito della festa | Basso Ceresio | also: vestimenta | [↗][18] |
+| superficial | süperficial/süperficiala † *adj.* | superficiale | Rögn | contrario: prufunt (profondo) | [↗][42] |
+| superfluous | che cress *phr.*<br>da pü *adv.* | superfluo<br>superfluo | Rögn<br>Rögn | contrario: necessari (necessario) | [↗][42]<br>[↗][42] |
+| supermarket | süpermercaa / supermercaat *n. m., pl. süpermercaa* | supermercato | Rögn |  | [↗][31] |
+| support | sustegn *n. m., pl. sustegn* | sostegno | Rögn |  | [↗][15] |
+| sure | sicür/sicüra *adj.* | sicuro | Rögn | contrario: periculos (pericoloso) | [↗][42] |
+| surely | sicürament *adv.* | sicuramente | Rögn |  | [↗][23] |
+| surprise | supresa † *n. f., pl. supres*<br>surpresa *n. f., pl. surpres* | sorpresa<br>sorpresa | Rögn<br>Rögn |  | [↗][44]<br>[↗][39] |
+| to surprise | surprend † *v. (surprendi †, surprendüü †)* | sorprendere | Rögn |  | [↗][44] |
+| to surround | circundà † *v. (circundi †, circundada)* | circondare | Rögn |  | [↗][43] |
+| suspicion | suscpett *n. m., pl. suscpitt* | sospetto | Rögn |  | [↗][38] |
+| sustainable | susctenibil †/susctenibila *adj.* | sostenibile | Rögn |  | [↗][34] |
+| to swallow | manda giò *v. (mandi giò, mandaa †)* | ingerire | Rögn | mandà ‘send’ (Latin MANDARE ‘entrust’) + giò ‘down’: send down, swallow, as in Italian mandar giù. † | [↗][2] |
+| swallow | rundula *n. f., pl. rundul* | rondine | Rögn |  | [↗][5] |
+| to sweat | sudà *v. (südi, sudaa †)* | sudare | Rögn | From Latin SUDARE; the Latin long U becomes ü (la süda). † | [↗][2] |
+| sweat | süduu *n. m., pl. süduu* | sudore | Rögn |  | [↗][13] |
+| sweet | dolz/dolza *adj.*<br>dulz/dulza † *adj.* | dolce<br>dolce | Rögn<br>Rögn | contrario: maar (amaro) | [↗][42]<br>[↗][23] |
+| sweets | caramell *n. f., pl. caramell* | caramelle | Basso Ceresio | also: bum bon | [↗][18] |
+| to swim | nodà *v. (nodi, nodaa †)*<br>nudà *v. (nudi †, nudaa †)* | nuotare<br>nuotare | Rögn<br>Rögn | From Latin NATARE, spoken Latin *NOTARE (Italian nuotare); the -t- between vowels became -d-, as often in the north. † | [↗][2]<br>[↗][19] |
+| swindle | imbroi *n. m., pl. imbroi*<br>trüfa *n. f., pl. trüf* | imbroglio<br>truffa | Rögn<br>Rögn |  | [↗][26]<br>[↗][26] |
+| to swindle | trüfà † *v. (trüfi †, trüfaa)* | truffare | Rögn |  | [↗][26] |
+| Swiss | scvizzar/scvizzara † *adj.* | svizzero | Rögn |  | [↗][15] |
+| to switch off | scmurzà † *v. (scmurzi †, scmurzaa †)* | spegnere | Rögn |  | [↗][31] |
+| to switch on | pizzà † *v. (pizzi †, pizzaa)* | accendere | Rögn |  | [↗][44] |
+| Switzerland | Scvizera / Scvizzera *prop. n.* | Svizzera | Rögn |  | [↗][27] |
+| synchrony | sincrunia *n. f., pl. sincruni* | sincronia | Rögn |  | [↗][43] |
+| table | taul *n. m., pl. taui*<br>taula / tavula *n. f., pl. taul*<br>tavul *n. m., pl. tavui* | tavolo<br>tavola<br>tavolo | Rögn<br>Rögn<br>Rögn |  | [↗][31]<br>[↗][33]<br>[↗][4] |
+| tablecloth | tuaia *n. f., pl. tuai* | tovaglia | Rögn |  | [↗][4] |
+| tail | coa *n. f., pl. co*<br>cua *n. f., pl. cu* | coda<br>coda | Rögn<br>Rögn |  | [↗][26]<br>[↗][38] |
+| to take | ciapà *v. (ciapí / ciapi, ciapaa)*<br>töö / tö *v. (töghi †, töi)* | prendere<br>prendere | Rögn<br>Rögn | Italian synonym of comprare<br>Like Italian acchiappare, of disputed origin. It is the everyday verb for ‘take’; töö mostly means ‘buy’. †<br>From Latin TOLLERE, like Italian togliere and the older tòrre; in the north it came to mean ‘take’ and then ‘buy’ (compare old Italian tòrre moglie, ‘take a wife’, and in the course «Chi tö miée da bunura», lesson 15). It conjugates like fà, dà, na: a stem with -g- (töghem, töghendu, tögaria) and a participle in -i (töi, like fai, dai, nai). † | [↗][1]<br>[↗][31] |
+| take | ciapàr = take myself *v.* | prendere |  | ciapàmm, ciapàtt, ciapàll, ciapànn, ciapàv, ciapài | [↗][45] |
+| to take advantage | prufità † *v. (prufiti †, prufitaa)* | approfittare | Rögn |  | [↗][39] |
+| to take off | tiras via *v. (ma sa tiri via †, tiraa †)* | togliersi | Rögn | The reflexive of tirà via (tirà + sa). † | [↗][32] |
+| to take out of the oven | sfurnà † *v. (sfurni †, sfurnaa)* | sfornare | Rögn |  | [↗][43] |
+| to take part | partecipà *v. (partecipi †, partecipaa)* | partecipare | Rögn |  | [↗][43] |
+| talent | talent *n. m., pl. talent* | talento | Rögn |  | [↗][43] |
+| tall | alt/alta *adj.* | alto | Rögn | contrario: bass (basso) | [↗][42] |
+| tap | culpet *n. m., pl. culpit*<br>rübinet *n. m., pl. rübinit* | colpetto<br>rubinetto | Rögn<br>Rögn |  | [↗][43]<br>[↗][4] |
+| to taste | güsctà *v. (güscti †, güsctaa †)* | gustare | Rögn |  | [↗][43] |
+| tasteless | che al sa da nagott *phr.* | insipido | Rögn | contrario: saraa (salato) | [↗][42] |
+| tasty | saurii/saurida † *adj.* | saporito | Rögn |  | [↗][27] |
+| Taverne | Taverne *prop. n.* | Taverne | Rögn |  | [↗][34] |
+| Taverne-Torricella | Taverne-Turesèla *prop. n.* | Taverne-Torricella | Rögn |  | [↗][34] |
+| tawny owl | uroc *n. m., pl. uroc* | allocco | Rögn |  | [↗][5] |
+| tax collector | esatur / tasadu *n. m., pl. esatur / tasadi* | esattore | Rögn |  | [↗][7] |
+| taxi | taxi *n. m., pl. taxi* | taxi | Rögn |  | [↗][16] |
+| to teach | insegnà † *v. (insegni, insegnaa †)* | insegnare | Rögn |  | [↗][27] |
+| teacher | maesctru / maestru *n. m., pl. maesctri* | maestro | Rögn |  | [↗][7] |
+| team | scquadra *n. f., pl. scquadri*<br>squadra *n. f., pl. squadri* | squadra<br>squadra | Rögn<br>Rögn |  | [↗][26]<br>[↗][15] |
+| tear | lagrima *n. f., pl. lagrim* | lacrima | Rögn |  | [↗][44] |
+| teaspoon | cügiarin *n. m., pl. cügiarin* | cucchiaino | Rögn |  | [↗][4] |
+| telephone | telefun *n. m., pl. telefun* | telefono | Rögn |  | [↗][26] |
+| television | television *n. f., pl. television*<br>televisiun *n. f., pl. televisiun* | televisione<br>televisione | Rögn<br>Rögn |  | [↗][19]<br>[↗][19] |
+| to tell | cüntà *v. (cünti †, cüntaa †)* | raccontare | Rögn |  | [↗][24] |
+| temporary | tempuraneo/tempuranea † *adj.* | temporaneo | Rögn | contrario: permanent (permanente) | [↗][42] |
+| tempted | tentaa/tentada † *adj.* | tentato | Rögn |  | [↗][20] |
+| ten | des *num.* | dieci | Rögn |  | [↗][1] |
+| tenacity | tenacia *n. f., pl. tenacc* | tenacia | Rögn |  | [↗][20] |
+| tenth | decim *n. m., pl. decim* | un decimo |  |  | [↗][45] |
+| terminal | terminal *n. m., pl. terminai* | terminal | Rögn |  | [↗][44] |
+| territory | teritori *n. m., pl. teritori*<br>territori *n. m., pl. territori* | territorio<br>territorio | Rögn<br>Rögn |  | [↗][34]<br>[↗][15] |
+| thank you | grazie *interj.* | grazie | Rögn |  | [↗][26] |
+| that | che *conj.*<br>chel *pron.*<br>quel / quéll *pron.*<br>quela *pron.* | che<br>quello, questo<br>quello<br>quella | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][34]<br>[↗][41]<br>[↗][9]<br>[↗][13] |
+| that is | ecu / eccu *adv.* | ecco | Rögn |  | [↗][44] |
+| that one | quel / quéll *pron.*<br>quela *pron.* | quello<br>quella | Rögn<br>Rögn |  | [↗][9]<br>[↗][13] |
+| that there is | se gh’è *phr.* | che c’è | Rögn |  | [↗][46] |
+| to thaw | disgélà † *v. (disgéli †, disgélaa †)* | sgelare | Rögn |  | [↗][13] |
+| theatre | teatru *n. m., pl. teatri* | teatro | Rögn |  | [↗][23] |
+| theatrical | teatral/teatrala † *adj.* | teatrale | Rögn |  | [↗][43] |
+| them | lor / lur / luur *pron.* | loro | Rögn |  | [↗][22] |
+| then | dopu / dop *adv.*<br>pöö *adv.* | dopo<br>poi | Rögn<br>Rögn |  | [↗][9]<br>[↗][10] |
+| there | lì *adv.* | lì | Rögn |  | [↗][44] |
+| therefore | pertantu *adv.*<br>quindi *conj.* | pertanto<br>quindi | Rögn<br>Rögn |  | [↗][34]<br>[↗][27] |
+| these | quiscti *pron.* | questi | Rögn |  | [↗][34] |
+| they | lor / lur / luur *pron.* | loro | Rögn |  | [↗][22] |
+| they put down | punda giò *v.* | posarono | Rögn |  | [↗][46] |
+| thief | ladru *n. m., pl. ladri* | ladro | Rögn |  | [↗][7] |
+| things | roba *n. f., pl. rob* | roba, cose | Rögn |  | [↗][44] |
+| to think | pensà *v. (pensi, pensaa †)*<br>riflet *v. (rifleti †, rifletüü †)* | pensare<br>riflettere | Rögn<br>Rögn | From Latin PENSARE ‘weigh’, then ‘weigh in the mind’. † | [↗][16]<br>[↗][44] |
+| thinness | magrezza *n. f., pl. magrezz* | magrezza | Rögn |  | [↗][36] |
+| third | tèrz *num.* | terzo | Rögn |  | [↗][13] |
+| thirteen | tredas *num.* | tredici | Rögn |  | [↗][1] |
+| thirty | trenta *num.* | trenta | Rögn |  | [↗][19] |
+| thirty-five | trentacinc *num.* | trentacinque | Rögn |  | [↗][23] |
+| thirty-one | trentün *num.* | trentuno | Rögn |  | [↗][19] |
+| thirty-seven | trentasett *num.* | trentasette | Rögn |  | [↗][23] |
+| this | chel *pron.*<br>quesct *pron.*<br>quescta *pron.*<br>quesctu / quescto / questu *pron.* | quello, questo<br>questo<br>questa<br>questo | Rögn<br>Rögn<br>Rögn<br>Rögn |  | [↗][41]<br>[↗][24]<br>[↗][20]<br>[↗][16] |
+| this evening | sctasira / stasira *adv.* | stasera | Rögn |  | [↗][26] |
+| this morning | sctamatina *adv.* | stamattina | Rögn |  | [↗][20] |
+| this one | quescta *pron.*<br>quesctu / quescto / questu *pron.* | questa<br>questo | Rögn<br>Rögn |  | [↗][20]<br>[↗][16] |
+| thorn | scpina *n. f., pl. scpin* | spina | Rögn |  | [↗][33] |
+| those | chii *pron.*<br>quii *pron.* | quelli, coloro<br>quelli | Rögn<br>Rögn |  | [↗][35]<br>[↗][13] |
+| thought | pensee *n. m., pl. pensee* | pensiero | Rögn |  | [↗][35] |
+| thousand | mila *num.* | mille | Rögn |  | [↗][34] |
+| thousandth | milesim *n. m., pl. milesim* | un millesimo |  |  | [↗][45] |
+| three | tre *num.*<br>tri / trii *num.* | tre<br>tre | Rögn<br>Rögn |  | [↗][9]<br>[↗][1] |
+| throne | trono *n. m., pl. troni* | trono | Rögn |  | [↗][39] |
+| to throw | bütà *v. (büti †, bütaa)*<br>bütà *v. (büti †, bütaa)*<br>tirà *v. (tiri †, tiraa)*<br>trà *v. (trò †, trai †)*<br>trà *v. (trò †, trai †)* | buttare<br>gettare<br>tirare<br>buttare<br>gettare | Rögn<br>Rögn<br>Rögn<br>Rögn<br>Rögn | Italian synonym of gettare<br>Italian synonym of buttare<br>From Latin TRAHERE ‘pull’, like Italian trarre: in the dialect it means throw (trà via, throw away; trà sü, throw up). It conjugates like fà: the forms on this page are worked out from fà and Milanese trà. † | [↗][33]<br>[↗][33]<br>[↗][32]<br>[↗][11]<br>[↗][11] |
+| to throw away | disfesciàs *v. (ma sa disfesci †, disfesciaa †)* | buttare via | Basso Ceresio | also: butà via | [↗][18] |
+| thunder | trun *n. m., pl. trun* | tuono | Rögn |  | [↗][7] |
+| thunderstorm | tempural *n. m., pl. tempurai* | temporale | Rögn |  | [↗][7] |
+| Thursday | giuedi *n. m., pl. giuedi* | giovedì | Rögn |  | [↗][5] |
+| thus | insci *adv.* | cosi |  |  | [↗][45] |
+| Ticinese | ticinés †/ticinesa *adj.* | ticinese | Rögn |  | [↗][24] |
+| Ticino | Tisin *prop. n.* | Ticino | Rögn |  | [↗][23] |
+| ticket | bigliett *n. m., pl. bigliitt* | biglietto | Rögn |  | [↗][20] |
+| tickle | ghilitiga *n. f., pl. ghilitig* | solletico | Rögn |  | [↗][20] |
+| tickling | suletic *n. m., pl. suletic* | solletico | Basso Ceresio | also: ghilitiga | [↗][18] |
+| to tidy | sisctemà *v. (sisctemi †, sisctemaa †)* | sistemare | Rögn |  | [↗][44] |
+| tidy | urdinaa/urdinada † *adj.* | ordinato | Rögn | contrario: disurdinaa (disordinato) | [↗][42] |
+| tight | sctrecc/sctrecia † *adj.* | stretto | Rögn | contrario: larg (largo) | [↗][42] |
+| time | ora *n. f., pl. or*<br>temp *n. m., pl. temp*<br>volta *n. f., pl. volt* | ora<br>tempo<br>volta | Rögn<br>Rögn<br>Rögn |  | [↗][9]<br>[↗][34]<br>[↗][20] |
+| tinker | magnan *n. m., pl. magnan* | stagnino | Rögn |  | [↗][7] |
+| tinsmith | latunéé *n. m., pl. latunéé* | lattoniere | Rögn |  | [↗][7] |
+| tiny | minüdru/minüdra † *adj.* | minuto, piccolo | Rögn |  | [↗][9] |
+| tip | punta *n. f., pl. punt* | punta | Rögn |  | [↗][9] |
+| tired | sctrac / straca / stracc (sctraca) *adj.* | stanco | Rögn |  | [↗][26] |
+| toad | roscpu *n. m., pl. roscpi*<br>sciat *n. m., pl. sciat* | rospo<br>rospo | Rögn<br>Rögn |  | [↗][33]<br>[↗][5] |
+| tobacco | tabach *n. m., pl. tabach* | tabacco | Rögn |  | [↗][10] |
+| today | incöö / incö *adv.* | oggi | Rögn |  | [↗][7] |
+| together | inséma *adv.* | insieme |  |  | [↗][45] |
+| toilet | gabinèt *n. m., pl. gabinèt* | gabinetto | Rögn |  | [↗][4] |
+| toilet cistern | casèta da l’acqua *n. f., pl. casèt da l’acqua* | cassetta dell’acqua | Rögn |  | [↗][4] |
+| tolerant | tulerant/tuleranta † *adj.* | tollerante | Rögn | contrario: intulerant (intollerante) | [↗][42] |
+| tomato | tumatas *n. f., pl. tumatas* | pomodoro | Rögn |  | [↗][43] |
+| tomatoes | tumatis *n. m., pl. tumatis* | pomodori | Rögn |  | [↗][3] |
+| tombola | túmbula *n. f., pl. túmbul* | tombola | Rögn |  | [↗][29] |
+| tomorrow | duman *adv.* | domani | Rögn |  | [↗][7] |
+| tongue | lengua *n. f., pl. lengu*<br>lingua *n. f., pl. lingu* | lingua<br>lingua | Rögn<br>Rögn |  | [↗][3]<br>[↗][13] |
+| tonight | sctasira / stasira *adv.* | stasera | Rögn |  | [↗][26] |
+| too | anca *adv.*<br>tropp / trop *adv.* | anche<br>troppo | Rögn<br>Rögn |  | [↗][13]<br>[↗][10] |
+| too much | tropp / trop *adv.* | troppo | Rögn |  | [↗][10] |
+| tooth | denc / dencc *n. m., pl. denc* | dente | Rögn |  | [↗][3] |
+| toothbrush | spazetin *n. m., pl. spazetin* | spazzolino | Rögn |  | [↗][4] |
+| top | scima *n. f., pl. scim* | cima | Rögn |  | [↗][41] |
+| to torment | mulesctà † *v. (mulescti †, mulesctaa †)*<br>turmentà † *v. (turmenti †, turmentaa †)* | molestare<br>tormentare | Rögn<br>Rögn |  | [↗][38]<br>[↗][13] |
+| torment | turmént *n. m., pl. turmént* | tormento | Rögn |  | [↗][13] |
+| Torricella | Turesèla *prop. n.* | Torricella | Rögn |  | [↗][34] |
+| to touch | tucà *v. (tuchi †, tucaa)* | toccare | Rögn |  | [↗][26] |
+| tough | resisctent/resisctenta † *adj.*<br>tösct †/tösta *adj.* | resistente<br>tosto | Rögn<br>Rögn | contrario: delicaa (delicato) | [↗][42]<br>[↗][13] |
+| tourism | türiscmo *n. m., pl. türiscmi* | turismo | Rögn |  | [↗][44] |
+| tourist | türiscta † *n. m., pl. türiscti* | turista | Rögn |  | [↗][44] |
+| towards | vers *prep.* | verso | Rögn |  | [↗][34] |
+| towel | sügaman *n. m., pl. sügaman* | asciugamano | Rögn |  | [↗][4] |
+| town | cità *n. f., pl. cità* | città | Rögn |  | [↗][26] |
+| town council | municipi *n. m., pl. municipi* | municipio | Rögn |  | [↗][34] |
+| town hall | municipi *n. m., pl. municipi* | municipio | Rögn |  | [↗][34] |
+| trade | mesctée / mestee / misctée *n. m., pl. mesctée* | mestiere | Rögn |  | [↗][28] |
+| traffic | trafic *n. m., pl. trafic* | traffico | Rögn |  | [↗][44] |
+| traffic lights | semafur *n. m., pl. semafur* | semaforo | Rögn |  | [↗][23] |
+| tragedy | tragedia *n. f., pl. tragedi* | tragedia | Rögn |  | [↗][20] |
+| tragic | tragic †/tragica *adj.* | tragico | Rögn |  | [↗][20] |
+| trail | sentee / setée *n. m., pl. sentee* | sentiero | Rögn |  | [↗][41] |
+| train | tren *n. m., pl. tren* | treno | Rögn |  | [↗][16] |
+| traitor | traditur *n. m., pl. traditur* | traditore | Rögn |  | [↗][13] |
+| to transfer | trascferì *v. (trascferi †, trascferii †)* | trasferire | Rögn |  | [↗][44] |
+| to transform | trascfurmà † *v. (trascfurmi †, trascfurmaa)* | trasformare | Rögn |  | [↗][44] |
+| to translate | tradü *v. (tradüsi †, tradüsüü †)* | tradurre | Rögn | From Latin TRADUCERE ‘carry across’; the Latin long U becomes ü, as in prodü. † | [↗][16] |
+| translated | tradott/tradotta † *adj.* | tradotto |  |  | [↗][45] |
+| to transmit | trascmett *v. (trascmetti †, trascmettüü †)* | trasmettere | Rögn |  | [↗][20] |
+| transparent | trascparent †/trascparenta *adj.*<br>trasparent/trasparenta † *adj.* | trasparente<br>trasparente | Rögn<br>Rögn | contrario: upac (opaco) | [↗][34]<br>[↗][42] |
+| to travel | viagià † *v. (viagi †, viagiaa †)* | viaggiare | Rögn |  | [↗][20] |
+| traveller | viagiadoo *n. m., pl. viagiadoo* | viaggiatore | Rögn |  | [↗][44] |
+| to treat | tratà *v. (trati †, trataa †)* | trattare | Rögn |  | [↗][35] |
+| tree | pianta *n. f., pl. piant* | pianta | Rögn |  | [↗][13] |
+| to tremble | tremà *v. (tremi †, tremaa †)* | tremare | Rögn |  | [↗][37] |
+| triangular | triangular/triangulara † *adj.* | triangolare | Rögn |  | [↗][20] |
+| trip | gita *n. f., pl. git*<br>viagg *n. m., pl. viagg* | gita<br>viaggio | Rögn<br>Rögn |  | [↗][44]<br>[↗][26] |
+| to trip | scarpüscià *v. (scarpüsci, scarpüsciaa)* | inciampare | Rögn |  | [↗][1] |
+| triple | tripli/triplia † *adj.* | triplo/a/triplice |  |  | [↗][45] |
+| trolley | carel *n. m., pl. carei* | carrello | Rögn |  | [↗][43] |
+| tropical | trupical †/trupicala *adj.* | tropicale | Rögn |  | [↗][43] |
+| trouser leg | calzón *n. m., pl. calzón* | calzone | Basso Ceresio | also: bràgh | [↗][18] |
+| trousers | braga † *n. f., pl. brag*<br>calzon / braag *n. m., pl. calzon / braag* | pantaloni<br>pantaloni | Rögn<br>Rögn |  | [↗][23]<br>[↗][3] |
+| trowel | cazzöla *n. f., pl. cazzöl* | cazzuola | Rögn |  | [↗][11] |
+| true | veru/vera *adj.* | vero | Rögn | contrario: fals (falso) | [↗][42] |
+| to trust | fidass *v. (fidassi †, fidassüü †)* | fidarsi | Rögn |  | [↗][24] |
+| trust | fidücia *n. f., pl. fidücc* | fiducia | Rögn |  | [↗][44] |
+| trusting | fidücios/fidüciosa † *adj.* | fiducioso | Rögn | contrario: mia fidücios (diffidente) | [↗][42] |
+| truth | verità *n. f., pl. verità* | verità | Rögn |  | [↗][44] |
+| to try | pruà *v. (prövi, pruaa †)* | provare | Rögn |  | [↗][31] |
+| to try hard | impegnass † *v. (impegnassi †, impegnassüü †)* | impegnarsi | Rögn |  | [↗][23] |
+| T-shirt | maièta *n. f., pl. maièt* | maglietta | Rögn |  | [↗][23] |
+| Tuesday | martedi *n. m., pl. martedi* | martedì | Rögn |  | [↗][5] |
+| tuft | ciüff *n. m., pl. ciüff* | ciuffo | Basso Ceresio | also: züff | [↗][18] |
+| tulip | tülipan *n. m., pl. tülipan* | tulipano | Rögn |  | [↗][12] |
+| to tumble | bürlà *v. (bürli, bürlaa)* | cascare | Rögn |  | [↗][1] |
+| tumble dryer | machina da sügà *n. f., pl. machin da sügà* | asciugatrice | Rögn |  | [↗][4] |
+| tunnel | galeria *n. f., pl. galeri* | galleria | Rögn |  | [↗][20] |
+| turkey | tachin *n. m., pl. tachin* | tacchino | Rögn |  | [↗][5] |
+| to turn | girà *v. (giri †, giraa)* | girare | Rögn |  | [↗][27] |
+| to turn into | trasfurmass † *v. (trasfurmassi †, trasfurmassüü †)* | trasformarsi | Rögn |  | [↗][43] |
+| to turn over | rivultà † *v. (rivulti †, rivultaa †)* | rivoltare | Rögn |  | [↗][38] |
+| to turn round | vultas *v. (ma sa vulti †, vultaa)* | voltarsi | Rögn |  | [↗][43] |
+| to turn to | rivulgias † *v. (ma sa rivulgi †, rivulgiaa †)* | rivolgersi | Rögn |  | [↗][38] |
+| turnip | rava *n. f., pl. rav* | rapa | Rögn |  | [↗][3] |
+| twelve | dodas *num.* | dodici | Rögn |  | [↗][1] |
+| twenty | vint *num.* | venti | Rögn |  | [↗][1] |
+| twenty-one | vintün *num.* | ventuno |  |  | [↗][45] |
+| twenty-three | vinditre *num.* | ventitré |  |  | [↗][45] |
+| twenty-two | vintidü *num.* | ventidue |  |  | [↗][45] |
+| twirl | giravolta † *n. f., pl. giravolt* | giravolta | Rögn |  | [↗][39] |
+| twirls | giravòlt *n. f., pl. giravòlt* | giravolte, |  |  | [↗][25] |
+| two | dü / düü *num.* | due | Rögn |  | [↗][1] |
+| two thousand | domila *num.* | duemila | Rögn |  | [↗][44] |
+| two-wheeled cart | charaban *n. m., pl. charaban* | carro a due ruote | Rögn |  | [↗][11] |
+| type | tipo *n. m., pl. tipi* | tipo | Rögn |  | [↗][24] |
+| typical | tipic/tipica † *adj.* | tipico | Rögn |  | [↗][27] |
+| ugly | brütt / brüt (brüta) *adj.* | brutto | Rögn | contrario: bell (bello) | [↗][42] |
+| umbrella | umbrèla / umbrela *n. f., pl. umbrell* | ombrello | Rögn |  | [↗][3] |
+| unavailable | mia dispunibil/mia dispunibila † *adj.* | indisponibile | Rögn | contrario: dispunibil (disponibile) | [↗][42] |
+| uncle | ziu *n. m., pl. zii; f. zia* | zio | Rögn |  | [↗][14] |
+| uncles and aunts | zii *n. m., pl. zii* | zii | Rögn |  | [↗][14] |
+| under | sôta / sot *prep.*<br>sott *adv.* | sotto<br>sotto | Rögn<br>Rögn |  | [↗][13]<br>[↗][28] |
+| to underestimate | sotovalütà † *v. (sotovalüti †, sotovalütaa †)* | sottovalutare | Rögn |  | [↗][44] |
+| underpants | müdant *n. f., pl. müdant* | mutande | Rögn |  | [↗][3] |
+| undershirt | gipunin *n. m., pl. gipunin* | maglietta | Basso Ceresio | also: maglietta | [↗][18] |
+| to understand | capì *v. (capisi, capii)* | capire | Rögn | From Latin CAPERE ‘take, hold’, moved into the -ire conjugation; like Italian capisco it takes -is- (capisi, ta capissat). † | [↗][32] |
+| underwear | biancheria *n. f., pl. biancheri* | biancheria | Rögn |  | [↗][20] |
+| to undo | discfà *v. (discfi †, discfaa †)* | disfare | Rögn |  | [↗][43] |
+| unforgettable | indimenticabil †/indimenticabila *adj.* | indimenticabile | Rögn |  | [↗][40] |
+| unfortunately | purtropp / pürtrop *adv.* | purtroppo | Rögn |  | [↗][34] |
+| unfriendly | mia amichevul/mia amichevula † *adj.* | inamichevole | Rögn | contrario: amichevul (amichevole) | [↗][42] |
+| unhappy | mia cuntent/mia cuntenta *adj.* | infelice | Rögn | contrario: cuntent (felice) | [↗][42] |
+| uniform | muntüra *n. f., pl. muntür* | divisa | Basso Ceresio | also: divisa | [↗][18] |
+| university | università *n. f., pl. università* | università | Rögn |  | [↗][27] |
+| unlawful | abüsif/abüsiva † *adj.* | abusivo | Rögn |  | [↗][34] |
+| unlawful building | abusivismo *n. m., pl. abusivismi* | abusivismo | Rögn |  | [↗][34] |
+| unlikely | imprubabil/imprubabila † *adj.* | improbabile | Rögn |  | [↗][43] |
+| unlucky | sc’furtünaa/sc’furtünada *adj.* | sfortunato | Basso Ceresio | also: scarugnàä | [↗][18] |
+| unmistakable | incunfundibil †/incunfundibila *adj.* | inconfondibile | Rögn |  | [↗][44] |
+| to unpack | discfà *v. (discfi †, discfaa †)* | disfare | Rögn |  | [↗][43] |
+| unpretentious | ala bôna *adv.* | alla buona | Basso Ceresio | also: andant | [↗][18] |
+| unreal | mia real/mia reala † *adj.* | irreale | Rögn | contrario: real (reale) | [↗][42] |
+| unripe | brocc/broccia † *adj.* | immaturo | Rögn |  | [↗][46] |
+| unstable | insctabil/insctabila † *adj.* | instabile | Rögn | contrario: stabil (stabile) | [↗][42] |
+| unsure | mia sicür/mia sicüra *adj.* | insicuro | Rögn | contrario: sicür (sicuro) | [↗][42] |
+| untidy | disurdinaa/disurdinada † *adj.* | disordinato | Rögn | contrario: urdinaa (ordinato) | [↗][42] |
+| until | fin *prep.*<br>fina *prep.*<br>finché *conj.* | fino<br>fino<br>finché | Rögn<br>Rögn<br>Rögn |  | [↗][13]<br>[↗][10]<br>[↗][13] |
+| unusual | insolit/insolita † *adj.* | insolito | Rögn | contrario: al solit / urdinari (comune) | [↗][42] |
+| uphill | salida *n. f., pl. salid* | salita | Rögn |  | [↗][43] |
+| upstairs | sura *adv.* | sopra | Rögn |  | [↗][39] |
+| upwards | inzü *adv.* | in su | Rögn |  | [↗][44] |
+| urgent | ürgent/ürgenta † *adj.* | urgente | Rögn |  | [↗][44] |
+| us | nümm / nüm / numm *pron.* | noi | Rögn |  | [↗][20] |
+| USB stick | ciaveta *n. f., pl. ciavett* | chiavetta | Rögn |  | [↗][20] |
+| to use | duprà / doprà *v. (dopri / duperi, dupraa)*<br>duprà / doprà *v. (dopri / duperi, dupraa)* | adoperare<br>usare | Rögn<br>Rögn | Italian synonym of adoperare<br>Like Italian adoperare, from OPERA ‘work’. The stem is long where the stress falls (al dupera) and short elsewhere (duprà, dupraa). † | [↗][27]<br>[↗][27] |
+| use | utilizzaziun *n. f., pl. utilizzaziun* | utilizzazione | Rögn |  | [↗][34] |
+| useful | ütil / utila (ütila †) *adj.* | utile | Rögn |  | [↗][27] |
+| useless | inütil/inütila † *adj.* | inutile | Rögn |  | [↗][20] |
+| usual | solit/solita † *adj.* | solito | Rögn |  | [↗][27] |
+| Valcolla | Valcola *prop. n.* | Valcolla | Rögn |  | [↗][39] |
+| valley | val *n. f., pl. val* | valle | Rögn |  | [↗][43] |
+| valuable | pregiaa/pregiada † *adj.* | pregiato | Rögn | contrario: scadent (scadente) | [↗][42] |
+| vanity | vanità *n. f., pl. vanità* | vanità | Rögn |  | [↗][38] |
+| various | vari/varia *adj.* | vario | Rögn |  | [↗][27] |
+| vegetable garden | löch *n. m., pl. löch* | orto | Basso Ceresio | also: ort | [↗][18] |
+| vegetables | verdüra *n. f., pl. verdür* | verdura | Rögn |  | [↗][31] |
+| vein | vena † *n. f., pl. ven* | vena | Rögn |  | [↗][37] |
+| velvet | velü *n. m., pl. velü* | velluto | Rögn |  | [↗][10] |
+| verb | verb † *n. m., pl. verbi* | verbo | Rögn |  | [↗][16] |
+| vermouth | vermut *n. m., pl. vermut* | vermut | Rögn |  | [↗][12] |
+| very | moltu / multo / multu *adv.*<br>tantu *adv.* | molto<br>tanto, molto | Rögn<br>Rögn |  | [↗][31]<br>[↗][16] |
+| very badly | malissim *adv.* | malissimo | Rögn |  | [↗][26] |
+| very beautiful | belissim / belisim (belissima) *adj.* | bellissimo | Rögn |  | [↗][20] |
+| very expensive | carisim/carisima † *adj.* | carissimo | Rögn |  | [↗][26] |
+| very good | bonisim/bonisima † *adj.* | buonissima |  |  | [↗][45] |
+| very hot | caldissim †/caldissima *adj.* | caldissimo | Rögn |  | [↗][19] |
+| very little | puchisimm *adv.* | pochissimo | Basso Ceresio | also: zichinin | [↗][18] |
+| very much | tantissim *adv.* | tantissimo | Rögn |  | [↗][23] |
+| very tall | altissim/altissima † *adj.* | altissimo | Rögn |  | [↗][43] |
+| very well | benissim *adv.* | benissimo | Rögn |  | [↗][40] |
+| vest | gipunin *n. m., pl. gipunin* | maglietta | Basso Ceresio | also: maglietta | [↗][18] |
+| vice | vizi *n. m., pl. vizi* | vizio | Rögn |  | [↗][13] |
+| victory | vitoria *n. f., pl. vitori* | vittoria | Rögn |  | [↗][19] |
+| view | panurama *n. m., pl. panurama*<br>viscta *n. f., pl. visct* | panorama<br>vista | Rögn<br>Rögn |  | [↗][41]<br>[↗][41] |
+| Viganello | Viganel *prop. n.* | Viganello | Rögn |  | [↗][10] |
+| village | paes *n. m., pl. paes* | paese | Rögn |  | [↗][19] |
+| vine | vit *n. f., pl. vit* | vite | Rögn |  | [↗][13] |
+| violence | viulenza *n. f., pl. viulenz* | violenza | Rögn |  | [↗][19] |
+| violent | viulent †/viulénta *adj.* | violento | Rögn |  | [↗][13] |
+| violet | viöla *n. f., pl. viöl* | viola | Rögn |  | [↗][12] |
+| violinist | viuliniscta *n. m., pl. viuliniscta* | violinista | Rögn |  | [↗][44] |
+| virtue | virtü *n. f., pl. virtü* | virtù | Rögn |  | [↗][38] |
+| to visit | visità † *v. (visiti †, visitaa)* | visitare | Rögn |  | [↗][44] |
+| visit | visita *n. f., pl. visit* | visita | Rögn |  | [↗][44] |
+| to wait | scpetà *v. (scpeti †, scpetaa †)* | aspettare | Rögn |  | [↗][39] |
+| to wake up | disedà *v. (disedi †, disedaa)*<br>scvegliass *v. (scvegliassi †, scvegliassüü †)* | svegliare<br>svegliarsi | Rögn<br>Rögn |  | [↗][43]<br>[↗][23] |
+| to walk | caminà *v. (camini †, caminaa)* | camminare | Rögn | From camin ‘way’, Late Latin CAMMINUS, a word of Celtic origin. † | [↗][32] |
+| walk | pasegiada *n. f., pl. pasegiad* | passeggiata | Rögn |  | [↗][40] |
+| to walk fast | tapasciá *v. (tapasci †, tapasciaa †)* | camminare veloce | Basso Ceresio | also: caminà svelt | [↗][18] |
+| wall | miir *n. m., pl. miir*<br>mür *n. m., pl. mür* | muro<br>muro | Rögn<br>Rögn |  | [↗][13]<br>[↗][10] |
+| walnut tree | nus – nos *n. f., pl. nus – nos* | noce | Rögn |  | [↗][12] |
+| to want | vöré *v. (vöri, vurüü)* | volere | Rögn | From spoken Latin *VOLERE (classical VELLE); the stressed O becomes ö (vöri, la vö) and the -l- between vowels became -r-. † | [↗][1] |
+| war | guèra *n. f., pl. guèr* | guerra | Rögn |  | [↗][29] |
+| wardrobe | vesctee *n. m., pl. vesctee* | armadio | Rögn |  | [↗][23] |
+| warm | calt/calda *adj.* | caldo | Rögn | contrario: frecc (freddo) | [↗][42] |
+| warmly | calurosament *adv.* | calorosamente | Rögn |  | [↗][43] |
+| to wash | lavà *v. (lavi †, lavaa †)* | lavare | Rögn | From Latin LAVARE. † | [↗][32] |
+| to wash oneself | lavas *v. (ma sa lavi, lavaa)* | lavarsi | Rögn | The reflexive of lavà: the pronoun sa is joined to the infinitive (lavà + sa), as in Italian lavarsi. † | [↗][1] |
+| washing machine | machina da lavà *n. f., pl. machin da lavà* | lavatrice | Rögn |  | [↗][4] |
+| washing powder | lisiva *n. f., pl. lisiv* | detersivo (lisciva) | Rögn |  | [↗][4] |
+| wasp | vespa *n. f., pl. vesp* | vespa | Rögn |  | [↗][5] |
+| wasps | vesp *n. f., pl. vesp* | vespe | Basso Ceresio | also: avicc-vigia | [↗][18] |
+| watch | urulocc *n. m., pl. urulocc*<br>urulogg *n. m., pl. urulogg* | orologio<br>orologio | Rögn<br>Rögn |  | [↗][3]<br>[↗][26] |
+| to watch | uservà *v. (uservi †, uservaa)* | osservare | Rögn |  | [↗][44] |
+| watchmaker | urulugee *n. m., pl. urulugee* | orologiaio | Rögn |  | [↗][7] |
+| water | acqua / aqua *n. f., pl. acqu* | acqua | Rögn |  | [↗][33] |
+| to water | bagnà † *v. (bagni †, bagnaa †)* | bagnare, annaffiare | Rögn |  | [↗][31] |
+| waterfall | cascada *n. f., pl. cascad* | cascata | Rögn |  | [↗][41] |
+| wave | unda / únda † *n. f., pl. und* | onda | Rögn |  | [↗][40] |
+| way | manèra *n. f., pl. manèr*<br>mudalità *n. f., pl. mudalità* | maniera, modo<br>modalità | Rögn<br>Rögn |  | [↗][34]<br>[↗][46] |
+| way out | uscida *n. f., pl. uscid* | uscita | Rögn |  | [↗][46] |
+| we | nümm / nüm / numm *pron.* | noi | Rögn |  | [↗][20] |
+| weak | debul/debula † *adj.* | debole | Rögn | contrario: fort (forte) | [↗][42] |
+| to wear | met sü *v. (meti sü, metüü †)* | indossare | Rögn | met + sü ‘on, up’: put on (clothes), literally ‘put up’. It conjugates like met. † | [↗][7] |
+| weasel | bèlula *n. f., pl. bèlul* | donnola | Rögn |  | [↗][9] |
+| weather | temp *n. m., pl. temp* | tempo | Rögn |  | [↗][34] |
+| wedding | matrimoni *n. m., pl. matrimoni* | matrimonio | Rögn |  | [↗][39] |
+| Wednesday | merculdi *n. m., pl. merculdi* | mercoledì | Rögn |  | [↗][5] |
+| week | setimana *n. f., pl. setiman* | settimana | Rögn |  | [↗][7] |
+| weeping | piangiüt *n. m., pl. piangiüt* | pianto | Rögn |  | [↗][38] |
+| to weigh | pesà *v. (pesi †, pesaa †)* | pesare | Rögn |  | [↗][13] |
+| welcome | benvegnüü *interj.* | benvenuti | Rögn |  | [↗][44] |
+| welcoming | acuglient †/acuglienta *adj.* | accogliente | Rögn |  | [↗][43] |
+| well | beh *interj.* | beh | Rögn |  | [↗][27] |
+| well-being | benesser *n. m., pl. benesser* | benessere | Rögn |  | [↗][34] |
+| wet | bagnaa †/bagnada *adj.* | bagnato | Rögn |  | [↗][13] |
+| what | cusé *pron.* | cosa, che cosa | Rögn |  | [↗][13] |
+| wheel | röda *n. f., pl. röd* | ruota | Rögn |  | [↗][33] |
+| wheelbarrow | carèta *n. f., pl. carèt* | carriola | Rögn |  | [↗][11] |
+| when | quand *conj.* | quando | Rögn |  | [↗][13] |
+| where | indua *adv.* | dove | Rögn |  | [↗][26] |
+| whereas | intant *adv.* | mentre |  |  | [↗][45] |
+| which | che *conj.*<br>qual / quaa *pron.* | che<br>quale | Rögn<br>Rögn |  | [↗][34]<br>[↗][24] |
+| which there is | se gh’è *phr.* | che c’è | Rögn |  | [↗][46] |
+| to whine | caragnà *v. (caragni †, caragnaa †)* | piagnucolare | Rögn |  | [↗][23] |
+| to whistle | fischiá *v. (fischi †, fischiaa †)* | fischiare | Basso Ceresio | also: cifulá | [↗][18] |
+| white | bianc/bianca *adj.* | bianco | Rögn |  | [↗][1] |
+| who | che *conj.*<br>chi *pron.* | che<br>chi | Rögn<br>Rögn |  | [↗][34]<br>[↗][13] |
+| who knows | chissà / chisà *adv.* | chissà | Rögn |  | [↗][20] |
+| whole | intreg / intreeg (intrega) *adj.*<br>intregh †/intrega *adj.* | intero<br>intera | Rögn<br>Rögn |  | [↗][44]<br>[↗][46] |
+| why | perché *conj.* | perché |  |  | [↗][45] |
+| wicked | malvagg †/malvagia *adj.* | malvagio | Rögn |  | [↗][37] |
+| wide | larg/larga † *adj.* | largo | Rögn | contrario: sctrecc (stretto) | [↗][42] |
+| to widen | sclargà *v. (sclarghi †, sclargaa †)* | ampliare, allargare | Rögn |  | [↗][44] |
+| widowed | véduv/véduva † *adj.* | vedovo | Rögn |  | [↗][13] |
+| wife | miée / mié *n. f., pl. miée*<br>spusa *n. f., pl. spus* | moglie<br>sposa | Rögn<br>Rögn |  | [↗][13]<br>[↗][13] |
+| wild | selvadig †/selvadiga *adj.* | selvaggio | Rögn |  | [↗][38] |
+| wild beast | belva *n. f., pl. belv* | belva | Rögn |  | [↗][38] |
+| will | vuluntà *n. f., pl. vuluntà* | volontà | Rögn |  | [↗][34] |
+| willingly | volentera *adv.* | volentieri |  |  | [↗][45] |
+| willingness | dispunibilità *n. f., pl. dispunibilità* | disponibilità | Rögn |  | [↗][34] |
+| to win | vinc *v. (vinchi †, vinciüü)* | vincere | Rögn |  | [↗][26] |
+| win | vincita *n. f., pl. vincit* | vincita | Rögn |  | [↗][43] |
+| wind | vent *n. m., pl. vent* | vento | Rögn |  | [↗][38] |
+| window | finesctra *n. f., pl. finesctri*<br>finesctrin *n. m., pl. finesctrin*<br>finèstra *n. f., pl. finèstri* | finestra<br>finestrino<br>finestra | Rögn<br>Rögn<br>Rögn |  | [↗][31]<br>[↗][44]<br>[↗][4] |
+| windowsill | davanzal *n. m., pl. davanzai* | davanzale | Basso Ceresio | also: scoss | [↗][18] |
+| wine | vin *n. m., pl. vin* | vino | Rögn |  | [↗][13] |
+| winner | vinciduu *n. m., pl. vinciduu* | vincitore | Rögn |  | [↗][43] |
+| winter | invernu *n. m., pl. inverni* | inverno | Rögn |  | [↗][5] |
+| wise | savio/savia † *adj.* | saggio | Rögn | contrario: matt (sciocco) | [↗][42] |
+| wise man | savi *n. m., pl. savi* | saggio | Rögn |  | [↗][20] |
+| with | cun / cunt *prep.* | con | Rögn |  | [↗][10] |
+| with the | cui *prep.*<br>cul *prep.* | coi, con i<br>col, con il | Rögn<br>Rögn |  | [↗][9]<br>[↗][34] |
+| to withdraw | ritirà *v. (ritiri †, ritiraa †)* | ritirare | Rögn |  | [↗][34] |
+| without | senza *prep.* | senza | Rögn |  | [↗][34] |
+| without stars | senza stell *phr.* | senza stelle |  |  | [↗][25] |
+| wobbly | scanchignaa/scanchignada † *adj.* | traballante | Basso Ceresio | also: trabala | [↗][18] |
+| woe betide | guai *interj.* | guai | Rögn |  | [↗][19] |
+| woken up | svegliaa †/svegliada *adj.* | svegliata |  |  | [↗][25] |
+| wolf | lüf *n. m., pl. lüf* | lupo | Rögn |  | [↗][5] |
+| woman | dòna *n. f., pl. donn* | donna | Rögn |  | [↗][13] |
+| woman’s suit | taillöör *n. m., pl. taillöör* | tailleur | Rögn |  | [↗][3] |
+| wonderful | sctüpend †/sctüpenda *adj.* | stupendo | Rögn |  | [↗][41] |
+| wood | bosc *n. m., pl. bosc* | bosco | Rögn |  | [↗][43] |
+| wood shavings | trüciol *n. m., pl. trüciol* | trucioli | Basso Ceresio | also: büscaj | [↗][18] |
+| wooden spoons | cugiää da legn *n. m., pl. cugiää da legn* | cucchiai di legno | Rögn |  | [↗][4] |
+| woodworm | cariöö *n. m., pl. cariöö* | tarlo, legno tarlato | Rögn |  | [↗][9] |
+| woollen socks | scalfarot *n. m., pl. scalfarot* | calze di lana | Basso Ceresio | also: calzett da lana | [↗][18] |
+| woollen vest | gipunin da lana *n. m., pl. gipunin da lana* | canottiera di lana | Rögn |  | [↗][3] |
+| woolly hat | barèta (scüffia) *n. f., pl. barèt* | cuffia | Rögn |  | [↗][3] |
+| word | parola *n. f., pl. parol* | parola | Rögn |  | [↗][20] |
+| work | laur / laor / lavór / lavur *n. m., pl. laur*<br>opera † *n. f., pl. opèr* | lavoro<br>opera | Rögn<br>Rögn |  | [↗][31]<br>[↗][44] |
+| to work | lavurà / laurà *v. (lavri, lavuraa †)* | lavorare | Rögn |  | [↗][13] |
+| work smock | blusc *n. f., pl. blusc* | blusa (da lavoro) | Rögn |  | [↗][3] |
+| work trousers | salupett *n. f., pl. salupett* | pantaloni da lavoro | Rögn |  | [↗][3] |
+| workshop | butega † *n. f., pl. butegh* | bottega | Rögn |  | [↗][44] |
+| world | mund *n. m., pl. mund* | mondo | Rögn |  | [↗][28] |
+| worm | ambrotula *n. f., pl. ambrotul* | verme, persona cattiva | Rögn |  | [↗][33] |
+| worm-eaten wood | cariöö *n. m., pl. cariöö* | tarlo, legno tarlato | Rögn |  | [↗][9] |
+| worn out | cott/cotta † *adj.* | cotto | Rögn |  | [↗][9] |
+| worried | preucüpaa †/preucüpada *adj.* | preoccupato | Rögn |  | [↗][43] |
+| worry | fasctidi *n. m., pl. fasctidi* | fastidio | Rögn |  | [↗][28] |
+| worse | pegg *adv.*<br>pegiur/pegiura † *adj.* | peggio<br>peggiore | Rögn<br>Rögn |  | [↗][10]<br>[↗][39] |
+| to worship | adurà † *v. (aduri †, aduraa)* | adorare | Rögn |  | [↗][38] |
+| worth | valor *n. m., pl. valor* | valore | Rögn |  | [↗][38] |
+| worthy | degn †/degna *adj.* | degno | Rögn |  | [↗][37] |
+| wretched | miser †/misera *adj.* | misero | Rögn |  | [↗][38] |
+| wrinkled | strofinaa †/strofinada *adj.* | rugoso |  | strofinada = wrinkled shirt | [↗][45] |
+| wrist | puls (pols) *n. m., pl. puls* | polso | Rögn |  | [↗][3] |
+| wrist pain | maa da puls *n. m., pl. maa da puls* | male al polso | Rögn |  | [↗][12] |
+| to write | scrif *v. (scrivi, scrivüü)* | scrivere | Rögn | From Latin SCRIBERE; the -v- of scrivi becomes -f at the end of a word. † | [↗][2] |
+| writer | scrittrice *n. f., pl. scrittrice* | scrittrice | Rögn |  | [↗][23] |
+| wrong | tort *n. m., pl. tort* | torto | Rögn |  | [↗][44] |
+| to yawn | scbradagià † *v. (scbradagi †, scbradagiaa †)* | sbadigliare | Rögn |  | [↗][9] |
+| year | an *n. m., pl. an*<br>ann *n. m., pl. ann* | anno<br>anno | Rögn<br>Rögn |  | [↗][7]<br>[↗][13] |
+| to yell | vosà o vusà / vôsà o vusà *v. (vosi / vôsi, vusaa)* | urlare | Rögn | Italian synonym of gridare<br>From vos ‘voice’ (Latin VOX), like Italian vociare. † | [↗][1] |
+| yellow | giald/gialda *adj.*<br>giall/gialla *adj.* | giallo<br>giallo | Rögn<br>Rögn |  | [↗][23]<br>[↗][1] |
+| yes | sì *adv.* | sì |  |  | [↗][45] |
+| yesterday | ier / ièr *adv.* | ieri | Rögn |  | [↗][7] |
+| yoga | yoga *n. m., pl. yoga* | yoga | Rögn |  | [↗][23] |
+| yoghurt | yogurt *n. m., pl. yogurt* | yogurt | Rögn |  | [↗][43] |
+| you | vialtri *pron.* | voi | Rögn |  | [↗][27] |
+| young | giuin/giuina *adj.* | giovane | Rögn | contrario: vecc (vecchio) | [↗][42] |
+| young bride | scpusina *n. f., pl. scpusin* | sposina | Rögn |  | [↗][39] |
+| young man | giuinott *n. m., pl. giuinott* | giovanotto | Rögn |  | [↗][39] |
+| your | tua *pron.*<br>vos *pron.* | tua<br>vostro | Rögn<br>Rögn |  | [↗][17]<br>[↗][31] |
+| your prison | tua presón *phr.* | tua prigione |  |  | [↗][25] |
+| zabaglione | rüsümada *n. f., pl. rüsümad* | zabaione | Basso Ceresio | also: zabaion | [↗][18] |
+| zip | eclère *n. f., pl. eclère* | chiusura lampo | Rögn |  | [↗][3] |
+| zone | zona *n. f., pl. zon* | zona | Rögn |  | [↗][27] |
+| zoo | zoo *n. m., pl. zoo* | zoo | Rögn |  | [↗][23] |
+| Zurich | Züric *prop. n.* | Zurigo | Rögn |  | [↗][23] |
+
+[1]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx
+[2]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx
+[3]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-13-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%204a%20leziun.docx
+[4]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-20-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%205a%20leziun.docx
+[5]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx
+[6]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx
+[7]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-14-1034-cors%20da%20dialet%20da%20R%C3%B6gn%209a%20leziun.docx
+[8]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-23-0951-cors%20da%20dialet%20da%20R%C3%B6gn%2010a%20leziun.docx
+[9]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx
+[10]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx
+[11]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx
+[12]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-25-1139-Cors%20da%20dialet%20da%20R%C3%B6gn%2014a%20leziun.docx
+[13]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf
+[14]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-10-04-1747-cors%20da%20dialet%20da%20R%C3%B6gn%2019a%20leziun.docx
+[15]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-11-21-0910-dall%27italiano%20al%20dialetto.docx
+[16]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx
+[17]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx
+[18]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx
+[19]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx
+[20]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx
+[21]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-Cors%20da%20dialett%20da%20R%C3%B6gn%20al%20congiuntif.docx
+[22]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-al%20congi%C3%BCntif%202.docx
+[23]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx
+[24]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-11-18-1837-domande%20di%20vario%20tipo.docx
+[25]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-20-1019-poesie%20in%20dialetto.docx
+[26]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf
+[27]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf
+[28]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-Frasi%20di%20ultranovantenni%20di%20Arogno.pdf
+[29]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-12-1249-NUVANT%27ANN.pdf
+[30]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-15-0748-imperativo%2014.4.2025.pdf
+[31]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf
+[32]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf
+[33]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf
+[34]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx
+[35]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx
+[36]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx
+[37]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx
+[38]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf
+[39]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx
+[40]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx
+[41]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx
+[42]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx
+[43]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx
+[44]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf
+[45]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/Rosetta%20Stone_%20English%2C%20Italian%2C%20Ticino%20Dialect.xlsx
+[46]: https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv

@@ -10,7 +10,7 @@
 
 | Gerundio | Participio passato | Verb class |
 |---|---|---|
-| dörmendo (o durmendo) | dörmii/dörmida | 4th conjugation: infinitive in -ì (Italian -ire) |
+| dörmendo (o durmendo) | dormii/dormida | 4th conjugation: infinitive in -ì (Italian -ire) |
 
 Il participio femminile: con *ves* concorda con il soggetto (*sum rivada*); con *vegh* con un pronome oggetto messo prima (*l’u tirada*, l’ho tirata).  
 The feminine participle: with *ves* it agrees with the subject (*sum rivada*); with *vegh* with an object pronoun placed before it (*l’u tirada*, I pulled it, a feminine thing).
@@ -32,23 +32,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Imperfetto | Passato prossimo | Trapassato prossimo |
 |---|---|---|---|
-| *mi* | dormiva | u dörmii | eva dormii |
-| *ti* | ta dormivat | te dörmii † | ta evat dormii |
-| *le / lü* | la/al dormiva / la/al durmiva | l’a dörmii † | l’eva dormii |
-| *nüm* | dormivum | em dörmii † | evum dormii |
-| *vialtri* | dormivuf | ii dörmii † | evuf dormii |
-| *lur* | i dormiva | i an dörmii † | i eva dormii |
+| *mi* | dormiva | u dormii / u dörmii | eva dormii |
+| *ti* | ta dormivat | te dormii † | ta evat dormii |
+| *le / lü* | la/al dormiva / la/al durmiva | l’a dormii † | l’eva dormii |
+| *nüm* | dormivum | em dormii † | evum dormii |
+| *vialtri* | dormivuf | ii dormii † | evuf dormii |
+| *lur* | i dormiva | i an dormii † | i eva dormii |
 
 ## Condizionale
 
 |  | Condizionale presente † | Condizionale passato † |
 |---|---|---|
-| *mi* | dormaria/dormaressa | avria/avress dörmii |
-| *ti* | ta dormariat/dormaressat | t’avriat/t’avressat dörmii |
-| *le / lü* | la/al dormaria/dormaressa | l’avria/l’avressa dörmii |
-| *nüm* | dormarium/dormaressum | avrium/avressum dörmii |
-| *vialtri* | dormariuf/dormaressuf | avriuf/avressuf dörmii |
-| *lur* | i dormarian/dormaressan | i avrian/i avressan dörmii |
+| *mi* | dormaria/dormaressa | avria/avress dormii |
+| *ti* | ta dormariat/dormaressat | t’avriat/t’avressat dormii |
+| *le / lü* | la/al dormaria/dormaressa | l’avria/l’avressa dormii |
+| *nüm* | dormarium/dormaressum | avrium/avressum dormii |
+| *vialtri* | dormariuf/dormaressuf | avriuf/avressuf dormii |
+| *lur* | i dormarian/dormaressan | i avrian/i avressan dormii |
 
 ## Congiuntivo
 

@@ -61,7 +61,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al faga | la/al fass |
 | *nüm* | a fagum | fassum |
 | *vialtri* | a faguf | fassuf |
-| *lur* | i faga (n) / i faga / che i fagan | i fassan |
+| *lur* | i faga (n) / i faga / i fagan | i fassan |
 
 ## Imperativo
 
