@@ -8,7 +8,7 @@
 |---|---|---|
 | **caminà** | camminare | to walk |
 
-| Gerundio | Participio passato † | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
 | caminando | caminaa/caminada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | caminuf | caminarii | avrii caminaa |
 | *lur* | i caminan | i caminaran | i avran caminaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | caminava | u caminaa | eva caminaa |
-| *ti* | ta caminavat | te caminaa | ta evat caminaa |
-| *le / lü* | la/al caminava | l’a caminaa | l’eva caminaa |
-| *nüm* | caminavum | em caminaa | evum caminaa |
-| *vialtri* | caminavuf | ii caminaa | evuf caminaa |
-| *lur* | i caminavan | i an caminaa | i evan caminaa |
+| *mi* | caminava | u caminaa † | eva caminaa |
+| *ti* | ta caminavat | te caminaa † | ta evat caminaa |
+| *le / lü* | la/al caminava | l’a caminaa † | l’eva caminaa |
+| *nüm* | caminavum | em caminaa † | evum caminaa |
+| *vialtri* | caminavuf | ii caminaa † | evuf caminaa |
+| *lur* | i caminavan | i a caminaa | i evan caminaa |
 
 ## Condizionale
 

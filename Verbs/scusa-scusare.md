@@ -63,8 +63,8 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|
 | *ti* | scüsa | scüsa mia |
 | *nüm* | scüsem † | scüsem mia |
-| *vialtri* | scüsii † | scüsii mia |
+| *vialtri* | scüsee | scüsii mia |
 
-**Sources:** [2024-01-29-2020-Il Condizionale Presente](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)
+**Sources:** [2024-01-29-2020-Il Condizionale Presente](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx); [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)
 
 [← all verbs](README.md)

@@ -25,10 +25,10 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | devi † | devarò | avrò duvüü |
 | *ti* | ta devat | ta devaret | ta avret duvüü |
-| *le / lü* | la/al dev † | la/al devarà | l’avrà duvüü |
+| *le / lü* | la/al dev | la/al devarà | l’avrà duvüü |
 | *nüm* | devum | devarem | avrem duvüü |
 | *vialtri* | devuf | devarii | avrii duvüü |
-| *lur* | i devan † | i devaran | i avran duvüü |
+| *lur* | i def | i devaran | i avran duvüü |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -44,7 +44,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |  | Condizionale presente | Condizionale passato † |
 |---|---|---|
 | *mi* | duaria/duaressa | avria/avress duvüü |
-| *ti* | ta duaressat | t’avriat/t’avressat duvüü |
+| *ti* | ta duaressat / ta duaresat | t’avriat/t’avressat duvüü |
 | *le / lü* | duaria/duaressa | l’avria/l’avressa duvüü |
 | *nüm* | duaressum | avrium/avressum duvüü |
 | *vialtri* | duaressuf | avriuf/avressuf duvüü |
@@ -52,14 +52,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Congiuntivo
 
-|  | Congiuntivo presente † | Congiuntivo imperfetto † |
+|  | Congiuntivo presente † | Congiuntivo imperfetto |
 |---|---|---|
-| *mi* | deva | duvessa |
-| *ti* | ta devat | ta duvessat |
-| *le / lü* | la/al deva | la/al duvess |
-| *nüm* | devum | duvessum |
-| *vialtri* | devuf | duvessuf |
-| *lur* | i devan | i duvessan |
+| *mi* | deva | duaress |
+| *ti* | ta devat | ta duvessat † |
+| *le / lü* | la/al deva | la/al duvess † |
+| *nüm* | devum | duvessum † |
+| *vialtri* | devuf | duvessuf † |
+| *lur* | i devan | i duvessan † |
 
 ## Imperativo
 

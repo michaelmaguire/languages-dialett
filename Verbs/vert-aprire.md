@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo |
+|  | Imperativo | Imperativo negativo |
 |---|---|---|
-| *ti* | vert | vert mia |
-| *nüm* | verdem | verdem mia |
-| *vialtri* | verdii | verdii mia |
+| *ti* | verd | vert mia |
+| *nüm* | verdem † | verdem mia |
+| *vialtri* | verdii † | verdii mia |
 
 **Sources:** [2025-06-01-1159-il gerundio](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)
 

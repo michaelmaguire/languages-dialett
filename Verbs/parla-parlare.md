@@ -24,27 +24,27 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al parla † | la/al parlarà | l’avrà parlaa |
 | *nüm* | parlum † | parlarem | avrem parlaa |
 | *vialtri* | parluf † | parlarii | avrii parlaa |
-| *lur* | i parlan † | i parlaran | i avran parlaa |
+| *lur* | i parlan | i parlaran | i avran parlaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | parlava | u parlaa | eva parlaa |
-| *ti* | ta parlavat | te parlaa | ta evat parlaa |
-| *le / lü* | la/al parlava | l’a parlaa | l’eva parlaa |
-| *nüm* | parlavum | em parlaa | evum parlaa |
-| *vialtri* | parlavuf | ii parlaa | evuf parlaa |
-| *lur* | i parlavan | i an parlaa | i evan parlaa |
+| *mi* | parlava | u parlaa † | eva parlaa |
+| *ti* | ta parlavat | te parlaa † | ta evat parlaa |
+| *le / lü* | la/al parlava | l’a parlaa † | l’eva parlaa |
+| *nüm* | parlavum | em parlaa † | evum parlaa |
+| *vialtri* | parlavuf | ii parlaa † | evuf parlaa |
+| *lur* | i parlavan | i a parlaa | i evan parlaa |
 
 ## Condizionale
 
-|  | Condizionale presente † | Condizionale passato † |
+|  | Condizionale presente | Condizionale passato † |
 |---|---|---|
-| *mi* | parlaria/parlaressa | avria/avress parlaa |
-| *ti* | ta parlariat/parlaressat | t’avriat/t’avressat parlaa |
-| *le / lü* | la/al parlaria/parlaressa | l’avria/l’avressa parlaa |
-| *nüm* | parlarium/parlaressum | avrium/avressum parlaa |
-| *vialtri* | parlariuf/parlaressuf | avriuf/avressuf parlaa |
-| *lur* | i parlarian/parlaressan | i avrian/i avressan parlaa |
+| *mi* | parlaress | avria/avress parlaa |
+| *ti* | ta parlariat/parlaressat † | t’avriat/t’avressat parlaa |
+| *le / lü* | la/al parlaria/parlaressa † | l’avria/l’avressa parlaa |
+| *nüm* | parlarium/parlaressum † | avrium/avressum parlaa |
+| *vialtri* | parlariuf/parlaressuf † | avriuf/avressuf parlaa |
+| *lur* | i parlarian/parlaressan † | i avrian/i avressan parlaa |
 
 ## Congiuntivo
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | parlem | parlem mia |
 | *vialtri* | parlii | parlii mia |
 
-**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2026-01-13-1438-Canto 1 della Divina Commedia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx)
+**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2026-01-13-1438-Canto 1 della Divina Commedia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-01-13-1438-Canto%201%20della%20Divina%20Commedia.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2026-03-25-0926-vari canti Divina Commedia (copia completa)](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)
 
 [← all verbs](README.md)

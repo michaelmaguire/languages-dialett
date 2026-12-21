@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | trövuf | trövarii | avrii truaa |
 | *lur* | i tröva(n) | i trövaran | i avran truaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | truava | u truaa | eva truaa |
-| *ti* | ta truavat | te truaa | ta evat truaa |
-| *le / lü* | la/al truava | l’a truaa | l’eva truaa |
-| *nüm* | truavum | em truaa | evum truaa |
-| *vialtri* | truavuf | ii truaa | evuf truaa |
-| *lur* | i truavan | i an truaa | i evan truaa |
+| *mi* | truava | u truaa † | eva truaa |
+| *ti* | ta truavat | te truaa † | ta evat truaa |
+| *le / lü* | la/al truava | l’a truvaa | l’eva truaa |
+| *nüm* | truavum | em truaa † | evum truaa |
+| *vialtri* | truavuf | ii truaa † | evuf truaa |
+| *lur* | i truavan | i an truaa † | i evan truaa |
 
 ## Condizionale
 
@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | tröva | tröva mia |
-| *nüm* | truem | truem mia |
-| *vialtri* | truii | truii mia |
+| *ti* | tröva † | tröva mia |
+| *nüm* | truvem | truem mia |
+| *vialtri* | truvii | truii mia |
 
 **Sources:** [2023-02-06-0000-Cors da dialett da Rögn 3a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)
 

@@ -8,7 +8,7 @@
 |---|---|---|
 | **tirà** | tirare | to pull, to throw |
 
-| Gerundio | Participio passato † | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
 | tirando (fö) | tiraa/tirada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -28,13 +28,13 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | tiruf | tirarii | avrii tiraa |
 | *lur* | i tiran | i tiraran | i avran tiraa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo † | Trapassato prossimo |
 |---|---|---|---|
-| *mi* | tirava | u tiraa | eva tiraa |
-| *ti* | ta tiravat | te tiraa | ta evat tiraa |
-| *le / lü* | la/al tirava | l’a tiraa | l’eva tiraa |
-| *nüm* | tiravum | em tiraa | evum tiraa |
-| *vialtri* | tiravuf | ii tiraa | evuf tiraa |
+| *mi* | tirava | u tiraa | eva tiraa † |
+| *ti* | ta tiravat | te tiraa | ta evat tiraa † |
+| *le / lü* | la/al tirava | l’a tiraa | l’eva tiraa † |
+| *nüm* | tiravum | em tiraa | evum tiraa † |
+| *vialtri* | tiravuf | ii tiraa | evuf tiraa † |
 | *lur* | i tiravan | i an tiraa | i evan tiraa |
 
 ## Condizionale

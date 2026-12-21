@@ -2,6 +2,19 @@
 # Rebuild everything. Run this after adding files to ../raw or editing anything in ../etc.
 set -e
 cd "$(dirname "$0")"
+# every run is logged to logs/build_all-YYYYmmdd-HHMMSS.log (git-ignored) as well as printed: the script
+# runs itself again with its output through tee, and keeps that run's exit status
+if [ -z "$BUILD_ALL_LOG" ]; then
+  mkdir -p ../logs
+  BUILD_ALL_LOG="$(cd .. && pwd)/logs/build_all-$(date +%Y%m%d-%H%M%S).log"
+  export BUILD_ALL_LOG
+  echo "log: $BUILD_ALL_LOG"
+  status_file=$(mktemp)
+  { "$(pwd)/build_all.sh" "$@" 2>&1 && echo 0 > "$status_file" || echo $? > "$status_file"; } | tee "$BUILD_ALL_LOG"
+  status=$(cat "$status_file"); rm -f "$status_file"
+  [ "$status" = 0 ] || echo "build failed (exit $status): see $BUILD_ALL_LOG"
+  exit "$status"
+fi
 [ -x .venv/bin/python ] || python3 -m venv .venv
 # install the packages in requirements.txt if any is missing (e.g. one added since the venv was made)
 .venv/bin/python -c "import openpyxl, pycldf, cldfbench, pypdf, ruff, jinja2" 2>/dev/null || .venv/bin/pip install -q -r requirements.txt

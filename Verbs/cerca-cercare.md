@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | cercuf | cercarii | avrii cercaa |
 | *lur* | i cercan | i cercaran | i avran cercaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | cercava | u cercaa | eva cercaa |
-| *ti* | ta cercavat | te cercaa | ta evat cercaa |
+| *mi* | cercava † | u cercaa | eva cercaa |
+| *ti* | ta cercavat † | te cercaa | ta evat cercaa |
 | *le / lü* | la/al cercava | l’a cercaa | l’eva cercaa |
-| *nüm* | cercavum | em cercaa | evum cercaa |
-| *vialtri* | cercavuf | ii cercaa | evuf cercaa |
-| *lur* | i cercavan | i an cercaa | i evan cercaa |
+| *nüm* | cercavum † | em cercaa | evum cercaa |
+| *vialtri* | cercavuf † | ii cercaa | evuf cercaa |
+| *lur* | i cercavan † | i an cercaa | i evan cercaa |
 
 ## Condizionale
 

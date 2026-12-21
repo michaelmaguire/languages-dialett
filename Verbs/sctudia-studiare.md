@@ -8,7 +8,7 @@
 |---|---|---|
 | **sctudià / stüdià / studià** | studiare | to study |
 
-| Gerundio † | Participio passato † | Verb class |
+| Gerundio † | Participio passato | Verb class |
 |---|---|---|
 | sctudiando | sctudiaa/sctudiada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -19,7 +19,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | stüdi | sctudiarò | avrò sctudiaa |
+| *mi* | stüdi / sctüdi | sctudiarò | avrò sctudiaa |
 | *ti* | ta sctudiat † | ta sctudiaret | ta avret sctudiaa |
 | *le / lü* | la/al sctudia † | la/al sctudiarà | l’avrà sctudiaa |
 | *nüm* | sctudium † | sctudiarem | avrem sctudiaa |
@@ -59,12 +59,12 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | sctudia | sctudia mia |
-| *nüm* | sctudiem | sctudiem mia |
-| *vialtri* | sctudii | sctudii mia |
+| *ti* | sctudia † | sctudia mia |
+| *nüm* | sctudiem † | sctudiem mia |
+| *vialtri* | stüdii | sctudii mia |
 
-**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)
+**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)
 
 [← all verbs](README.md)

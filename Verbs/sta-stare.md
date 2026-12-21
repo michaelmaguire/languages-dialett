@@ -24,7 +24,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
 | *mi* | sctò | sctarò | sarò sctai |
-| *ti* | ta sctét | ta sctaret | ta saret sctai |
+| *ti* | ta sctét / ta sté(t) | ta sctaret | ta saret sctai |
 | *le / lü* | la/al scta † | la/al sctarà | la/al sarà sctai |
 | *nüm* | sctem | sctarem | sarem sctai |
 | *vialtri* | sctii | sctarii | sarii sctai |

@@ -19,12 +19,12 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | lavuri † | lavurarò | avrò lavuraa |
-| *ti* | ta lavurat † | ta lavuraret | ta avret lavuraa |
-| *le / lü* | la/al lavura | la/al lavurarà | l’avrà lavuraa |
-| *nüm* | lavurum † | lavurarem | avrem lavuraa |
-| *vialtri* | lavuruf † | lavurarii | avrii lavuraa |
-| *lur* | i lavuran † | i lavuraran | i avran lavuraa |
+| *mi* | lavri | lavrarò | avrò lavuraa |
+| *ti* | ta laurat | ta lavraret | ta avret lavuraa |
+| *le / lü* | la/al lavura | la/al lavrarà | l’avrà lavuraa |
+| *nüm* | lavrum † | lavrarem | avrem lavuraa |
+| *vialtri* | lavruf † | lavrarii | avrii lavuraa |
+| *lur* | i lavran † | i lavraran | i avran lavuraa |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -39,32 +39,32 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Condizionale presente † | Condizionale passato † |
 |---|---|---|
-| *mi* | lavuraria/lavuraressa | avria/avress lavuraa |
-| *ti* | ta lavurariat/lavuraressat | t’avriat/t’avressat lavuraa |
-| *le / lü* | la/al lavuraria/lavuraressa | l’avria/l’avressa lavuraa |
-| *nüm* | lavurarium/lavuraressum | avrium/avressum lavuraa |
-| *vialtri* | lavurariuf/lavuraressuf | avriuf/avressuf lavuraa |
-| *lur* | i lavurarian/lavuraressan | i avrian/i avressan lavuraa |
+| *mi* | lavraria/lavraressa | avria/avress lavuraa |
+| *ti* | ta lavrariat/lavraressat | t’avriat/t’avressat lavuraa |
+| *le / lü* | la/al lavraria/lavraressa | l’avria/l’avressa lavuraa |
+| *nüm* | lavrarium/lavraressum | avrium/avressum lavuraa |
+| *vialtri* | lavrariuf/lavraressuf | avriuf/avressuf lavuraa |
+| *lur* | i lavrarian/lavraressan | i avrian/i avressan lavuraa |
 
 ## Congiuntivo
 
 |  | Congiuntivo presente † | Congiuntivo imperfetto † |
 |---|---|---|
-| *mi* | lavura | lavurassa |
-| *ti* | ta lavurat | ta lavurassat |
-| *le / lü* | la/al lavura | la/al lavurass |
-| *nüm* | lavurum | lavurassum |
-| *vialtri* | lavuruf | lavurassuf |
-| *lur* | i lavuran | i lavurassan |
+| *mi* | lavra | lavurassa |
+| *ti* | ta lavrat | ta lavurassat |
+| *le / lü* | la/al lavra | la/al lavurass |
+| *nüm* | lavrum | lavurassum |
+| *vialtri* | lavruf | lavurassuf |
+| *lur* | i lavran | i lavurassan |
 
 ## Imperativo
 
 |  | Imperativo † | Imperativo negativo † |
 |---|---|---|
-| *ti* | lavura | lavura mia |
+| *ti* | lavra | lavra mia |
 | *nüm* | lavurem | lavurem mia |
 | *vialtri* | lavurii | lavurii mia |
 
-**Sources:** [2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)
+**Sources:** [2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf); [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)
 
 [← all verbs](README.md)

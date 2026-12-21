@@ -28,7 +28,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al sa | la/al savarà † | l’avrà savüü |
 | *nüm* | savum † | savarem † | avrem savüü |
 | *vialtri* | savuf † | savarii † | avrii savüü |
-| *lur* | i sa † | i savaran | i avran savüü |
+| *lur* | i sann | i savaran | i avran savüü |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -52,14 +52,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Congiuntivo
 
-|  | Congiuntivo presente † | Congiuntivo imperfetto † |
+|  | Congiuntivo presente | Congiuntivo imperfetto † |
 |---|---|---|
-| *mi* | sapia | savessa |
-| *ti* | ta sapiat | ta savessat |
-| *le / lü* | la/al sapia | la/al savess |
-| *nüm* | sapium | savessum |
-| *vialtri* | sapiuf | savessuf |
-| *lur* | i sapian | i savessan |
+| *mi* | sapia † | savessa |
+| *ti* | ta sappiat | ta savessat |
+| *le / lü* | la/al sapia † | la/al savess |
+| *nüm* | sapium † | savessum |
+| *vialtri* | sapiuf † | savessuf |
+| *lur* | i sapian † | i savessan |
 
 ## Imperativo
 

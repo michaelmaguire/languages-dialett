@@ -17,23 +17,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | lasi | lasarò | avrò lasaa |
-| *ti* | ta lasat | ta lasaret | ta avret lasaa |
-| *le / lü* | la/al lasa | la/al lasarà | l’avrà lasaa |
-| *nüm* | lasum | lasarem | avrem lasaa |
-| *vialtri* | lasuf | lasarii | avrii lasaa |
-| *lur* | i lasan | i lasaran | i avran lasaa |
+| *mi* | lasi † | lasarò | avrò lasaa |
+| *ti* | ta lasat † | ta lasaret | ta avret lasaa |
+| *le / lü* | la/al lassa | la/al lasarà | l’avrà lasaa |
+| *nüm* | lasum † | lasarem | avrem lasaa |
+| *vialtri* | lasuf † | lasarii | avrii lasaa |
+| *lur* | i lasan † | i lasaran | i avran lasaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | lasava | u lasaa | eva lasaa |
-| *ti* | ta lasavat | te lasaa | ta evat lasaa |
-| *le / lü* | la/al lasava | l’a lasaa | l’eva lasaa |
-| *nüm* | lasavum | em lasaa | evum lasaa |
-| *vialtri* | lasavuf | ii lasaa | evuf lasaa |
-| *lur* | i lasavan | i an lasaa | i evan lasaa |
+| *mi* | lasava | u lasaa † | eva lasaa |
+| *ti* | ta lasavat | te lasaa † | ta evat lasaa |
+| *le / lü* | la/al lasava | l’a lassaa | l’eva lasaa |
+| *nüm* | lasavum | em lasaa † | evum lasaa |
+| *vialtri* | lasavuf | ii lasaa † | evuf lasaa |
+| *lur* | i lasavan | i an lasaa † | i evan lasaa |
 
 ## Condizionale
 
@@ -63,8 +63,8 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|
 | *ti* | lasa | lasa mia |
 | *nüm* | lasem † | lasem mia |
-| *vialtri* | lasii † | lasii mia |
+| *vialtri* | lasee | lasii mia |
 
-**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx); [2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)
+**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx); [2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2026-03-25-0926-vari canti Divina Commedia (copia completa)](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf); [2023-04-04-1529-Cors da dialet da Rögn 12a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)
 
 [← all verbs](README.md)

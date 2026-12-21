@@ -402,7 +402,6 @@ rogn,ugiaa (ügiaa),m,ugiaa (ügiaa),,Claude inferred: best guess from the Itali
 rogn,ulif,m,,,Claude inferred: best guess from the Italian (ulivo); the source gives no article
 rogn,umbrèla,f,,,Claude inferred: best guess from the Italian (ombrello); the source gives no article
 ticinese,un sögnasc,m,,,Claude inferred: best guess from the Italian (incubo); the source gives no article
-ticinese,unda,f,,,Claude inferred: best guess from the Italian (onda); the source gives no article
 basso-ceresio,urazziún,f,,,Claude inferred: best guess from the Italian (preghiera); the source gives no article
 rogn,urecc,f,urecc,,Claude inferred: best guess from the Italian (orecchie); the source gives no article; the source gives the plural
 rogn,uregin,m,uregin,,Claude inferred: best guess from the Italian (orecchini); the source gives no article; the source gives the plural
@@ -459,3 +458,7 @@ rogn,mica,f,,,"Claude inferred: feminine from the form; Gaggini glosses mica as 
 rogn,sciavata,f,,,"Claude inferred: la sciavata in the list (lesson 7, l.17)"
 rogn,treza,f,,,"Claude inferred: la treza in the list (lesson 7, l.17)"
 rogn,nuschifer,m,nuschifer,,"Claude inferred: al nuschifer in the list (lesson 7, l.17)"
+rogn,scpala,f,scpall,,Claude: plural scpall as written in a course document (2026-12-21)
+rogn,persona,f,personn,,Claude: plural personn as written in a course document (2026-12-21)
+rogn,boca,f,boc,,Claude: plural boc as written in a course document (2026-12-21)
+rogn,giurnada,f,giurnad / giurnaad,,Claude: plurals giurnad and giurnaad as written in course documents (2026-12-21)

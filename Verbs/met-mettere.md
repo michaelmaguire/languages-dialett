@@ -28,29 +28,29 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *mi* | meti | metarò | avrò metüü |
 | *ti* | ta metat | ta metaret | ta avret metüü |
 | *le / lü* | la/al meta / la/al met | la/al metarà | l’avrà metüü |
-| *nüm* | metum | metarem | avrem metüü |
+| *nüm* | metum / mettum | metarem | avrem metüü |
 | *vialtri* | metuf | metarii | avrii metüü |
 | *lur* | i met | i metaran | i avran metüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | meteva | u metüü | eva metüü |
-| *ti* | ta metevat | te metüü | ta evat metüü |
-| *le / lü* | la/al meteva | l’a metüü | l’eva metüü |
-| *nüm* | metevum | em metüü | evum metüü |
-| *vialtri* | metevuf | ii metüü | evuf metüü |
+| *mi* | meteva † | u metüü | eva metüü |
+| *ti* | ta metevat † | te metüü | ta evat metüü |
+| *le / lü* | la/al meteva † | l’a metüü | l’eva metüü |
+| *nüm* | metevum † | em metüü | evum metüü |
+| *vialtri* | metevuf † | ii metüü | evuf metüü |
 | *lur* | i metevan | i an metüü | i evan metüü |
 
 ## Condizionale
 
-|  | Condizionale presente † | Condizionale passato † |
+|  | Condizionale presente | Condizionale passato † |
 |---|---|---|
-| *mi* | metaria/metaressa | avria/avress metüü |
-| *ti* | ta metariat/metaressat | t’avriat/t’avressat metüü |
-| *le / lü* | la/al metaria/metaressa | l’avria/l’avressa metüü |
-| *nüm* | metarium/metaressum | avrium/avressum metüü |
-| *vialtri* | metariuf/metaressuf | avriuf/avressuf metüü |
-| *lur* | i metarian/metaressan | i avrian/i avressan metüü |
+| *mi* | metaria/metaressa † | avria/avress metüü |
+| *ti* | ta metariat/metaressat † | t’avriat/t’avressat metüü |
+| *le / lü* | la/al metaria/metaressa † | l’avria/l’avressa metüü |
+| *nüm* | metarium/metaressum † | avrium/avressum metüü |
+| *vialtri* | metaresuf | avriuf/avressuf metüü |
+| *lur* | i metarian/metaressan † | i avrian/i avressan metüü |
 
 ## Congiuntivo
 

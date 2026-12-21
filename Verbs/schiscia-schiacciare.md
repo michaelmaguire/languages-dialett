@@ -24,7 +24,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
 | *mi* | schisci | schisciarò | avrò schisciaa |
-| *ti* | ta schisciat | ta schisciaret | ta avret schisciaa |
+| *ti* | ta schisciat / ta schiscat | ta schisciaret | ta avret schisciaa |
 | *le / lü* | la/al schiscia | la/al schisciarà | l’avrà schisciaa |
 | *nüm* | schiscium | schisciarem | avrem schisciaa |
 | *vialtri* | schisciuf | schisciarii | avrii schisciaa |

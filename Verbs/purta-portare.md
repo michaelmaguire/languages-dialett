@@ -17,54 +17,54 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | purti | purtarò | avrò purtaa |
-| *ti* | ta purtat | ta purtaret | ta avret purtaa |
-| *le / lü* | la/al purta | la/al purtarà | l’avrà purtaa |
-| *nüm* | purtum | purtarem | avrem purtaa |
-| *vialtri* | purtuf | purtarii | avrii purtaa |
-| *lur* | i purtan | i purtaran | i avran purtaa |
+| *mi* | porti | portarò | avrò purtaa |
+| *ti* | ta portat | ta portaret † | ta avret purtaa |
+| *le / lü* | la/al porta † | la/al portarà | l’avrà purtaa |
+| *nüm* | portum † | portarem † | avrem purtaa |
+| *vialtri* | portuf † | portarii † | avrii purtaa |
+| *lur* | i portan † | i portaran † | i avran purtaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | purtava | u purtaa | eva purtaa |
+| *mi* | purtava | u purtaa † | eva purtaa |
 | *ti* | ta purtavat | te purtaa | ta evat purtaa |
-| *le / lü* | la/al purtava | l’a purtaa | l’eva purtaa |
-| *nüm* | purtavum | em purtaa | evum purtaa |
-| *vialtri* | purtavuf | ii purtaa | evuf purtaa |
-| *lur* | i purtavan | i an purtaa | i evan purtaa |
+| *le / lü* | la/al purtava | l’a purtaa † | l’eva purtaa |
+| *nüm* | purtavum | em purtaa † | evum purtaa |
+| *vialtri* | purtavuf | ii purtaa † | evuf purtaa |
+| *lur* | i purtavan | i an purtaa † | i evan purtaa |
 
 ## Condizionale
 
 |  | Condizionale presente † | Condizionale passato † |
 |---|---|---|
-| *mi* | purtaria/purtaressa | avria/avress purtaa |
-| *ti* | ta purtariat/purtaressat | t’avriat/t’avressat purtaa |
-| *le / lü* | la/al purtaria/purtaressa | l’avria/l’avressa purtaa |
-| *nüm* | purtarium/purtaressum | avrium/avressum purtaa |
-| *vialtri* | purtariuf/purtaressuf | avriuf/avressuf purtaa |
-| *lur* | i purtarian/purtaressan | i avrian/i avressan purtaa |
+| *mi* | portaria/portaressa | avria/avress purtaa |
+| *ti* | ta portariat/portaressat | t’avriat/t’avressat purtaa |
+| *le / lü* | la/al portaria/portaressa | l’avria/l’avressa purtaa |
+| *nüm* | portarium/portaressum | avrium/avressum purtaa |
+| *vialtri* | portariuf/portaressuf | avriuf/avressuf purtaa |
+| *lur* | i portarian/portaressan | i avrian/i avressan purtaa |
 
 ## Congiuntivo
 
 |  | Congiuntivo presente † | Congiuntivo imperfetto † |
 |---|---|---|
-| *mi* | purta | purtassa |
-| *ti* | ta purtat | ta purtassat |
-| *le / lü* | la/al purta | la/al purtass |
-| *nüm* | purtum | purtassum |
-| *vialtri* | purtuf | purtassuf |
-| *lur* | i purtan | i purtassan |
+| *mi* | porta | purtassa |
+| *ti* | ta portat | ta purtassat |
+| *le / lü* | la/al porta | la/al purtass |
+| *nüm* | portum | purtassum |
+| *vialtri* | portuf | purtassuf |
+| *lur* | i portan | i purtassan |
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | purta | purta mia |
-| *nüm* | purtem | purtem mia |
-| *vialtri* | purtii | purtii mia |
+| *ti* | porta † | porta mia |
+| *nüm* | purtem † | purtem mia |
+| *vialtri* | portii / purtee | purtii mia |
 
-**Sources:** [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)
+**Sources:** [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2026-06-07-1609-I düü magnan](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx); [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2025-10-21-1500-articolo CdT](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx); [2026-02-02-1116-Canto 1 della Divina Commedia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-02-02-1116-Canto%201%20della%20Divina%20Commedia.docx); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf); [2026-09-24-0946-100 frasi di persone in montagna](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx)
 
 [← all verbs](README.md)

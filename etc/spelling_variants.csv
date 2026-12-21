@@ -12,11 +12,11 @@ rogn,mamm,mam,"Claude: all these spellings occur in the Rögn lessons (same word
 rogn,pè,pé;pée;pee,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,piatt,piat,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,ros,ross,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
-rogn,sempru,sémpru,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
+rogn,sempru,sémpru;sempar,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,surèla,surela,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,tri,trii,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,umbrèla,umbrela,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
-rogn,vegh,végh;veg,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
+rogn,vegh,végh;veg;vee,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,ves,véss,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,vert,vèrt,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
 rogn,met,mett,"Claude: all these spellings occur in the Rögn lessons (same word, different accent or doubled letter); all accepted"
@@ -32,7 +32,7 @@ rogn,quel,quéll,"Claude: all these spellings occur in the Rögn lessons and tex
 rogn,tusa,tôsa;tosa,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
 rogn,belissim,belisim,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
 rogn,tropp,trop,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
-rogn,moltu,multu,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
+rogn,moltu,multu;multo,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
 rogn,giögà,giügà,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
 rogn,sctudià,studià,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
 rogn,italian,itaglian,"Claude: all these spellings occur in the Rögn lessons and texts (the words found in translated sentences, owner 2026-10-28); all accepted"
@@ -43,3 +43,129 @@ rogn,nümm,nüm;numm,"Claude: all these spellings occur in the Rögn lessons and
 rogn,comün,cumün,"Claude: both spellings occur in the same text (articolo CdT, lines 7 and 41); all accepted"
 rogn,nocc,nott,Claude: nott in the class translation of Inferno I (la nott che u passaa); all accepted
 rogn,kifer,chifer;chifar,"Claude: kifer in frasi fai 1 (l.80), chifer in lesson 7 (l.17), chifar in varie situazioni (l.103); all accepted"
+rogn,almen,almeno;almenu,Claude: almeno is the spelling of the story in giro per l'Europa (2026-12-20); all accepted
+rogn,uramai,urmai;ormai,"Claude: urmai is in the story in giro per l'Europa (2026-12-20), beside uramai; all accepted"
+rogn,valiis,valisa,"Claude: valisa is in the story in giro per l'Europa (2026-12-20), beside valiis; all accepted"
+rogn,nöfcent,növcent,Claude: both spellings are in the story in giro per l'Europa (2026-12-20); all accepted
+rogn,bell,bèla;bel,Claude: bèla is written in a course document (review of 2026-12-21); all accepted
+rogn,assee,asée,Claude: asée is written in a course document (review of 2026-12-21); all accepted
+rogn,cun,cunt,Claude: cunt is written in a course document (review of 2026-12-21); all accepted
+rogn,poc,pooc;pòch,Claude: pooc is written in a course document (review of 2026-12-21); all accepted
+rogn,adess,ades;dèss,Claude: ades is written in a course document (review of 2026-12-21); all accepted
+rogn,altru,altro,Claude: altro is written in a course document (review of 2026-12-21); all accepted
+rogn,ecu,eccu,Claude: eccu is written in a course document (review of 2026-12-21); all accepted
+rogn,entüsiascmo,entüsiascmu;entüsiasmo,Claude: entüsiascmu is written in a course document (review of 2026-12-21); all accepted
+rogn,escperienza,esperienza,Claude: esperienza is written in a course document (review of 2026-12-21); all accepted
+rogn,fiöö,fiö,Claude: fiö is written in a course document (review of 2026-12-21); all accepted
+rogn,fiüm,fiümm,Claude: fiümm is written in a course document (review of 2026-12-21); all accepted
+rogn,forse,forsi,Claude: forsi is written in a course document (review of 2026-12-21); all accepted
+rogn,intreg,intreeg,Claude: intreeg is written in a course document (review of 2026-12-21); all accepted
+rogn,manté,mantégnì,Claude: mantégnì is written in a course document (review of 2026-12-21); all accepted
+rogn,nagot,nagöta;nagott,Claude: nagöta is written in a course document (review of 2026-12-21); all accepted
+rogn,nöf,neuf,Claude: neuf is written in a course document (review of 2026-12-21); all accepted
+rogn,nient,niente,Claude: niente is written in a course document (review of 2026-12-21); all accepted
+rogn,quesctu,questu;quescto,Claude: questu is written in a course document (review of 2026-12-21); all accepted
+rogn,salüd,salüt,Claude: salüt is written in a course document (review of 2026-12-21); all accepted
+rogn,sbaià,sbaglià,Claude: sbaglià is written in a course document (review of 2026-12-21); all accepted
+rogn,siit,sit,Claude: sit is written in a course document (review of 2026-12-21); all accepted
+rogn,sctasira,stasira,Claude: stasira is written in a course document (review of 2026-12-21); all accepted
+rogn,vecc,vec;véce,Claude: vec is written in a course document (review of 2026-12-21); all accepted
+rogn,acqua,aqua,Claude: aqua is written in a course document (review of 2026-12-21); all accepted
+rogn,barabitt,barabit,Claude: barabit is written in a course document (review of 2026-12-21); all accepted
+rogn,béléza,belezza,Claude: belezza is written in a course document (review of 2026-12-21); all accepted
+rogn,biciclèta,biciclett,Claude: biciclett is written in a course document (review of 2026-12-21); all accepted
+rogn,bröd,bröö,Claude: bröö is written in a course document (review of 2026-12-21); all accepted
+rogn,canzun,canzon,Claude: canzon is written in a course document (review of 2026-12-21); all accepted
+rogn,capital,capitaal,Claude: capitaal is written in a course document (review of 2026-12-21); all accepted
+rogn,cert,certu,Claude: certu is written in a course document (review of 2026-12-21); all accepted
+rogn,chissà,chisà,Claude: chisà is written in a course document (review of 2026-12-21); all accepted
+rogn,cuntra,contra,Claude: contra is written in a course document (review of 2026-12-21); all accepted
+rogn,crema,crem;crème,Claude: crem is written in a course document (review of 2026-12-21); all accepted
+rogn,cumpusctacc,cumpustacc,Claude: cumpustacc is written in a course document (review of 2026-12-21); all accepted
+rogn,cugnoss,cunoss,Claude: cunoss is written in a course document (review of 2026-12-21); all accepted
+rogn,curagg,curagiu,Claude: curagiu is written in a course document (review of 2026-12-21); all accepted
+rogn,cors,curs,Claude: curs is written in a course document (review of 2026-12-21); all accepted
+rogn,disasctru,disastru,Claude: disastru is written in a course document (review of 2026-12-21); all accepted
+rogn,discmentigà,dismentiga,Claude: dismentiga is written in a course document (review of 2026-12-21); all accepted
+rogn,diferent,divers,Claude: divers is written in a course document (review of 2026-12-21); all accepted
+rogn,dopu,dop,Claude: dop is written in a course document (review of 2026-12-21); all accepted
+rogn,escpressiun,espressiun,Claude: espressiun is written in a course document (review of 2026-12-21); all accepted
+rogn,famus,famos,Claude: famos is written in a course document (review of 2026-12-21); all accepted
+rogn,dunque,dunca,Claude: dunca is written in a course document (review of 2026-12-21); all accepted
+rogn,facultà,facoltà,Claude: facoltà is written in a course document (review of 2026-12-21); all accepted
+rogn,federal,federale,Claude: federale is written in a course document (review of 2026-12-21); all accepted
+rogn,fümm,füm,Claude: füm is written in a course document (review of 2026-12-21); all accepted
+rogn,gatt,gat,Claude: gat is written in a course document (review of 2026-12-21); all accepted
+rogn,giüsctizia,giüstizia,Claude: giüstizia is written in a course document (review of 2026-12-21); all accepted
+rogn,gross,gros,Claude: gros is written in a course document (review of 2026-12-21); all accepted
+rogn,güsct,güst,Claude: güst is written in a course document (review of 2026-12-21); all accepted
+rogn,impresa,impressa,Claude: impressa is written in a course document (review of 2026-12-21); all accepted
+rogn,incöö,incö,Claude: incö is written in a course document (review of 2026-12-21); all accepted
+rogn,lüs,lüüs,Claude: lüüs is written in a course document (review of 2026-12-21); all accepted
+rogn,magiur,magior,Claude: magior is written in a course document (review of 2026-12-21); all accepted
+rogn,mantuvan,mantovana,Claude: mantovana is written in a course document (review of 2026-12-21); all accepted
+rogn,matt,mat,Claude: mat is written in a course document (review of 2026-12-21); all accepted
+rogn,mesctée,mestee;misctée,Claude: mestee is written in a course document (review of 2026-12-21); all accepted
+rogn,miée,mié,Claude: mié is written in a course document (review of 2026-12-21); all accepted
+rogn,miliun,milion,Claude: milion is written in a course document (review of 2026-12-21); all accepted
+rogn,laur,laor;lavór;lavur,Claude: laor is written in a course document (review of 2026-12-21); all accepted
+rogn,lor,luur;lur,Claude: luur is written in a course document (review of 2026-12-21); all accepted
+rogn,nessün,nesün;nisün,Claude: nesün is written in a course document (review of 2026-12-21); all accepted
+rogn,pasiùn,passiún,Claude: passiún is written in a course document (review of 2026-12-21); all accepted
+rogn,peer,pei,Claude: pei is written in a course document (review of 2026-12-21); all accepted
+rogn,naziun,nazion,Claude: nazion is written in a course document (review of 2026-12-21); all accepted
+rogn,nos,noss,Claude: noss is written in a course document (review of 2026-12-21); all accepted
+rogn,pes,pess,Claude: pess is written in a course document (review of 2026-12-21); all accepted
+rogn,presct,prést,Claude: prést is written in a course document (review of 2026-12-21); all accepted
+rogn,problema,prubléma,Claude: prubléma is written in a course document (review of 2026-12-21); all accepted
+rogn,prodot,prudot,Claude: prudot is written in a course document (review of 2026-12-21); all accepted
+rogn,prugett,pruget,Claude: pruget is written in a course document (review of 2026-12-21); all accepted
+rogn,purtropp,pürtrop,Claude: pürtrop is written in a course document (review of 2026-12-21); all accepted
+rogn,quadrel,quadrell,Claude: quadrell is written in a course document (review of 2026-12-21); all accepted
+rogn,question,quéstiun,Claude: quéstiun is written in a course document (review of 2026-12-21); all accepted
+rogn,realizzaziun,realizaziun,Claude: realizaziun is written in a course document (review of 2026-12-21); all accepted
+rogn,regordas,regurdas,Claude: regurdas is written in a course document (review of 2026-12-21); all accepted
+rogn,ricurs,ricors,Claude: ricors is written in a course document (review of 2026-12-21); all accepted
+rogn,refüdà,rifüdà,Claude: rifüdà is written in a course document (review of 2026-12-21); all accepted
+rogn,rilasant,rilassant,Claude: rilassant is written in a course document (review of 2026-12-21); all accepted
+rogn,rescpond,riscpund,Claude: riscpund is written in a course document (review of 2026-12-21); all accepted
+rogn,sciur,scioor,Claude: scioor is written in a course document (review of 2026-12-21); all accepted
+rogn,sctela,sctèla;stell,Claude: sctèla is written in a course document (review of 2026-12-21); all accepted
+rogn,sachett,sachet,Claude: sachet is written in a course document (review of 2026-12-21); all accepted
+rogn,salvas,salvass,Claude: salvass is written in a course document (review of 2026-12-21); all accepted
+rogn,sens,senso;sensu,Claude: senso is written in a course document (review of 2026-12-21); all accepted
+rogn,sentee,setée,Claude: setée is written in a course document (review of 2026-12-21); all accepted
+rogn,situaziun,situazion,Claude: situazion is written in a course document (review of 2026-12-21); all accepted
+rogn,soluziun,soliziun,Claude: soliziun is written in a course document (review of 2026-12-21); all accepted
+rogn,scpend,spent,Claude: spent is written in a course document (review of 2026-12-21); all accepted
+rogn,scperà,sperà,Claude: sperà is written in a course document (review of 2026-12-21); all accepted
+rogn,sctess,stess,Claude: stess is written in a course document (review of 2026-12-21); all accepted
+rogn,sctrac,straca;stracc,Claude: straca is written in a course document (review of 2026-12-21); all accepted
+rogn,son,sun,Claude: sun is written in a course document (review of 2026-12-21); all accepted
+rogn,suscpir,suspir,Claude: suspir is written in a course document (review of 2026-12-21); all accepted
+rogn,taula,tavula,Claude: tavula is written in a course document (review of 2026-12-21); all accepted
+rogn,tenziun,tenzion,Claude: tenzion is written in a course document (review of 2026-12-21); all accepted
+rogn,sucietà,società,Claude: società is written in a course document (review of 2026-12-21); all accepted
+rogn,scpess,spes;spess,Claude: spes is written in a course document (review of 2026-12-21); all accepted
+rogn,sctazion,staziun;sctaziun,Claude: staziun is written in a course document (review of 2026-12-21); all accepted
+rogn,unda,únda,Claude: únda is written in a course document (review of 2026-12-21); all accepted
+rogn,ütil,utila,Claude: utila is written in a course document (review of 2026-12-21); all accepted
+rogn,ura,uur,Claude: uur is written in a course document (review of 2026-12-21); all accepted
+rogn,zenta,zentura,Claude: zentura is written in a course document (review of 2026-12-21); all accepted
+rogn,Scvizera,Scvizzera,Claude: Scvizzera is written in a course document (review of 2026-12-21); all accepted
+rogn,cunsigli,cunsigliu,Claude: cunsigliu is written in a course document (review of 2026-12-21); all accepted
+rogn,signur,Signor,Claude: Signor is written in a course document (review of 2026-12-21); all accepted
+rogn,vutant,vutan,Claude: vutan is written in a course document (review of 2026-12-21); all accepted
+rogn,zicch,zica,Claude: zica is written in a course document (review of 2026-12-21); all accepted
+rogn,bun,bon,Claude: bon is written in a course document (review of 2026-12-21); all accepted
+rogn,vesctii,visctii,Claude: visctii is written in a course document (review of 2026-12-21); all accepted
+rogn,brütt,brüt,Claude: brüt is written in a course document (review of 2026-12-21); all accepted
+rogn,fescta,festa,Claude: festa is written in a course document (review of 2026-12-21); all accepted
+rogn,stomic,sctomic,Claude: sctomic is written in a course document (review of 2026-12-21); all accepted
+rogn,fö,föö,Claude: föö is written in a course document (review of 2026-12-21); all accepted
+rogn,cumé,cuma,Claude: cuma is written in a course document (review of 2026-12-21); all accepted
+rogn,sôta,sot,Claude: sot is written in a course document (review of 2026-12-21); all accepted
+rogn,süpermercaa,supermercaat,Claude: supermercaat is written in a course document (review of 2026-12-21); all accepted
+rogn,grüpp,grüp,Claude: grüp is written in a course document (review of 2026-12-21); all accepted
+rogn,maesctru,maestru,Claude: maestru is written in a course document (review of 2026-12-21); all accepted
+rogn,perfett,perfet,Claude: perfet is written in a course document (review of 2026-12-21); all accepted

@@ -17,14 +17,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | prui | pruarò | avrò pruaa |
-| *ti* | ta pruat | ta pruaret | ta avret pruaa |
-| *le / lü* | la/al prua | la/al pruarà | l’avrà pruaa |
-| *nüm* | pruum | pruarem | avrem pruaa |
-| *vialtri* | pruuf | pruarii | avrii pruaa |
-| *lur* | i pruan | i pruaran | i avran pruaa |
+| *mi* | prövi | prövarò † | avrò pruaa |
+| *ti* | ta prövat † | ta prövaret † | ta avret pruaa |
+| *le / lü* | la/al pröva † | la/al prövarà † | l’avrà pruaa |
+| *nüm* | prövum † | pruarem | avrem pruaa |
+| *vialtri* | prövuf † | prövarii † | avrii pruaa |
+| *lur* | i prövan † | i prövaran † | i avran pruaa |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -39,32 +39,32 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Condizionale presente † | Condizionale passato † |
 |---|---|---|
-| *mi* | pruaria/pruaressa | avria/avress pruaa |
-| *ti* | ta pruariat/pruaressat | t’avriat/t’avressat pruaa |
-| *le / lü* | la/al pruaria/pruaressa | l’avria/l’avressa pruaa |
-| *nüm* | pruarium/pruaressum | avrium/avressum pruaa |
-| *vialtri* | pruariuf/pruaressuf | avriuf/avressuf pruaa |
-| *lur* | i pruarian/pruaressan | i avrian/i avressan pruaa |
+| *mi* | prövaria/prövaressa | avria/avress pruaa |
+| *ti* | ta prövariat/prövaressat | t’avriat/t’avressat pruaa |
+| *le / lü* | la/al prövaria/prövaressa | l’avria/l’avressa pruaa |
+| *nüm* | prövarium/prövaressum | avrium/avressum pruaa |
+| *vialtri* | prövariuf/prövaressuf | avriuf/avressuf pruaa |
+| *lur* | i prövarian/prövaressan | i avrian/i avressan pruaa |
 
 ## Congiuntivo
 
 |  | Congiuntivo presente † | Congiuntivo imperfetto † |
 |---|---|---|
-| *mi* | prua | pruassa |
-| *ti* | ta pruat | ta pruassat |
-| *le / lü* | la/al prua | la/al pruass |
-| *nüm* | pruum | pruassum |
-| *vialtri* | pruuf | pruassuf |
-| *lur* | i pruan | i pruassan |
+| *mi* | pröva | pruassa |
+| *ti* | ta prövat | ta pruassat |
+| *le / lü* | la/al pröva | la/al pruass |
+| *nüm* | prövum | pruassum |
+| *vialtri* | prövuf | pruassuf |
+| *lur* | i prövan | i pruassan |
 
 ## Imperativo
 
 |  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | pröva | prua mia |
+| *ti* | pröva | pröva mia |
 | *nüm* | pruem † | pruem mia |
-| *vialtri* | pruii † | pruii mia |
+| *vialtri* | pruvee | pruii mia |
 
-**Sources:** [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)
+**Sources:** [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx)
 
 [← all verbs](README.md)

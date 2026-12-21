@@ -7,10 +7,10 @@ Tutto ciò che nelle pagine generate non è preso direttamente da un documento d
 | Cosa | Quanti |
 |---|---|
 | [† Infiniti dialettali dedotti](#infiniti-dedotti) | 56 |
-| [† Forme verbali dedotte](#forme-verbali-dedotte) | 7780 |
+| [† Forme verbali dedotte](#forme-verbali-dedotte) | 7655 |
 | [† Italiano aggiunto agli elenchi solo in dialetto](#italiano-aggiunto) | 7 |
 | [Domande aperte](#domande-aperte) | 8 |
-| [Grafie preferite](#grafie-preferite) | 57 |
+| [Grafie preferite](#grafie-preferite) | 182 |
 | [† Parole nei nomi degli argomenti non trovate nel corso](#nomi-degli-argomenti) | 6 |
 | [⚠ Estrazioni incerte](#estrazioni-incerte) | 7 |
 
@@ -35,63 +35,188 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 
 | Grafie trovate nelle lezioni | Italiano | Inglese |
 |---|---|---|
+| acqua · aqua | acqua | water |
+| adess · ades · dèss | ora, adesso | now |
+| almen · almeno · almenu | almeno | at least |
+| altru · altro | altro | other |
+| assee · asée | abbastanza | enough |
+| barabitt · barabit | monello | rascal |
 | barbiis · barbis | baffi | moustache |
 | bef · bèf | bere | to drink |
+| béléza · belezza | bellezza | beauty |
 | belissim · belisim | bellissimo | very beautiful |
+| bell · bèla · bel | bello | beautiful, nice |
+| biciclèta · biciclett | bicicletta | bicycle |
+| bröd · bröö | brodo | broth |
+| brütt · brüt | brutto | ugly |
+| bun · bon | buono | good |
+| canzun · canzon | canzone | song |
 | capél · capèl | cappello | hat |
+| capital · capitaal | capitale | capital (city) |
+| cert · certu | certo | certainly, of course |
+| chissà · chisà | chissà | who knows |
 | comün · cumün | comune | municipality |
 | cöör · cör | cuore | heart |
 | cor · côr | correre | to run |
-| cugnoss · cugnöss | conoscere | to know (someone), to meet |
+| cors · curs | corso | course |
+| crema · crem · crème | crema | cream |
+| cugnoss · cugnöss · cunoss | conoscere | to know (someone), to meet |
+| cugnoss · cunoss | conosce | to know |
+| cumé · cuma | come | how; like, as |
+| cumpusctacc · cumpustacc | compostaggio | composting |
+| cun · cunt | con | with |
+| cunsigli · cunsigliu | consiglio | council |
+| cuntra · contra | contro | against |
+| curagg · curagiu | coraggio | courage |
 | denc · dencc | dente | tooth |
+| diferent · divers | diverso, differente | different |
+| disasctru · disastru | disastro | disaster |
+| discmentigà · dismentiga | dimenticare | to forget |
+| dopu · dop | dopo | after, then |
 | dörmi · durmì | dormire | to sleep |
 | dü · düü | due | two |
+| dunque · dunca | dunque | so |
 | duprà · doprà | adoperare | to use |
+| ecu · eccu | ecco | here is, that is |
+| entüsiascmo · entüsiascmu · entüsiasmo | entusiasmo | enthusiasm |
+| escperienza · esperienza | esperienza | experience |
+| escpressiun · espressiun | espressione | expression |
 | fà · fa | fare | to do / make |
+| facultà · facoltà | facoltà | faculty |
+| famus · famos | famoso | famous |
+| federal · federale | federale | federal |
+| fescta · festa | festa | party, holiday |
+| fiöö · fiö | figlio | son |
+| fiüm · fiümm | fiume | river |
+| fö · föö | fuori | out, outside |
+| forse · forsi | forse | perhaps |
+| fümm · füm | fumo | smoke |
+| gatt · gat | gatto | cat |
 | gent · gént | genitori | parents |
 | ghett · ghet | ghette | gaiters |
 | giò · giô · giõ | giù | down |
 | giögà · giügà | giocare | to play |
+| giüsctizia · giüstizia | giustizia | justice |
+| gross · gros | grosso | big |
+| grüpp · grüp | gruppo | group |
+| güsct · güst | gusto | flavour |
 | ier · ièr | ieri | yesterday |
+| impresa · impressa | veloce, in fretta | fast |
+| incöö · incö | oggi | today |
+| intreg · intreeg | intero | whole |
 | istaa · isctaa | estate | summer |
 | italian · itaglian | italiano | Italian |
 | kifer · chifer · chifar | cornetto | croissant |
 | lacc · latt | latte | milk |
+| laur · laor · lavór · lavur | alloro | bay laurel |
 | lavurà · laurà | lavorare | to work |
+| lor · luur · lur | loro | they, them |
 | lünedi · lünedì | lunedì | Monday |
+| lüs · lüüs | luce | light |
+| maesctru · maestru | maestro | teacher |
+| magiur · magior | maggiore | greater, larger |
 | mamm · mam | madre | mother |
+| manté · mantégnì | mantenere | to keep, to maintain |
+| mantuvan · mantovana | mantovano | Mantuan |
+| matt · mat | sciocco | foolish, silly |
+| mesctée · mestee · misctée | mestiere | trade |
 | met · mett | mettere | to put |
-| moltu · multu | molto | very, a lot |
+| miée · mié | moglie | wife |
+| miliun · milion | milione | million |
+| moltu · multu · multo | molto | very, a lot |
 | na · nà | andare | to go |
+| nagot · nagöta · nagott | niente | nothing |
+| naziun · nazion | nazione | nation |
+| nessün · nesün · nisün | nessuno | no, none |
+| nient · niente | niente | nothing |
 | nocc · nott | buio | dark |
+| nöf · neuf | nuovo | new |
+| nöfcent · növcent | novecento | nine hundred |
+| nos · noss | nostro | our |
 | nosa · nossa | nostra | our (f.) |
 | nümm · nüm · numm | noi | we, us |
 | pasà · passà | passare | to pass; spend (time) |
+| pasiùn · passiún | passione | passion |
 | pè · pé · pée · pee | piede | foot |
+| peer · pei | pelo | fur, hair |
+| perfett · perfet | perfetto | perfect |
+| pes · pess | pesce | fish |
 | piatt · piat | piatto | plate |
+| poc · pooc · pòch | poco | little, not much |
 | podé · pudé | potere | to be able to |
+| presct · prést | presto | early, soon |
+| problema · prubléma | problema | problem |
+| prodot · prudot | prodotto | product |
 | propi · propri | proprio | really, just |
+| prugett · pruget | progetto | project |
+| purtropp · pürtrop | purtroppo | unfortunately |
 | püsee · püssee | più | more |
+| quadrel · quadrell | mattone | brick |
 | qual · quaa | quale | which |
 | quel · quéll | quello | that, that one |
+| quesctu · questu · quescto | questo | this, this one |
+| question · quéstiun | questione | question |
+| realizzaziun · realizaziun | realizzazione | realization |
+| refüdà · rifüdà | rifiutare | to refuse |
+| regordas · regurdas | ricordarsi | to remember |
+| rescpond · riscpund | rispondere | to answer |
+| ricurs · ricors | ricorso | appeal |
+| rilasant · rilassant | rilassante | relaxing |
 | ros · ross | rosso | red |
+| sachett · sachet | sacchetto | bag |
+| salüd · salüt | salute | health |
+| salvas · salvass | salvarsi | to save oneself |
+| sbaià · sbaglià | sbagliare | to get wrong |
 | scbat · scbatt | sbattere | to slam |
+| sciur · scioor | signore, ricco | gentleman, rich man |
+| scpend · spent | spendere | to spend |
+| scperà · sperà | sperare | to hope |
+| scpess · spes · spess | spesso | often (da scpess) |
+| sctasira · stasira | stasera | tonight, this evening |
+| sctazion · staziun · sctaziun | stazione | station |
+| sctela · sctèla · stell | stella | star |
+| sctess · stess | uguale | same |
+| sctrac · straca · stracc | stanco | tired |
 | sctrada · sctráda · stràda | strada | road, street |
 | sctudià · studià | studiare | to study |
 | sctudià · stüdià · studià | studiare | to study |
-| sempru · sémpru | sempre | always |
+| Scvizera · Scvizzera | Svizzera | Switzerland |
+| sempru · sémpru · sempar | sempre | always |
+| sens · senso · sensu | senso | sense, meaning |
+| sentee · setée | sentiero | path, trail |
 | setas giò · setas giô | sedersi | to sit down |
+| signur · Signor | signore | lord; gentleman |
+| siit · sit | luogo, sito | place |
+| situaziun · situazion | situazione | situation |
+| soluziun · soliziun | soluzione | solution |
+| son · sun | suono | sound |
+| sôta · sot | sotto | under |
+| stomic · sctomic | stomaco | stomach |
+| sucietà · società | società | society |
+| süpermercaa · supermercaat | supermercato | supermarket |
 | surèla · surela | sorella | sister |
+| suscpir · suspir | sospiro | sigh |
+| taula · tavula | tavola | table |
+| tenziun · tenzion | attenzione | attention |
 | töö · tö | comprare | to buy |
 | tri · trii | tre | three |
 | tropp · trop | troppo | too, too much |
 | tusa · tôsa · tosa | ragazza | girl |
 | umbrèla · umbrela | ombrello | umbrella |
-| vegh · veg · végh | avere | to have |
-| vegh · végh · veg | avere | to have |
+| unda · únda | onda | wave |
+| ura · uur | ora | hour |
+| uramai · urmai · ormai | ormai | by now |
+| ütil · utila | utile | useful |
+| valiis · valisa | valigia | suitcase |
+| vecc · vec · véce | vecchio | old |
+| vegh · végh · veg · vee | avere | to have |
 | vert · vèrt | aprire | to open |
 | ves · véss | essere | to be |
+| vesctii · visctii | vestito | dress, suit |
 | vosà o vusà · vôsà o vusà | gridare | to shout |
+| vutant · vutan | ottanta | eighty |
+| zenta · zentura | cintura | belt |
+| zicch · zica | un po’ | a little |
 
 ## Infiniti dedotti
 
@@ -125,9 +250,9 @@ Il materiale del corso dà forme di questi verbi ma non ne indica mai l'infinito
 | [preferì](Verbs/preferi-preferire.md) | preferire | Claude, from the translated sentences (2026-10-28): a preferisi (dialoghi a Lugano); infinitive inferred |
 | [presentà](Verbs/presenta-presentare.md) | presentare | Claude, from the translated sentences (2026-10-28): va presenti (varie situazioni); infinitive inferred |
 | [prutesctà](Verbs/prutescta-protestare.md) | protestare | Owner, 2026-11-10: l’a prutesctaa (protestò), from the participle; the infinitive is not in the documents |
-| [regordas](Verbs/regordas-ricordarsi.md) | ricordarsi | imperative 'regordas mia'; reflexive like lavas |
+| [regordas / regurdas](Verbs/regordas-ricordarsi.md) | ricordarsi | imperative 'regordas mia'; reflexive like lavas |
 | [rescpirà](Verbs/rescpira-respirare.md) | respirare | Claude, from the translated sentences (2026-10-28): sa rescpira; infinitive inferred |
-| [rescpond](Verbs/rescpond-rispondere.md) | rispondere | Claude, from the translated sentences (2026-10-28): participle rescpundüü (La spesa che non ti aspetti); infinitive inferred |
+| [rescpond / riscpund](Verbs/rescpond-rispondere.md) | rispondere | Claude, from the translated sentences (2026-10-28): participle rescpundüü (La spesa che non ti aspetti); infinitive inferred |
 | [ripartì](Verbs/riparti-ripartire.md) | ripartire | Claude, from the translated sentences (2026-10-28): sum ripartii (Inferno I, class translation); infinitive inferred |
 | [ritruà](Verbs/ritrua-ritrovare.md) | ritrovare | Claude, from the translated sentences (2026-10-28): ma sum ritruaa (Inferno I, class translation); infinitive inferred |
 | [saltà](Verbs/salta-saltare.md) | saltare | Claude, from the translated sentences (2026-10-28): è saltaa fö (lesson 13); infinitive inferred |
@@ -168,131 +293,131 @@ Una riga per ogni verbo con almeno una forma dedotta. I *tempi interi* sono le c
 | [brascià](Verbs/brascia-abbracciare.md) † | abbracciare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [bürlà](Verbs/burla-cascare.md) | cascare | ves | passato prossimo; condizionale passato; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [bütà](Verbs/buta-gettare.md) | gettare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [caminà](Verbs/camina-camminare.md) | camminare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
+| [caminà](Verbs/camina-camminare.md) | camminare | vegh | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | passato prossimo: u caminaa, te caminaa, l’a caminaa, em caminaa, ii caminaa |
 | [cantà](Verbs/canta-cantare.md) | cantare | vegh | passato prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
-| [capì](Verbs/capi-capire.md) | capire | vegh | imperfetto; passato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo | presente: la/al capis, capisum, capisuf, i capis<br>trapassato prossimo: eva capii, ta evat capii, evum capii, evuf capii, i evan capii<br>futuro: capisarò, ta capisaret, la/al capisarà, capisarii, i capisaran |
+| [capì](Verbs/capi-capire.md) | capire | vegh | imperfetto; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo | presente: la/al capis, capisum, capisuf, i capis<br>passato prossimo: u capii, te capii, em capii, ii capii, i an capii<br>trapassato prossimo: eva capii, ta evat capii, evum capii, evuf capii, i evan capii<br>futuro: capisarò, ta capisaret, la/al capisarà, capisarii, i capisaran |
 | [capità](Verbs/capita-capitare.md) † | capitare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: capiti, ta capitat, capitum, capituf, i capitan |
 | [catà](Verbs/cata-cogliere.md) | cogliere | vegh | imperfetto; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
-| [cercà](Verbs/cerca-cercare.md) | cercare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
+| [cercà](Verbs/cerca-cercare.md) | cercare | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | imperfetto: cercava, ta cercavat, cercavum, cercavuf, i cercavan |
 | [ciamà](Verbs/ciama-chiamare.md) † | chiamare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: ta ciamat, la/al ciama, ciamum, ciamuf, i ciaman |
 | [ciapà](Verbs/ciapa-prendere.md) | prendere | vegh | condizionale passato; congiuntivo imperfetto; imperativo; imperativo negativo |  |
 | [cor / côr](Verbs/cor-correre.md) | correre | vegh | condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [cred](Verbs/cred-credere.md) | credere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
-| [cugnoss / cugnöss](Verbs/cugnoss-conoscere.md) | conoscere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [cred](Verbs/cred-credere.md) | credere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato | presente: ta credat, la/al cred, credum, creduf, i credan |
+| [cugnoss / cugnöss / cunoss](Verbs/cugnoss-conoscere.md) | conoscere | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: cugnossi, cugnossum, cugnossuf, i cugnossan<br>imperfetto: ta cugnossevat, cugnossevum, cugnossevuf |
 | [cumandà](Verbs/cumanda-comandare.md) | comandare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: cumandi, ta cumandat, cumandum, cumanduf, i cumandan |
-| [cumincià / tacà](Verbs/cumincia-incominciare.md) † | incominciare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
+| [cumincià / tacà](Verbs/cumincia-incominciare.md) † | incominciare | vegh | trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | presente: ta cuminciat, la/al cumincia, cumincium, cuminciuf, i cumincian<br>imperfetto: cuminciava, ta cuminciavat, cuminciavum, cuminciavuf<br>passato prossimo: te cuminciaa, em cuminciaa, ii cuminciaa, i an cuminciaa |
 | [cüsì](Verbs/cusi-cucire.md) | cucire | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
 | [cüsinà](Verbs/cusina-cucinare.md) | cucinare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
 | [dà](Verbs/da-dare.md) | dare | vegh | passato prossimo; condizionale passato; congiuntivo imperfetto; imperativo |  |
 | [decid](Verbs/decid-decidere.md) † | decidere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [dì](Verbs/di-dire.md) | dire | vegh † | passato prossimo; trapassato prossimo; futuro prossimo; condizionale passato; congiuntivo presente; imperativo | presente: disum<br>imperfetto: diseva, ta disevat, disevum, disevuf, i disevan<br>futuro: ta disaret, la/al disarà, disarem, disarii, i disaran<br>condizionale presente: la/al disaria/disaressa, disarium/disaressum, disariuf/disaressuf, i disarian/disaressan<br>congiuntivo imperfetto: disessa, ta disessat, disessum, disessuf, i disessan |
+| [dì](Verbs/di-dire.md) | dire | vegh | trapassato prossimo; futuro prossimo; condizionale passato; imperativo | presente: disum<br>imperfetto: diseva, ta disevat, disevum, disevuf, i disevan<br>passato prossimo: u dii, em dii, ii dii, i an dii<br>futuro: ta disaret, la/al disarà, disarem, disarii, i disaran<br>condizionale presente: la/al disaria/disaressa, disarium/disaressum, disariuf/disaressuf, i disarian/disaressan<br>congiuntivo presente: diga, ta digat, digum, diguf, i digan<br>congiuntivo imperfetto: disessa, ta disessat, disessum, disessuf, i disessan |
 | [disedà](Verbs/diseda-svegliare.md) † | svegliare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [diventà](Verbs/diventa-diventare.md) † | diventare | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: diventi, ta diventat, diventum, diventuf, i diventan |
-| [dörmi / durmì](Verbs/dormi-dormire.md) | dormire | vegh | passato prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
-| [dué](Verbs/due-dovere.md) | dovere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: devi, la/al dev, i devan |
-| [dumandà](Verbs/dumanda-domandare.md) † | domandare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [dörmi / durmì](Verbs/dormi-dormire.md) | dormire | vegh | condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo | passato prossimo: te dörmii, l’a dörmii, em dörmii, ii dörmii, i an dörmii |
+| [dué](Verbs/due-dovere.md) | dovere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; imperativo; imperativo negativo; gerundio | presente: devi<br>congiuntivo imperfetto: ta duvessat, la/al duvess, duvessum, duvessuf, i duvessan |
+| [dumandà](Verbs/dumanda-domandare.md) † | domandare | vegh | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: u dumandaa, em dumandaa, ii dumandaa, i an dumandaa |
 | [duprà / doprà](Verbs/dupra-adoperare.md) † | adoperare | vegh | imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale presente; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: ta doprat, doprum, i dopran<br>futuro: doprarò, la/al doprarà, doprarem, doprarii<br>condizionale passato: t’avriat/t’avressat dupraa, l’avria/l’avressa dupraa, avrium/avressum dupraa, avriuf/avressuf dupraa, i avrian/i avressan dupraa |
-| [fà / fa](Verbs/fa-fare.md) | fare | vegh | condizionale passato; congiuntivo imperfetto; imperativo |  |
+| [fà / fa](Verbs/fa-fare.md) | fare | vegh | condizionale passato; congiuntivo imperfetto | imperativo: fem |
 | [fermà](Verbs/ferma-fermare.md) † | fermare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [finì](Verbs/fini-finire.md) | finire | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: finisi, ta finisat, finisum, finisuf, i finis |
-| [giögà / giügà](Verbs/gioga-giocare.md) | giocare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
+| [giögà / giügà](Verbs/gioga-giocare.md) | giocare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | imperativo: giöga, giüghem |
 | [girà](Verbs/gira-girare.md) † | girare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [guardà](Verbs/guarda-guardare.md) | guardare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
-| [guardas](Verbs/guardas-guardarsi.md) † | guardarsi | ves | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: ma sum guardaa, ta sa set guardaa, la/al s’è guardaa, sa sem guardaa, sa sii guardaa |
-| [lasà](Verbs/lasa-lasciare.md) † | lasciare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio | imperativo: lasem, lasii |
+| [guardà](Verbs/guarda-guardare.md) | guardare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto | passato prossimo: u guardaa, te guardaa, em guardaa, ii guardaa, i an guardaa<br>imperativo: guardem |
+| [guardas](Verbs/guardas-guardarsi.md) † | guardarsi | ves | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo | passato prossimo: ma sum guardaa, ta sa set guardaa, la/al s’è guardaa, sa sem guardaa, sa sii guardaa |
+| [lasà](Verbs/lasa-lasciare.md) † | lasciare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio | presente: lasi, ta lasat, lasum, lasuf, i lasan<br>passato prossimo: u lasaa, te lasaa, em lasaa, ii lasaa, i an lasaa<br>imperativo: lasem |
 | [lavà](Verbs/lava-lavare.md) | lavare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; participio passato |  |
 | [lavas](Verbs/lavas-lavarsi.md) | lavarsi | ves | passato prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
-| [lavurà / laurà](Verbs/lavura-lavorare.md) | lavorare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: lavuri, ta lavurat, lavurum, lavuruf, i lavuran |
-| [lenc](Verbs/lenc-leggere.md) | leggere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo |  |
+| [lavurà / laurà](Verbs/lavura-lavorare.md) | lavorare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: lavrum, lavruf, i lavran |
+| [lenc](Verbs/lenc-leggere.md) | leggere | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | imperfetto: lengheva, ta lenghevat, la/al lengheva, lenghevuf, i lenghevan |
 | [mancà](Verbs/manca-mancare.md) † | mancare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: manchi, ta mancat, mancum, mancuf, i mancan |
 | [mandà](Verbs/manda-mandare.md) | mandare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [mangià](Verbs/mangia-mangiare.md) | mangiare | vegh | passato prossimo; condizionale presente; congiuntivo imperfetto; imperativo; gerundio |  |
 | [mazzà](Verbs/mazza-uccidere.md) | uccidere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
 | [menà](Verbs/mena-condurre.md) | condurre | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [met / mett](Verbs/met-mettere.md) | mettere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
+| [met / mett](Verbs/met-mettere.md) | mettere | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato | imperfetto: meteva, ta metevat, la/al meteva, metevum, metevuf<br>condizionale presente: metaria/metaressa, ta metariat/metaressat, la/al metaria/metaressa, metarium/metaressum, i metarian/metaressan |
 | [möf](Verbs/mof-muovere.md) | muovere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
-| [mövas](Verbs/movas-muoversi.md) † | muoversi | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
+| [mövas](Verbs/movas-muoversi.md) † | muoversi | ves | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato | passato prossimo: ma sum mövüü, ta sa set mövüü, sa sem mövüü, sa sii mövüü, i s’è mövüü |
 | [na / nà](Verbs/na-andare.md) | andare | ves | condizionale passato; congiuntivo imperfetto | imperativo: va, nem |
-| [nass](Verbs/nass-nascere.md) † | nascere | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [nass](Verbs/nass-nascere.md) † | nascere | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; imperativo; imperativo negativo; gerundio | congiuntivo imperfetto: nassessa, ta nassessat, la/al nassess, nassessuf, i nassessan |
 | [nodà](Verbs/noda-nuotare.md) | nuotare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [nominà](Verbs/nomina-nominare.md) | nominare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
+| [nominà](Verbs/nomina-nominare.md) | nominare | vegh | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato | passato prossimo: u nominaa, te nominaa, l’a nominaa, em nominaa, ii nominaa |
 | [pagà](Verbs/paga-pagare.md) | pagare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: ta pagat, la/al paga, pagum, paguf, i pagan<br>passato prossimo: te pagaa, l’a pagaa, em pagaa, ii pagaa, i an pagaa |
-| [parlà](Verbs/parla-parlare.md) | parlare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: ta parlat, la/al parla, parlum, parluf, i parlan |
-| [partì](Verbs/parti-partire.md) † | partire | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [pasà / passà](Verbs/pasa-passare.md) | passare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: pasi, ta pasat, pasum, pasuf, i pasan |
+| [parlà](Verbs/parla-parlare.md) | parlare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: ta parlat, la/al parla, parlum, parluf<br>passato prossimo: u parlaa, te parlaa, l’a parlaa, em parlaa, ii parlaa<br>condizionale presente: ta parlariat/parlaressat, la/al parlaria/parlaressa, parlarium/parlaressum, parlariuf/parlaressuf, i parlarian/parlaressan |
+| [partì](Verbs/parti-partire.md) † | partire | ves | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: sum partii, ta se/set partii, sii partii, i è partii |
+| [pasà / passà](Verbs/pasa-passare.md) | passare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: pasi, ta pasat, pasum, pasuf, i pasan<br>passato prossimo: u pasaa, te pasaa, em pasaa, ii pasaa, i an pasaa |
 | [pastrügnà](Verbs/pastrugna-pasticciare.md) | pasticciare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [pensà](Verbs/pensa-pensare.md) | pensare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
+| [pensà](Verbs/pensa-pensare.md) | pensare | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: la/al pensa, pensum, pensuf, i pensan<br>imperfetto: ta pensavat, la/al pensava, pensavum, pensavuf, i pensavan |
 | [perd](Verbs/perd-perdere.md) | perdere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: perdi, ta perdat, perdum, perduf, i perdan |
 | [pesà](Verbs/pesa-pesare.md) † | pesare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: pesi, ta pesat, pesum, pesuf, i pesan |
 | [pestà](Verbs/pesta-battere.md) † | battere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [piasé](Verbs/piase-piacere.md) † | piacere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: piasi, ta piasat, piasum, piasuf, i piasan<br>futuro: piasarò, ta piasaret, piasarem, piasarii, i piasaran |
+| [piasé](Verbs/piase-piacere.md) † | piacere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: piasi, ta piasat, piasum, piasuf, i piasan<br>futuro: piasarò, ta piasaret, piasarem, piasarii, i piasaran<br>condizionale presente: piasaria/piasaressa, ta piasariat/piasaressat, piasarium/piasaressum, piasariuf/piasaressuf, i piasarian/piasaressan |
 | [picà](Verbs/pica-picchiare.md) † | picchiare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [podé / pudé](Verbs/pode-potere.md) | potere | vegh | passato prossimo; condizionale passato; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [preferì](Verbs/preferi-preferire.md) † | preferire | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: ta preferisat, la/al preferis, preferisum, preferisuf, i preferis |
 | [presentà](Verbs/presenta-presentare.md) † | presentare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: ta presentat, la/al presenta, presentum, presentuf, i presentan |
 | [prodü / fà](Verbs/produ-produrre.md) | produrre | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [pruà](Verbs/prua-provare.md) | provare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | imperativo: pruem, pruii |
+| [pruà](Verbs/prua-provare.md) | provare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | presente: ta prövat, la/al pröva, prövum, prövuf, i prövan<br>futuro: prövarò, ta prövaret, la/al prövarà, prövarii, i prövaran<br>imperativo: pruem |
 | [prutesctà](Verbs/prutescta-protestare.md) † | protestare | vegh | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: u prutesctaa, te prutesctaa, em prutesctaa, ii prutesctaa, i an prutesctaa |
-| [purtà](Verbs/purta-portare.md) | portare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [regordas](Verbs/regordas-ricordarsi.md) † | ricordarsi | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; gerundio; participio passato | presente: la/al sa regorda, sa regordum, sa regorduf, i sa regordan |
+| [purtà](Verbs/purta-portare.md) | portare | vegh | imperfetto; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio | presente: la/al porta, portum, portuf, i portan<br>passato prossimo: u purtaa, l’a purtaa, em purtaa, ii purtaa, i an purtaa<br>futuro: ta portaret, portarem, portarii, i portaran<br>imperativo: porta, purtem |
+| [regordas / regurdas](Verbs/regordas-ricordarsi.md) † | ricordarsi | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; gerundio; participio passato | presente: la/al sa regorda, sa regordum, sa regorduf, i sa regordan |
 | [rescpirà](Verbs/rescpira-respirare.md) † | respirare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: rescpiri, ta rescpirat, rescpirum, rescpiruf, i rescpiran |
-| [rescpond](Verbs/rescpond-rispondere.md) † | rispondere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [rescpond / riscpund](Verbs/rescpond-rispondere.md) † | rispondere | vegh | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: u rescpundüü, te rescpundüü, em rescpundüü, ii rescpundüü, i an rescpundüü |
 | [resegà](Verbs/resega-segare.md) | segare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [restà](Verbs/resta-rimanere.md) | rimanere | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [rid](Verbs/rid-ridere.md) | ridere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [restà](Verbs/resta-rimanere.md) | rimanere | ves | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: resti, ta restat, restum, restuf, i restan<br>passato prossimo: sum restaa, ta se/set restaa, sem restaa, sii restaa |
+| [rid](Verbs/rid-ridere.md) | ridere | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: ridi, ta ridat, ridum, riduf, i ridan<br>passato prossimo: u ridüü, te ridüü, em ridüü, ii ridüü |
 | [ripartì](Verbs/riparti-ripartire.md) † | ripartire | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [ritruà](Verbs/ritrua-ritrovare.md) † | ritrovare | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [rivà](Verbs/riva-arrivare.md) | arrivare | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: rivi, ta rivat, rivum, rivuf, i rivan |
+| [rivà](Verbs/riva-arrivare.md) | arrivare | ves | imperfetto; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: rivi, ta rivat, rivum, rivuf, i rivan<br>passato prossimo: sum rivaa, ta se/set rivaa, sii rivaa<br>futuro: rivarò, ta rivaret, la/al rivarà, rivarii, i rivaran |
 | [rubà](Verbs/ruba-rubare.md) | rubare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
 | [saltà](Verbs/salta-saltare.md) † | saltare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [savé](Verbs/save-sapere.md) | sapere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: savum, savuf, i sa<br>futuro: savarò, ta savaret, la/al savarà, savarem, savarii |
+| [savé](Verbs/save-sapere.md) | sapere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale passato; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: savum, savuf<br>futuro: savarò, ta savaret, la/al savarà, savarem, savarii<br>congiuntivo presente: sapia, la/al sapia, sapium, sapiuf, i sapian |
 | [sbögià](Verbs/sbogia-forare.md) | forare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [scapà](Verbs/scapa-scappare.md) † | scappare | vegh † | presente; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | imperfetto: scapava, ta scapavat, scapavum, scapavuf, i scapavan |
 | [scarpüscià](Verbs/scarpuscia-inciampare.md) | inciampare | vegh | passato prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
 | [scbat / scbatt](Verbs/scbat-sbattere.md) † | sbattere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [scbrisigà](Verbs/scbrisiga-scivolare.md) | scivolare | vegh | passato prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
 | [schiscià](Verbs/schiscia-schiacciare.md) † | schiacciare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [scoltà o scultà](Verbs/scolta-ascoltare.md) | ascoltare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
-| [scpetà](Verbs/scpeta-aspettare.md) † | aspettare | vegh † | presente; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | imperfetto: scpetava, ta scpetavat, scpetavum, scpetavuf, i scpetavan |
+| [scoltà o scultà](Verbs/scolta-ascoltare.md) | ascoltare | vegh † | passato prossimo; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; participio passato | imperfetto: ta scultavat, la/al scultava, scultavum, scultavuf, i scultavan<br>futuro: scoltarò, ta scoltaret, la/al scoltarà, scoltarii, i scoltaran<br>imperativo: sculta, scultem |
+| [scpetà](Verbs/scpeta-aspettare.md) † | aspettare | vegh † | presente; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | imperfetto: scpetava, ta scpetavat, scpetavum, scpetavuf<br>imperativo: scpetem, scpetii |
 | [scpiegà](Verbs/scpiega-spiegare.md) † | spiegare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: scpieghi, ta scpiegat, scpiegum, scpieguf, i scpiegan<br>passato prossimo: u scpiegaa, te scpiegaa, em scpiegaa, ii scpiegaa, i an scpiegaa |
-| [scpüzzà](Verbs/scpuzza-puzzare.md) † | puzzare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: scpüzzi, ta scpüzzat, scpüzzum, scpüzzuf, i scpüzzan |
+| [scpüzzà](Verbs/scpuzza-puzzare.md) † | puzzare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: scpüzzi, ta scpüzzat, scpüzzum, scpüzzuf |
 | [scrif](Verbs/scrif-scrivere.md) | scrivere | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | passato prossimo: u scrivüü, te scrivüü, em scrivüü, ii scrivüü, i an scrivüü |
-| [sctudià / stüdià / studià](Verbs/sctudia-studiare.md) | studiare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: ta sctudiat, la/al sctudia, sctudium, sctudiuf, i sctudian |
+| [sctudià / stüdià / studià](Verbs/sctudia-studiare.md) | studiare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio | presente: ta sctudiat, la/al sctudia, sctudium, sctudiuf, i sctudian<br>imperativo: sctudia, sctudiem |
 | [sculpì](Verbs/sculpi-scolpire.md) † | scolpire | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
 | [scund](Verbs/scund-nascondere.md) † | nascondere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [scüsà](Verbs/scusa-scusare.md) † | scusare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | imperativo: scüsem, scüsii |
-| [sentì](Verbs/senti-sentire.md) | sentire | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: senti, ta sentat, sentum, sentuf, i sentan |
-| [serà](Verbs/sera-chiudere.md) | chiudere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | futuro: serarò, ta seraret, serarem, serarii, i seraran |
-| [setas giò / setas giô](Verbs/setas-gio-sedersi.md) | sedersi | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo; participio passato |  |
+| [scüsà](Verbs/scusa-scusare.md) † | scusare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | imperativo: scüsem |
+| [sentì](Verbs/senti-sentire.md) | sentire | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; imperativo; imperativo negativo; gerundio | presente: ta sentat, sentum, sentuf, i sentan<br>imperfetto: sentiva, ta sentivat, sentivum, sentivuf, i sentivan<br>congiuntivo imperfetto: sentissa, la/al sentiss, sentissum, sentissuf, i sentissan |
+| [serà](Verbs/sera-chiudere.md) | chiudere | vegh | presente; imperfetto; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: u seràa, te seràa, em seràa, ii seràa, i an seràa<br>futuro: serarò, ta seraret, serarem, serarii, i seraran |
+| [setas giò / setas giô](Verbs/setas-gio-sedersi.md) | sedersi | ves | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo | passato prossimo: ma sum setaa giò, ta sa set setaa giò, sa sem setaa giò, sa sii setaa giò |
 | [stà](Verbs/sta-stare.md) | stare | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | presente: la/al scta, i sctan |
-| [süced](Verbs/suced-succedere.md) † | succedere | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [süced](Verbs/suced-succedere.md) † | succedere | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: sücedi, ta sücedat, sücedum, süceduf, i sücedan |
 | [sudà](Verbs/suda-sudare.md) | sudare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [sumeà](Verbs/sumea-sembrare.md) † | sembrare | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: sumei, ta sumeat, sumeum, sumeuf, i sumean<br>imperfetto: sumeava, ta sumeavat, sumeavum, sumeavuf, i sumeavan |
-| [sunà](Verbs/suna-suonare.md) † | suonare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: suni, ta sunat, sunum, sunuf, i sunan |
+| [sumeà](Verbs/sumea-sembrare.md) † | sembrare | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: sumei, sumeum, sumeuf, i sumean<br>imperfetto: sumeava, ta sumeavat, sumeavum, sumeavuf, i sumeavan |
+| [sunà](Verbs/suna-suonare.md) † | suonare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: suni, ta sunat, sunum, sunuf, i sunan<br>passato prossimo: u sunaa, te sunaa, em sunaa, ii sunaa, i an sunaa |
 | [tacà](Verbs/taca-attaccare.md) | attaccare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo |  |
 | [taià](Verbs/taia-tagliare.md) | tagliare | vegh | imperfetto; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
-| [tasé](Verbs/tase-tacere.md) † | tacere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [tegnì](Verbs/tegni-tenere.md) | tenere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [tirà](Verbs/tira-tirare.md) | tirare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; participio passato |  |
+| [tasé](Verbs/tase-tacere.md) † | tacere | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: u tasüü, te tasüü, em tasüü, ii tasüü, i an tasüü |
+| [tegnì](Verbs/tegni-tenere.md) | tenere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | presente: tegni, ta tegnat, tegnum, tegnuf, i tegnan<br>imperativo: tegna, tegnem |
+| [tirà](Verbs/tira-tirare.md) | tirare | vegh | presente; imperfetto; passato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo | trapassato prossimo: eva tiraa, ta evat tiraa, l’eva tiraa, evum tiraa, evuf tiraa |
 | [tiras via](Verbs/tiras-via-togliersi.md) † | togliersi | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; participio passato |  |
-| [töö / tö](Verbs/too-comprare.md) | comprare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto | presente: töghi, tögum, töguf, i tögan<br>passato prossimo: te töi, em töi, ii töi, i an töi<br>condizionale presente: ta tögariat/tögaressat, la/al tögaria/tögaressa, tögarium/tögaressum, tögariuf/tögaressuf, i tögarian/tögaressan<br>imperativo: töghii |
+| [töö / tö](Verbs/too-comprare.md) | comprare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto | presente: töghi, tögum, töguf, i tögan<br>passato prossimo: em töi, ii töi, i an töi<br>condizionale presente: ta tögariat/tögaressat, la/al tögaria/tögaressa, tögarium/tögaressum, tögariuf/tögaressuf, i tögarian/tögaressan<br>imperativo: töghii |
 | [töss fö](Verbs/toss-fo-togliersi-di-torno.md) † | togliersi di torno | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; gerundio | imperativo: töghemas fö, tögevas fö |
 | [trà](Verbs/tra-buttare.md) | buttare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [tradü](Verbs/tradu-tradurre.md) | tradurre | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
-| [truà](Verbs/trua-trovare.md) | trovare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
+| [truà](Verbs/trua-trovare.md) | trovare | vegh | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio; participio passato | passato prossimo: u truaa, te truaa, em truaa, ii truaa, i an truaa<br>imperativo: tröva |
 | [trüsà / rügà](Verbs/trusa-mescolare.md) | mescolare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [tucà](Verbs/tuca-toccare.md) † | toccare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [turna o torna indré](Verbs/turna-ritornare.md) | ritornare | ves † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
+| [turna o torna indré](Verbs/turna-ritornare.md) | ritornare | ves | imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo negativo; gerundio | passato prossimo: sum turnaa, ta se/set turnaa, l’è turnaa, sem turnaa, sii turnaa<br>imperativo: torna, turnii |
 | [unurà](Verbs/unura-onorare.md) † | onorare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
-| [uservà](Verbs/userva-osservare.md) † | osservare | vegh | presente; imperfetto; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | passato prossimo: u uservaa, te uservaa, em uservaa, ii uservaa, i an uservaa |
-| [vedé](Verbs/vede-vedere.md) | vedere | vegh | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
-| [vegh / veg / végh](Verbs/vegh-avere.md) | avere | vegh | imperativo | congiuntivo imperfetto: t’avessat, l’avess, avessum, avessuf, i avessan |
-| [vegnì](Verbs/vegni-venire.md) | venire | ves | passato prossimo; congiuntivo imperfetto; imperativo |  |
+| [uservà](Verbs/userva-osservare.md) † | osservare | vegh | presente; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | imperfetto: uservava, ta uservavat, uservavum, uservavuf, i uservavan<br>passato prossimo: u uservaa, te uservaa, em uservaa, ii uservaa, i an uservaa |
+| [vedé](Verbs/vede-vedere.md) | vedere | vegh | passato prossimo; trapassato prossimo; futuro prossimo; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo | imperfetto: ta vedevat, vedevum, vedevuf, i vedevan<br>futuro: vedarò, ta vedaret, la/al vedarà, i vedaran |
+| [vegh / vee / veg / végh](Verbs/vegh-avere.md) | avere | vegh | imperativo | congiuntivo imperfetto: l’avess, avessum, avessuf, i avessan |
+| [vegnì](Verbs/vegni-venire.md) | venire | ves | passato prossimo; imperativo | congiuntivo imperfetto: vegnissa, ta vegnissat, vegnissum, vegnissuf, i vegnissan |
 | [vend](Verbs/vend-vendere.md) † | vendere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: vendi, ta vendat, vendum, venduf, i vendan |
-| [vert / vèrt](Verbs/vert-aprire.md) † | aprire | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
-| [ves / véss](Verbs/ves-essere.md) | essere | ves | imperativo | congiuntivo imperfetto: ta füdessat, füdessuf, i füdessan |
-| [vif](Verbs/vif-vivere.md) | vivere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: vivi, ta vivat, vivuf |
-| [vinc](Verbs/vinc-vincere.md) † | vincere | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
+| [vert / vèrt](Verbs/vert-aprire.md) † | aprire | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; participio passato | imperativo: verdem, verdii |
+| [ves / véss](Verbs/ves-essere.md) | essere | ves | imperativo | congiuntivo imperfetto: füdessuf, i füdessan |
+| [vif](Verbs/vif-vivere.md) | vivere | vegh | imperfetto; futuro; futuro prossimo; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: vivi, ta vivat, vivuf<br>passato prossimo: u vivüü, te vivüü, l’a vivüü, ii vivüü, i an vivüü<br>trapassato prossimo: eva vivüü, ta evat vivüü, evum vivüü, evuf vivüü, i evan vivüü |
+| [vinc](Verbs/vinc-vincere.md) † | vincere | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio | presente: vinchi, la/al vinc, vincuf, i vincan |
 | [vöras ben](Verbs/voras-ben-amarsi.md) † | amarsi | ves † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; participio passato |  |
 | [vöré](Verbs/vore-volere.md) | volere | vegh | passato prossimo; condizionale passato; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio |  |
 | [vosà o vusà / vôsà o vusà](Verbs/vosa-gridare.md) | gridare | vegh | imperfetto; trapassato prossimo; futuro prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |

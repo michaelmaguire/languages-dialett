@@ -27,14 +27,14 @@
 | *vialtri* | seruf | serarii † | avrii seràa |
 | *lur* | i seran | i seraran † | i avran seràa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | serava | u seràa | eva seràa |
-| *ti* | ta seravat | te seràa | ta evat seràa |
-| *le / lü* | la/al serava | l’a seràa | l’eva seràa |
-| *nüm* | seravum | em seràa | evum seràa |
-| *vialtri* | seravuf | ii seràa | evuf seràa |
-| *lur* | i seravan | i an seràa | i evan seràa |
+| *mi* | serava | u seràa † | eva seràa |
+| *ti* | ta seravat | te seràa † | ta evat seràa |
+| *le / lü* | la/al serava | l’a seraa | l’eva seràa |
+| *nüm* | seravum | em seràa † | evum seràa |
+| *vialtri* | seravuf | ii seràa † | evuf seràa |
+| *lur* | i seravan | i an seràa † | i evan seràa |
 
 ## Condizionale
 
@@ -66,6 +66,6 @@
 | *nüm* | serem | serem mia |
 | *vialtri* | serii | serii mia |
 
-**Sources:** [2024-02-21-0902-Il Condizionale Passato](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx); [2025-01-29-0942-ul nos Topolino](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-01-29-0942-ul%20nos%20Topolino.pdf)
+**Sources:** [2024-02-21-0902-Il Condizionale Passato](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-02-21-0902-Il%20Condizionale%20Passato.docx); [2025-01-29-0942-ul nos Topolino](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-01-29-0942-ul%20nos%20Topolino.pdf); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

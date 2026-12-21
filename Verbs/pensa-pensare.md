@@ -21,23 +21,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
 | *mi* | pensi | pensarò | avrò pensaa |
-| *ti* | ta pensat | ta pensaret | ta avret pensaa |
-| *le / lü* | la/al pensa | la/al pensarà | l’avrà pensaa |
-| *nüm* | pensum | pensarem | avrem pensaa |
-| *vialtri* | pensuf | pensarii | avrii pensaa |
-| *lur* | i pensan | i pensaran | i avran pensaa |
+| *ti* | ta pensati(t) | ta pensaret | ta avret pensaa |
+| *le / lü* | la/al pensa † | la/al pensarà | l’avrà pensaa |
+| *nüm* | pensum † | pensarem | avrem pensaa |
+| *vialtri* | pensuf † | pensarii | avrii pensaa |
+| *lur* | i pensan † | i pensaran | i avran pensaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
 | *mi* | pensava | u pensaa | eva pensaa |
-| *ti* | ta pensavat | te pensaa | ta evat pensaa |
-| *le / lü* | la/al pensava | l’a pensaa | l’eva pensaa |
-| *nüm* | pensavum | em pensaa | evum pensaa |
-| *vialtri* | pensavuf | ii pensaa | evuf pensaa |
-| *lur* | i pensavan | i an pensaa | i evan pensaa |
+| *ti* | ta pensavat † | te pensaa | ta evat pensaa |
+| *le / lü* | la/al pensava † | l’a pensaa | l’eva pensaa |
+| *nüm* | pensavum † | em pensaa | evum pensaa |
+| *vialtri* | pensavuf † | ii pensaa | evuf pensaa |
+| *lur* | i pensavan † | i an pensaa | i evan pensaa |
 
 ## Condizionale
 

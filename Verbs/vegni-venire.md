@@ -28,7 +28,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al vegn | la/al vegnarà | la/al sarà vegnüü (da) |
 | *nüm* | vegnum | vegnarem | sarem vegnüü |
 | *vialtri* | vegnuf | vegnarii | sarii vegnüü |
-| *lur* | i vegnan | i vegnarà | i sarà vegnüü |
+| *lur* | i vegnan | i vegnarà / i vegnaran | i sarà vegnüü |
 
 |  | Imperfetto | Passato prossimo † | Trapassato prossimo |
 |---|---|---|---|
@@ -52,14 +52,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Congiuntivo
 
-|  | Congiuntivo presente | Congiuntivo imperfetto † |
+|  | Congiuntivo presente | Congiuntivo imperfetto |
 |---|---|---|
-| *mi* | vegna | vegnissa |
-| *ti* | ta vegnat | ta vegnissat |
-| *le / lü* | la/al vegna | la/al vegniss |
-| *nüm* | vegnum | vegnissum |
-| *vialtri* | vegnuf | vegnissuf |
-| *lur* | i vegnan | i vegnissan |
+| *mi* | vegna | vegnissa † |
+| *ti* | ta vegnat | ta vegnissat † |
+| *le / lü* | la/al vegna | la/al vegnis |
+| *nüm* | vegnum | vegnissum † |
+| *vialtri* | vegnuf | vegnissuf † |
+| *lur* | i vegnan | i vegnissan † |
 
 ## Imperativo
 

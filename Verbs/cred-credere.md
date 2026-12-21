@@ -21,14 +21,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
 | *mi* | credi | credarò | avrò credüü |
-| *ti* | ta credat | ta credaret | ta avret credüü |
-| *le / lü* | la/al cred | la/al credarà | l’avrà credüü |
-| *nüm* | credum | credarem | avrem credüü |
-| *vialtri* | creduf | credarii | avrii credüü |
-| *lur* | i credan | i credaran | i avran credüü |
+| *ti* | ta credat † | ta credaret | ta avret credüü |
+| *le / lü* | la/al cred † | la/al credarà | l’avrà credüü |
+| *nüm* | credum † | credarem | avrem credüü |
+| *vialtri* | creduf † | credarii | avrii credüü |
+| *lur* | i credan † | i credaran | i avran credüü |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|

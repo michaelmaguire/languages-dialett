@@ -20,7 +20,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
 | *mi* | sumei † | sumearò | avrò sumeaa |
-| *ti* | ta sumeat † | ta sumearet | ta avret sumeaa |
+| *ti* | ta sumeat | ta sumearet | ta avret sumeaa |
 | *le / lü* | la/al sumea | la/al sumearà | l’avrà sumeaa |
 | *nüm* | sumeum † | sumearem | avrem sumeaa |
 | *vialtri* | sumeuf † | sumearii | avrii sumeaa |
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | sumeem | sumeem mia |
 | *vialtri* | sumeii | sumeii mia |
 
-**Sources:** [2025-10-21-1500-articolo CdT](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx); [2024-05-29-1014-frasi fatte](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx)
+**Sources:** [2025-10-21-1500-articolo CdT](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx); [2024-05-29-1014-frasi fatte](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

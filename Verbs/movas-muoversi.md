@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | sa mövuf | sa mövarii | sa sarii mövüü |
 | *lur* | i sa mövan | i sa mövaran | i sa saran mövüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | ma sa möveva | ma sum mövüü | ma seva mövüü |
-| *ti* | ta sa mövevat | ta sa set mövüü | ta sa sevat mövüü |
-| *le / lü* | la/al sa möveva | la/al s’è mövüü | la/al s’eva mövüü |
-| *nüm* | sa mövevum | sa sem mövüü | sa sevum mövüü |
-| *vialtri* | sa mövevuf | sa sii mövüü | sa sevuf mövüü |
-| *lur* | i sa mövevan | i s’è mövüü | i s’evan mövüü |
+| *mi* | ma sa möveva | ma sum mövüü † | ma seva mövüü |
+| *ti* | ta sa mövevat | ta sa set mövüü † | ta sa sevat mövüü |
+| *le / lü* | la/al sa möveva | al s’è muvuu | la/al s’eva mövüü |
+| *nüm* | sa mövevum | sa sem mövüü † | sa sevum mövüü |
+| *vialtri* | sa mövevuf | sa sii mövüü † | sa sevuf mövüü |
+| *lur* | i sa mövevan | i s’è mövüü † | i s’evan mövüü |
 
 ## Condizionale
 

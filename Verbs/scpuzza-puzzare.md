@@ -24,7 +24,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al scpüzza | la/al scpüzzarà | l’avrà scpüzzaa |
 | *nüm* | scpüzzum † | scpüzzarem | avrem scpüzzaa |
 | *vialtri* | scpüzzuf † | scpüzzarii | avrii scpüzzaa |
-| *lur* | i scpüzzan † | i scpüzzaran | i avran scpüzzaa |
+| *lur* | i spüzan | i scpüzzaran | i avran scpüzzaa |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | scpüzzem | scpüzzem mia |
 | *vialtri* | scpüzzii | scpüzzii mia |
 
-**Sources:** [2025-06-05-0915-espressioni in italiano 2.6.2025](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf)
+**Sources:** [2025-06-05-0915-espressioni in italiano 2.6.2025](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-05-0915-espressioni%20in%20italiano%202.6.2025.pdf); [2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf)
 
 [← all verbs](README.md)

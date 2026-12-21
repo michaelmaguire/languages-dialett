@@ -30,16 +30,16 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al fa | la/al farà | l’avrà fai (a) |
 | *nüm* | fem / femm | farem | avrem fai |
 | *vialtri* | fii | farii | avrii fai |
-| *lur* | i fa / i fann | i faran | i avran fai |
+| *lur* | i fa / i fann / i fan | i faran | i avran fai |
 
 |  | Imperfetto | Passato prossimo | Trapassato prossimo |
 |---|---|---|---|
 | *mi* | fava | u fai | eva fai (a) |
 | *ti* | ta favat | te fai | ta evat fai (a) |
-| *le / lü* | la/al fava | l’a fai | l’eva fai (a) |
+| *le / lü* | la/al fava / la/al faseva | l’a fai | l’eva fai (a) |
 | *nüm* | favum | em fai | evum fai |
 | *vialtri* | favuf | ii fai | evuf fai |
-| *lur* | i favan | ia (n) fai | i evan fai |
+| *lur* | i favan / i fasevan | ia (n) fai | i evan fai |
 
 ## Condizionale
 
@@ -61,15 +61,15 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al faga | la/al fass |
 | *nüm* | a fagum | fassum |
 | *vialtri* | a faguf | fassuf |
-| *lur* | i faga (n) / i faga | i fassan |
+| *lur* | i faga (n) / i faga / che i fagan | i fassan |
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo |
+|  | Imperativo | Imperativo negativo |
 |---|---|---|
 | *ti* | fa | fa mia |
-| *nüm* | fem | fem mia |
-| *vialtri* | fii | fii mia |
+| *nüm* | fem † | fem mia |
+| *vialtri* | fee | fii mia |
 
 **Sources:** [2023-01-30-0000-Cors da dialett da Rögn lezium 1 e 2](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx); [2024-01-29-2020-Il Condizionale Presente](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx); [2023-05-15-0000-cors da dialet da Rögn 17a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-15-0000-cors%20da%20dialet%20da%20R%C3%B6gn%2017a%20leziun.pdf); [2025-06-01-1159-il gerundio](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf); [2023-03-07-1652-Cors da dialet da Rögn 8a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-03-07-1652-Cors%20da%20dialet%20da%20R%C3%B6gn%208a%20leziun.docx); [2024-09-24-1032-Cors da dialett da Rögn al congiuntif](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-09-24-1032-Cors%20da%20dialett%20da%20R%C3%B6gn%20al%20congiuntif.docx)
 

@@ -1,0 +1,322 @@
+Language_ID,Form,Part_Of_Speech,Italian,English,Source,Line,Confidence,Reason,Date
+rogn,mosctra,noun,mostra,"display, show (in mosctra: on display)",2026-12-20-2017-in giro per l'Europa.pdf,738,medium,"the teacher's Italian has esponevano for in mosctra (on display), not the word mostra",2026-12-21
+rogn,tuchett,noun,pezzetto,"little piece, glimpse",2026-12-20-2017-in giro per l'Europa.pdf,774,medium,the teacher's Italian has scorcio for un bel tuchett da Paris; pezzetto is Claude's reading of tuchett,2026-12-21
+rogn,soci †,noun,compagno,"companion, mate",2026-12-20-2017-in giro per l'Europa.pdf,123,medium,"found only as soci; the singular soci is predicted: Lombard dictionaries give sòci for both, but no course document shows the singular",2026-12-21
+rogn,salüüd †,noun,saluto,greeting,2026-12-20-2017-in giro per l'Europa.pdf,64,medium,found only as salüüd; the singular is predicted as salüüd (no course document shows it; it might be salüt),2026-12-21
+rogn,infinii †,adjective,infinito,endless,2026-12-20-2017-in giro per l'Europa.pdf,395,medium,found only as infinida; the masculine is predicted as infinii (like finii/finida) but might be infinit,2026-12-21
+rogn,ricev †,verb,ricevere,"to receive, to welcome",2026-12-20-2017-in giro per l'Europa.pdf,131,medium,found only as ricevüü; the infinitive is predicted as ricev from ricevüü; it might be ricef or ricéef,2026-12-21
+rogn,gurà †,verb,volare,to fly,2026-12-20-2017-in giro per l'Europa.pdf,255,medium,found only as guraa; the teacher wrote te mai guraa for hai mai volato; gurà is not otherwise known from the course and may be a misreading or a slip,2026-12-21
+rogn,parè †,verb,"parere, apparire","to seem, to look",2026-12-20-2017-in giro per l'Europa.pdf,274,medium,"found only as la/al pareva; the infinitive is predicted as parè (pareva, ma par da sì); it might be parée or pare",2026-12-21
+rogn,scperlüsì †,verb,brillare,"to sparkle, to shine",2026-12-20-2017-in giro per l'Europa.pdf,593,medium,"found only as la/al scperlüsiva; the infinitive is predicted as scperlüsì (scperlüsiva, scperlüsenta); it might be scperlüs",2026-12-21
+rogn,scbaratà †,verb,spalancare,to open wide (the eyes),2026-12-20-2017-in giro per l'Europa.pdf,882,medium,found only as scbarataa; the teacher wrote l'a scbarataa i öcc for spalancò gli occhi; the infinitive scbaratà is predicted and the word is known from no other document,2026-12-21
+rogn,intervegnì †,verb,intervenire,to step in,2026-12-20-2017-in giro per l'Europa.pdf,162,medium,"found only as intervegnüda; the infinitive is predicted as intervegnì from intervegnüda (as vegnì, vegnüü); the participle is in the feminine",2026-12-21
+rogn,viagià †,verb,viaggiare,to travel,2026-12-20-2017-in giro per l'Europa.pdf,95,medium,"found only as viagiava; the 3rd plural is written viagiava, without the usual -n (i viagiava)",2026-12-21
+rogn,parché,conjunction,perché,"because, why",2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,43,medium,the teacher’s Italian beside the line has no word like perché,2026-12-21
+rogn,alura,adverb,allora,"then, so",2025-02-28-1445-brevi frasi.pdf,116,medium,the teacher’s Italian beside the line has no word like allora,2026-12-21
+rogn,cosa,pronoun,cosa,what,2025-04-06-1703-dialoghi a Lugano.pdf,291,low,"cosa in a dialect line (a waiter’s question); the course’s word is cusé, so this may be Italian",2026-12-21
+rogn,ala,preposition,alla,"to the, at the (f.)",2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,5,medium,the teacher’s Italian beside the line has no word like alla,2026-12-21
+rogn,scià,adverb,"qua, di qua","here, this way",2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,23,medium,only in idioms whose Italian is a paraphrase (da la che da scià; l’è scià a panza tèra),2026-12-21
+rogn,tropa,adjective,troppa,too much (f.),2025-06-05-0915-espressioni in italiano 2.6.2025.pdf,79,medium,"tropp is in the dictionary only as an adverb; tropa shows it is also an adjective (troppa), which needs a decision on how to list the two",2026-12-21
+rogn,omm,noun,uomo,man,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,68,medium,the teacher’s Italian beside the line has no word like uomo,2026-12-21
+rogn,ratin,noun,topolino,little mouse,2026-06-07-1609-I düü magnan.docx,40,medium,the teacher’s Italian beside the line has no word like topolino,2026-12-21
+rogn,cürà,verb,curare,to look after,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,48,medium,"written cürä (da cürä), which is probably cürà",2026-12-21
+rogn,pareva,verb,parere,to seem,2024-05-29-1014-frasi fatte.docx,115,medium,"form of parè, whose infinitive is predicted and on the check list already",2026-12-21
+rogn,scposa,noun,,,2025-04-12-1249-NUVANT'ANN.pdf,37,low,"ém fai la scpósa: the teacher’s Italian beside it does not translate the line, so the meaning (sposa? spesa?) is unclear",2026-12-21
+rogn,ascpru †,adjective,aspro,harsh,2025-12-02-1358-Canto 1 della Divina Commedia.docx,6,medium,found only as the feminine ascpra (Dante); the masculine (ascpru? àscper?) is not known from any document,2026-12-21
+rogn,cundanà †,verb,"condannare, dannare",to condemn,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,164,medium,"the teacher’s Italian beside the line has no word like condannare, dannare",2026-12-21
+rogn,leng,verb,leggere,to read,2025-05-07-0930-imperativo.pdf,184,medium,found only as the imperative leng (leggi); the infinitive (leng? lengg?) is not in any document,2026-12-21
+rogn,mar †,adjective,amaro,bitter,2025-12-02-1358-Canto 1 della Divina Commedia.docx,8,medium,found only as the feminine mara (Dante: tantu l’è mara); the masculine is not known from any document,2026-12-21
+rogn,quanta,adjective,quanta,how much (f.),2026-12-20-2017-in giro per l'Europa.pdf,776,medium,"quant is in the dictionary as an adverb; quanta shows it is also an adjective (quanta), which needs a decision on how to list the two",2026-12-21
+rogn,suscpetus †,adjective,sospettoso,suspicious,2025-12-02-1358-Canto 1 della Divina Commedia.docx,25,medium,found only as the feminine suscpetosa (Dante); the masculine is not known from any document,2026-12-21
+rogn,zig,adverb,a poco a poco?,little by little?,2024-08-20-1910-frasi fai 1 - Copia.docx,113,low,only in a zig a zig (sa avisinaressum a zig a zig ai discdott); the Italian beside it paraphrases,2026-12-21
+rogn,andéghée,noun,povero di spirito,simpleton,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,48,medium,only in an idiom (A l’è un pòru andéghée) whose Italian is a paraphrase,2026-12-21
+rogn,bram,noun,,,2026-01-13-1438-Canto 1 della Divina Commedia.docx,56,medium,only in Dante (da tücc i bram = di tutte brame); singular and gender not known,2026-12-21
+rogn,bunissim,adjective,buonissimo,very good,2025-04-06-1703-dialoghi a Lugano.pdf,283,medium,the teacher’s Italian beside the line has no word like buonissimo,2026-12-21
+rogn,caminada †,noun,camminata,walk,2024-10-10-1054-varie situazioni.docx,19,medium,the teacher’s Italian beside the line has no word like camminata,2026-12-21
+rogn,cascià †,verb,cacciare,to drive away,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,713,medium,the teacher’s Italian beside the line has no word like cacciare,2026-12-21
+rogn,cepa,noun,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,60,low,only in an idiom (Na denta a s’cepa cazzü) whose Italian is a paraphrase,2026-12-21
+rogn,ciss,noun,capelli,hair,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,6,medium,"found only as the plural i ciss (taia i ciss, tagliare i capelli); singular and gender not known",2026-12-21
+rogn,convegn,verb,convenire,to be fitting,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,113,medium,only in Dante (Chi convegn lasà föra ogni dübi); the infinitive is not known,2026-12-21
+rogn,copp,noun,coppo,roof tile,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,21,medium,only in an idiom (invers cum’è n copp) whose Italian is a paraphrase,2026-12-21
+rogn,cörni,noun,corna,horns,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,92,medium,found only as the plural i cörni; singular and gender not known,2026-12-21
+rogn,crèpa,noun,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,63,low,only in an idiom (senza dì ne crèpa ne sciopa) whose Italian is a paraphrase,2026-12-21
+rogn,cuercià †,verb,coprire,to cover,2026-01-13-1438-Canto 1 della Divina Commedia.docx,40,medium,the teacher’s Italian beside the line has no word like coprire,2026-12-21
+rogn,cuèrta,adjective,coperta?,covered?,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,191,low,a pun in a saying about lawyers; the teacher’s Italian is a paraphrase,2026-12-21
+rogn,cumercial,adjective,commerciale,commercial,2024-05-29-1014-frasi fatte.docx,171,medium,"found only as the plural cumerciai; adjectives are listed in the singular, which is not in any document",2026-12-21
+rogn,cutüra,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,65,low,a pun (indré da cutüra: cultura or cottura); the teacher’s Italian gives both,2026-12-21
+rogn,cuverc,noun,coperchio,lid,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,44,medium,the teacher’s Italian beside the line has no word like coperchio,2026-12-21
+rogn,dio,noun,dio,god,2026-01-13-1438-Canto 1 della Divina Commedia.docx,84,medium,found only as the plural i dei (Dante); the singular is not known,2026-12-21
+rogn,desert,noun,deserto,desert,2026-01-13-1438-Canto 1 della Divina Commedia.docx,74,medium,the noun desert would share an entry with the adjective desert (deserta) added today; needs a decision on homographs,2026-12-21
+rogn,gabul,noun,gabole,tricks,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,13,medium,found only as the plural gabul; singular and gender not known,2026-12-21
+rogn,galòfur,noun,poco di buono,rogue,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,49,medium,only in an idiom (na cumpagnia da galòfur); singular and gender not known,2026-12-21
+rogn,giõla,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,69,medium,"only in in giõla (in spalla, on one’s shoulders); the word itself is not explained",2026-12-21
+rogn,gota,noun,goccia,drop,2025-06-05-0915-espressioni in italiano 2.6.2025.pdf,592,medium,found only as the plural gott (dô gott d’acqua); the singular is not known,2026-12-21
+rogn,gügia,noun,ago,needle,2025-04-15-0748-imperativo 14.4.2025.pdf,22,low,"the Italian beside it translates another line (Pröva quescta torta…), so the meaning is not confirmed",2026-12-21
+rogn,immarnaa,adjective,ubriaco fradicio?,blind drunk?,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,67,medium,only in an idiom (Al’è ciocc immarnaa) whose Italian is a paraphrase,2026-12-21
+rogn,incuntra,adverb,incontro,towards (vegnì incuntra: to come towards),2026-01-13-1438-Canto 1 della Divina Commedia.docx,69,medium,the teacher’s Italian beside the line has no word like incontro,2026-12-21
+rogn,indurmentà †,verb,addormentare,to put to sleep,2024-08-20-1910-frasi fai 1 - Copia.docx,127,medium,the teacher’s Italian beside the line has no word like addormentare,2026-12-21
+rogn,invers,adjective,adirato,"cross, in a temper",2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,21,medium,only in an idiom (invers cum’è n copp) whose Italian is a paraphrase,2026-12-21
+rogn,ladin,adjective,svelto,quick,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,50,medium,only in an idiom (L’è pütòsc ’t ladin cui man) whose Italian is a paraphrase,2026-12-21
+rogn,ledam,noun,letame,manure,2026-06-07-1609-I düü magnan.docx,30,medium,the teacher’s Italian beside the line has no word like letame,2026-12-21
+rogn,liit,noun,lite,quarrel,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,704,medium,the teacher’s Italian beside the line has no word like lite,2026-12-21
+rogn,macaa,adjective,"segnato, ammaccato","marked, bruised",2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,51,medium,only in an idiom (Al’è tütt macaa) whose Italian is a paraphrase,2026-12-21
+rogn,masim,noun,massimo,maximum,2024-10-10-1054-varie situazioni.docx,17,medium,the teacher’s Italian beside the line has no word like massimo,2026-12-21
+rogn,möri,verb,morire,to die,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,192,medium,"only in Dante (scperà da möri, speranza di morte); the infinitive is not otherwise known",2026-12-21
+rogn,impedì †,verb,impedire,to hinder,2026-01-13-1438-Canto 1 della Divina Commedia.docx,42,medium,the teacher’s Italian beside the line has no word like impedire,2026-12-21
+rogn,mundéla,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,58,low,only in an idiom (A sunt cott cum’è na mundéla) whose Italian is a paraphrase,2026-12-21
+rogn,natüral,adjective,naturale,natural,2023-11-21-0910-dall'italiano al dialetto.docx,44,medium,"found only as the plural natürai; adjectives are listed in the singular, which is not in any document",2026-12-21
+rogn,nincorgias,verb,accorgersi,to notice,2025-02-28-1445-brevi frasi.pdf,100,medium,the teacher’s Italian beside the line has no word like accorgersi,2026-12-21
+rogn,nuiat,noun,noia?,boredom?,2026-01-13-1438-Canto 1 della Divina Commedia.docx,88,low,"only in Dante (a nuiat, a tanta noia); the word is not explained",2026-12-21
+rogn,õla,noun,pentola?,pot?,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,25,medium,only in an idiom (Intreeg cum’è n’õla) whose Italian is a paraphrase,2026-12-21
+rogn,pampalüga,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,60,medium,only in an idiom (Safett lì in pée cum’è un pampalüga) whose Italian is a paraphrase,2026-12-21
+rogn,pignata †,noun,pentola,pot,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,44,medium,the teacher’s Italian beside the line has no word like pentola,2026-12-21
+rogn,pilat,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,20,low,only in an idiom (Ta sé cunsc cum’è n’pilat) whose Italian is a paraphrase,2026-12-21
+rogn,poss,adjective,raffermo,stale,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,26,medium,the teacher’s Italian beside the line has no word like raffermo,2026-12-21
+rogn,pressa,noun,fretta,hurry (in pressa: quickly),2026-10-27-1006-La spesa che non ti aspetti.docx,305,medium,the teacher’s Italian beside the line has no word like fretta,2026-12-21
+rogn,pruet,noun,spesa?,shopping?,2025-02-28-1445-brevi frasi.pdf,74,medium,only in nà a pruet (fare la spesa); the word itself is not explained,2026-12-21
+rogn,pütòsc,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,50,low,only in an idiom (L’è pütòsc ’t ladin cui man) whose Italian is a paraphrase,2026-12-21
+rogn,rattrisctass,verb,rattristarsi,to grow sad,2026-01-13-1438-Canto 1 della Divina Commedia.docx,67,medium,only in Dante (al sa rattriscta); the infinitive is not known,2026-12-21
+rogn,reail,adjective,reale,real,2024-08-20-1910-frasi fai 1 - Copia.docx,2,medium,"found only as the plural reail; adjectives are listed in the singular, which is not in any document",2026-12-21
+rogn,réff,noun,refe?,thread?,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,10,low,only in an idiom (indré cum’è un car da réff) whose Italian is a paraphrase,2026-12-21
+rogn,ricevüü,verb,ricevere,to receive,2026-10-27-1006-La spesa che non ti aspetti.docx,141,medium,"participle of ricev, whose infinitive is predicted and on the check list already",2026-12-21
+rogn,ron,noun,fusa,purr,2026-10-27-1006-La spesa che non ti aspetti.docx,218,medium,only in fa ron ron (fare le fusa),2026-12-21
+rogn,ruet,noun,cespugli,bushes,2026-10-27-1006-La spesa che non ti aspetti.docx,174,medium,found only as the plural i ruet; singular and gender not known,2026-12-21
+rogn,rusina,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,40,low,only in an idiom (Alè cumè rusina al soo) whose Italian is a paraphrase,2026-12-21
+rogn,safett,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,60,low,only in an idiom (Safett lì in pée cum’è un pampalüga) whose Italian is a paraphrase,2026-12-21
+rogn,scmagiaa,adjective,"maculato, chiazzato",spotted,2026-01-13-1438-Canto 1 della Divina Commedia.docx,40,medium,"the teacher’s Italian beside the line has no word like maculato, chiazzato",2026-12-21
+rogn,scmort,adjective,pallido,pale,2026-10-27-1006-La spesa che non ti aspetti.docx,84,medium,the teacher’s Italian beside the line has no word like pallido,2026-12-21
+rogn,scpuntà †,verb,"spuntare, sorgere","to rise, to appear",2026-01-13-1438-Canto 1 della Divina Commedia.docx,45,medium,"the teacher’s Italian beside the line has no word like spuntare, sorgere",2026-12-21
+rogn,selvagia,adjective,selvaggia,wild (f.),2025-12-02-1358-Canto 1 della Divina Commedia.docx,6,medium,"only in Dante (selva selvagia); the masculine is not known, and the stories have selvadiga instead",2026-12-21
+rogn,stremii,verb,,,2026-01-13-1438-Canto 1 della Divina Commedia.docx,59,low,"only in Dante (quesctu al ma stremii, questa mi porse tanto di gravezza); verb and meaning unclear",2026-12-21
+rogn,strepenaa,noun,poveraccio,poor wretch,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,14,medium,only in an idiom (Al’è n poru strepenaa) whose Italian is a paraphrase,2026-12-21
+rogn,süpposct,adjective,supposto,supposed,2024-08-20-1910-frasi fai 1 - Copia.docx,2,medium,found only as the plural (rob süpposct); adjectives are listed in the singular,2026-12-21
+rogn,taboi,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,29,low,only in an idiom (Al’è un por taboi) whose Italian is a paraphrase,2026-12-21
+rogn,tananai,noun,,,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,64,low,only in an idiom (A l’è un poru tananai) whose Italian is a paraphrase,2026-12-21
+rogn,tocc,noun,pezzo,piece,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,20,medium,the teacher’s Italian beside the line has no word like pezzo,2026-12-21
+rogn,turmentaa,adjective,tormentato,tormented,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,369,medium,"only in Dante (O anim turmentaa), where the Italian has affannate",2026-12-21
+rogn,üga,noun,uva,grapes,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,67,medium,only in an idiom (Al’è mia üga) whose Italian is a paraphrase,2026-12-21
+rogn,uncion,noun,persona unta,greasy person,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,47,medium,only in an idiom (Al è un uncion) whose Italian is a paraphrase,2026-12-21
+rogn,zanétt,noun,,,2025-04-12-1249-NUVANT'ANN.pdf,16,low,"only in Pö fa i zanétt e fa carnevaa, whose Italian is not beside it",2026-12-21
+rogn,aar,noun,ali,wings,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,378,medium,found only as the plural aar (Dante); the singular is not known,2026-12-21
+rogn,abitüa,adjective,abituato,used to,2026-06-07-1609-I düü magnan.docx,10,medium,"found as abitüa and abitüat, both plural; the singular is not known",2026-12-21
+rogn,afetuosament,adverb,affettuosamente,affectionately,2026-10-27-1006-La spesa che non ti aspetti.docx,316,medium,the teacher’s Italian beside the line has no word like affettuosamente,2026-12-21
+rogn,afflüent,noun,seguaci?,followers?,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,420,low,"only in Dante (cun i sò afflüent, co’ seguaci sui); the word is unusual",2026-12-21
+rogn,ambietala,adjective,ambientale,environmental,2023-11-21-0910-dall'italiano al dialetto.docx,50,low,"only in a firm’s description (consülenza ambietala), probably a slip for ambientala",2026-12-21
+rogn,avis,noun,avviso,notice,2026-06-07-1609-I düü magnan.docx,56,medium,the teacher’s Italian beside the line has no word like avviso,2026-12-21
+rogn,aziun,noun,,,2026-10-27-1006-La spesa che non ti aspetti.docx,71,low,Marco al s’è fermaa dananz ai aziun: the Italian has davanti allo scaffale de[lle offerte]; azioni (special offers?) is not clear,2026-12-21
+rogn,balcun,noun,balcone,balcony,2026-10-27-1006-La spesa che non ti aspetti.docx,139,medium,"found only as the plural (balcun fiurii); the singular may be the same, gender not known",2026-12-21
+rogn,ball,noun,palle,balls,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,34,medium,only in a vulgar idiom (ciapà na vaca pai ball); singular not known,2026-12-21
+rogn,balossa,noun,sbarazzina,cheeky (f.),2024-05-29-1014-frasi fatte.docx,119,medium,feminine of balòss; adding it as its own entry or as balòss’s feminine needs a decision,2026-12-21
+rogn,barlasc,noun,gerla a stecche larghe,wide-slatted basket,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,97,medium,a word in a list with only its Italian description,2026-12-21
+rogn,bastönà,verb,bastonare,to beat,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,178,low,in a proverb whose Italian beside it is cut off,2026-12-21
+rogn,batüda,noun,,,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,35,low,only in an idiom (Al’è un capin da batüda) whose Italian is a paraphrase,2026-12-21
+rogn,bélée,noun,donne bellissime,beauties,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,151,medium,"only in a proverb, as a plural (i bélée); singular not known",2026-12-21
+rogn,boià,verb,abbaiare,to bark,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,613,medium,"only in Dante (quel can che ’l boia); the infinitive is not known, and béia is found elsewhere",2026-12-21
+rogn,braghéta,noun,"brachetta, patta",fly (of trousers),2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,249,medium,"the teacher’s Italian beside the line has no word like brachetta, patta",2026-12-21
+rogn,brozz,adjective,,,2026-06-07-1609-I düü magnan.docx,41,low,i è vegnii föra tütt brozz: the Italian beside it is cut off,2026-12-21
+rogn,brüga,noun,"piaggia, landa",moor,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,27,low,"only in Dante (in quescta brüga deserta, ne la diserta piaggia)",2026-12-21
+rogn,brüs,noun,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,55,medium,only in a brüs (appena in tempo); the word itself is not explained,2026-12-21
+rogn,bucétt,noun,biglie,marbles,2025-04-12-1249-NUVANT'ANN.pdf,14,medium,only in giügá ai bucétt; the Italian beside it is a different line,2026-12-21
+rogn,buléta,noun,,,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,255,medium,"only in in buléta (senza soldi, broke)",2026-12-21
+rogn,bürèla,noun,,,2026-09-24-0946-100 frasi di persone in montagna.docx,74,medium,only in a bürèla (rotolando),2026-12-21
+rogn,cagnà,verb,mordere,to bite,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,615,low,"only in Dante (quand che la cagna, poi che ’l pasto morde)",2026-12-21
+rogn,cain,noun,"guai, lamenti",wails,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,135,low,"only in Dante (fort cain, alti guai)",2026-12-21
+rogn,camisöö,noun,canottiera da uomo,vest,2023-02-13-0000-Cors da dialett da Rögn 4a leziun.docx,60,medium,a word in a list with only its Italian description,2026-12-21
+rogn,cancan,noun,fracasso,racket,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,33,medium,only in an idiom (Al met giô n cancan dala Madona) whose Italian is a paraphrase,2026-12-21
+rogn,cargaa,adjective,carico,laden,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,14,medium,only in an idiom (Cargaa cum’è n mull); caric is also found,2026-12-21
+rogn,carna,noun,,,2024-01-29-2020-Il Condizionale Presente.docx,109,low,"only in an idiom (un carna da col, spericolato) whose Italian is a paraphrase",2026-12-21
+rogn,cassa,noun,cassa,till,2026-10-27-1006-La spesa che non ti aspetti.docx,71,medium,found only as the plural (Rivaa ai cass); the singular cassa is not in any document,2026-12-21
+rogn,cataa,verb,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,69,low,"only in an idiom (Al’a cataa dent, s’è ubriacato) whose Italian is a paraphrase; a form of catà?",2026-12-21
+rogn,cazü,adverb,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,62,low,"only in an idiom (a s’cépa cazü, a tutta velocità) whose Italian is a paraphrase",2026-12-21
+rogn,cérvéi,noun,cervelli,brains,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,322,medium,found only as the plural (Dante); the singular is not known,2026-12-21
+rogn,cipà,verb,fiatare,to breathe a word,2025-05-07-0930-imperativo.pdf,250,medium,only in cipii mia (don’t tell); the Italian beside it is the exercise’s,2026-12-21
+rogn,citu,adjective,zitto,quiet (fa citu: keep quiet),2026-06-07-1609-I düü magnan.docx,97,medium,the teacher’s Italian beside the line has no word like zitto,2026-12-21
+rogn,cobbià,verb,accoppiarsi,to mate,2026-02-02-1116-Canto 1 della Divina Commedia.docx,112,low,"only in Dante (la sa cobbia, s’ammoglia)",2026-12-21
+rogn,corig,verb,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,35,low,corig a dré: the Italian beside it is a paraphrase,2026-12-21
+rogn,cota,noun,tonaca,cassock,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,45,medium,only in an idiom (Tra via la cota) whose Italian is a paraphrase,2026-12-21
+rogn,cudéé,noun,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,59,low,only in an idiom (Al bef anca l’aqua dal cudéé) whose Italian is a paraphrase,2026-12-21
+rogn,culaa,adjective,fuso,melted,2026-10-27-1006-La spesa che non ti aspetti.docx,162,medium,furmagg culaa; the Italian has formaggio f[uso]; adjective or participle of culà is not clear,2026-12-21
+rogn,culpevul †,adjective,colpevole,guilty,2026-02-02-1116-Canto 1 della Divina Commedia.docx,109,medium,the teacher’s Italian beside the line has no word like colpevole,2026-12-21
+rogn,cumbatt,verb,combattere,to fight,2026-10-27-1006-La spesa che non ti aspetti.docx,145,medium,found only as the participle cumbatüü; the infinitive is not known,2026-12-21
+rogn,cumpassiun,noun,compassione,compassion,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,405,medium,the teacher’s Italian beside the line has no word like compassione,2026-12-21
+rogn,cundana,noun,condanna,sentence,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,284,low,"only in Dante (i sent la cundana, odono); the Italian is a different line",2026-12-21
+rogn,cundiziun,noun,condizione,condition,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,661,medium,the teacher’s Italian beside the line has no word like condizione,2026-12-21
+rogn,cunfrunt,noun,confronto,comparison,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,663,medium,the teacher’s Italian beside the line has no word like confronto,2026-12-21
+rogn,cunsciaa,adjective,conciato,in a state,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,5,medium,only in an idiom (Ma sum cunsciaa cumè n’ rebatin); cunsc is found as well,2026-12-21
+rogn,cuntentezza,noun,contentezza,joy,2026-06-07-1609-I düü magnan.docx,66,medium,the teacher’s Italian beside the line has no word like contentezza,2026-12-21
+rogn,cuntentass,verb,accontentarsi,to make do,2026-06-07-1609-I düü magnan.docx,7,medium,found only as sa cuntentuf; the infinitive is not known,2026-12-21
+rogn,cunusüü,verb,conoscere,to know,2026-02-02-1116-Canto 1 della Divina Commedia.docx,151,medium,cunusuu (Dante): a participle of cugnoss written another way; the table has cugnussüü,2026-12-21
+rogn,cupin,noun,collo,neck,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,19,medium,only in an idiom (pien da puff fina al cupin) whose Italian is a paraphrase,2026-12-21
+rogn,cusctring,verb,costringere,to force,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,434,low,only in Dante (che ’l cusctring); the Italian has perdona,2026-12-21
+rogn,custruzion,noun,costruzione,building,2026-10-27-1006-La spesa che non ti aspetti.docx,139,medium,the teacher’s Italian beside the line has no word like costruzione,2026-12-21
+rogn,danaa †,adjective,dannato,damned,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,85,medium,the teacher’s Italian beside the line has no word like dannato,2026-12-21
+rogn,dann,verb,,,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,243,low,Quand i cavii dann siil grisin: the Italian (cominciano a diventar) does not explain dann,2026-12-21
+rogn,denciun,noun,zanne,fangs,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,600,medium,found only as the plural (Dante: i denciun); the singular is not known,2026-12-21
+rogn,dilagnà,verb,,,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,704,low,only in Dante (l’é dilagnada); the Italian (assalita) does not match,2026-12-21
+rogn,discperaa †,adjective,disperato,desperate,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,120,medium,the teacher’s Italian beside the line has no word like disperato,2026-12-21
+rogn,discprezà †,verb,disprezzare,to despise,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,200,medium,the teacher’s Italian beside the line has no word like disprezzare,2026-12-21
+rogn,divid,verb,dividere,to divide,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,702,medium,found only as the participle dividüda (Dante); the infinitive is not known,2026-12-21
+rogn,drapp,noun,coperta,blanket,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,304,medium,"only in a proverb (söta i drapp), as a plural",2026-12-21
+rogn,duer,noun,dovere,duty,2026-06-07-1609-I düü magnan.docx,91,medium,the teacher’s Italian beside the line has no word like dovere,2026-12-21
+rogn,dulurus,adjective,doloroso,painful,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,183,medium,the teacher’s Italian beside the line has no word like doloroso,2026-12-21
+rogn,elegg,verb,eleggere,to choose,2026-02-02-1116-Canto 1 della Divina Commedia.docx,149,low,only in Dante (quel che lì l’elegg); the infinitive is not known,2026-12-21
+rogn,eternu,adjective,eterno,eternal,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,98,medium,eterni (Dante) is plural; etern is on the list already from eternu,2026-12-21
+rogn,falii †,adjective,fallito,bankrupt,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,45,medium,the teacher’s Italian beside the line has no word like fallito,2026-12-21
+rogn,ferì,verb,ferire,to wound,2026-02-02-1116-Canto 1 della Divina Commedia.docx,126,low,only in Dante (par feriit); the Italian line has no word for it,2026-12-21
+rogn,feuil,noun,fogli,sheets of paper,2023-03-14-1034-cors da dialet da Rögn 9a leziun.docx,13,medium,found only as the plural (i feuil); singular and gender not known,2026-12-21
+rogn,figatt,noun,,,2024-11-18-1837-domande di vario tipo.docx,32,low,"Ma saress piasüü fa ul figatt: the Italian beside it has fa ul prevat, a different line",2026-12-21
+rogn,fintant,conjunction,finché,until,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,46,medium,the teacher’s Italian beside the line has no word like finché,2026-12-21
+rogn,furesct,noun,forestiero; uomo di corte?,outsider,2026-06-07-1609-I düü magnan.docx,67,medium,not certain from the text,2026-12-21
+rogn,gazösa,noun,gazzosa,lemonade,2023-04-25-1139-Cors da dialet da Rögn 14a leziun.docx,67,medium,the teacher’s Italian beside the line has no word like gazzosa,2026-12-21
+rogn,gióvin,noun,giovani,young people,2025-04-12-1249-NUVANT'ANN.pdf,30,medium,"i gióvin (a plural); giuin is in the dictionary, and this may be another spelling of its plural",2026-12-21
+rogn,gora,noun,gola,throat,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,575,medium,found only as the plural goor (Dante); the singular gora is found once (pecaa da gora) but not added yet,2026-12-21
+rogn,grisin,adjective,grigio,grey,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,243,medium,only in an idiom (dann siil grisin); grisc is the usual word,2026-12-21
+rogn,gücc,noun,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,50,low,"only in an idiom (un pisa gücc, puntiglioso) whose Italian is a paraphrase",2026-12-21
+rogn,icunt,noun,i conti,the bill,2025-06-05-0915-espressioni in italiano 2.6.2025.pdf,401,medium,fa icunt: i cunt written as one word; cunt is the word,2026-12-21
+rogn,illegal,adjective,illegale,illegal,2024-08-20-1910-frasi fai 1 - Copia.docx,90,medium,illegai is plural; ilegal is added from another line,2026-12-21
+rogn,imbranaa,adjective,imbranato,clumsy,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,261,low,métà l’è imbranada: the Italian is a paraphrase,2026-12-21
+rogn,immural,adjective,immorale,immoral,2024-08-20-1910-frasi fai 1 - Copia.docx,90,medium,found only as the plural immurai,2026-12-21
+rogn,imperà,verb,imperare,to rule,2026-02-02-1116-Canto 1 della Divina Commedia.docx,147,low,only in Dante (l’impèra),2026-12-21
+rogn,impéstadiira,noun,,,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,207,low,in a proverb whose Italian (ti da…) is cut off,2026-12-21
+rogn,incredibil,adjective,incredibile,incredible,2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare.docx,56,medium,"found only as incredibigl (plural, culur incredibigl); the singular is not in any document",2026-12-21
+rogn,indebulii,adjective,indebolito,weakened,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,627,low,only in Dante (i umbri indebulii); the Italian has adona,2026-12-21
+rogn,intracan,noun,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,14,low,only in an idiom (Tira mia scià intracan) whose Italian is a paraphrase,2026-12-21
+rogn,inversass,verb,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,7,low,only in an idiom (La va ca la sa inversa) whose Italian is a paraphrase,2026-12-21
+rogn,invià,verb,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,9,low,only in an idiom (Invia mia via vespéé) whose Italian is a paraphrase,2026-12-21
+rogn,lac,noun,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,9,low,only in an idiom (Ma va a scuà ul lac) whose Italian is a paraphrase,2026-12-21
+rogn,lingua,noun,lingue,tongues,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,141,low,linq (Dante) is a spelling of the plural of lingua; not added as a word,2026-12-21
+rogn,lip,noun,chiacchiere,chatter,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,304,medium,only in a proverb (Ala sira lip-lap),2026-12-21
+rogn,lunghin,noun,filone,long loaf,2023-02-28-0951-7a leziun da dialet da Rögn.docx,17,medium,"a word in a list of breads (pagnota, lunghin, mica…) with no Italian of its own",2026-12-21
+rogn,magütt,noun,manovale,labourer,2025-04-12-1249-NUVANT'ANN.pdf,26,medium,found only as a plural (pai magütt); the Italian beside it is a different line,2026-12-21
+rogn,mancanza,noun,mancanza,lack,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,233,medium,found only as the plural mancanz (Dante); the singular is not known,2026-12-21
+rogn,margin,noun,margini,edges,2023-11-21-0910-dall'italiano al dialetto.docx,36,medium,found only as the plural (ai margin); singular and gender not known,2026-12-21
+rogn,michin,noun,panino,small loaf,2023-02-28-0951-7a leziun da dialet da Rögn.docx,17,medium,a word in a list of breads with no Italian of its own,2026-12-21
+rogn,miifa,noun,muffa,mould,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,161,medium,the teacher’s Italian beside the line has no word like muffa,2026-12-21
+rogn,smòrzà,verb,spegnere,to switch off,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,24,low,only in an idiom (Sc’mòrza giô quéla tiorba); scmurzà is added from another line,2026-12-21
+rogn,môta,noun,,,2025-02-28-1445-brevi frasi.pdf,80,medium,only in na môta da temp (parecchio tempo); the word itself is not explained,2026-12-21
+rogn,mülesct,adjective,molesto,annoying,2025-10-21-1500-articolo CdT.docx,38,medium,found only as a plural (udoo mülesct),2026-12-21
+rogn,mültidisciplinar,adjective,multidisciplinare,multidisciplinary,2023-11-21-0910-dall'italiano al dialetto.docx,48,low,only as the feminine mültidisciplinara in an article,2026-12-21
+rogn,muntagni,noun,montagne,mountains,2026-09-24-0946-100 frasi di persone in montagna.docx,24,medium,"muntagni is a plural of muntagna (in the dictionary already, whose plural is muntagn)",2026-12-21
+rogn,musctrus †,adjective,mostruoso,monstrous,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,573,medium,the teacher’s Italian beside the line has no word like mostruoso,2026-12-21
+rogn,naas,noun,naso,nose,2026-06-07-1609-I düü magnan.docx,33,medium,the teacher’s Italian beside the line has no word like naso,2026-12-21
+rogn,nuvell,adjective,"nuovo, giovane","new, young",2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,73,medium,only in a proverb (Da nuvell tiicòs l’è bèll) whose Italian is a paraphrase,2026-12-21
+rogn,palta,noun,fango,mud,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,577,medium,the teacher’s Italian beside the line has no word like fango,2026-12-21
+rogn,para,noun,paio,pair,2024-10-10-1054-varie situazioni.docx,54,medium,the teacher’s Italian beside the line has no word like paio,2026-12-21
+rogn,partütt,adverb,dappertutto,everywhere,2026-02-02-1116-Canto 1 della Divina Commedia.docx,147,medium,the teacher’s Italian beside the line has no word like dappertutto,2026-12-21
+rogn,pasaa,adjective,passato,last,2023-11-21-0910-dall'italiano al dialetto.docx,15,medium,the teacher’s Italian beside the line has no word like passato,2026-12-21
+rogn,pasc,noun,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,16,low,only in an idiom (che pasc ’tròzz che te fai) whose Italian is a paraphrase,2026-12-21
+rogn,pasctizz,noun,"pasticcio, guaio",mess,2026-06-07-1609-I düü magnan.docx,79,medium,"the teacher’s Italian beside the line has no word like pasticcio, guaio",2026-12-21
+rogn,patascià,verb,spiaccicare,to squash,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,59,medium,only in an idiom (Al se sc’patasciaa contra un mür); the infinitive is not known,2026-12-21
+rogn,pèc,adjective,peggio,worse,2024-05-29-1014-frasi fatte.docx,56,medium,in a proverb (quand sa sctava pèc); pegg is added from another line,2026-12-21
+rogn,pedan,noun,impronte,footprints,2026-09-24-0946-100 frasi di persone in montagna.docx,39,medium,found only as a plural (di pedan); singular and gender not known,2026-12-21
+rogn,pérdénà,verb,perdonare,to forgive,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,176,low,in a proverb whose Italian beside it is cut off; perdöna is found elsewhere,2026-12-21
+rogn,pesctà †,verb,pestare,to tread on,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,627,medium,the teacher’s Italian beside the line has no word like pestare,2026-12-21
+rogn,pèst,noun,persone pestifere,pests,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,128,medium,"only in a proverb, as a plural (i pèst)",2026-12-21
+rogn,pianificatori,adjective,pianificatorio,planning,2025-10-21-1500-articolo CdT.docx,21,low,"only as the feminine pianificatoria in an article, probably Italian",2026-12-21
+rogn,impruvisament,adverb,improvvisamente,suddenly,2026-10-27-1006-La spesa che non ti aspetti.docx,54,medium,"written ’mpruvisament, with the first vowel dropped; the full form is not in any document",2026-12-21
+rogn,pirulet,noun,piroette,pirouettes,2026-06-07-1609-I düü magnan.docx,64,medium,found only as a plural (salt e pirulet); singular not known,2026-12-21
+rogn,pisà,verb,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,50,low,"only in an idiom (un pisa gücc, puntiglioso) whose Italian is a paraphrase",2026-12-21
+rogn,piumba,noun,sbornia,drunkenness,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,81,medium,only in an idiom (La ciapaa na piumba),2026-12-21
+rogn,pruposct,noun,proposta,proposal,2023-11-21-0910-dall'italiano al dialetto.docx,19,medium,not certain from the text,2026-12-21
+rogn,puntasei,noun,ponticelli,small bridges,2026-10-27-1006-La spesa che non ti aspetti.docx,200,medium,found only as a plural (puntasei da legn); singular not known,2026-12-21
+rogn,putenza,noun,potenza,power,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,91,medium,the teacher’s Italian beside the line has no word like potenza,2026-12-21
+rogn,quèrc,noun,coperchio,lid,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,28,medium,only in an idiom (quèrc par tutt i padèll); cuverc is added from another line,2026-12-21
+rogn,rabia,noun,rabbia,anger,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,143,medium,the teacher’s Italian beside the line has no word like rabbia,2026-12-21
+rogn,racul,noun,problemi,trouble,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,18,medium,only in an idiom (sa gà duma racul/gabul) whose Italian is a paraphrase,2026-12-21
+rogn,rebatin,noun,,,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,5,low,only in an idiom (cunsciaa cumè n’ rebatin) whose Italian is a paraphrase,2026-12-21
+rogn,rebelott,noun,putiferio,"mess, uproar",2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,5,medium,the teacher’s Italian beside the line has no word like putiferio,2026-12-21
+rogn,refüdaa,noun,rifiutate,the rejected (women),2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,151,low,in a proverb (a Carnévaa i refüdaa); the Italian beside it is cut off,2026-12-21
+rogn,regg,verb,reggere,to rule,2026-02-02-1116-Canto 1 della Divina Commedia.docx,147,low,only in Dante (chi al regg),2026-12-21
+rogn,ricef,verb,ricevere,to receive,2026-06-07-1609-I düü magnan.docx,78,medium,ricef: the infinitive as written here; ricev is on the check list already,2026-12-21
+rogn,riciapà †,verb,riprendere,to take back,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,129,medium,the teacher’s Italian beside the line has no word like riprendere,2026-12-21
+rogn,ricunoss †,verb,riconoscere,to recognise,2024-10-10-1054-varie situazioni.docx,78,medium,the teacher’s Italian beside the line has no word like riconoscere,2026-12-21
+rogn,riga,noun,righe,lines,2024-10-10-1054-varie situazioni.docx,78,medium,found only as the plural riic (tirà i riic); the singular is not known,2026-12-21
+rogn,rintrunà,verb,intronare,to deafen,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,624,low,only in Dante (che al rintrona),2026-12-21
+rogn,riserà,verb,,,2026-06-07-1609-I düü magnan.docx,17,low,la riserada par sügerì: the Italian beside it is cut off,2026-12-21
+rogn,rübèsc,adjective,scontroso,surly,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,23,low,only in L’è diventéta rübèsc ’tich; the words are not clear,2026-12-21
+rogn,ruinass †,verb,rovinarsi,to ruin (one’s …),2025-06-01-1159-il gerundio.pdf,100,medium,the teacher’s Italian beside the line has no word like rovinarsi,2026-12-21
+rogn,rungia,noun,roggia,millstream,2026-06-07-1609-I düü magnan.docx,98,medium,the teacher’s Italian beside the line has no word like roggia,2026-12-21
+rogn,sapienza,noun,sapienza,wisdom,2026-02-02-1116-Canto 1 della Divina Commedia.docx,123,medium,the teacher’s Italian beside the line has no word like sapienza,2026-12-21
+rogn,scalfarott,noun,babbucce,slippers,2023-02-13-0000-Cors da dialett da Rögn 4a leziun.docx,68,medium,a word in a list with only its Italian description,2026-12-21
+rogn,scérésa,noun,ciliegia,cherry,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,337,medium,the teacher’s Italian beside the line has no word like ciliegia,2026-12-21
+rogn,scfinì,verb,sfinire,to wear out,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,679,low,"only in Dante (ma scfinisi, mi fiacco)",2026-12-21
+rogn,scgrafignà,verb,graffiare,to scratch,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,584,medium,only in Dante (al scgrafigna),2026-12-21
+rogn,scgürà †,verb,"strofinare, pulire",to scrub,2026-06-07-1609-I düü magnan.docx,45,medium,"the teacher’s Italian beside the line has no word like strofinare, pulire",2026-12-21
+rogn,schifaa,adjective,"schifato, disgustato",disgusted,2026-06-07-1609-I düü magnan.docx,44,medium,not certain from the text,2026-12-21
+rogn,schivi,noun,schifo,disgust,2025-04-06-1703-dialoghi a Lugano.pdf,563,medium,only in la fa schivi (fa schifo),2026-12-21
+rogn,sciascigà,verb,cacciare,to chase away,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,177,low,only in Dante (I a sciascigaa i ciei),2026-12-21
+rogn,sciopa,noun,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,63,low,only in an idiom (senza dì ne crèpa ne sciopa) whose Italian is a paraphrase,2026-12-21
+rogn,sclungà †,verb,allungare,to stretch out,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,604,medium,the teacher’s Italian beside the line has no word like allungare,2026-12-21
+rogn,scluntass,verb,,,2026-06-07-1609-I düü magnan.docx,98,low,i sa scluntavan: the Italian beside it is a different line,2026-12-21
+rogn,scpass,noun,spasso,walk (a scpass: for a walk),2024-10-10-1054-varie situazioni.docx,103,medium,the teacher’s Italian beside the line has no word like spasso,2026-12-21
+rogn,scpingiüü,verb,spinto,driven,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,376,low,only in Dante (scpingiüü dal desideri); the Italian has chiamate,2026-12-21
+rogn,scquartà,verb,squartare,to quarter,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,584,low,only in Dante (al scquarta),2026-12-21
+rogn,scritt,verb,scritto,written,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,106,medium,"participle of scrif, found only in Dante (scritt sura ’na porta)",2026-12-21
+rogn,sctorni,adjective,sordo,deaf,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,626,low,only in Dante (vöraresa ves sctorni),2026-12-21
+rogn,sctran,adjective,strano,strange,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,141,low,"only in Dante (Linq sctran, diverse lingue)",2026-12-21
+rogn,isctrüziun †,noun,istruzione,instruction,2025-05-07-0930-imperativo.pdf,184,medium,not certain from the text,2026-12-21
+rogn,scuà,verb,scopare,to sweep,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,9,medium,only in an idiom (Ma va a scuà ul lac),2026-12-21
+rogn,scüfi,noun,cuffie,headphones,2025-02-28-1445-brevi frasi.pdf,113,low,found only as a plural (di scüfi); the Italian beside it is cut off,2026-12-21
+rogn,scumparì,verb,scomparire,to disappear,2024-11-18-1837-domande di vario tipo.docx,59,medium,the teacher’s Italian beside the line has no word like scomparire,2026-12-21
+rogn,scunvolg,verb,sconvolgere,to upset,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,429,medium,the teacher’s Italian beside the line has no word like sconvolgere,2026-12-21
+rogn,scvignass,verb,svignarsela,to slip away,2026-06-07-1609-I düü magnan.docx,80,medium,only as sa l’è scvignada; the infinitive is not known,2026-12-21
+rogn,ségélà,verb,saziare,to satisfy,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,131,low,in a proverb (la ségéla) whose Italian is a paraphrase,2026-12-21
+rogn,segnass,verb,segnarsi,to cross oneself,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,32,low,only in an idiom (Al dev segnass cul gumbat) whose Italian is a paraphrase,2026-12-21
+rogn,seguità,verb,continuare,to go on,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,22,medium,only in an idiom (Seguita mia a mena ul turon),2026-12-21
+rogn,segunt,preposition,secondo,according to,2024-11-18-1837-domande di vario tipo.docx,43,medium,the teacher’s Italian beside the line has no word like secondo,2026-12-21
+rogn,seton,noun,,,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,637,low,"only in Dante (la s’è metüda in seton, a seder si levò)",2026-12-21
+rogn,sfesà,verb,,,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,284,low,only in Dante (i sfesa i sent la cundana); the Italian is a different line,2026-12-21
+rogn,sföià,verb,sfogliare,to leaf,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,6,medium,only in an idiom (A ghè pooc da sföià verz),2026-12-21
+rogn,sicome,conjunction,siccome,since,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,270,medium,the teacher’s Italian beside the line has no word like siccome,2026-12-21
+rogn,siil,adverb,,,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,243,low,only in a proverb (dann siil grisin) whose Italian is a paraphrase,2026-12-21
+rogn,sità,verb,continuare,to keep on,2024-08-20-1910-frasi fai 1 - Copia.docx,78,medium,A siti a dumandam: the Italian has Continuo; sità is in the dictionary already as another verb,2026-12-21
+rogn,strünzata,noun,stronzate,nonsense,2024-08-20-1910-frasi fai 1 - Copia.docx,147,medium,found only as a plural (mila strünzat); singular not known,2026-12-21
+rogn,sücia,adjective,asciutta,dry,2025-06-05-0915-espressioni in italiano 2.6.2025.pdf,291,medium,only in an idiom (restà a boca sücia),2026-12-21
+rogn,suferenz,noun,sofferenze,suffering,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,466,medium,plural of suferenza (added from another line),2026-12-21
+rogn,suferenza,noun,sofferenza,suffering,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,83,medium,the teacher’s Italian beside the line has no word like sofferenza,2026-12-21
+rogn,sufrì †,verb,soffrire,to suffer,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,235,medium,the teacher’s Italian beside the line has no word like soffrire,2026-12-21
+rogn,suridenta,adjective,sorridente,smiling,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,515,medium,the teacher’s Italian beside the line has no word like sorridente,2026-12-21
+rogn,susctegn,verb,sostenere,to maintain,2024-08-20-1910-frasi fai 1 - Copia.docx,67,medium,the teacher’s Italian beside the line has no word like sostenere,2026-12-21
+rogn,suspès,adjective,sospeso,suspended,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,3,low,only in Dante,2026-12-21
+rogn,süsü,adverb,lassù,up there,2026-02-02-1116-Canto 1 della Divina Commedia.docx,144,medium,the teacher’s Italian beside the line has no word like lassù,2026-12-21
+rogn,tandóla,noun,,,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,6,low,only in an idiom (cum’è un tandóla) whose Italian is cut off,2026-12-21
+rogn,taròcch,adjective,sciocco,silly,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,8,medium,only in an idiom (L’è taròcch cum’è al sò pa); taröch is found too,2026-12-21
+rogn,tempesctà †,verb,grandinare,to hail,2024-11-18-1837-domande di vario tipo.docx,44,medium,the teacher’s Italian beside the line has no word like grandinare,2026-12-21
+rogn,terèn,noun,terra,soil,2026-02-02-1116-Canto 1 della Divina Commedia.docx,122,low,only in Dante (ne terèn ne peltro),2026-12-21
+rogn,terr,noun,villaggi,lands,2026-02-02-1116-Canto 1 della Divina Commedia.docx,128,low,"only in Dante (da tücc i terr, per ogne villa)",2026-12-21
+rogn,tiicòs,pronoun,tutto,everything,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,73,low,in a proverb whose Italian is a paraphrase; perhaps tütt cos,2026-12-21
+rogn,tiorba,noun,radio,radio,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,24,low,only in an idiom (Sc’mòrza giô quéla tiorba),2026-12-21
+rogn,tremant,adjective,tremante,trembling,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,523,medium,"only in Dante (tütt tremante), written as in Italian",2026-12-21
+rogn,tròzz,noun,,,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,16,low,only in an idiom (che pasc ’tròzz che te fai); the words are not clear,2026-12-21
+rogn,turleri,noun,cianfrusaglie,junk,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,12,medium,only in an idiom (Tira mia scià turleri),2026-12-21
+rogn,turon,noun,torrone; lite?,nougat; row?,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,22,low,only in an idiom (mena ul turon) whose Italian is a paraphrase,2026-12-21
+rogn,turta,noun,torta,cake,2025-06-01-1159-il gerundio.pdf,181,medium,the teacher’s Italian beside the line has no word like torta,2026-12-21
+rogn,übidì,verb,ubbidire,to obey,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,78,medium,only in Dante (che übidì); the line is close to the Italian,2026-12-21
+rogn,ufell,noun,ciambelle,ring cakes,2025-06-05-0915-espressioni in italiano 2.6.2025.pdf,27,medium,found only as a plural in an idiom (tücc i ufell),2026-12-21
+rogn,urdin,noun,ordine,order,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,76,low,"only in Dante (ul tò urdin), where the Italian has comandamento",2026-12-21
+rogn,urend †,adjective,orrendo,awful,2025-02-28-1445-brevi frasi.pdf,115,medium,the teacher’s Italian beside the line has no word like orrendo,2026-12-21
+rogn,urigin,noun,origine,origin,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,490,medium,the teacher’s Italian beside the line has no word like origine,2026-12-21
+rogn,ustacul,noun,ostacolo,obstacle,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,71,low,only in Dante; the Italian line has no such word,2026-12-21
+rogn,vespéé,noun,confusione,fuss,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,9,low,only in an idiom (Invia mia via vespéé),2026-12-21
+rogn,vestimenta,noun,abito da uomo,man’s suit,2023-02-13-0000-Cors da dialett da Rögn 4a leziun.docx,53,medium,a word in a list (vestimenta dala festa) whose Italian is a description,2026-12-21
+rogn,viina,noun,,,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,182,low,in a proverb whose Italian is cut off,2026-12-21
+rogn,vott,numeral,otto,eight,2024-10-10-1054-varie situazioni.docx,85,medium,the teacher’s Italian beside the line has no word like otto,2026-12-21
+rogn,Creator,proper noun,Creatore,the Creator,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,90,low,"only in Dante (al mè Creator), where the Italian has fattore",2026-12-21
+rogn,indré,adverb,indietro,"back, behind",2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,10,medium,the teacher’s Italian beside the line has no word like indietro,2026-12-21
+rogn,turnà,verb,tornare,to return,2024-11-18-1837-domande di vario tipo.docx,84,medium,"the verb page is turna o torna indré (ritornare); whether turnà alone (14 times, tornare) is the same entry needs a decision",2026-12-21
+rogn,panza,noun,pancia,belly,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,49,medium,the teacher’s Italian beside the line has no word like pancia,2026-12-21
+rogn,pagn,noun,panni,clothes,2024-05-29-1014-frasi fatte.docx,149,medium,found only as the plural (in di mè pagn); in the dictionary only inside cèsta di pagn and mulèt di pagn,2026-12-21
+rogn,schena,noun,schiena,back,2025-06-01-1159-il gerundio.pdf,170,medium,the teacher’s Italian beside the line has no word like schiena,2026-12-21
+rogn,casetta,noun,casette,cottages,2026-10-27-1006-La spesa che non ti aspetti.docx,131,low,found only as the plural caset in the story; the singular is not known,2026-12-21
+rogn,marina,noun,costa,coast,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,419,low,only in Dante (süla marina),2026-12-21
+rogn,pols,noun,polsi,"wrists, pulse",2026-02-02-1116-Canto 1 della Divina Commedia.docx,102,medium,found only as the plural (Dante: i ven e i pols),2026-12-21
+rogn,bisögnáva,verb,bisognava,it was necessary,2025-04-12-1249-Frasi di ultranovantenni di Arogno.pdf,8,medium,"imperfect of bisögna, which the dictionary has only as a phrase (bisogna); there is no verb bisögnà to file it under",2026-12-21
+rogn,tanta,adjective,tanta,"so much, so many (f.)",2025-04-12-1249-Frasi di ultranovantenni di Arogno.pdf,39,medium,"feminine of tant used as an adjective (tanta gént); the dictionary has tant only as an adverb, so it has no place for a feminine: an adjective tant/tanta needs a decision",2026-12-21
+rogn,poca,adjective,poca,little (f.),2024-05-29-1014-frasi fatte.docx,142,medium,"feminine of poc used as an adjective (na parola l’è poca); the dictionary has poc only as an adverb, so it has no place for a feminine: an adjective poc/poca needs a decision",2026-12-21
+rogn,amirà,verb,ammirare,to admire,2026-12-20-2017-in giro per l'Europa.pdf,435,medium,"seen only with its pronoun (amirala, mirala: ammirarla, in giro per l'Europa); the infinitive, amirà or mirà, is not known",2026-12-21
+rogn,divers,adjective,diverso,"several, various",2026-12-20-2017-in giro per l'Europa.pdf,121,medium,"seen only as diversi (par diversi minüt), which is also the Italian form; the singular is not known",2026-12-21
+rogn,escpert,adjective,esperto,expert,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,112,medium,the dictionary has escpert as a noun; as an adjective only in Dante (da persona escperta),2026-12-21
+rogn,amar,adjective,amaro,bitter,2025-12-02-1358-Canto 1 della Divina Commedia.docx,8,medium,"only in Dante, and only as the feminine mara (amara); the masculine is predicted",2026-12-21
+rogn,nisüna,adjective,nessuna,"no, none (f.)",2024-08-20-1910-frasi fai 1 - Copia.docx,159,medium,"feminine of nisun, which the dictionary has as a pronoun, so it has no place for a feminine: an adjective nisun/nisüna needs a decision",2026-12-21
+rogn,scbassà,verb,"abbassare, chinare",to lower,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,448,medium,"only in Dante (u scbassa 'l cò, chinai il viso)",2026-12-21
+rogn,mezza,adjective,mezza,half (f.),2026-10-27-1006-La spesa che non ti aspetti.docx,243,medium,"feminine of the adjective mezz (half: ammò mezza indurmentada); the dictionary has mezz only as a noun (middle), so the adjective needs a decision",2026-12-21

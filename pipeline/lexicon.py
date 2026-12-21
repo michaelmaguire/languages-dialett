@@ -144,7 +144,7 @@ def candidates():
             entries[eid] = {"ID": eid, "Language_ID": language, "Headword": headword, "Part_Of_Speech": None,
                             "Variant_Of": None, "Feminine_Of": None, "Base_Verb": None, "Conjugation_Class": None, "Auxiliary": None,
                             "Gender": None, "Plural": None, "Feminine": None, "Feminine_Status": None,
-                            "Masculine_Status": None, "Status": "accepted",
+                            "Masculine_Status": None, "Headword_Status": None, "Status": "accepted",
                             "Comment": None, "Note": None, "Note_English": None, "Source": []}
         e = entries[by_key[k]]
         for f, v in extra.items():
@@ -311,6 +311,11 @@ def configure(ds):
                     "dc:description": "For an adjective: inferred when the source gives only the feminine and the "
                                       "masculine headword comes from the Masculine column of etc/parts_of_speech.csv "
                                       "(shown with †). Not a CLDF term"},
+                   {"name": "Headword_Status", "datatype": {"base": "string", "format": "attested|inferred"},
+                    "dc:description": "inferred when the headword is predicted, not found in a document: a noun "
+                                      "seen only in its Plural (its singular), a verb seen only conjugated (its "
+                                      "infinitive); Headword_Basis of etc/words_from_texts.csv, shown with †. "
+                                      "Adjectives use Masculine_Status. Not a CLDF term"},
                    {"name": "Auxiliary", "datatype": {"base": "string", "format": "ves|vegh"}},
                    status("entries"), comment,
                    {"name": "Note", "datatype": "string",
@@ -439,7 +444,8 @@ def noun_forms(rows):
     for r in pages.read(ETC / "words_from_texts.csv"):
         if r["Part_Of_Speech"] == "noun":
             curated.setdefault((r["Language_ID"], pages.key(r["Form"])),
-                               {"Form": r["Form"], "Gender": r["Gender"], "Plural": r["Plural"], "Feminine_Of": ""})
+                               {"Form": r["Form"], "Gender": r["Gender"], "Plural": r["Plural"], "Feminine_Of": "",
+                                "Headword_Basis": r.get("Headword_Basis") or ""})
     senses = defaultdict(list)
     for x in S:
         if x["Status"] != "rejected":
@@ -491,6 +497,10 @@ def noun_forms(rows):
             if (cur.get("Feminine_Of") or "").strip():
                 e["Feminine_Of"] = cur["Feminine_Of"].strip()       # a headword until link_feminine_nouns()
         e.update(Headword=rest, Part_Of_Speech="noun", Gender=gender, Plural=plural)
+        if cur and cur.get("Headword_Basis") == "inferred":
+            # the documents show only the plural (sctradin): the singular headword is predicted, shown with †
+            # (owner, 2026-12-21: such words are never left out)
+            e["Headword_Status"] = "inferred"
         if pages.key(rest) != pages.key(original):
             V.append({"ID": vids.make(f"{e['ID']}-{original}"), "Entry_ID": e["ID"], "Form": original,
                       "Kind": "article", "Status": "accepted", "Comment": "the form written in the source",
@@ -839,12 +849,23 @@ def add_forms_without_page(rows, bib):
                    and e["Status"] != "rejected" and not e.get("Conjugation_Class")]
         if not matches:
             missing.append(r)
+        # as the verb tables show it: la pregaa, the auxiliary written as one word with its clitic, is l’a
+        # pregaa (owner, 2026-11-30; step4's shown_form())
+        r = dict(r, Form=pages.shown_form(r["Headword"], r["Tense"], r["Form"], {}))
         for e in matches:
             person = r["Person"].strip() or None
-            rows["paradigms.csv"].append({
-                "ID": f"{e['ID']}-{Ids().make(r['Tense'])}-{person or 'x'}", "Entry_ID": e["ID"], "Tense": r["Tense"],
-                "Person": person, "Form": r["Form"], "Status": "attested", "Comment": None,
-                "Source": [cite(r["Source"], r["Line"])]})
+            pid = f"{e['ID']}-{Ids().make(r['Tense'])}-{person or 'x'}"
+            # two forms found for one cell (i costan, i cosctan) share it, as in the verb tables (2026-12-21)
+            same = next((p for p in rows["paradigms.csv"] if p["ID"] == pid), None)
+            if same:
+                if r["Form"] not in same["Form"].split(" / "):
+                    same["Form"] += f" / {r['Form']}"
+                same["Source"].append(cite(r["Source"], r["Line"]))
+            else:
+                rows["paradigms.csv"].append({
+                    "ID": pid, "Entry_ID": e["ID"], "Tense": r["Tense"],
+                    "Person": person, "Form": r["Form"], "Status": "attested", "Comment": None,
+                    "Source": [cite(r["Source"], r["Line"])]})
             if source_key(r["Source"]) not in have:
                 have.add(source_key(r["Source"]))
                 bib.append(bib_entry(r["Source"], lesson_meta))
@@ -877,8 +898,12 @@ def add_parts_of_speech(rows):
         return ok
     missing = []
     # the other words of etc/words_from_texts.csv (adjectives, adverbs, verbs ...) carry their part of speech
-    texts = [dict(r, Headword=r["Form"], Masculine="") for r in pages.read(ETC / "words_from_texts.csv")
+    texts = [dict(r, Headword=r["Form"], Masculine="", _text=True) for r in pages.read(ETC / "words_from_texts.csv")
              if r["Part_Of_Speech"] != "noun"]
+    # a feminine given in etc/parts_of_speech.csv (bun: bona) is not replaced by the prediction of the word's
+    # row in etc/words_from_texts.csv, read after it (it was until 2026-12-21)
+    given_feminine = {(r["Language_ID"], pages.key(r["Headword"])) for r in pages.read(path)
+                      if (r.get("Feminine") or "").strip().strip("-").strip()}
     for r in pages.read(path) + texts:
         pos = r["Part_Of_Speech"].strip()
         matches = [e for e in rows["entries.csv"] if e["Language_ID"] == r["Language_ID"]
@@ -893,6 +918,16 @@ def add_parts_of_speech(rows):
             if e["Part_Of_Speech"] == "noun" and pos != "noun":
                 e["Gender"] = e["Plural"] = None
             e["Part_Of_Speech"] = pos
+            if pos != "adjective" and r.get("Headword_Basis") == "inferred":
+                e["Headword_Status"] = "inferred"               # a verb seen only conjugated: its infinitive
+            if pos == "adjective" and r.get("Headword_Basis") == "inferred" and (r.get("Feminine") or "").strip():
+                # etc/words_from_texts.csv: the documents show only the feminine (gigantesca); the masculine
+                # headword is predicted, shown with † (owner, 2026-12-21: such words are never left out)
+                e["Feminine"], e["Feminine_Status"], e["Masculine_Status"] = r["Feminine"].strip(), "attested", "inferred"
+                continue
+            if pos == "adjective" and r.get("_text") and not (r.get("Feminine") or "").strip() \
+                    and (e["Language_ID"], pages.key(e["Headword"])) in given_feminine:
+                continue
             if pos == "adjective":
                 masculine = (r.get("Masculine") or "").strip()
                 if masculine and pages.key(masculine) != pages.key(e["Headword"]):
@@ -1198,6 +1233,7 @@ def for_pages():
                      "pos": e.get("Part_Of_Speech") or "", "feminine": e.get("Feminine") or "",
                      "feminine_inferred": "yes" if e.get("Feminine_Status") == "inferred" else "",
                      "masculine_inferred": "yes" if e.get("Masculine_Status") == "inferred" else "",
+                     "headword_inferred": "yes" if e.get("Headword_Status") == "inferred" else "",
                      "principal": principal.get(e["ID"], "") if e["Part_Of_Speech"] == "verb" else "",
                      "partner": ", ".join(partner.get(e["ID"], [])),
                      "entry_note": e.get("Note") or "", "entry_note_en": e.get("Note_English") or ""})

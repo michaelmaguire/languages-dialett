@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | nominuf | nominarii | avrii nominaa |
 | *lur* | i nominan | i nominaran | i avran nominaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | nominava | u nominaa | eva nominaa |
-| *ti* | ta nominavat | te nominaa | ta evat nominaa |
-| *le / lü* | la/al nominava | l’a nominaa | l’eva nominaa |
-| *nüm* | nominavum | em nominaa | evum nominaa |
-| *vialtri* | nominavuf | ii nominaa | evuf nominaa |
-| *lur* | i nominavan | i an nominaa | i evan nominaa |
+| *mi* | nominava | u nominaa † | eva nominaa |
+| *ti* | ta nominavat | te nominaa † | ta evat nominaa |
+| *le / lü* | la/al nominava | l’a nominaa † | l’eva nominaa |
+| *nüm* | nominavum | em nominaa † | evum nominaa |
+| *vialtri* | nominavuf | ii nominaa † | evuf nominaa |
+| *lur* | i nominavan | i a numinaa | i evan nominaa |
 
 ## Condizionale
 

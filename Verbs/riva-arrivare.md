@@ -17,22 +17,22 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | rivi † | rivarò | sarò rivaa |
-| *ti* | ta rivat † | ta rivaret | ta saret rivaa |
-| *le / lü* | la/al riva | la/al rivarà | la/al sarà rivaa |
+| *mi* | rivi † | rivarò † | sarò rivaa |
+| *ti* | ta rivat † | ta rivaret † | ta saret rivaa |
+| *le / lü* | la/al riva / ariva | la/al rivarà † | la/al sarà rivaa |
 | *nüm* | rivum † | rivarem | sarem rivaa |
-| *vialtri* | rivuf † | rivarii | sarii rivaa |
-| *lur* | i rivan † | i rivaran | i saran rivaa |
+| *vialtri* | rivuf † | rivarii † | sarii rivaa |
+| *lur* | i rivan † | i rivaran † | i saran rivaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | rivava | sum rivaa | seva rivaa |
-| *ti* | ta rivavat | ta se/set rivaa | ta sevat rivaa |
+| *mi* | rivava | sum rivaa † | seva rivaa |
+| *ti* | ta rivavat | ta se/set rivaa † | ta sevat rivaa |
 | *le / lü* | la/al rivava | l’è rivaa | l’eva rivaa |
 | *nüm* | rivavum | sem rivaa | sevum rivaa |
-| *vialtri* | rivavuf | sii rivaa | sevuf rivaa |
+| *vialtri* | rivavuf | sii rivaa † | sevuf rivaa |
 | *lur* | i rivavan | i è rivaa | i evan rivaa |
 
 ## Condizionale
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | rivem | rivem mia |
 | *vialtri* | rivii | rivii mia |
 
-**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2023-04-04-1529-Cors da dialet da Rögn 12a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx)
+**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2023-04-04-1529-Cors da dialet da Rögn 12a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2012a%20leziun.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

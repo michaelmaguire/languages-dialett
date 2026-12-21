@@ -518,10 +518,13 @@ def to_verb(en):
 
 def dialect_shown(p):
     """The dialect form as printed: an adjective with its feminine (bagnaa/bagnada), † after a form that is
-    predicted rather than found in a document (bass/bassa †; sec †/seca when the source has only seca)."""
+    predicted rather than found in a document (bass/bassa †; sec †/seca when the source has only seca;
+    sctradina † for a noun found only in the plural, an infinitive † for a verb found only conjugated)."""
     if p.get("pos") == "adjective" and p.get("feminine"):
         masc = p["dialect"] + (INFERRED if p.get("masculine_inferred") else "")
         return feminine.with_feminine(masc, p["feminine"] + (INFERRED if p.get("feminine_inferred") else ""))
+    if p.get("headword_inferred"):
+        return p["dialect"] + INFERRED      # sctradina †, pl. sctradin; surid † (v.): only a plural or a conjugated form is found
     return p["dialect"]
 
 
@@ -570,7 +573,7 @@ def cross_references(words):
             if (key(label), key(p["italian"])) not in seen:      # every sense, each once (trüsà, trüsà o rügà)
                 seen.add((key(label), key(p["italian"])))
                 out.append(dict(p, dialect=label, note="", check="",
-                                gender="", plural="", pos="", feminine="", feminine_inferred="", masculine_inferred="", partner="",
+                                gender="", plural="", pos="", feminine="", feminine_inferred="", masculine_inferred="", headword_inferred="", partner="",
                                 principal="", entry_note="", entry_note_en=""))
     return out
 
@@ -740,14 +743,20 @@ def assemble():
     tables = verb_tables(reassign_verb_forms(read(DATA / "extracted_verb_forms.csv")))
 
     seen, uniq = set(), []
-    # the canonical (Rögn) pair wins over the same pair from another region's document read earlier
+    words_seen = set()     # the pairs that are dictionary words, not expressions
+
+    def add_pairs(ps):
+        for p in ps:
+            k = (key(p["italian"]), key(p["dialect"]))
+            if k not in seen:
+                seen.add(k)
+                if p["kind"] != "expression":
+                    words_seen.add(k)
+                p["english"] = p.get("english") or eng.get(key(p["italian"])) or eng.get(bare(p["italian"]), "")
+                uniq.append(p)
+    # the canonical (Rögn) pair wins over the same pair from another region's document
     # (elegant = elegante is in Gaggini's Basso Ceresio list and in the teacher's adjective sheet)
-    for p in sorted(pairs, key=lambda p: p["canonical"] != "yes"):
-        k = (key(p["italian"]), key(p["dialect"]))
-        if k not in seen:
-            seen.add(k)
-            p["english"] = p.get("english") or eng.get(key(p["italian"])) or eng.get(bare(p["italian"]), "")
-            uniq.append(p)
+    add_pairs(p for p in pairs if p["canonical"] == "yes")
     # words the lessons list in dialect only (colours, numbers, the house, the calendar): the Italian
     # and English were supplied afterwards, so the Italian is shown with a dagger
     for r in read(ETC / "dialect_lists_italian_supplied.csv"):
@@ -759,13 +768,18 @@ def assemble():
                          "check": "", "note": "", "supplied": True, "confirmed": bool((r.get("confirmed") or "").strip())})
     # words found in the course's translated sentences (etc/words_from_texts.csv, aligned by Claude with
     # the teacher's Italian, each citing a line where it occurs): tardi, quand, indua ...
+    # They are Rögn words, so they too win over another region's pair (bagnaa, in Gaggini's list), and a word
+    # that is also an expression (ranza, in lesson 13a's list of phrases) is a dictionary word as well:
+    # until 2026-12-21 both were silently lost
     for r in read(ETC / "words_from_texts.csv"):
         k = (key(r["Italian"]), key(r["Form"]))
-        if k not in seen:
+        if k not in words_seen:
             seen.add(k)
+            words_seen.add(k)
             uniq.append({"italian": r["Italian"], "dialect": r["Form"], "english": r["English"], "kind": "word",
                          "variety": "Rögn (Arogno)", "canonical": "yes", "source": r["Source"], "line": r["Line"],
                          "check": "", "note": "", "proper": r["Part_Of_Speech"] == "proper noun"})
+    add_pairs(p for p in pairs if p["canonical"] != "yes")
     # my own hand-made entries from the spreadsheet are dictionary words like any other
     for r in rosetta:
         k = (key(r["italian"]), key(r["mine"]))
@@ -880,7 +894,7 @@ def render(uniq, tables, eng, topics=None):
                          region(p), p["note"], p["check"], p["source"], p["line"], *(p[k] for k in extra)]
                         for p in rows)
     master("dictionary.csv", words, ("gender", "plural", "pos", "feminine", "feminine_inferred", "masculine_inferred",
-                                     "principal", "partner"))
+                                     "headword_inferred", "principal", "partner"))
     master("expressions.csv", exprs, ("genre", "topic", "text", "author"))
 
     # ---- Dictionary

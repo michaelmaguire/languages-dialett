@@ -16,7 +16,7 @@
 
 |  | [*ciapà*](../Verbs/ciapa-prendere.md) | [*bef*](../Verbs/bef-bere.md) | [*dörmi*](../Verbs/dormi-dormire.md) | [*vegnì*](../Verbs/vegni-venire.md) |
 |---|---|---|---|---|
-|  | ciapaa | bevüü | dormii | vegnüü |
+|  | ciapaa | bevüü | dörmii | vegnüü |
 
 | Italiano | English |
 |---|---|
@@ -92,7 +92,7 @@
 |---|---|---|---|
 | *mi* | cantava | beveva | dormiva |
 | *ti* | ta cantavat | ta bevevat | ta dormivat |
-| *le / lü* | la/al cantava | la/al beveva | la/al dormiva |
+| *le / lü* | la/al cantava | la/al beveva | la/al dormiva / la/al durmiva |
 | *nüm* | cantavum | bevevum | dormivum |
 | *vialtri* | cantavuf | bevevuf | dormivuf |
 | *lur* | i cantava | i bevevan | i dormiva |

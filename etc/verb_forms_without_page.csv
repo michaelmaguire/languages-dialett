@@ -1,2 +1,296 @@
 Language_ID,Headword,Tense,Person,Form,Source,Line,Reason,Date
 rogn,pusà,presente,1s,possi,2026-09-24-0946-100 frasi di persone in montagna.docx,58,Claude: Mi possi ‘n atim (Io mi riposo un attimo); owner: shown without a verb page,2026-11-30
+rogn,cambià,futuro,2s,ta cambiaret,2026-12-20-2017-in giro per l'Europa.pdf,1015,Claude: Ta cambiaret mai (Non cambierai mai),2026-12-21
+rogn,scperà,presente,1s,scperi,2026-12-20-2017-in giro per l'Europa.pdf,1017,Claude: Scperi da no (Spero di no),2026-12-21
+rogn,surid,participio passato,,suridüü,2026-12-20-2017-in giro per l'Europa.pdf,136,Claude: found in the story in giro per l'Europa; the infinitive surid is predicted (†),2026-12-21
+rogn,surprend,futuro,1s,surprendarò,2026-12-20-2017-in giro per l'Europa.pdf,56,Claude: found in the story in giro per l'Europa; the infinitive surprend is predicted (†),2026-12-21
+rogn,immaginà,imperfetto,1s,immaginava,2026-12-20-2017-in giro per l'Europa.pdf,142,Claude: found in the story in giro per l'Europa; the infinitive immaginà is predicted (†),2026-12-21
+rogn,reagì,presente,2s,ta reagissat,2026-12-20-2017-in giro per l'Europa.pdf,148,Claude: found in the story in giro per l'Europa; the infinitive reagì is predicted (†),2026-12-21
+rogn,riscià,presente,2s,ta risciat,2026-12-20-2017-in giro per l'Europa.pdf,148,Claude: found in the story in giro per l'Europa; the infinitive riscià is predicted (†),2026-12-21
+rogn,suscpirà,participio passato,,suscpiraa,2026-12-20-2017-in giro per l'Europa.pdf,241,Claude: found in the story in giro per l'Europa; the infinitive suscpirà is predicted (†),2026-12-21
+rogn,traversà,imperfetto,3s,la/al traversava,2026-12-20-2017-in giro per l'Europa.pdf,384,Claude: found in the story in giro per l'Europa; the infinitive traversà is predicted (†),2026-12-21
+rogn,ricumincià,imperativo negativo,2s,ricumincia mia,2026-12-20-2017-in giro per l'Europa.pdf,399,Claude: found in the story in giro per l'Europa; the infinitive ricumincià is predicted (†),2026-12-21
+rogn,esagerà,imperativo negativo,2s,esagera mia,2026-12-20-2017-in giro per l'Europa.pdf,556,Claude: found in the story in giro per l'Europa; the infinitive esagerà is predicted (†),2026-12-21
+rogn,sità,presente,3s,la/al sita,2026-12-20-2017-in giro per l'Europa.pdf,699,Claude: found in the story in giro per l'Europa; the infinitive sità is predicted (†),2026-12-21
+rogn,cuntinuà,imperfetto,3s,la/al cuntinuava,2026-12-20-2017-in giro per l'Europa.pdf,516,Claude: found in the story in giro per l'Europa; the infinitive cuntinuà is predicted (†),2026-12-21
+rogn,scurlà,participio passato,,scurlaa,2026-12-20-2017-in giro per l'Europa.pdf,801,Claude: found in the story in giro per l'Europa; the infinitive scurlà is predicted (†),2026-12-21
+rogn,romp,participio passato,,rott,2026-12-20-2017-in giro per l'Europa.pdf,833,Claude: found in the story in giro per l'Europa; the infinitive romp is predicted (†),2026-12-21
+rogn,visità,participio passato,,visitaa,2026-12-20-2017-in giro per l'Europa.pdf,901,Claude: found in the story in giro per l'Europa; the infinitive visità is predicted (†),2026-12-21
+rogn,permett,participio passato,,permetüü,2026-12-20-2017-in giro per l'Europa.pdf,911,Claude: found in the story in giro per l'Europa; the infinitive permett is predicted (†),2026-12-21
+rogn,pregà,presente,1s,preghi,2026-12-20-2017-in giro per l'Europa.pdf,1044,Claude: found in the story in giro per l'Europa; the infinitive pregà is predicted (†),2026-12-21
+rogn,cumparì,participio passato,,cumparii,2026-12-20-2017-in giro per l'Europa.pdf,1057,Claude: found in the story in giro per l'Europa; the infinitive cumparì is predicted (†),2026-12-21
+rogn,scherzà,participio passato,,scherzaa,2026-12-20-2017-in giro per l'Europa.pdf,16,Claude: found in the story in giro per l'Europa; the infinitive scherzà is predicted (†),2026-12-21
+rogn,sctampà,participio passato,,sctampaa,2026-12-20-2017-in giro per l'Europa.pdf,44,Claude: found in the story in giro per l'Europa; the infinitive sctampà is predicted (†),2026-12-21
+rogn,cumpagnà,imperfetto,3s,la/al cumpagnava,2026-12-20-2017-in giro per l'Europa.pdf,136,Claude: found in the story in giro per l'Europa; the infinitive cumpagnà is predicted (†),2026-12-21
+rogn,cumentà,participio passato,,cumentaa,2026-12-20-2017-in giro per l'Europa.pdf,482,Claude: found in the story in giro per l'Europa; the infinitive cumentà is predicted (†),2026-12-21
+rogn,illüminà,imperfetto,3s,la/al illüminava,2026-12-20-2017-in giro per l'Europa.pdf,488,Claude: found in the story in giro per l'Europa; the infinitive illüminà is predicted (†),2026-12-21
+rogn,duminà,imperfetto,3s,la/al duminava,2026-12-20-2017-in giro per l'Europa.pdf,821,Claude: found in the story in giro per l'Europa; the infinitive duminà is predicted (†),2026-12-21
+rogn,esclamà,participio passato,,esclamaa,2026-12-20-2017-in giro per l'Europa.pdf,415,Claude: found in the story in giro per l'Europa; the infinitive esclamà is predicted (†),2026-12-21
+rogn,atirà,participio passato,,atiraa,2026-12-20-2017-in giro per l'Europa.pdf,770,Claude: found in the story in giro per l'Europa; the infinitive atirà is predicted (†),2026-12-21
+rogn,trascfurmà,participio passato,,trascfurmaa,2026-12-20-2017-in giro per l'Europa.pdf,774,Claude: found in the story in giro per l'Europa; the infinitive trascfurmà is predicted (†),2026-12-21
+rogn,scgranà,participio passato,,scgranaa,2026-12-20-2017-in giro per l'Europa.pdf,472,Claude: found in the story in giro per l'Europa; the infinitive scgranà is predicted (†),2026-12-21
+rogn,scbasà,participio passato,,scbasaa,2026-12-20-2017-in giro per l'Europa.pdf,856,Claude: found in the story in giro per l'Europa; the infinitive scbasà is predicted (†),2026-12-21
+rogn,scbircià,participio passato,,scbirciaa,2026-12-20-2017-in giro per l'Europa.pdf,950,Claude: found in the story in giro per l'Europa; the infinitive scbircià is predicted (†),2026-12-21
+rogn,scpalancà,participio passato,,scpalancaa,2026-12-20-2017-in giro per l'Europa.pdf,1038,Claude: found in the story in giro per l'Europa; the infinitive scpalancà is predicted (†),2026-12-21
+rogn,futugrafà,participio passato,,futugrafaa,2026-12-20-2017-in giro per l'Europa.pdf,888,Claude: found in the story in giro per l'Europa; the infinitive futugrafà is predicted (†),2026-12-21
+rogn,cuntrulà,participio passato,,cuntrulaa,2026-12-20-2017-in giro per l'Europa.pdf,960,Claude: found in the story in giro per l'Europa; the infinitive cuntrulà is predicted (†),2026-12-21
+rogn,sctend,imperfetto,3s,la/al sa sctendeva,2026-12-20-2017-in giro per l'Europa.pdf,380,Claude: found in the story in giro per l'Europa; the infinitive sctend is predicted (†),2026-12-21
+rogn,inalzà,imperfetto,3s,la/al sa inalzava,2026-12-20-2017-in giro per l'Europa.pdf,307,Claude: found in the story in giro per l'Europa; the infinitive inalzà is predicted (†),2026-12-21
+rogn,scpecià,imperfetto,3s,la/al sa scpeciava,2026-12-20-2017-in giro per l'Europa.pdf,440,Claude: found in the story in giro per l'Europa; the infinitive scpecià is predicted (†),2026-12-21
+rogn,cuntribüì,imperfetto,3p,i cuntribüiva,2026-12-20-2017-in giro per l'Europa.pdf,564,Claude: found in the story in giro per l'Europa; the infinitive cuntribüì is predicted (†),2026-12-21
+rogn,visinà,participio passato,,visinaa,2026-12-20-2017-in giro per l'Europa.pdf,793,Claude: found in the story in giro per l'Europa; the infinitive visinà is predicted (†),2026-12-21
+rogn,pizzà,participio passato,,pizzaa,2026-12-20-2017-in giro per l'Europa.pdf,1053,Claude: found in the story in giro per l'Europa; the infinitive pizzà is predicted (†),2026-12-21
+rogn,ripurtà,imperfetto,3s,la/al ripurtava,2026-12-20-2017-in giro per l'Europa.pdf,1061,Claude: found in the story in giro per l'Europa; the infinitive ripurtà is predicted (†),2026-12-21
+rogn,sotovalütà,presente,2s,ta ma sotovalütat,2026-12-20-2017-in giro per l'Europa.pdf,455,Claude: found in the story in giro per l'Europa; the infinitive sotovalütà is predicted (†),2026-12-21
+rogn,sbaià,participio passato,,sbaiada,2026-12-20-2017-in giro per l'Europa.pdf,174,Claude: found in the story in giro per l'Europa; the infinitive sbaià is predicted (†),2026-12-21
+rogn,sciupà,passato prossimo,3p,i è sciupaa,2026-10-27-1006-La spesa che non ti aspetti.docx,222,Claude: found in a course document; the infinitive sciupà is predicted (†),2026-12-21
+rogn,basà,participio passato,,basaa,2026-10-27-1006-La spesa che non ti aspetti.docx,232,Claude: found in a course document; the infinitive basà is predicted (†),2026-12-21
+rogn,burdegà,participio passato,,burdegaa,2026-06-07-1609-I düü magnan.docx,81,Claude: found in a course document; the infinitive burdegà is predicted (†),2026-12-21
+rogn,carezà,imperativo,2s,caréza,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,64,Claude: found in a course document; the infinitive carezà is predicted (†),2026-12-21
+rogn,costà,presente,3s,la/al costa,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,326,Claude: found in a course document; the infinitive costà is predicted (†),2026-12-21
+rogn,cumbinà,presente,3s,la/al cumbina,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,30,Claude: found in a course document; the infinitive cumbinà is predicted (†),2026-12-21
+rogn,cumprà,participio passato,,cumpraa,2024-10-10-1054-varie situazioni.docx,53,Claude: found in a course document; the infinitive cumprà is predicted (†),2026-12-21
+rogn,dichiarà,presente,3s,la/al dichiara,2025-10-21-1500-articolo CdT.docx,23,Claude: found in a course document; the infinitive dichiarà is predicted (†),2026-12-21
+rogn,discmentigà,participio passato,,discmentigaa,2026-10-27-1006-La spesa che non ti aspetti.docx,118,Claude: found in a course document; the infinitive discmentigà is predicted (†),2026-12-21
+rogn,discmentigà,presente,1p,discmentigum,2024-08-20-1910-frasi fai 1 - Copia.docx,49,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,fregà,participio passato,,fregaa,2025-02-28-1445-brevi frasi.pdf,98,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,generà,presente,3s,la/al genera,2025-10-21-1500-articolo CdT.docx,37,Claude: found in a course document; the infinitive generà is predicted (†),2026-12-21
+rogn,dürà,futuro,3s,la/al dürarà,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,21,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,imparà,participio passato,,imparaa,2025-04-12-1249-NUVANT'ANN.pdf,33,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,inganà,participio passato,,inganaa,2025-02-28-1445-brevi frasi.pdf,99,Claude: found in a course document; the infinitive inganà is predicted (†),2026-12-21
+rogn,inviass,passato prossimo,3p,i s’è inviaa,2026-10-27-1006-La spesa che non ti aspetti.docx,23,Claude: found in a course document; the infinitive inviass is predicted (†),2026-12-21
+rogn,lamentass,presente,3p,i sa lamenta,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,185,Claude: found in a course document; the infinitive lamentass is predicted (†),2026-12-21
+rogn,levà,presente,1s,levi,2024-08-20-1910-frasi fai 1 - Copia.docx,141,Claude: found in a course document; the infinitive levà is predicted (†),2026-12-21
+rogn,permett,presente,3s,la/al permet,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,69,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,piööf,presente,3s,la/al piööv,2024-05-29-1014-frasi fatte.docx,153,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,preparà,presente,1s,prepari,2024-10-10-1054-varie situazioni.docx,96,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,prevedé,participio passato,,previsct,2026-10-27-1006-La spesa che non ti aspetti.docx,202,Claude: found in a course document; the infinitive prevedé is predicted (†),2026-12-21
+rogn,prumett,participio passato,,prumetüü,2026-10-27-1006-La spesa che non ti aspetti.docx,312,Claude: found in a course document; the infinitive prumett is predicted (†),2026-12-21
+rogn,riassüm,imperativo,2s,riassüm,2024-08-20-1910-frasi fai 1 - Copia.docx,14,Claude: found in a course document; the infinitive riassüm is predicted (†),2026-12-21
+rogn,rimandà,imperfetto,3s,la/al rimandava,2026-01-13-1438-Canto 1 della Divina Commedia.docx,70,Claude: found in a course document; the infinitive rimandà is predicted (†),2026-12-21
+rogn,ripet,participio passato,,ripetüü,2026-06-07-1609-I düü magnan.docx,36,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,sbaià,presente,1s,sbai,2024-01-29-2020-Il Condizionale Presente.docx,48,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scbradagià,presente,3s,la/al scbradagia,2023-04-04-1529-Cors da dialet da Rögn 11a leziun.docx,57,Claude: found in a course document; the infinitive scbradagià is predicted (†),2026-12-21
+rogn,scenà,participio passato,,scenàa,2024-02-21-0902-Il Condizionale Passato.docx,36,Claude: found in a course document; the infinitive scenà is predicted (†),2026-12-21
+rogn,scmurzà,imperativo,2s,scmorza,2025-05-07-0930-imperativo.pdf,179,Claude: found in a course document; the infinitive scmurzà is predicted (†),2026-12-21
+rogn,scporcà,presente,3s,la/al scporca,2026-06-07-1609-I düü magnan.docx,90,Claude: found in a course document; the infinitive scporcà is predicted (†),2026-12-21
+rogn,sctracass,presente,1s,ma sa sctrachi,2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare.docx,99,Claude: found in a course document; the infinitive sctracass is predicted (†),2026-12-21
+rogn,scvisinass,passato prossimo,3s,la/al s’è scvisinaa,2026-10-27-1006-La spesa che non ti aspetti.docx,180,Claude: found in a course document; the infinitive scvisinass is predicted (†),2026-12-21
+rogn,servì,participio passato,,servii,2024-09-24-1032-al congiüntif 2.docx,39,Claude: found in a course document; the infinitive servì is predicted (†),2026-12-21
+rogn,tremà,congiuntivo imperfetto,3s,la/al tremass,2026-01-13-1438-Canto 1 della Divina Commedia.docx,55,Claude: found in a course document; the infinitive tremà is predicted (†),2026-12-21
+rogn,valé,presente,3s,la/al var,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,70,Claude: found in a course document; the infinitive valé is predicted (†),2026-12-21
+rogn,adurà,participio passato,,aduraa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,226,Claude: found in a course document; the infinitive adurà is predicted (†),2026-12-21
+rogn,afezionass,presente,3s,la/al sa afeziona,2024-05-29-1014-frasi fatte.docx,159,Claude: found in a course document; the infinitive afezionass is predicted (†),2026-12-21
+rogn,amà,participio passato,,amaa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,434,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,apprezzà,presente,2s,ta apprezzat,2024-11-18-1837-domande di vario tipo.docx,113,Claude: found in a course document; the infinitive apprezzà is predicted (†),2026-12-21
+rogn,assisct,congiuntivo presente,3s,la/al assiscta,2024-09-24-1032-al congiüntif 2.docx,11,Claude: found in a course document; the infinitive assisct is predicted (†),2026-12-21
+rogn,avisinass,passato prossimo,3s,la/al s’è avisinaa,2026-10-27-1006-La spesa che non ti aspetti.docx,156,Claude: found in a course document; the infinitive avisinass is predicted (†),2026-12-21
+rogn,avisinass,condizionale presente,1p,sa avisinaressum,2024-08-20-1910-frasi fai 1 - Copia.docx,113,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,bagnà,imperativo,2s,bagna,2025-05-07-0930-imperativo.pdf,248,Claude: found in a course document; the infinitive bagnà is predicted (†),2026-12-21
+rogn,bastunà,participio passato,,bastunaa,2025-06-05-0915-espressioni in italiano 2.6.2025.pdf,206,Claude: found in a course document; the infinitive bastunà is predicted (†),2026-12-21
+rogn,batt,participio passato,,batüü,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,323,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,bajà,presente,3s,la/al béia,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,328,Claude: found in a course document; the infinitive bajà is predicted (†),2026-12-21
+rogn,besctemà,presente,3p,i besctema,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,341,Claude: found in a course document; the infinitive besctemà is predicted (†),2026-12-21
+rogn,brilà,imperfetto,3p,i brilavan,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,10,Claude: found in a course document; the infinitive brilà is predicted (†),2026-12-21
+rogn,cambià,condizionale presente,1s,la cambiaresi,2026-10-27-1006-La spesa che non ti aspetti.docx,102,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,cambià,condizionale presente,1s,cambiaréss,2025-04-12-1249-Frasi di ultranovantenni di Arogno.pdf,44,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,alzà,participio passato,,alzaa,2026-06-07-1609-I düü magnan.docx,14,Claude: found in a course document; the infinitive alzà is predicted (†),2026-12-21
+rogn,brüsà,presente,3s,la/al brüsa,2026-09-24-0946-100 frasi di persone in montagna.docx,66,Claude: found in a course document; the infinitive brüsà is predicted (†),2026-12-21
+rogn,s’ciupà,presente,3s,la/al s’ciöpa,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,270,Claude: found in a course document; the infinitive s’ciupà is predicted (†),2026-12-21
+rogn,circundà,participio passato,,circundada,2026-10-27-1006-La spesa che non ti aspetti.docx,204,Claude: found in a course document; the infinitive circundà is predicted (†),2026-12-21
+rogn,comudass,congiuntivo presente,3p,che i sa comuda,2024-09-24-1032-al congiüntif 2.docx,63,Claude: found in a course document; the infinitive comudass is predicted (†),2026-12-21
+rogn,considerass,presente,2s,ta sa considerat,2024-11-18-1837-domande di vario tipo.docx,123,Claude: found in a course document; the infinitive considerass is predicted (†),2026-12-21
+rogn,convinc,participio passato,,convinciüü,2026-06-07-1609-I düü magnan.docx,53,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,costà,presente,3s,la/al coscta,2026-10-27-1006-La spesa che non ti aspetti.docx,50,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,costà,presente,3p,i cosctan,2024-08-20-1910-frasi fai 1 - Copia.docx,129,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,costà,presente,3p,i costan,2024-08-20-1910-frasi fai 1 - Copia.docx,35,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,creà,participio passato,,creaa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,97,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,culurà,participio passato,,culuraa,2026-10-27-1006-La spesa che non ti aspetti.docx,48,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,culurà,gerundio,,culurando,2026-10-27-1006-La spesa che non ti aspetti.docx,156,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,cumbinà,participio passato,,cumbinaa,2026-06-07-1609-I düü magnan.docx,78,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,cumportass,condizionale presente,3s,al sa cumportaressa,2024-01-29-2020-Il Condizionale Presente.docx,117,Claude: found in a course document; the infinitive cumportass is predicted (†),2026-12-21
+rogn,cumprumett,presente,3p,i cumprumet,2025-10-21-1500-articolo CdT.docx,38,Claude: found in a course document; the infinitive cumprumett is predicted (†),2026-12-21
+rogn,cunfermà,presente,3s,la/al cunferma,2024-05-29-1014-frasi fatte.docx,12,Claude: found in a course document; the infinitive cunfermà is predicted (†),2026-12-21
+rogn,cunfessass,presente,3s,la sa cunfessa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,268,Claude: found in a course document; the infinitive cunfessass is predicted (†),2026-12-21
+rogn,cunsiglià,presente,2s,ta ma cunsigliat,2025-02-28-1445-brevi frasi.pdf,68,Claude: found in a course document; the infinitive cunsiglià is predicted (†),2026-12-21
+rogn,cüntà,passato prossimo,3s,l’a cüntaa,2026-06-07-1609-I düü magnan.docx,24,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,cuntrulà,presente,3s,la/al cuntrôla,2024-08-20-1910-frasi fai 1 - Copia.docx,181,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,cuntrulà,imperativo,2p,cuntrulee,2025-05-07-0930-imperativo.pdf,224,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,decretà,passato prossimo,3s,la/al decretaa,2026-10-27-1006-La spesa che non ti aspetti.docx,50,Claude: found in a course document; the infinitive decretà is predicted (†),2026-12-21
+rogn,definì,presente,3s,definis,2024-11-18-1837-domande di vario tipo.docx,119,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,descriv,condizionale presente,2s,ta descrivaressat,2024-11-18-1837-domande di vario tipo.docx,52,Claude: found in a course document; the infinitive descriv is predicted (†),2026-12-21
+rogn,dimosctrà,futuro,3s,la/al dimosctrarà,2025-10-21-1500-articolo CdT.docx,28,Claude: found in a course document; the infinitive dimosctrà is predicted (†),2026-12-21
+rogn,discnà,presente,1s,a discni,2024-10-10-1054-varie situazioni.docx,98,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,discüt,futuro,1p,discütarem,2025-10-21-1500-articolo CdT.docx,56,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,discüt,participio passato,,discütüü,2025-10-21-1500-articolo CdT.docx,50,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,disgélà,presente,3s,la/al disgéla,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,15,Claude: found in a course document; the infinitive disgélà is predicted (†),2026-12-21
+rogn,divertì,imperfetto,3s,sa sa divertiva,2024-05-29-1014-frasi fatte.docx,94,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,dürà,futuro,1s,durarò,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,98,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,fissà,imperfetto,3s,la/al fissava,2026-10-27-1006-La spesa che non ti aspetti.docx,24,Claude: found in a course document; the infinitive fissà is predicted (†),2026-12-21
+rogn,fiucà,participio passato,,fiucaa,2025-04-12-1249-NUVANT'ANN.pdf,18,Claude: found in a course document; the infinitive fiucà is predicted (†),2026-12-21
+rogn,fregà,presente,1s,ma san’ freghi,2025-02-28-1445-brevi frasi.pdf,23,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,frequentà,participio passato,,frequentaa,2025-04-06-1703-dialoghi a Lugano.pdf,226,Claude: found in a course document; the infinitive frequentà is predicted (†),2026-12-21
+rogn,frequentà,presente,3p,i frequentan,2025-04-06-1703-dialoghi a Lugano.pdf,3,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,frequentà,presente,2s,ta frequentat,2025-04-06-1703-dialoghi a Lugano.pdf,70,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,garantì,participio passato,,garantida,2025-10-21-1500-articolo CdT.docx,28,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,gurà,presente,3s,goora,2026-09-24-0946-100 frasi di persone in montagna.docx,36,Claude: found in a course document; the infinitive gurà is predicted (†),2026-12-21
+rogn,ignurà,participio passato,,ignurada,2025-10-21-1500-articolo CdT.docx,94,Claude: found in a course document; the infinitive ignurà is predicted (†),2026-12-21
+rogn,illüminà,participio passato,,illüminaa,2026-10-27-1006-La spesa che non ti aspetti.docx,170,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,immaginà,imperativo,2s,imagina,2025-02-28-1445-brevi frasi.pdf,99,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,imbruià,participio passato,,imbruiaa,2025-02-28-1445-brevi frasi.pdf,99,Claude: found in a course document; the infinitive imbruià is predicted (†),2026-12-21
+rogn,impazzì,presente,3p,i impazzisan,2024-08-20-1910-frasi fai 1 - Copia.docx,115,Claude: found in a course document; the infinitive impazzì is predicted (†),2026-12-21
+rogn,impegnass,presente,3s,al sa impegna,2024-10-10-1054-varie situazioni.docx,77,Claude: found in a course document; the infinitive impegnass is predicted (†),2026-12-21
+rogn,incuntrà,participio passato,,incuntráa,2025-04-12-1249-Frasi di ultranovantenni di Arogno.pdf,38,Claude: found in a course document; the infinitive incuntrà is predicted (†),2026-12-21
+rogn,incuntrà,presente,3p,i sa incuntran,2025-04-06-1703-dialoghi a Lugano.pdf,3,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,incuntrà,presente,2s,ta incuntrat,2025-02-28-1445-brevi frasi.pdf,88,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,infilass,passato prossimo,3p,i s’è infilaa,2026-06-07-1609-I düü magnan.docx,83,Claude: found in a course document; the infinitive infilass is predicted (†),2026-12-21
+rogn,infilass,passato prossimo,3p,i s’è infiraa,2026-06-07-1609-I düü magnan.docx,41,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,infögnass,presente,3s,sa infögna,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,267,Claude: found in a course document; the infinitive infögnass is predicted (†),2026-12-21
+rogn,ingosass,presente,3s,sa ingòsa,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,270,Claude: found in a course document; the infinitive ingosass is predicted (†),2026-12-21
+rogn,innamurass,passato prossimo,3s,al s’è innamuraa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,500,Claude: found in a course document; the infinitive innamurass is predicted (†),2026-12-21
+rogn,insegnà,presente,1s,insegni,2025-04-06-1703-dialoghi a Lugano.pdf,184,Claude: found in a course document; the infinitive insegnà is predicted (†),2026-12-21
+rogn,interesà,presente,3s,ga interesa,2024-08-20-1910-frasi fai 1 - Copia.docx,73,Claude: found in a course document; the infinitive interesà is predicted (†),2026-12-21
+rogn,inventà,presente,3s,inventa,2026-10-27-1006-La spesa che non ti aspetti.docx,16,Claude: found in a course document; the infinitive inventà is predicted (†),2026-12-21
+rogn,inviass,imperfetto,3p,i sa inviava,2026-10-27-1006-La spesa che non ti aspetti.docx,314,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,invidà,participio passato,,invidaa,2024-10-10-1054-varie situazioni.docx,49,Claude: found in a course document; the infinitive invidà is predicted (†),2026-12-21
+rogn,invidà,presente,1p,invidum,2025-02-28-1445-brevi frasi.pdf,31,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,irrigidiss,passato prossimo,3s,al s’è irrigidii,2026-10-27-1006-La spesa che non ti aspetti.docx,174,Claude: found in a course document; the infinitive irrigidiss is predicted (†),2026-12-21
+rogn,iütà,presente,3s,la/al iüta,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,46,Claude: found in a course document; the infinitive iütà is predicted (†),2026-12-21
+rogn,iütà,presente,3p,i iütan,2024-08-20-1910-frasi fai 1 - Copia.docx,23,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,iütà,condizionale presente,2s,ta iütaresat,2025-02-28-1445-brevi frasi.pdf,38,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,iütà,presente,1s,iüti,2024-09-24-1032-al congiüntif 2.docx,74,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,lamentass,presente,1s,ma sa lamenti,2025-02-28-1445-brevi frasi.pdf,84,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,levà,presente,3p,léva,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,261,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,levà,presente,2s,ta levat,2024-08-20-1910-frasi fai 1 - Copia.docx,101,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,liberà,participio passato,,liberaa,2026-06-07-1609-I düü magnan.docx,96,Claude: found in a course document; the infinitive liberà is predicted (†),2026-12-21
+rogn,lüsì,imperfetto,3p,i lüsivan,2026-10-27-1006-La spesa che non ti aspetti.docx,75,Claude: found in a course document; the infinitive lüsì is predicted (†),2026-12-21
+rogn,meritass,presente,3s,la/al ta merita,2024-05-29-1014-frasi fatte.docx,9,Claude: found in a course document; the infinitive meritass is predicted (†),2026-12-21
+rogn,migliurà,participio passato,,migliuraa,2024-10-10-1054-varie situazioni.docx,45,Claude: found in a course document; the infinitive migliurà is predicted (†),2026-12-21
+rogn,miscià,passato prossimo,3p,i è misciaa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,170,Claude: found in a course document; the infinitive miscià is predicted (†),2026-12-21
+rogn,mögnà,presente,3s,la/al mögna,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,328,Claude: found in a course document; the infinitive mögnà is predicted (†),2026-12-21
+rogn,impienì,imperfetto,3s,’mpieniva,2026-10-27-1006-La spesa che non ti aspetti.docx,141,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,mügià,imperfetto,3s,al mügiava,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,321,Claude: found in a course document; the infinitive mügià is predicted (†),2026-12-21
+rogn,mulesctà,presente,3p,i a mulescta,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,332,Claude: found in a course document; the infinitive mulesctà is predicted (†),2026-12-21
+rogn,muntà,presente,1s,munti,2024-10-10-1054-varie situazioni.docx,103,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,murmurà,passato prossimo,3s,la murmuraa,2026-10-27-1006-La spesa che non ti aspetti.docx,244,Claude: found in a course document; the infinitive murmurà is predicted (†),2026-12-21
+rogn,netà,presente,1s,a neti,2024-10-10-1054-varie situazioni.docx,100,Claude: found in a course document; the infinitive netà is predicted (†),2026-12-21
+rogn,notà,participio passato,,notaa,2024-08-20-1910-frasi fai 1 - Copia.docx,71,Claude: found in a course document; the infinitive notà is predicted (†),2026-12-21
+rogn,partecipà,participio passato,,partecipaa,2023-11-21-0910-dall'italiano al dialetto.docx,19,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,pedalà,imperativo,2s,pedala,2024-05-29-1014-frasi fatte.docx,182,Claude: found in a course document; the infinitive pedalà is predicted (†),2026-12-21
+rogn,perdunà,presente,3s,sa perdöna,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,55,Claude: found in a course document; the infinitive perdunà is predicted (†),2026-12-21
+rogn,piantà,gerundio,,piantando,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,293,Claude: found in a course document; the infinitive piantà is predicted (†),2026-12-21
+rogn,murì,presente,3p,i möör,2024-08-20-1910-frasi fai 1 - Copia.docx,84,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,piööf,congiuntivo presente,3s,la/al piöva,2026-09-24-0946-100 frasi di persone in montagna.docx,65,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,piööf,futuro,3s,la/al piövarà,2025-05-07-0930-imperativo.pdf,175,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,pitürà,participio passato,,pitüraa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,398,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,pizigà,presente,3s,la/al pizziga,2026-09-24-0946-100 frasi di persone in montagna.docx,67,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,precisà,passato prossimo,3s,la precisaa,2026-06-07-1609-I düü magnan.docx,6,Claude: found in a course document; the infinitive precisà is predicted (†),2026-12-21
+rogn,pregà,passato prossimo,3s,la pregaa,2026-06-07-1609-I düü magnan.docx,97,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,pregà,condizionale presente,1p,al pregaressum,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,404,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,pregà,presente,2s,ta pregat,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,360,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,prenutass,passato prossimo,3p,i s’è prenutaa,2026-06-07-1609-I düü magnan.docx,62,Claude: found in a course document; the infinitive prenutass is predicted (†),2026-12-21
+rogn,preparà,participio passato,,preparaat,2026-06-07-1609-I düü magnan.docx,12,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,procürà,presente,3p,i procüra,2024-08-20-1910-frasi fai 1 - Copia.docx,57,Claude: found in a course document; the infinitive procürà is predicted (†),2026-12-21
+rogn,propunì,participio passato,,propunüü,2026-06-07-1609-I düü magnan.docx,59,Claude: found in a course document; the infinitive propunì is predicted (†),2026-12-21
+rogn,prufità,participio passato,,prufitaa,2026-06-07-1609-I düü magnan.docx,95,Claude: found in a course document; the infinitive prufità is predicted (†),2026-12-21
+rogn,prufümà,presente,3s,la prufüma,2026-10-27-1006-La spesa che non ti aspetti.docx,69,Claude: found in a course document; the infinitive prufümà is predicted (†),2026-12-21
+rogn,prufümà,imperfetto,3s,la prufümava,2026-10-27-1006-La spesa che non ti aspetti.docx,242,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,pugià,passato prossimo,3s,la pugiaa,2026-10-27-1006-La spesa che non ti aspetti.docx,208,Claude: found in a course document; the infinitive pugià is predicted (†),2026-12-21
+rogn,punda giò,passato prossimo,3p,i a pundaa giô,2026-10-27-1006-La spesa che non ti aspetti.docx,278,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,puntà,passato prossimo,3p,i a puntaa,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,367,Claude: found in a course document; the infinitive puntà is predicted (†),2026-12-21
+rogn,pusctegià,passato prossimo,3p,i a pusctegiaa,2026-10-27-1006-La spesa che non ti aspetti.docx,272,Claude: found in a course document; the infinitive pusctegià is predicted (†),2026-12-21
+rogn,quietass,presente,3s,al sa quieta,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,615,Claude: found in a course document; the infinitive quietass is predicted (†),2026-12-21
+rogn,rasonà,presente,2s,ta rasonat,2023-03-23-0951-cors da dialet da Rögn 10a leziun.docx,13,Claude: found in a course document; the infinitive rasonà is predicted (†),2026-12-21
+rogn,realizzà,passato prossimo,3s,la realizzaa,2023-11-21-0910-dall'italiano al dialetto.docx,21,Claude: found in a course document; the infinitive realizzà is predicted (†),2026-12-21
+rogn,regalà,presente,3s,ta regala,2024-05-29-1014-frasi fatte.docx,234,Claude: found in a course document; the infinitive regalà is predicted (†),2026-12-21
+rogn,regnà,presente,3s,al regna,2026-02-02-1116-Canto 1 della Divina Commedia.docx,144,Claude: found in a course document; the infinitive regnà is predicted (†),2026-12-21
+rogn,rend,presente,3s,al ma rend,2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare.docx,67,Claude: found in a course document; the infinitive rend is predicted (†),2026-12-21
+rogn,rend,presente,2s,ta rendat,2026-02-02-1116-Canto 1 della Divina Commedia.docx,155,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,rend,presente,3s,rent,2024-11-18-1837-domande di vario tipo.docx,135,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,replicà,passato prossimo,3s,la replicaa,2026-06-07-1609-I düü magnan.docx,35,Claude: found in a course document; the infinitive replicà is predicted (†),2026-12-21
+rogn,rescping,participio passato,,rescpingiüü,2025-10-21-1500-articolo CdT.docx,20,Claude: found in a course document; the infinitive rescping is predicted (†),2026-12-21
+rogn,ribadì,presente,3s,al ribadis,2025-10-21-1500-articolo CdT.docx,96,Claude: found in a course document; the infinitive ribadì is predicted (†),2026-12-21
+rogn,ribelass,passato prossimo,1s,ma sum ribelaa,2026-02-02-1116-Canto 1 della Divina Commedia.docx,145,Claude: found in a course document; the infinitive ribelass is predicted (†),2026-12-21
+rogn,ricurr,futuro,3s,la/al ricorarà,2025-10-21-1500-articolo CdT.docx,18,Claude: found in a course document; the infinitive ricurr is predicted (†),2026-12-21
+rogn,ricumincià,participio passato,,ricuminciaa,2025-10-21-1500-articolo CdT.docx,68,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,ricurr,presente,3s,la/al ricur,2025-10-21-1500-articolo CdT.docx,4,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,ricurr,participio passato,,ricurüü,2025-10-21-1500-articolo CdT.docx,46,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,riess,participio passato,,riüsii,2026-06-07-1609-I düü magnan.docx,47,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,riess,presente,1s,ga riesi,2024-08-20-1910-frasi fai 1 - Copia.docx,17,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,rilevà,presente,3s,sa rileva,2025-10-21-1500-articolo CdT.docx,63,Claude: found in a course document; the infinitive rilevà is predicted (†),2026-12-21
+rogn,rimbumbà,presente,3s,rimbumba,2026-09-24-0946-100 frasi di persone in montagna.docx,26,Claude: found in a course document; the infinitive rimbumbà is predicted (†),2026-12-21
+rogn,ringhià,imperfetto,3s,ringhiava,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,257,Claude: found in a course document; the infinitive ringhià is predicted (†),2026-12-21
+rogn,rinvegnì,passato prossimo,1s,sum rinvegnüü,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,539,Claude: found in a course document; the infinitive rinvegnì is predicted (†),2026-12-21
+rogn,risciarà,participio passato,,risciaraa,2026-06-07-1609-I düü magnan.docx,14,Claude: found in a course document; the infinitive risciarà is predicted (†),2026-12-21
+rogn,riscpetà,participio passato,,riscpetaa,2025-10-21-1500-articolo CdT.docx,26,Claude: found in a course document; the infinitive riscpetà is predicted (†),2026-12-21
+rogn,risunà,imperfetto,3p,i risunavan,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,136,Claude: found in a course document; the infinitive risunà is predicted (†),2026-12-21
+rogn,rivultà,presente,3p,i a rivolta,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,332,Claude: found in a course document; the infinitive rivultà is predicted (†),2026-12-21
+rogn,rivulgias,passato prossimo,1s,ma sum rivulgiuu,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,464,Claude: found in a course document; the infinitive rivulgias is predicted (†),2026-12-21
+rogn,rotulà,presente,1s,a rotuli,2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare.docx,64,Claude: found in a course document; the infinitive rotulà is predicted (†),2026-12-21
+rogn,sacrificà,participio passato,,sacrificaa,2023-11-21-0910-dall'italiano al dialetto.docx,36,Claude: found in a course document; the infinitive sacrificà is predicted (†),2026-12-21
+rogn,salüdà,passato prossimo,3p,i a salüdaa,2026-10-27-1006-La spesa che non ti aspetti.docx,250,Claude: found in a course document; the infinitive salüdà is predicted (†),2026-12-21
+rogn,salvà,presente,3s,sa salva,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,250,Claude: found in a course document; the infinitive salvà is predicted (†),2026-12-21
+rogn,sbaià,participio passato,,sbagliáa,2025-04-12-1249-Frasi di ultranovantenni di Arogno.pdf,42,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,sbaià,imperfetto,1s,ma sbagliava,2024-08-20-1910-frasi fai 1 - Copia.docx,117,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scambiass,passato prossimo,3p,i s’è scambiaa,2026-06-07-1609-I düü magnan.docx,12,Claude: found in a course document; the infinitive scambiass is predicted (†),2026-12-21
+rogn,sbaià,participio passato,,scbaiaa,2024-09-24-1032-al congiüntif 2.docx,78,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scgöbass,passato prossimo,3s,la s’è scgöbada,2026-10-27-1006-La spesa che non ti aspetti.docx,184,Claude: found in a course document; the infinitive scgöbass is predicted (†),2026-12-21
+rogn,scgunfià,passato prossimo,3s,l’a scgunfiaa,2026-10-27-1006-La spesa che non ti aspetti.docx,145,Claude: found in a course document; the infinitive scgunfià is predicted (†),2026-12-21
+rogn,sclungass,presente,3p,i sa sclunga,2024-05-29-1014-frasi fatte.docx,131,Claude: found in a course document; the infinitive sclungass is predicted (†),2026-12-21
+rogn,scpacà,participio passato,,scpacada,2024-05-29-1014-frasi fatte.docx,139,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scpartì,participio passato,,scpartii,2025-04-12-1249-NUVANT'ANN.pdf,3,Claude: found in a course document; the infinitive scpartì is predicted (†),2026-12-21
+rogn,scpartì,presente,1s,scpartisi,2026-10-27-1006-La spesa che non ti aspetti.docx,220,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scperà,presente,1p,scperem,2026-09-24-0946-100 frasi di persone in montagna.docx,65,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scpusà,participio passato,,scpusaa,2026-06-07-1609-I düü magnan.docx,93,Claude: found in a course document; the infinitive scpusà is predicted (†),2026-12-21
+rogn,sctiracchiass,passato prossimo,3s,la s’è sctiracchiada,2026-10-27-1006-La spesa che non ti aspetti.docx,278,Claude: found in a course document; the infinitive sctiracchiass is predicted (†),2026-12-21
+rogn,scorr,imperfetto,3s,scureva,2026-10-27-1006-La spesa che non ti aspetti.docx,266,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scvegliass,congiuntivo imperfetto,3p,i sa scvegliasan,2026-06-07-1609-I düü magnan.docx,24,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scvilüpà,participio passato,,scvilüpada,2023-11-21-0910-dall'italiano al dialetto.docx,46,Claude: found in a course document; the infinitive scvilüpà is predicted (†),2026-12-21
+rogn,scvöscdà,participio passato,,scvöscdaa,2026-06-07-1609-I düü magnan.docx,44,Claude: found in a course document; the infinitive scvöscdà is predicted (†),2026-12-21
+rogn,seguì,imperativo,2s,seguis,2025-05-07-0930-imperativo.pdf,230,Claude: found in a course document; the infinitive seguì is predicted (†),2026-12-21
+rogn,servì,presente,3s,ga servis,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,44,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,sfurnà,participio passato,,sfurnaa,2026-10-27-1006-La spesa che non ti aspetti.docx,13,Claude: found in a course document; the infinitive sfurnà is predicted (†),2026-12-21
+rogn,stampà,participio passato,,stampaa,2023-04-04-1529-Cors da dialet da Rögn 12a leziun.docx,15,Claude: found in a course document; the infinitive stampà is predicted (†),2026-12-21
+rogn,suportà,presente,2s,ta suportat,2024-11-18-1837-domande di vario tipo.docx,12,Claude: found in a course document; the infinitive suportà is predicted (†),2026-12-21
+rogn,suportà,presente,1s,supporti,2023-04-20-1234-Cors da dialet da Rögn 13a leziun.docx,23,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,suscpirà,passato prossimo,3s,la suspiraa,2026-10-27-1006-La spesa che non ti aspetti.docx,184,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,sutulineà,presente,3s,al sutulinea,2025-10-21-1500-articolo CdT.docx,78,Claude: found in a course document; the infinitive sutulineà is predicted (†),2026-12-21
+rogn,telefunà,participio passato,,telefunaa,2024-02-21-0902-Il Condizionale Passato.docx,41,Claude: found in a course document; the infinitive telefunà is predicted (†),2026-12-21
+rogn,trasfurmass,passato prossimo,3s,la s’è trasfurmada,2026-10-27-1006-La spesa che non ti aspetti.docx,121,Claude: found in a course document; the infinitive trasfurmass is predicted (†),2026-12-21
+rogn,tremà,imperfetto,3s,al tremava,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,602,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,trüfà,participio passato,,trüfaa,2025-02-28-1445-brevi frasi.pdf,99,Claude: found in a course document; the infinitive trüfà is predicted (†),2026-12-21
+rogn,turmentà,presente,3s,la turménta,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,298,Claude: found in a course document; the infinitive turmentà is predicted (†),2026-12-21
+rogn,iütà,participio passato,,ütáa,2025-04-12-1249-Frasi di ultranovantenni di Arogno.pdf,38,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,utegnì,participio passato,,utegnüü,2025-10-21-1500-articolo CdT.docx,66,Claude: found in a course document; the infinitive utegnì is predicted (†),2026-12-21
+rogn,iütà,presente,1s,üti,2024-09-24-1032-al congiüntif 2.docx,74,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,vardà,passato prossimo,3s,la vardaa,2026-06-07-1609-I düü magnan.docx,77,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,valé,participio passato,,varuu,2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare.docx,8,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,verificà,imperativo,2p,verifichii,2025-05-07-0930-imperativo.pdf,238,Claude: found in a course document; the infinitive verificà is predicted (†),2026-12-21
+rogn,vesctiss,presente,1s,ma sa vesctisi,2024-10-10-1054-varie situazioni.docx,103,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,viagià,presente,3s,la viagia,2024-08-20-1910-frasi fai 1 - Copia.docx,69,Claude: found in a course document; the infinitive viagià is predicted (†),2026-12-21
+rogn,viagià,presente,2s,ta viagiat,2024-08-20-1910-frasi fai 1 - Copia.docx,125,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,visità,presente,2s,ta visitat,2026-03-25-0926-vari canti Divina Commedia (copia completa).pdf,396,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,visità,imperativo,2p,visitii,2025-05-07-0930-imperativo.pdf,246,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,vulà,presente,3s,la/al vola,2024-05-29-1014-frasi fatte.docx,35,Claude: found in a course document; the infinitive vulà is predicted (†),2026-12-21
+rogn,vulà,participio passato,,vulaa,2024-05-29-1014-frasi fatte.docx,64,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,ufrì,presente,1s,ufrisi,2025-04-06-1703-dialoghi a Lugano.pdf,200,Claude: found in a course document; the infinitive ufrì is predicted (†),2026-12-21
+rogn,ufrì,participio passato,,ufèrt,2026-01-13-1438-Canto 1 della Divina Commedia.docx,72,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,ufrì,presente,3s,la ta ufriss,2024-08-20-1910-frasi fai 1 - Copia.docx,82,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,brüsà,participio passato,,brüsaa,2026-01-13-1438-Canto 1 della Divina Commedia.docx,87,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,carezzà,participio passato,,carezzaa,2026-10-27-1006-La spesa che non ti aspetti.docx,184,Claude: found in a course document; the infinitive carezzà is predicted (†),2026-12-21
+rogn,cuntinuà,participio passato,,cuntinuaa,2026-12-20-2017-in giro per l'Europa.pdf,1099,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,desctinà,participio passato,,desctinaa,2026-12-20-2017-in giro per l'Europa.pdf,983,Claude: found in a course document; the infinitive desctinà is predicted (†),2026-12-21
+rogn,ilüminà,participio passato,,ilüminada,2026-12-20-2017-in giro per l'Europa.pdf,934,Claude: found in a course document; the infinitive ilüminà is predicted (†),2026-12-21
+rogn,immaginà,participio passato,,immaginaa,2026-12-20-2017-in giro per l'Europa.pdf,896,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,indicà,presente,3s,la indica,2026-12-20-2017-in giro per l'Europa.pdf,158,Claude: found in a course document; the infinitive indicà is predicted (†),2026-12-21
+rogn,mantegnì,presente,3s,sa mantégn,2023-05-01-0000-Cors da dialet da Rögn 15a leziun - proverbi.pdf,18,Claude: found in a course document; the infinitive mantegnì is predicted (†),2026-12-21
+rogn,piantà,participio passato,,piantaa,2026-12-20-2017-in giro per l'Europa.pdf,784,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,riess,presente,1s,riessi,2026-12-20-2017-in giro per l'Europa.pdf,922,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,riflet,imperfetto,3s,la rifleteva,2026-12-20-2017-in giro per l'Europa.pdf,540,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scherzà,gerundio,,scherzandu,2026-10-27-1006-La spesa che non ti aspetti.docx,81,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scplalancà,passato prossimo,3s,la scplalancaa,2026-10-27-1006-La spesa che non ti aspetti.docx,299,Claude: found in a course document; the infinitive scplalancà is predicted (†),2026-12-21
+rogn,sctend,imperfetto,3p,i sa sctendevan,2026-12-20-2017-in giro per l'Europa.pdf,388,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,sità,imperfetto,3p,i sitava,2026-12-20-2017-in giro per l'Europa.pdf,332,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,sità,presente,1s,a siti,2024-08-20-1910-frasi fai 1 - Copia.docx,78,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,scperà,presente,1p,sperem,2026-09-24-0946-100 frasi di persone in montagna.docx,38,Claude: found in a course document (review of 2026-12-21),2026-12-21
+rogn,viagià,imperfetto,3p,i viagiava,2026-12-20-2017-in giro per l'Europa.pdf,95,Claude: found in a course document (review of 2026-12-21),2026-12-21

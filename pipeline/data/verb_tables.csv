@@ -399,7 +399,7 @@ aprire,vert / vèrt,yes,3rd conjugation,congiuntivo imperfetto,3s,la/al verdess,
 aprire,vert / vèrt,yes,3rd conjugation,congiuntivo imperfetto,1p,verdessum,yes
 aprire,vert / vèrt,yes,3rd conjugation,congiuntivo imperfetto,2p,verdessuf,yes
 aprire,vert / vèrt,yes,3rd conjugation,congiuntivo imperfetto,3p,i verdessan,yes
-aprire,vert / vèrt,yes,3rd conjugation,imperativo,2s,vert,yes
+aprire,vert / vèrt,yes,3rd conjugation,imperativo,2s,verd,
 aprire,vert / vèrt,yes,3rd conjugation,imperativo,1p,verdem,yes
 aprire,vert / vèrt,yes,3rd conjugation,imperativo,2p,verdii,yes
 aprire,vert / vèrt,yes,3rd conjugation,imperativo negativo,2s,vert mia,
@@ -409,7 +409,7 @@ aprire,vert / vèrt,yes,3rd conjugation,gerundio,-,verdendo,
 aprire,vert / vèrt,yes,3rd conjugation,participio passato,-,verdüü,yes
 arrivare,rivà,,1st conjugation,presente,1s,rivi,yes
 arrivare,rivà,,1st conjugation,presente,2s,ta rivat,yes
-arrivare,rivà,,1st conjugation,presente,3s,la/al riva,
+arrivare,rivà,,1st conjugation,presente,3s,la/al riva / ariva,
 arrivare,rivà,,1st conjugation,presente,1p,rivum,yes
 arrivare,rivà,,1st conjugation,presente,2p,rivuf,yes
 arrivare,rivà,,1st conjugation,presente,3p,i rivan,yes
@@ -421,10 +421,10 @@ arrivare,rivà,,1st conjugation,imperfetto,2p,rivavuf,yes
 arrivare,rivà,,1st conjugation,imperfetto,3p,i rivavan,yes
 arrivare,rivà,,1st conjugation,passato prossimo,1s,sum rivaa,yes
 arrivare,rivà,,1st conjugation,passato prossimo,2s,ta se/set rivaa,yes
-arrivare,rivà,,1st conjugation,passato prossimo,3s,l’è rivaa,yes
-arrivare,rivà,,1st conjugation,passato prossimo,1p,sem rivaa,yes
+arrivare,rivà,,1st conjugation,passato prossimo,3s,l’è rivaa,
+arrivare,rivà,,1st conjugation,passato prossimo,1p,sem rivaa,
 arrivare,rivà,,1st conjugation,passato prossimo,2p,sii rivaa,yes
-arrivare,rivà,,1st conjugation,passato prossimo,3p,i è rivaa,yes
+arrivare,rivà,,1st conjugation,passato prossimo,3p,i è rivaa,
 arrivare,rivà,,1st conjugation,trapassato prossimo,1s,seva rivaa,yes
 arrivare,rivà,,1st conjugation,trapassato prossimo,2s,ta sevat rivaa,yes
 arrivare,rivà,,1st conjugation,trapassato prossimo,3s,l’eva rivaa,yes
@@ -434,7 +434,7 @@ arrivare,rivà,,1st conjugation,trapassato prossimo,3p,i evan rivaa,yes
 arrivare,rivà,,1st conjugation,futuro,1s,rivarò,yes
 arrivare,rivà,,1st conjugation,futuro,2s,ta rivaret,yes
 arrivare,rivà,,1st conjugation,futuro,3s,la/al rivarà,yes
-arrivare,rivà,,1st conjugation,futuro,1p,rivarem,yes
+arrivare,rivà,,1st conjugation,futuro,1p,rivarem,
 arrivare,rivà,,1st conjugation,futuro,2p,rivarii,yes
 arrivare,rivà,,1st conjugation,futuro,3p,i rivaran,yes
 arrivare,rivà,,1st conjugation,futuro prossimo,1s,sarò rivaa,yes
@@ -475,13 +475,13 @@ arrivare,rivà,,1st conjugation,imperativo negativo,1p,rivem mia,yes
 arrivare,rivà,,1st conjugation,imperativo negativo,2p,rivii mia,yes
 arrivare,rivà,,1st conjugation,gerundio,-,rivando,yes
 arrivare,rivà,,1st conjugation,participio passato,-,rivaa,
-ascoltare,scoltà o scultà,,1st conjugation,presente,1s,scolti /sculti(?),
+ascoltare,scoltà o scultà,,1st conjugation,presente,1s,scolti /sculti(?) / i scolti,
 ascoltare,scoltà o scultà,,1st conjugation,presente,2s,ta scoltat,
 ascoltare,scoltà o scultà,,1st conjugation,presente,3s,la/al scolta,
 ascoltare,scoltà o scultà,,1st conjugation,presente,1p,scoltum,
 ascoltare,scoltà o scultà,,1st conjugation,presente,2p,scoltuf,
 ascoltare,scoltà o scultà,,1st conjugation,presente,3p,i scolta(n),
-ascoltare,scoltà o scultà,,1st conjugation,imperfetto,1s,scultava,yes
+ascoltare,scoltà o scultà,,1st conjugation,imperfetto,1s,scoltava,
 ascoltare,scoltà o scultà,,1st conjugation,imperfetto,2s,ta scultavat,yes
 ascoltare,scoltà o scultà,,1st conjugation,imperfetto,3s,la/al scultava,yes
 ascoltare,scoltà o scultà,,1st conjugation,imperfetto,1p,scultavum,yes
@@ -502,7 +502,7 @@ ascoltare,scoltà o scultà,,1st conjugation,trapassato prossimo,3p,i evan scult
 ascoltare,scoltà o scultà,,1st conjugation,futuro,1s,scoltarò,yes
 ascoltare,scoltà o scultà,,1st conjugation,futuro,2s,ta scoltaret,yes
 ascoltare,scoltà o scultà,,1st conjugation,futuro,3s,la/al scoltarà,yes
-ascoltare,scoltà o scultà,,1st conjugation,futuro,1p,scoltarem,yes
+ascoltare,scoltà o scultà,,1st conjugation,futuro,1p,scultarem,
 ascoltare,scoltà o scultà,,1st conjugation,futuro,2p,scoltarii,yes
 ascoltare,scoltà o scultà,,1st conjugation,futuro,3p,i scoltaran,yes
 ascoltare,scoltà o scultà,,1st conjugation,futuro prossimo,1s,avrò scultaa,yes
@@ -537,7 +537,7 @@ ascoltare,scoltà o scultà,,1st conjugation,congiuntivo imperfetto,2p,scultassu
 ascoltare,scoltà o scultà,,1st conjugation,congiuntivo imperfetto,3p,i scultassan,yes
 ascoltare,scoltà o scultà,,1st conjugation,imperativo,2s,sculta,yes
 ascoltare,scoltà o scultà,,1st conjugation,imperativo,1p,scultem,yes
-ascoltare,scoltà o scultà,,1st conjugation,imperativo,2p,scultii,yes
+ascoltare,scoltà o scultà,,1st conjugation,imperativo,2p,scultee,
 ascoltare,scoltà o scultà,,1st conjugation,imperativo negativo,2s,sculta mia,
 ascoltare,scoltà o scultà,,1st conjugation,imperativo negativo,1p,scultem mia,
 ascoltare,scoltà o scultà,,1st conjugation,imperativo negativo,2p,scultii mia,
@@ -554,7 +554,7 @@ aspettare,scpetà,yes,1st conjugation,imperfetto,2s,ta scpetavat,yes
 aspettare,scpetà,yes,1st conjugation,imperfetto,3s,la/al scpetava,
 aspettare,scpetà,yes,1st conjugation,imperfetto,1p,scpetavum,yes
 aspettare,scpetà,yes,1st conjugation,imperfetto,2p,scpetavuf,yes
-aspettare,scpetà,yes,1st conjugation,imperfetto,3p,i scpetavan,yes
+aspettare,scpetà,yes,1st conjugation,imperfetto,3p,i scpetavan,
 aspettare,scpetà,yes,1st conjugation,passato prossimo,1s,u scpetaa,yes
 aspettare,scpetà,yes,1st conjugation,passato prossimo,2s,te scpetaa,yes
 aspettare,scpetà,yes,1st conjugation,passato prossimo,3s,l’a scpetaa,yes
@@ -603,7 +603,7 @@ aspettare,scpetà,yes,1st conjugation,congiuntivo imperfetto,3s,la/al scpetass,y
 aspettare,scpetà,yes,1st conjugation,congiuntivo imperfetto,1p,scpetassum,yes
 aspettare,scpetà,yes,1st conjugation,congiuntivo imperfetto,2p,scpetassuf,yes
 aspettare,scpetà,yes,1st conjugation,congiuntivo imperfetto,3p,i scpetassan,yes
-aspettare,scpetà,yes,1st conjugation,imperativo,2s,scpeta,yes
+aspettare,scpetà,yes,1st conjugation,imperativo,2s,scpeta,
 aspettare,scpetà,yes,1st conjugation,imperativo,1p,scpetem,yes
 aspettare,scpetà,yes,1st conjugation,imperativo,2p,scpetii,yes
 aspettare,scpetà,yes,1st conjugation,imperativo negativo,2s,scpeta mia,yes
@@ -679,74 +679,74 @@ attaccare,tacà,,1st conjugation,imperativo negativo,1p,tachem mia,
 attaccare,tacà,,1st conjugation,imperativo negativo,2p,tachii mia,
 attaccare,tacà,,1st conjugation,gerundio,-,tacando,
 attaccare,tacà,,1st conjugation,participio passato,-,tacaa,
-avere,vegh / veg / végh,,irregular,presente,1s,gò,
-avere,vegh / veg / végh,,irregular,presente,2s,ta ghé(t),
-avere,vegh / veg / végh,,irregular,presente,3s,la/al ga / la/al gà,
-avere,vegh / veg / végh,,irregular,presente,1p,ghem,
-avere,vegh / veg / végh,,irregular,presente,2p,ghii,
-avere,vegh / veg / végh,,irregular,presente,3p,i ga,
-avere,vegh / veg / végh,,irregular,imperfetto,1s,gheva,
-avere,vegh / veg / végh,,irregular,imperfetto,2s,ta ghevat,
-avere,vegh / veg / végh,,irregular,imperfetto,3s,la/al gheva,
-avere,vegh / veg / végh,,irregular,imperfetto,1p,ghevum,
-avere,vegh / veg / végh,,irregular,imperfetto,2p,ghevuf,
-avere,vegh / veg / végh,,irregular,imperfetto,3p,i ghevan,
-avere,vegh / veg / végh,,irregular,passato prossimo,1s,go vü,
-avere,vegh / veg / végh,,irregular,passato prossimo,2s,ghe vü,
-avere,vegh / veg / végh,,irregular,passato prossimo,3s,ga vü,
-avere,vegh / veg / végh,,irregular,passato prossimo,1p,ghem vü,
-avere,vegh / veg / végh,,irregular,passato prossimo,2p,ghii vü,
-avere,vegh / veg / végh,,irregular,passato prossimo,3p,i ga vü,
-avere,vegh / veg / végh,,irregular,trapassato prossimo,1s,gheva vü,
-avere,vegh / veg / végh,,irregular,trapassato prossimo,2s,ta ghevat vü,
-avere,vegh / veg / végh,,irregular,trapassato prossimo,3s,la/al gheva vü,
-avere,vegh / veg / végh,,irregular,trapassato prossimo,1p,ghevum vü,
-avere,vegh / veg / végh,,irregular,trapassato prossimo,2p,ghevuf vü,
-avere,vegh / veg / végh,,irregular,trapassato prossimo,3p,i ghevan vü,
-avere,vegh / veg / végh,,irregular,futuro,1s,gavarò / gavroo,
-avere,vegh / veg / végh,,irregular,futuro,2s,ta gavaré(t) / gavré(t),
-avere,vegh / veg / végh,,irregular,futuro,3s,la/al gavarà / gavrà,
-avere,vegh / veg / végh,,irregular,futuro,1p,gavarem / gavrem,
-avere,vegh / veg / végh,,irregular,futuro,2p,gavarii / gavrii,
-avere,vegh / veg / végh,,irregular,futuro,3p,i gavaran / gavran,
-avere,vegh / veg / végh,,irregular,futuro prossimo,1s,gavarò vü,
-avere,vegh / veg / végh,,irregular,futuro prossimo,2s,ta gavaré(t) vü,
-avere,vegh / veg / végh,,irregular,futuro prossimo,3s,la/al gavarà vü,
-avere,vegh / veg / végh,,irregular,futuro prossimo,1p,gavarem vü,
-avere,vegh / veg / végh,,irregular,futuro prossimo,2p,gavarii vü,
-avere,vegh / veg / végh,,irregular,futuro prossimo,3p,i gavaran vü,
-avere,vegh / veg / végh,,irregular,condizionale presente,1s,avria/avressa,
-avere,vegh / veg / végh,,irregular,condizionale presente,2s,t’avressat,
-avere,vegh / veg / végh,,irregular,condizionale presente,3s,l’avria/avressa,
-avere,vegh / veg / végh,,irregular,condizionale presente,1p,avrium/avressum,
-avere,vegh / veg / végh,,irregular,condizionale presente,2p,avressuf,
-avere,vegh / veg / végh,,irregular,condizionale presente,3p,i avrian/avressan,
-avere,vegh / veg / végh,,irregular,condizionale passato,1s,avria /avressa vüü,
-avere,vegh / veg / végh,,irregular,condizionale passato,2s,t’avriat / t’avressat vüü,
-avere,vegh / veg / végh,,irregular,condizionale passato,3s,l’avria/l’avressa vüü,
-avere,vegh / veg / végh,,irregular,condizionale passato,1p,avrium/avressum vüü,
-avere,vegh / veg / végh,,irregular,condizionale passato,2p,avriuf/avressuf vüü,
-avere,vegh / veg / végh,,irregular,condizionale passato,3p,i avrian/i avressan vüü,
-avere,vegh / veg / végh,,irregular,congiuntivo presente,1s,abbia,
-avere,vegh / veg / végh,,irregular,congiuntivo presente,2s,t’abbiat,
-avere,vegh / veg / végh,,irregular,congiuntivo presente,3s,la/l’abbia,
-avere,vegh / veg / végh,,irregular,congiuntivo presente,1p,a abbium,
-avere,vegh / veg / végh,,irregular,congiuntivo presente,2p,a abbiuf,
-avere,vegh / veg / végh,,irregular,congiuntivo presente,3p,i abbian / i abbia,
-avere,vegh / veg / végh,,irregular,congiuntivo imperfetto,1s,avess,
-avere,vegh / veg / végh,,irregular,congiuntivo imperfetto,2s,t’avessat,yes
-avere,vegh / veg / végh,,irregular,congiuntivo imperfetto,3s,l’avess,yes
-avere,vegh / veg / végh,,irregular,congiuntivo imperfetto,1p,avessum,yes
-avere,vegh / veg / végh,,irregular,congiuntivo imperfetto,2p,avessuf,yes
-avere,vegh / veg / végh,,irregular,congiuntivo imperfetto,3p,i avessan,yes
-avere,vegh / veg / végh,,irregular,imperativo,2s,vegh,yes
-avere,vegh / veg / végh,,irregular,imperativo,1p,gabbium,yes
-avere,vegh / veg / végh,,irregular,imperativo,2p,ghii,yes
-avere,vegh / veg / végh,,irregular,imperativo negativo,2s,vegh mia,
-avere,vegh / veg / végh,,irregular,imperativo negativo,1p,gabbium mia,
-avere,vegh / veg / végh,,irregular,imperativo negativo,2p,ghii mia,
-avere,vegh / veg / végh,,irregular,gerundio,-,(a) vendo,
-avere,vegh / veg / végh,,irregular,participio passato,-,vüü,
+avere,vegh / vee / veg / végh,,irregular,presente,1s,gò,
+avere,vegh / vee / veg / végh,,irregular,presente,2s,ta ghé(t),
+avere,vegh / vee / veg / végh,,irregular,presente,3s,la/al ga / la/al gà,
+avere,vegh / vee / veg / végh,,irregular,presente,1p,ghem,
+avere,vegh / vee / veg / végh,,irregular,presente,2p,ghii,
+avere,vegh / vee / veg / végh,,irregular,presente,3p,i ga,
+avere,vegh / vee / veg / végh,,irregular,imperfetto,1s,gheva,
+avere,vegh / vee / veg / végh,,irregular,imperfetto,2s,ta ghevat,
+avere,vegh / vee / veg / végh,,irregular,imperfetto,3s,la/al gheva / ga néva,
+avere,vegh / vee / veg / végh,,irregular,imperfetto,1p,ghevum,
+avere,vegh / vee / veg / végh,,irregular,imperfetto,2p,ghevuf,
+avere,vegh / vee / veg / végh,,irregular,imperfetto,3p,i ghevan,
+avere,vegh / vee / veg / végh,,irregular,passato prossimo,1s,go vü,
+avere,vegh / vee / veg / végh,,irregular,passato prossimo,2s,ghe vü,
+avere,vegh / vee / veg / végh,,irregular,passato prossimo,3s,ga vü,
+avere,vegh / vee / veg / végh,,irregular,passato prossimo,1p,ghem vü,
+avere,vegh / vee / veg / végh,,irregular,passato prossimo,2p,ghii vü,
+avere,vegh / vee / veg / végh,,irregular,passato prossimo,3p,i ga vü,
+avere,vegh / vee / veg / végh,,irregular,trapassato prossimo,1s,gheva vü,
+avere,vegh / vee / veg / végh,,irregular,trapassato prossimo,2s,ta ghevat vü,
+avere,vegh / vee / veg / végh,,irregular,trapassato prossimo,3s,la/al gheva vü,
+avere,vegh / vee / veg / végh,,irregular,trapassato prossimo,1p,ghevum vü,
+avere,vegh / vee / veg / végh,,irregular,trapassato prossimo,2p,ghevuf vü,
+avere,vegh / vee / veg / végh,,irregular,trapassato prossimo,3p,i ghevan vü,
+avere,vegh / vee / veg / végh,,irregular,futuro,1s,gavarò / gavroo / g’avrò,
+avere,vegh / vee / veg / végh,,irregular,futuro,2s,ta gavaré(t) / gavré(t),
+avere,vegh / vee / veg / végh,,irregular,futuro,3s,la/al gavarà / gavrà,
+avere,vegh / vee / veg / végh,,irregular,futuro,1p,gavarem / gavrem,
+avere,vegh / vee / veg / végh,,irregular,futuro,2p,gavarii / gavrii,
+avere,vegh / vee / veg / végh,,irregular,futuro,3p,i gavaran / gavran,
+avere,vegh / vee / veg / végh,,irregular,futuro prossimo,1s,gavarò vü,
+avere,vegh / vee / veg / végh,,irregular,futuro prossimo,2s,ta gavaré(t) vü,
+avere,vegh / vee / veg / végh,,irregular,futuro prossimo,3s,la/al gavarà vü,
+avere,vegh / vee / veg / végh,,irregular,futuro prossimo,1p,gavarem vü,
+avere,vegh / vee / veg / végh,,irregular,futuro prossimo,2p,gavarii vü,
+avere,vegh / vee / veg / végh,,irregular,futuro prossimo,3p,i gavaran vü,
+avere,vegh / vee / veg / végh,,irregular,condizionale presente,1s,avria/avressa,
+avere,vegh / vee / veg / végh,,irregular,condizionale presente,2s,t’avressat,
+avere,vegh / vee / veg / végh,,irregular,condizionale presente,3s,l’avria/avressa / l’avaress,
+avere,vegh / vee / veg / végh,,irregular,condizionale presente,1p,avrium/avressum / gavaressum,
+avere,vegh / vee / veg / végh,,irregular,condizionale presente,2p,avressuf,
+avere,vegh / vee / veg / végh,,irregular,condizionale presente,3p,i avrian/avressan / i gavaressan,
+avere,vegh / vee / veg / végh,,irregular,condizionale passato,1s,avria /avressa vüü,
+avere,vegh / vee / veg / végh,,irregular,condizionale passato,2s,t’avriat / t’avressat vüü,
+avere,vegh / vee / veg / végh,,irregular,condizionale passato,3s,l’avria/l’avressa vüü,
+avere,vegh / vee / veg / végh,,irregular,condizionale passato,1p,avrium/avressum vüü,
+avere,vegh / vee / veg / végh,,irregular,condizionale passato,2p,avriuf/avressuf vüü,
+avere,vegh / vee / veg / végh,,irregular,condizionale passato,3p,i avrian/i avressan vüü,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo presente,1s,abbia,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo presente,2s,t’abbiat,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo presente,3s,la/l’abbia,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo presente,1p,a abbium,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo presente,2p,a abbiuf,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo presente,3p,i abbian / i abbia / i abian,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo imperfetto,1s,avess / avessa,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo imperfetto,2s,t’avessat,
+avere,vegh / vee / veg / végh,,irregular,congiuntivo imperfetto,3s,l’avess,yes
+avere,vegh / vee / veg / végh,,irregular,congiuntivo imperfetto,1p,avessum,yes
+avere,vegh / vee / veg / végh,,irregular,congiuntivo imperfetto,2p,avessuf,yes
+avere,vegh / vee / veg / végh,,irregular,congiuntivo imperfetto,3p,i avessan,yes
+avere,vegh / vee / veg / végh,,irregular,imperativo,2s,vegh,yes
+avere,vegh / vee / veg / végh,,irregular,imperativo,1p,gabbium,yes
+avere,vegh / vee / veg / végh,,irregular,imperativo,2p,ghii,yes
+avere,vegh / vee / veg / végh,,irregular,imperativo negativo,2s,vegh mia,
+avere,vegh / vee / veg / végh,,irregular,imperativo negativo,1p,gabbium mia,
+avere,vegh / vee / veg / végh,,irregular,imperativo negativo,2p,ghii mia,
+avere,vegh / vee / veg / végh,,irregular,gerundio,-,(a) vendo,
+avere,vegh / vee / veg / végh,,irregular,participio passato,-,vüü,
 battere,pestà,yes,1st conjugation,presente,1s,pesti,
 battere,pestà,yes,1st conjugation,presente,2s,ta pestat,
 battere,pestà,yes,1st conjugation,presente,3s,la/al pesta,
@@ -1036,7 +1036,7 @@ camminare,caminà,,1st conjugation,passato prossimo,2s,te caminaa,yes
 camminare,caminà,,1st conjugation,passato prossimo,3s,l’a caminaa,yes
 camminare,caminà,,1st conjugation,passato prossimo,1p,em caminaa,yes
 camminare,caminà,,1st conjugation,passato prossimo,2p,ii caminaa,yes
-camminare,caminà,,1st conjugation,passato prossimo,3p,i an caminaa,yes
+camminare,caminà,,1st conjugation,passato prossimo,3p,i a caminaa,
 camminare,caminà,,1st conjugation,trapassato prossimo,1s,eva caminaa,yes
 camminare,caminà,,1st conjugation,trapassato prossimo,2s,ta evat caminaa,yes
 camminare,caminà,,1st conjugation,trapassato prossimo,3s,l’eva caminaa,yes
@@ -1086,7 +1086,7 @@ camminare,caminà,,1st conjugation,imperativo negativo,2s,camina mia,
 camminare,caminà,,1st conjugation,imperativo negativo,1p,caminem mia,
 camminare,caminà,,1st conjugation,imperativo negativo,2p,caminii mia,
 camminare,caminà,,1st conjugation,gerundio,-,caminando,
-camminare,caminà,,1st conjugation,participio passato,-,caminaa,yes
+camminare,caminà,,1st conjugation,participio passato,-,caminaa,
 cantare,cantà,,1st conjugation,presente,1s,canti,
 cantare,cantà,,1st conjugation,presente,2s,ta cantat,
 cantare,cantà,,1st conjugation,presente,3s,la/al canta,
@@ -1169,7 +1169,7 @@ capire,capì,,4th conjugation,imperfetto,2p,capivuf,yes
 capire,capì,,4th conjugation,imperfetto,3p,i capivan,yes
 capire,capì,,4th conjugation,passato prossimo,1s,u capii,yes
 capire,capì,,4th conjugation,passato prossimo,2s,te capii,yes
-capire,capì,,4th conjugation,passato prossimo,3s,l’a capii,yes
+capire,capì,,4th conjugation,passato prossimo,3s,l’a capii,
 capire,capì,,4th conjugation,passato prossimo,1p,em capii,yes
 capire,capì,,4th conjugation,passato prossimo,2p,ii capii,yes
 capire,capì,,4th conjugation,passato prossimo,3p,i an capii,yes
@@ -1367,7 +1367,7 @@ cercare,cercà,,1st conjugation,presente,2p,cercuf,
 cercare,cercà,,1st conjugation,presente,3p,i cercan,
 cercare,cercà,,1st conjugation,imperfetto,1s,cercava,yes
 cercare,cercà,,1st conjugation,imperfetto,2s,ta cercavat,yes
-cercare,cercà,,1st conjugation,imperfetto,3s,la/al cercava,yes
+cercare,cercà,,1st conjugation,imperfetto,3s,la/al cercava,
 cercare,cercà,,1st conjugation,imperfetto,1p,cercavum,yes
 cercare,cercà,,1st conjugation,imperfetto,2p,cercavuf,yes
 cercare,cercà,,1st conjugation,imperfetto,3p,i cercavan,yes
@@ -1509,7 +1509,7 @@ chiudere,serà,,1st conjugation,imperfetto,2p,seravuf,yes
 chiudere,serà,,1st conjugation,imperfetto,3p,i seravan,yes
 chiudere,serà,,1st conjugation,passato prossimo,1s,u seràa,yes
 chiudere,serà,,1st conjugation,passato prossimo,2s,te seràa,yes
-chiudere,serà,,1st conjugation,passato prossimo,3s,l’a seràa,yes
+chiudere,serà,,1st conjugation,passato prossimo,3s,l’a seraa,
 chiudere,serà,,1st conjugation,passato prossimo,1p,em seràa,yes
 chiudere,serà,,1st conjugation,passato prossimo,2p,ii seràa,yes
 chiudere,serà,,1st conjugation,passato prossimo,3p,i an seràa,yes
@@ -1712,7 +1712,7 @@ comprare,töö / tö,,irregular,imperfetto,1p,töghevum,yes
 comprare,töö / tö,,irregular,imperfetto,2p,töghevuf,yes
 comprare,töö / tö,,irregular,imperfetto,3p,i töghevan,yes
 comprare,töö / tö,,irregular,passato prossimo,1s,u töi,
-comprare,töö / tö,,irregular,passato prossimo,2s,te töi,yes
+comprare,töö / tö,,irregular,passato prossimo,2s,te töi,
 comprare,töö / tö,,irregular,passato prossimo,3s,l’a töi,
 comprare,töö / tö,,irregular,passato prossimo,1p,em töi,yes
 comprare,töö / tö,,irregular,passato prossimo,2p,ii töi,yes
@@ -1835,74 +1835,74 @@ condurre,menà,,1st conjugation,imperativo negativo,1p,menem mia,yes
 condurre,menà,,1st conjugation,imperativo negativo,2p,menii mia,yes
 condurre,menà,,1st conjugation,gerundio,-,menando,yes
 condurre,menà,,1st conjugation,participio passato,-,menaa,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,presente,1s,cugnossi,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,presente,2s,ta cugnossat,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,presente,3s,la/al cugnoss,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,presente,1p,cugnossum,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,presente,2p,cugnossuf,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,presente,3p,i cugnossan,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperfetto,1s,cugnosseva,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperfetto,2s,ta cugnossevat,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperfetto,3s,la/al cugnosseva,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperfetto,1p,cugnossevum,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperfetto,2p,cugnossevuf,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperfetto,3p,i cugnossevan,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,passato prossimo,1s,u cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,passato prossimo,2s,te cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,passato prossimo,3s,l’a cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,passato prossimo,1p,em cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,passato prossimo,2p,ii cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,passato prossimo,3p,i an cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,trapassato prossimo,1s,eva cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,trapassato prossimo,2s,ta evat cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,trapassato prossimo,3s,l’eva cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,trapassato prossimo,1p,evum cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,trapassato prossimo,2p,evuf cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,trapassato prossimo,3p,i evan cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro,1s,cugnossarò,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro,2s,ta cugnossaret,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro,3s,la/al cugnossarà,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro,1p,cugnossarem,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro,2p,cugnossarii,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro,3p,i cugnossaran,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro prossimo,1s,avrò cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro prossimo,2s,ta avret cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro prossimo,3s,l’avrà cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro prossimo,1p,avrem cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro prossimo,2p,avrii cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,futuro prossimo,3p,i avran cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale presente,1s,cugnossaria/cugnossaressa,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale presente,2s,ta cugnossariat/cugnossaressat,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale presente,3s,la/al cugnossaria/cugnossaressa,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale presente,1p,cugnossarium/cugnossaressum,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale presente,2p,cugnossariuf/cugnossaressuf,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale presente,3p,i cugnossarian/cugnossaressan,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale passato,1s,avria/avress cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale passato,2s,t’avriat/t’avressat cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale passato,3s,l’avria/l’avressa cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale passato,1p,avrium/avressum cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale passato,2p,avriuf/avressuf cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,condizionale passato,3p,i avrian/i avressan cugnusüü,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo presente,1s,cugnossa,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo presente,2s,ta cugnossat,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo presente,3s,la/al cugnossa,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo presente,1p,cugnossum,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo presente,2p,cugnossuf,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo presente,3p,i cugnossan,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo imperfetto,1s,cugnossessa,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo imperfetto,2s,ta cugnossessat,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo imperfetto,3s,la/al cugnossess,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo imperfetto,1p,cugnossessum,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo imperfetto,2p,cugnossessuf,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,congiuntivo imperfetto,3p,i cugnossessan,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperativo,2s,cugnoss,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperativo,1p,cugnossem,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperativo,2p,cugnossii,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperativo negativo,2s,cugnoss mia,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperativo negativo,1p,cugnossem mia,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,imperativo negativo,2p,cugnossii mia,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,gerundio,-,cugnossendo,yes
-conoscere,cugnoss / cugnöss,,3rd conjugation,participio passato,-,cugnusüü,
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,presente,1s,cugnossi,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,presente,2s,ta cugnosat,
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,presente,3s,la/al cugnos,
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,presente,1p,cugnossum,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,presente,2p,cugnossuf,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,presente,3p,i cugnossan,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperfetto,1s,cugnuséva,
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperfetto,2s,ta cugnossevat,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperfetto,3s,cunusèva,
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperfetto,1p,cugnossevum,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperfetto,2p,cugnossevuf,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperfetto,3p,i cunusesan,
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,passato prossimo,1s,u cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,passato prossimo,2s,te cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,passato prossimo,3s,l’a cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,passato prossimo,1p,em cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,passato prossimo,2p,ii cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,passato prossimo,3p,i an cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,trapassato prossimo,1s,eva cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,trapassato prossimo,2s,ta evat cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,trapassato prossimo,3s,l’eva cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,trapassato prossimo,1p,evum cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,trapassato prossimo,2p,evuf cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,trapassato prossimo,3p,i evan cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro,1s,cugnossarò,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro,2s,ta cugnossaret,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro,3s,la/al cugnossarà,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro,1p,cugnossarem,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro,2p,cugnossarii,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro,3p,i cugnossaran,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro prossimo,1s,avrò cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro prossimo,2s,ta avret cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro prossimo,3s,l’avrà cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro prossimo,1p,avrem cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro prossimo,2p,avrii cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,futuro prossimo,3p,i avran cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale presente,1s,cugnossaria/cugnossaressa,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale presente,2s,ta cugnossariat/cugnossaressat,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale presente,3s,la/al cugnossaria/cugnossaressa,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale presente,1p,cugnossarium/cugnossaressum,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale presente,2p,cugnossariuf/cugnossaressuf,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale presente,3p,i cugnossarian/cugnossaressan,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale passato,1s,avria/avress cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale passato,2s,t’avriat/t’avressat cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale passato,3s,l’avria/l’avressa cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale passato,1p,avrium/avressum cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale passato,2p,avriuf/avressuf cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,condizionale passato,3p,i avrian/i avressan cugnusüü,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo presente,1s,cugnossa,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo presente,2s,ta cugnossat,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo presente,3s,la/al cugnossa,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo presente,1p,cugnossum,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo presente,2p,cugnossuf,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo presente,3p,i cugnossan,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo imperfetto,1s,cugnossessa,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo imperfetto,2s,ta cugnossessat,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo imperfetto,3s,la/al cugnossess,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo imperfetto,1p,cugnossessum,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo imperfetto,2p,cugnossessuf,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,congiuntivo imperfetto,3p,i cugnossessan,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperativo,2s,cugnoss,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperativo,1p,cugnossem,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperativo,2p,cugnossii,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperativo negativo,2s,cugnoss mia,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperativo negativo,1p,cugnossem mia,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,imperativo negativo,2p,cugnossii mia,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,gerundio,-,cugnossendo,yes
+conoscere,cugnoss / cugnöss / cunoss,,3rd conjugation,participio passato,-,cugnusüü,
 correre,cor / côr,,3rd conjugation,presente,1s,cori / côri,
 correre,cor / côr,,3rd conjugation,presente,2s,ta corat / ta côrat,
 correre,cor / côr,,3rd conjugation,presente,3s,la/al cor / la/al côr,
@@ -1971,7 +1971,7 @@ correre,cor / côr,,3rd conjugation,imperativo negativo,1p,corem mia,yes
 correre,cor / côr,,3rd conjugation,imperativo negativo,2p,corii mia,yes
 correre,cor / côr,,3rd conjugation,gerundio,-,corendo,yes
 correre,cor / côr,,3rd conjugation,participio passato,-,curüü / corüü,
-credere,cred,,3rd conjugation,presente,1s,credi,yes
+credere,cred,,3rd conjugation,presente,1s,credi,
 credere,cred,,3rd conjugation,presente,2s,ta credat,yes
 credere,cred,,3rd conjugation,presente,3s,la/al cred,yes
 credere,cred,,3rd conjugation,presente,1p,credum,yes
@@ -2313,7 +2313,7 @@ decidere,decid,yes,3rd conjugation,gerundio,-,decidendo,yes
 decidere,decid,yes,3rd conjugation,participio passato,-,decidüü,
 dire,dì,,irregular,presente,1s,disi,
 dire,dì,,irregular,presente,2s,ta disat,
-dire,dì,,irregular,presente,3s,la/al dis,
+dire,dì,,irregular,presente,3s,la/al dis / diis,
 dire,dì,,irregular,presente,1p,disum,yes
 dire,dì,,irregular,presente,2p,disuf,
 dire,dì,,irregular,presente,3p,i disan,
@@ -2324,8 +2324,8 @@ dire,dì,,irregular,imperfetto,1p,disevum,yes
 dire,dì,,irregular,imperfetto,2p,disevuf,yes
 dire,dì,,irregular,imperfetto,3p,i disevan,yes
 dire,dì,,irregular,passato prossimo,1s,u dii,yes
-dire,dì,,irregular,passato prossimo,2s,te dii,yes
-dire,dì,,irregular,passato prossimo,3s,l’a dii,yes
+dire,dì,,irregular,passato prossimo,2s,te dii,
+dire,dì,,irregular,passato prossimo,3s,l’a dii,
 dire,dì,,irregular,passato prossimo,1p,em dii,yes
 dire,dì,,irregular,passato prossimo,2p,ii dii,yes
 dire,dì,,irregular,passato prossimo,3p,i an dii,yes
@@ -2347,7 +2347,7 @@ dire,dì,,irregular,futuro prossimo,3s,l’avrà dii,yes
 dire,dì,,irregular,futuro prossimo,1p,avrem dii,yes
 dire,dì,,irregular,futuro prossimo,2p,avrii dii,yes
 dire,dì,,irregular,futuro prossimo,3p,i avran dii,yes
-dire,dì,,irregular,condizionale presente,1s,disaria,
+dire,dì,,irregular,condizionale presente,1s,disaria / disares / a disaresa,
 dire,dì,,irregular,condizionale presente,2s,ta disaressat,
 dire,dì,,irregular,condizionale presente,3s,la/al disaria/disaressa,yes
 dire,dì,,irregular,condizionale presente,1p,disarium/disaressum,yes
@@ -2361,7 +2361,7 @@ dire,dì,,irregular,condizionale passato,2p,avriuf/avressuf dii,yes
 dire,dì,,irregular,condizionale passato,3p,i avrian/i avressan dii,yes
 dire,dì,,irregular,congiuntivo presente,1s,diga,yes
 dire,dì,,irregular,congiuntivo presente,2s,ta digat,yes
-dire,dì,,irregular,congiuntivo presente,3s,la/al diga,yes
+dire,dì,,irregular,congiuntivo presente,3s,che ma la disa,
 dire,dì,,irregular,congiuntivo presente,1p,digum,yes
 dire,dì,,irregular,congiuntivo presente,2p,diguf,yes
 dire,dì,,irregular,congiuntivo presente,3p,i digan,yes
@@ -2460,8 +2460,8 @@ domandare,dumandà,yes,1st conjugation,imperfetto,1p,dumandavum,yes
 domandare,dumandà,yes,1st conjugation,imperfetto,2p,dumandavuf,yes
 domandare,dumandà,yes,1st conjugation,imperfetto,3p,i dumandavan,yes
 domandare,dumandà,yes,1st conjugation,passato prossimo,1s,u dumandaa,yes
-domandare,dumandà,yes,1st conjugation,passato prossimo,2s,te dumandaa,yes
-domandare,dumandà,yes,1st conjugation,passato prossimo,3s,l’a dumandaa,yes
+domandare,dumandà,yes,1st conjugation,passato prossimo,2s,te dumandaa,
+domandare,dumandà,yes,1st conjugation,passato prossimo,3s,l’a dumandaa,
 domandare,dumandà,yes,1st conjugation,passato prossimo,1p,em dumandaa,yes
 domandare,dumandà,yes,1st conjugation,passato prossimo,2p,ii dumandaa,yes
 domandare,dumandà,yes,1st conjugation,passato prossimo,3p,i an dumandaa,yes
@@ -2523,16 +2523,16 @@ dormire,dörmi / durmì,,4th conjugation,presente,2p,dormuf,
 dormire,dörmi / durmì,,4th conjugation,presente,3p,i dorman / i dorma,
 dormire,dörmi / durmì,,4th conjugation,imperfetto,1s,dormiva,
 dormire,dörmi / durmì,,4th conjugation,imperfetto,2s,ta dormivat,
-dormire,dörmi / durmì,,4th conjugation,imperfetto,3s,la/al dormiva,
+dormire,dörmi / durmì,,4th conjugation,imperfetto,3s,la/al dormiva / la/al durmiva,
 dormire,dörmi / durmì,,4th conjugation,imperfetto,1p,dormivum,
 dormire,dörmi / durmì,,4th conjugation,imperfetto,2p,dormivuf,
 dormire,dörmi / durmì,,4th conjugation,imperfetto,3p,i dormiva,
-dormire,dörmi / durmì,,4th conjugation,passato prossimo,1s,u dormii,yes
-dormire,dörmi / durmì,,4th conjugation,passato prossimo,2s,te dormii,yes
-dormire,dörmi / durmì,,4th conjugation,passato prossimo,3s,l’a dormii,yes
-dormire,dörmi / durmì,,4th conjugation,passato prossimo,1p,em dormii,yes
-dormire,dörmi / durmì,,4th conjugation,passato prossimo,2p,ii dormii,yes
-dormire,dörmi / durmì,,4th conjugation,passato prossimo,3p,i an dormii,yes
+dormire,dörmi / durmì,,4th conjugation,passato prossimo,1s,u dörmii,
+dormire,dörmi / durmì,,4th conjugation,passato prossimo,2s,te dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,passato prossimo,3s,l’a dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,passato prossimo,1p,em dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,passato prossimo,2p,ii dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,passato prossimo,3p,i an dörmii,yes
 dormire,dörmi / durmì,,4th conjugation,trapassato prossimo,1s,eva dormii,
 dormire,dörmi / durmì,,4th conjugation,trapassato prossimo,2s,ta evat dormii,
 dormire,dörmi / durmì,,4th conjugation,trapassato prossimo,3s,l’eva dormii,
@@ -2557,12 +2557,12 @@ dormire,dörmi / durmì,,4th conjugation,condizionale presente,3s,la/al dormaria
 dormire,dörmi / durmì,,4th conjugation,condizionale presente,1p,dormarium/dormaressum,yes
 dormire,dörmi / durmì,,4th conjugation,condizionale presente,2p,dormariuf/dormaressuf,yes
 dormire,dörmi / durmì,,4th conjugation,condizionale presente,3p,i dormarian/dormaressan,yes
-dormire,dörmi / durmì,,4th conjugation,condizionale passato,1s,avria/avress dormii,yes
-dormire,dörmi / durmì,,4th conjugation,condizionale passato,2s,t’avriat/t’avressat dormii,yes
-dormire,dörmi / durmì,,4th conjugation,condizionale passato,3s,l’avria/l’avressa dormii,yes
-dormire,dörmi / durmì,,4th conjugation,condizionale passato,1p,avrium/avressum dormii,yes
-dormire,dörmi / durmì,,4th conjugation,condizionale passato,2p,avriuf/avressuf dormii,yes
-dormire,dörmi / durmì,,4th conjugation,condizionale passato,3p,i avrian/i avressan dormii,yes
+dormire,dörmi / durmì,,4th conjugation,condizionale passato,1s,avria/avress dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,condizionale passato,2s,t’avriat/t’avressat dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,condizionale passato,3s,l’avria/l’avressa dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,condizionale passato,1p,avrium/avressum dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,condizionale passato,2p,avriuf/avressuf dörmii,yes
+dormire,dörmi / durmì,,4th conjugation,condizionale passato,3p,i avrian/i avressan dörmii,yes
 dormire,dörmi / durmì,,4th conjugation,congiuntivo presente,1s,a dorma,
 dormire,dörmi / durmì,,4th conjugation,congiuntivo presente,2s,ta dormat,
 dormire,dörmi / durmì,,4th conjugation,congiuntivo presente,3s,la/al dorma,
@@ -2582,13 +2582,13 @@ dormire,dörmi / durmì,,4th conjugation,imperativo negativo,2s,dorma mia,
 dormire,dörmi / durmì,,4th conjugation,imperativo negativo,1p,durmem mia,
 dormire,dörmi / durmì,,4th conjugation,imperativo negativo,2p,durmii mia,
 dormire,dörmi / durmì,,4th conjugation,gerundio,-,dörmendo (o durmendo),
-dormire,dörmi / durmì,,4th conjugation,participio passato,-,dormii,
+dormire,dörmi / durmì,,4th conjugation,participio passato,-,dörmii,
 dovere,dué,,2nd conjugation,presente,1s,devi,yes
 dovere,dué,,2nd conjugation,presente,2s,ta devat,
-dovere,dué,,2nd conjugation,presente,3s,la/al dev,yes
+dovere,dué,,2nd conjugation,presente,3s,la/al dev,
 dovere,dué,,2nd conjugation,presente,1p,devum,
 dovere,dué,,2nd conjugation,presente,2p,devuf,
-dovere,dué,,2nd conjugation,presente,3p,i devan,yes
+dovere,dué,,2nd conjugation,presente,3p,i def,
 dovere,dué,,2nd conjugation,imperfetto,1s,duveva,yes
 dovere,dué,,2nd conjugation,imperfetto,2s,ta duvevat,yes
 dovere,dué,,2nd conjugation,imperfetto,3s,la/al duveva,yes
@@ -2620,7 +2620,7 @@ dovere,dué,,2nd conjugation,futuro prossimo,1p,avrem duvüü,yes
 dovere,dué,,2nd conjugation,futuro prossimo,2p,avrii duvüü,yes
 dovere,dué,,2nd conjugation,futuro prossimo,3p,i avran duvüü,yes
 dovere,dué,,2nd conjugation,condizionale presente,1s,duaria/duaressa,
-dovere,dué,,2nd conjugation,condizionale presente,2s,ta duaressat,
+dovere,dué,,2nd conjugation,condizionale presente,2s,ta duaressat / ta duaresat,
 dovere,dué,,2nd conjugation,condizionale presente,3s,duaria/duaressa,
 dovere,dué,,2nd conjugation,condizionale presente,1p,duaressum,
 dovere,dué,,2nd conjugation,condizionale presente,2p,duaressuf,
@@ -2637,7 +2637,7 @@ dovere,dué,,2nd conjugation,congiuntivo presente,3s,la/al deva,yes
 dovere,dué,,2nd conjugation,congiuntivo presente,1p,devum,yes
 dovere,dué,,2nd conjugation,congiuntivo presente,2p,devuf,yes
 dovere,dué,,2nd conjugation,congiuntivo presente,3p,i devan,yes
-dovere,dué,,2nd conjugation,congiuntivo imperfetto,1s,duvessa,yes
+dovere,dué,,2nd conjugation,congiuntivo imperfetto,1s,duaress,
 dovere,dué,,2nd conjugation,congiuntivo imperfetto,2s,ta duvessat,yes
 dovere,dué,,2nd conjugation,congiuntivo imperfetto,3s,la/al duvess,yes
 dovere,dué,,2nd conjugation,congiuntivo imperfetto,1p,duvessum,yes
@@ -2662,7 +2662,7 @@ essere,ves / véss,,irregular,imperfetto,2s,ta sevat,
 essere,ves / véss,,irregular,imperfetto,3s,eva,
 essere,ves / véss,,irregular,imperfetto,1p,sevum,
 essere,ves / véss,,irregular,imperfetto,2p,sevuf,
-essere,ves / véss,,irregular,imperfetto,3p,i eva,
+essere,ves / véss,,irregular,imperfetto,3p,i eva / i evan,
 essere,ves / véss,,irregular,passato prossimo,1s,sum stai,
 essere,ves / véss,,irregular,passato prossimo,2s,ta se(t) stai,
 essere,ves / véss,,irregular,passato prossimo,3s,l’è stai,
@@ -2680,7 +2680,7 @@ essere,ves / véss,,irregular,futuro,2s,ta saré(t),
 essere,ves / véss,,irregular,futuro,3s,sarà,
 essere,ves / véss,,irregular,futuro,1p,sarem,
 essere,ves / véss,,irregular,futuro,2p,sarii,
-essere,ves / véss,,irregular,futuro,3p,i saran / sarà (n),
+essere,ves / véss,,irregular,futuro,3p,i saran / sarà (n) / i sarann,
 essere,ves / véss,,irregular,futuro prossimo,1s,sarò stai (a),
 essere,ves / véss,,irregular,futuro prossimo,2s,ta sare(t) stai (a),
 essere,ves / véss,,irregular,futuro prossimo,3s,sarà stai (a),
@@ -2689,7 +2689,7 @@ essere,ves / véss,,irregular,futuro prossimo,2p,sarii stai,
 essere,ves / véss,,irregular,futuro prossimo,3p,i saran stai,
 essere,ves / véss,,irregular,condizionale presente,1s,saria/saressa,
 essere,ves / véss,,irregular,condizionale presente,2s,ta saressat,
-essere,ves / véss,,irregular,condizionale presente,3s,la/al saria/saressa,
+essere,ves / véss,,irregular,condizionale presente,3s,la/al saria/saressa / la/al sares,
 essere,ves / véss,,irregular,condizionale presente,1p,sarium/saressum,
 essere,ves / véss,,irregular,condizionale presente,2p,saressuf,
 essere,ves / véss,,irregular,condizionale presente,3p,i sarian/saressan,
@@ -2705,9 +2705,9 @@ essere,ves / véss,,irregular,congiuntivo presente,3s,la/al sia,
 essere,ves / véss,,irregular,congiuntivo presente,1p,a sium,
 essere,ves / véss,,irregular,congiuntivo presente,2p,siuf,
 essere,ves / véss,,irregular,congiuntivo presente,3p,i sia (n) / sian,
-essere,ves / véss,,irregular,congiuntivo imperfetto,1s,füdessa,
-essere,ves / véss,,irregular,congiuntivo imperfetto,2s,ta füdessat,yes
-essere,ves / véss,,irregular,congiuntivo imperfetto,3s,al füdess,
+essere,ves / véss,,irregular,congiuntivo imperfetto,1s,füdessa / fossa,
+essere,ves / véss,,irregular,congiuntivo imperfetto,2s,ta fossat,
+essere,ves / véss,,irregular,congiuntivo imperfetto,3s,al füdess / la/al fos / la/al füssa,
 essere,ves / véss,,irregular,congiuntivo imperfetto,1p,füdessum,
 essere,ves / véss,,irregular,congiuntivo imperfetto,2p,füdessuf,yes
 essere,ves / véss,,irregular,congiuntivo imperfetto,3p,i füdessan,yes
@@ -2724,13 +2724,13 @@ fare,fà / fa,,irregular,presente,2s,ta fé(t),
 fare,fà / fa,,irregular,presente,3s,la/al fa,
 fare,fà / fa,,irregular,presente,1p,fem / femm,
 fare,fà / fa,,irregular,presente,2p,fii,
-fare,fà / fa,,irregular,presente,3p,i fa / i fann,
+fare,fà / fa,,irregular,presente,3p,i fa / i fann / i fan,
 fare,fà / fa,,irregular,imperfetto,1s,fava,
 fare,fà / fa,,irregular,imperfetto,2s,ta favat,
-fare,fà / fa,,irregular,imperfetto,3s,la/al fava,
+fare,fà / fa,,irregular,imperfetto,3s,la/al fava / la/al faseva,
 fare,fà / fa,,irregular,imperfetto,1p,favum,
 fare,fà / fa,,irregular,imperfetto,2p,favuf,
-fare,fà / fa,,irregular,imperfetto,3p,i favan,
+fare,fà / fa,,irregular,imperfetto,3p,i favan / i fasevan,
 fare,fà / fa,,irregular,passato prossimo,1s,u fai,
 fare,fà / fa,,irregular,passato prossimo,2s,te fai,
 fare,fà / fa,,irregular,passato prossimo,3s,l’a fai,
@@ -2772,16 +2772,16 @@ fare,fà / fa,,irregular,congiuntivo presente,2s,ta fagat,
 fare,fà / fa,,irregular,congiuntivo presente,3s,la/al faga,
 fare,fà / fa,,irregular,congiuntivo presente,1p,a fagum,
 fare,fà / fa,,irregular,congiuntivo presente,2p,a faguf,
-fare,fà / fa,,irregular,congiuntivo presente,3p,i faga (n) / i faga,
+fare,fà / fa,,irregular,congiuntivo presente,3p,i faga (n) / i faga / che i fagan,
 fare,fà / fa,,irregular,congiuntivo imperfetto,1s,fassa,yes
 fare,fà / fa,,irregular,congiuntivo imperfetto,2s,ta fassat,yes
 fare,fà / fa,,irregular,congiuntivo imperfetto,3s,la/al fass,yes
 fare,fà / fa,,irregular,congiuntivo imperfetto,1p,fassum,yes
 fare,fà / fa,,irregular,congiuntivo imperfetto,2p,fassuf,yes
 fare,fà / fa,,irregular,congiuntivo imperfetto,3p,i fassan,yes
-fare,fà / fa,,irregular,imperativo,2s,fa,yes
+fare,fà / fa,,irregular,imperativo,2s,fa,
 fare,fà / fa,,irregular,imperativo,1p,fem,yes
-fare,fà / fa,,irregular,imperativo,2p,fii,yes
+fare,fà / fa,,irregular,imperativo,2p,fee,
 fare,fà / fa,,irregular,imperativo negativo,2s,fa mia,
 fare,fà / fa,,irregular,imperativo negativo,1p,fem mia,
 fare,fà / fa,,irregular,imperativo negativo,2p,fii mia,
@@ -3059,7 +3059,7 @@ gettare,bütà,,1st conjugation,imperativo negativo,1p,bütem mia,yes
 gettare,bütà,,1st conjugation,imperativo negativo,2p,bütii mia,yes
 gettare,bütà,,1st conjugation,gerundio,-,bütando,yes
 gettare,bütà,,1st conjugation,participio passato,-,bütaa,
-giocare,giögà / giügà,,1st conjugation,presente,1s,giöghi,
+giocare,giögà / giügà,,1st conjugation,presente,1s,giöghi / giüghi,
 giocare,giögà / giügà,,1st conjugation,presente,2s,ta giögat,
 giocare,giögà / giügà,,1st conjugation,presente,3s,la/al giöga,
 giocare,giögà / giügà,,1st conjugation,presente,1p,giögum,
@@ -3121,7 +3121,7 @@ giocare,giögà / giügà,,1st conjugation,congiuntivo imperfetto,2p,giügassuf,
 giocare,giögà / giügà,,1st conjugation,congiuntivo imperfetto,3p,i giügassan,yes
 giocare,giögà / giügà,,1st conjugation,imperativo,2s,giöga,yes
 giocare,giögà / giügà,,1st conjugation,imperativo,1p,giüghem,yes
-giocare,giögà / giügà,,1st conjugation,imperativo,2p,giüghii,yes
+giocare,giögà / giügà,,1st conjugation,imperativo,2p,giöghii,
 giocare,giögà / giügà,,1st conjugation,imperativo negativo,2s,giöga mia,yes
 giocare,giögà / giügà,,1st conjugation,imperativo negativo,1p,giüghem mia,yes
 giocare,giögà / giügà,,1st conjugation,imperativo negativo,2p,giüghii mia,yes
@@ -3277,7 +3277,7 @@ guardare,guardà,,1st conjugation,imperfetto,2p,guardavuf,yes
 guardare,guardà,,1st conjugation,imperfetto,3p,i guardavan,yes
 guardare,guardà,,1st conjugation,passato prossimo,1s,u guardaa,yes
 guardare,guardà,,1st conjugation,passato prossimo,2s,te guardaa,yes
-guardare,guardà,,1st conjugation,passato prossimo,3s,l’a guardaa,yes
+guardare,guardà,,1st conjugation,passato prossimo,3s,l’a guardaa,
 guardare,guardà,,1st conjugation,passato prossimo,1p,em guardaa,yes
 guardare,guardà,,1st conjugation,passato prossimo,2p,ii guardaa,yes
 guardare,guardà,,1st conjugation,passato prossimo,3p,i an guardaa,yes
@@ -3323,14 +3323,14 @@ guardare,guardà,,1st conjugation,congiuntivo imperfetto,3s,la/al guardass,yes
 guardare,guardà,,1st conjugation,congiuntivo imperfetto,1p,guardassum,yes
 guardare,guardà,,1st conjugation,congiuntivo imperfetto,2p,guardassuf,yes
 guardare,guardà,,1st conjugation,congiuntivo imperfetto,3p,i guardassan,yes
-guardare,guardà,,1st conjugation,imperativo,2s,guarda,yes
+guardare,guardà,,1st conjugation,imperativo,2s,guarda,
 guardare,guardà,,1st conjugation,imperativo,1p,guardem,yes
-guardare,guardà,,1st conjugation,imperativo,2p,guardii,yes
+guardare,guardà,,1st conjugation,imperativo,2p,guardee,
 guardare,guardà,,1st conjugation,imperativo negativo,2s,guarda mia,
 guardare,guardà,,1st conjugation,imperativo negativo,1p,guardem mia,
 guardare,guardà,,1st conjugation,imperativo negativo,2p,guardii mia,
 guardare,guardà,,1st conjugation,gerundio,-,guardandu,
-guardare,guardà,,1st conjugation,participio passato,-,guardaa,yes
+guardare,guardà,,1st conjugation,participio passato,-,guardaa,
 guardarsi,guardas,yes,1st conjugation,presente,1s,ma sa guardi,yes
 guardarsi,guardas,yes,1st conjugation,presente,2s,ta sa guardat,yes
 guardarsi,guardas,yes,1st conjugation,presente,3s,la/al sa guarda,yes
@@ -3397,7 +3397,7 @@ guardarsi,guardas,yes,1st conjugation,imperativo,2p,guardevas,yes
 guardarsi,guardas,yes,1st conjugation,imperativo negativo,2s,guardat mia,yes
 guardarsi,guardas,yes,1st conjugation,imperativo negativo,1p,guardemas mia,yes
 guardarsi,guardas,yes,1st conjugation,imperativo negativo,2p,guardevas mia,yes
-guardarsi,guardas,yes,1st conjugation,gerundio,-,guardandos,yes
+guardarsi,guardas,yes,1st conjugation,gerundio,-,guardandos,
 guardarsi,guardas,yes,1st conjugation,participio passato,-,guardaa,
 inciampare,scarpüscià,,1st conjugation,presente,1s,scarpüsci,
 inciampare,scarpüscià,,1st conjugation,presente,2s,ta scarpüsciat,
@@ -3467,7 +3467,7 @@ inciampare,scarpüscià,,1st conjugation,imperativo negativo,1p,scarpüscem mia,
 inciampare,scarpüscià,,1st conjugation,imperativo negativo,2p,scarpüscii mia,
 inciampare,scarpüscià,,1st conjugation,gerundio,-,scarpüsciando,
 inciampare,scarpüscià,,1st conjugation,participio passato,-,scarpüsciaa,
-incominciare,cumincià / tacà,yes,1st conjugation,presente,1s,cuminci,yes
+incominciare,cumincià / tacà,yes,1st conjugation,presente,1s,incuminci,
 incominciare,cumincià / tacà,yes,1st conjugation,presente,2s,ta cuminciat,yes
 incominciare,cumincià / tacà,yes,1st conjugation,presente,3s,la/al cumincia,yes
 incominciare,cumincià / tacà,yes,1st conjugation,presente,1p,cumincium,yes
@@ -3475,13 +3475,13 @@ incominciare,cumincià / tacà,yes,1st conjugation,presente,2p,cuminciuf,yes
 incominciare,cumincià / tacà,yes,1st conjugation,presente,3p,i cumincian,yes
 incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,1s,cuminciava,yes
 incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,2s,ta cuminciavat,yes
-incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,3s,la/al cuminciava,yes
+incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,3s,la/al cuminciava,
 incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,1p,cuminciavum,yes
 incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,2p,cuminciavuf,yes
-incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,3p,i cuminciavan,yes
-incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,1s,u cuminciaa,yes
+incominciare,cumincià / tacà,yes,1st conjugation,imperfetto,3p,i cumenciava,
+incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,1s,u cuminciaa,
 incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,2s,te cuminciaa,yes
-incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,3s,l’a cuminciaa,yes
+incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,3s,l’a cuminciaa,
 incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,1p,em cuminciaa,yes
 incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,2p,ii cuminciaa,yes
 incominciare,cumincià / tacà,yes,1st conjugation,passato prossimo,3p,i an cuminciaa,yes
@@ -3534,10 +3534,10 @@ incominciare,cumincià / tacà,yes,1st conjugation,imperativo negativo,2s,taca m
 incominciare,cumincià / tacà,yes,1st conjugation,imperativo negativo,1p,tachem mia,
 incominciare,cumincià / tacà,yes,1st conjugation,imperativo negativo,2p,tachii mia,
 incominciare,cumincià / tacà,yes,1st conjugation,gerundio,-,cuminciando,
-incominciare,cumincià / tacà,yes,1st conjugation,participio passato,-,cuminciaa,yes
+incominciare,cumincià / tacà,yes,1st conjugation,participio passato,-,cuminciaa,
 lasciare,lasà,yes,1st conjugation,presente,1s,lasi,yes
 lasciare,lasà,yes,1st conjugation,presente,2s,ta lasat,yes
-lasciare,lasà,yes,1st conjugation,presente,3s,la/al lasa,yes
+lasciare,lasà,yes,1st conjugation,presente,3s,la/al lassa,
 lasciare,lasà,yes,1st conjugation,presente,1p,lasum,yes
 lasciare,lasà,yes,1st conjugation,presente,2p,lasuf,yes
 lasciare,lasà,yes,1st conjugation,presente,3p,i lasan,yes
@@ -3549,7 +3549,7 @@ lasciare,lasà,yes,1st conjugation,imperfetto,2p,lasavuf,yes
 lasciare,lasà,yes,1st conjugation,imperfetto,3p,i lasavan,yes
 lasciare,lasà,yes,1st conjugation,passato prossimo,1s,u lasaa,yes
 lasciare,lasà,yes,1st conjugation,passato prossimo,2s,te lasaa,yes
-lasciare,lasà,yes,1st conjugation,passato prossimo,3s,l’a lasaa,yes
+lasciare,lasà,yes,1st conjugation,passato prossimo,3s,l’a lassaa,
 lasciare,lasà,yes,1st conjugation,passato prossimo,1p,em lasaa,yes
 lasciare,lasà,yes,1st conjugation,passato prossimo,2p,ii lasaa,yes
 lasciare,lasà,yes,1st conjugation,passato prossimo,3p,i an lasaa,yes
@@ -3597,7 +3597,7 @@ lasciare,lasà,yes,1st conjugation,congiuntivo imperfetto,2p,lasassuf,yes
 lasciare,lasà,yes,1st conjugation,congiuntivo imperfetto,3p,i lasassan,yes
 lasciare,lasà,yes,1st conjugation,imperativo,2s,lasa,
 lasciare,lasà,yes,1st conjugation,imperativo,1p,lasem,yes
-lasciare,lasà,yes,1st conjugation,imperativo,2p,lasii,yes
+lasciare,lasà,yes,1st conjugation,imperativo,2p,lasee,
 lasciare,lasà,yes,1st conjugation,imperativo negativo,2s,lasa mia,yes
 lasciare,lasà,yes,1st conjugation,imperativo negativo,1p,lasem mia,yes
 lasciare,lasà,yes,1st conjugation,imperativo negativo,2p,lasii mia,yes
@@ -3739,12 +3739,12 @@ lavarsi,lavas,,1st conjugation,imperativo negativo,1p,lavemas mia,
 lavarsi,lavas,,1st conjugation,imperativo negativo,2p,lavevas mia,
 lavarsi,lavas,,1st conjugation,gerundio,-,lavandus i man,
 lavarsi,lavas,,1st conjugation,participio passato,-,lavaa,
-lavorare,lavurà / laurà,,1st conjugation,presente,1s,lavuri,yes
-lavorare,lavurà / laurà,,1st conjugation,presente,2s,ta lavurat,yes
+lavorare,lavurà / laurà,,1st conjugation,presente,1s,lavri,
+lavorare,lavurà / laurà,,1st conjugation,presente,2s,ta laurat,
 lavorare,lavurà / laurà,,1st conjugation,presente,3s,la/al lavura,
-lavorare,lavurà / laurà,,1st conjugation,presente,1p,lavurum,yes
-lavorare,lavurà / laurà,,1st conjugation,presente,2p,lavuruf,yes
-lavorare,lavurà / laurà,,1st conjugation,presente,3p,i lavuran,yes
+lavorare,lavurà / laurà,,1st conjugation,presente,1p,lavrum,yes
+lavorare,lavurà / laurà,,1st conjugation,presente,2p,lavruf,yes
+lavorare,lavurà / laurà,,1st conjugation,presente,3p,i lavran,yes
 lavorare,lavurà / laurà,,1st conjugation,imperfetto,1s,lavurava,yes
 lavorare,lavurà / laurà,,1st conjugation,imperfetto,2s,ta lavuravat,yes
 lavorare,lavurà / laurà,,1st conjugation,imperfetto,3s,la/al lavurava,yes
@@ -3763,51 +3763,51 @@ lavorare,lavurà / laurà,,1st conjugation,trapassato prossimo,3s,l’eva lavura
 lavorare,lavurà / laurà,,1st conjugation,trapassato prossimo,1p,evum lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,trapassato prossimo,2p,evuf lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,trapassato prossimo,3p,i evan lavuraa,yes
-lavorare,lavurà / laurà,,1st conjugation,futuro,1s,lavurarò,yes
-lavorare,lavurà / laurà,,1st conjugation,futuro,2s,ta lavuraret,yes
-lavorare,lavurà / laurà,,1st conjugation,futuro,3s,la/al lavurarà,yes
-lavorare,lavurà / laurà,,1st conjugation,futuro,1p,lavurarem,yes
-lavorare,lavurà / laurà,,1st conjugation,futuro,2p,lavurarii,yes
-lavorare,lavurà / laurà,,1st conjugation,futuro,3p,i lavuraran,yes
+lavorare,lavurà / laurà,,1st conjugation,futuro,1s,lavrarò,yes
+lavorare,lavurà / laurà,,1st conjugation,futuro,2s,ta lavraret,yes
+lavorare,lavurà / laurà,,1st conjugation,futuro,3s,la/al lavrarà,yes
+lavorare,lavurà / laurà,,1st conjugation,futuro,1p,lavrarem,yes
+lavorare,lavurà / laurà,,1st conjugation,futuro,2p,lavrarii,yes
+lavorare,lavurà / laurà,,1st conjugation,futuro,3p,i lavraran,yes
 lavorare,lavurà / laurà,,1st conjugation,futuro prossimo,1s,avrò lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,futuro prossimo,2s,ta avret lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,futuro prossimo,3s,l’avrà lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,futuro prossimo,1p,avrem lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,futuro prossimo,2p,avrii lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,futuro prossimo,3p,i avran lavuraa,yes
-lavorare,lavurà / laurà,,1st conjugation,condizionale presente,1s,lavuraria/lavuraressa,yes
-lavorare,lavurà / laurà,,1st conjugation,condizionale presente,2s,ta lavurariat/lavuraressat,yes
-lavorare,lavurà / laurà,,1st conjugation,condizionale presente,3s,la/al lavuraria/lavuraressa,yes
-lavorare,lavurà / laurà,,1st conjugation,condizionale presente,1p,lavurarium/lavuraressum,yes
-lavorare,lavurà / laurà,,1st conjugation,condizionale presente,2p,lavurariuf/lavuraressuf,yes
-lavorare,lavurà / laurà,,1st conjugation,condizionale presente,3p,i lavurarian/lavuraressan,yes
+lavorare,lavurà / laurà,,1st conjugation,condizionale presente,1s,lavraria/lavraressa,yes
+lavorare,lavurà / laurà,,1st conjugation,condizionale presente,2s,ta lavrariat/lavraressat,yes
+lavorare,lavurà / laurà,,1st conjugation,condizionale presente,3s,la/al lavraria/lavraressa,yes
+lavorare,lavurà / laurà,,1st conjugation,condizionale presente,1p,lavrarium/lavraressum,yes
+lavorare,lavurà / laurà,,1st conjugation,condizionale presente,2p,lavrariuf/lavraressuf,yes
+lavorare,lavurà / laurà,,1st conjugation,condizionale presente,3p,i lavrarian/lavraressan,yes
 lavorare,lavurà / laurà,,1st conjugation,condizionale passato,1s,avria/avress lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,condizionale passato,2s,t’avriat/t’avressat lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,condizionale passato,3s,l’avria/l’avressa lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,condizionale passato,1p,avrium/avressum lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,condizionale passato,2p,avriuf/avressuf lavuraa,yes
 lavorare,lavurà / laurà,,1st conjugation,condizionale passato,3p,i avrian/i avressan lavuraa,yes
-lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,1s,lavura,yes
-lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,2s,ta lavurat,yes
-lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,3s,la/al lavura,yes
-lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,1p,lavurum,yes
-lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,2p,lavuruf,yes
-lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,3p,i lavuran,yes
+lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,1s,lavra,yes
+lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,2s,ta lavrat,yes
+lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,3s,la/al lavra,yes
+lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,1p,lavrum,yes
+lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,2p,lavruf,yes
+lavorare,lavurà / laurà,,1st conjugation,congiuntivo presente,3p,i lavran,yes
 lavorare,lavurà / laurà,,1st conjugation,congiuntivo imperfetto,1s,lavurassa,yes
 lavorare,lavurà / laurà,,1st conjugation,congiuntivo imperfetto,2s,ta lavurassat,yes
 lavorare,lavurà / laurà,,1st conjugation,congiuntivo imperfetto,3s,la/al lavurass,yes
 lavorare,lavurà / laurà,,1st conjugation,congiuntivo imperfetto,1p,lavurassum,yes
 lavorare,lavurà / laurà,,1st conjugation,congiuntivo imperfetto,2p,lavurassuf,yes
 lavorare,lavurà / laurà,,1st conjugation,congiuntivo imperfetto,3p,i lavurassan,yes
-lavorare,lavurà / laurà,,1st conjugation,imperativo,2s,lavura,yes
+lavorare,lavurà / laurà,,1st conjugation,imperativo,2s,lavra,yes
 lavorare,lavurà / laurà,,1st conjugation,imperativo,1p,lavurem,yes
 lavorare,lavurà / laurà,,1st conjugation,imperativo,2p,lavurii,yes
-lavorare,lavurà / laurà,,1st conjugation,imperativo negativo,2s,lavura mia,yes
+lavorare,lavurà / laurà,,1st conjugation,imperativo negativo,2s,lavra mia,yes
 lavorare,lavurà / laurà,,1st conjugation,imperativo negativo,1p,lavurem mia,yes
 lavorare,lavurà / laurà,,1st conjugation,imperativo negativo,2p,lavurii mia,yes
 lavorare,lavurà / laurà,,1st conjugation,gerundio,-,lavurando,yes
 lavorare,lavurà / laurà,,1st conjugation,participio passato,-,lavuraa,yes
-leggere,lenc,,3rd conjugation,presente,1s,le(n)gi,
+leggere,lenc,,3rd conjugation,presente,1s,le(n)gi / a legi,
 leggere,lenc,,3rd conjugation,presente,2s,ta le(n)giat,
 leggere,lenc,,3rd conjugation,presente,3s,la/al le(n)g (?),
 leggere,lenc,,3rd conjugation,presente,1p,le(n)gium,
@@ -3816,7 +3816,7 @@ leggere,lenc,,3rd conjugation,presente,3p,i le(n)gian,
 leggere,lenc,,3rd conjugation,imperfetto,1s,lengheva,yes
 leggere,lenc,,3rd conjugation,imperfetto,2s,ta lenghevat,yes
 leggere,lenc,,3rd conjugation,imperfetto,3s,la/al lengheva,yes
-leggere,lenc,,3rd conjugation,imperfetto,1p,lenghevum,yes
+leggere,lenc,,3rd conjugation,imperfetto,1p,lengevum,
 leggere,lenc,,3rd conjugation,imperfetto,2p,lenghevuf,yes
 leggere,lenc,,3rd conjugation,imperfetto,3p,i lenghevan,yes
 leggere,lenc,,3rd conjugation,passato prossimo,1s,u lengiüü,yes
@@ -4150,7 +4150,7 @@ mescolare,trüsà / rügà,,1st conjugation,participio passato,-,trüsaa,yes
 mettere,met / mett,,3rd conjugation,presente,1s,meti,
 mettere,met / mett,,3rd conjugation,presente,2s,ta metat,
 mettere,met / mett,,3rd conjugation,presente,3s,la/al meta / la/al met,
-mettere,met / mett,,3rd conjugation,presente,1p,metum,
+mettere,met / mett,,3rd conjugation,presente,1p,metum / mettum,
 mettere,met / mett,,3rd conjugation,presente,2p,metuf,
 mettere,met / mett,,3rd conjugation,presente,3p,i met,
 mettere,met / mett,,3rd conjugation,imperfetto,1s,meteva,yes
@@ -4158,7 +4158,7 @@ mettere,met / mett,,3rd conjugation,imperfetto,2s,ta metevat,yes
 mettere,met / mett,,3rd conjugation,imperfetto,3s,la/al meteva,yes
 mettere,met / mett,,3rd conjugation,imperfetto,1p,metevum,yes
 mettere,met / mett,,3rd conjugation,imperfetto,2p,metevuf,yes
-mettere,met / mett,,3rd conjugation,imperfetto,3p,i metevan,yes
+mettere,met / mett,,3rd conjugation,imperfetto,3p,i metevan,
 mettere,met / mett,,3rd conjugation,passato prossimo,1s,u metüü,yes
 mettere,met / mett,,3rd conjugation,passato prossimo,2s,te metüü,yes
 mettere,met / mett,,3rd conjugation,passato prossimo,3s,l’a metüü,yes
@@ -4187,7 +4187,7 @@ mettere,met / mett,,3rd conjugation,condizionale presente,1s,metaria/metaressa,y
 mettere,met / mett,,3rd conjugation,condizionale presente,2s,ta metariat/metaressat,yes
 mettere,met / mett,,3rd conjugation,condizionale presente,3s,la/al metaria/metaressa,yes
 mettere,met / mett,,3rd conjugation,condizionale presente,1p,metarium/metaressum,yes
-mettere,met / mett,,3rd conjugation,condizionale presente,2p,metariuf/metaressuf,yes
+mettere,met / mett,,3rd conjugation,condizionale presente,2p,metaresuf,
 mettere,met / mett,,3rd conjugation,condizionale presente,3p,i metarian/metaressan,yes
 mettere,met / mett,,3rd conjugation,condizionale passato,1s,avria/avress metüü,yes
 mettere,met / mett,,3rd conjugation,condizionale passato,2s,t’avriat/t’avressat metüü,yes
@@ -4297,7 +4297,7 @@ muoversi,mövas,yes,3rd conjugation,imperfetto,2p,sa mövevuf,yes
 muoversi,mövas,yes,3rd conjugation,imperfetto,3p,i sa mövevan,yes
 muoversi,mövas,yes,3rd conjugation,passato prossimo,1s,ma sum mövüü,yes
 muoversi,mövas,yes,3rd conjugation,passato prossimo,2s,ta sa set mövüü,yes
-muoversi,mövas,yes,3rd conjugation,passato prossimo,3s,la/al s’è mövüü,yes
+muoversi,mövas,yes,3rd conjugation,passato prossimo,3s,al s’è muvuu,
 muoversi,mövas,yes,3rd conjugation,passato prossimo,1p,sa sem mövüü,yes
 muoversi,mövas,yes,3rd conjugation,passato prossimo,2p,sa sii mövüü,yes
 muoversi,mövas,yes,3rd conjugation,passato prossimo,3p,i s’è mövüü,yes
@@ -4408,7 +4408,7 @@ nascere,nass,yes,3rd conjugation,congiuntivo presente,3p,i nassan,yes
 nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,1s,nassessa,yes
 nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,2s,ta nassessat,yes
 nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,3s,la/al nassess,yes
-nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,1p,nassessum,yes
+nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,1p,nasessum,
 nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,2p,nassessuf,yes
 nascere,nass,yes,3rd conjugation,congiuntivo imperfetto,3p,i nassessan,yes
 nascere,nass,yes,3rd conjugation,imperativo,2s,nass,yes
@@ -4504,7 +4504,7 @@ nominare,nominà,,1st conjugation,passato prossimo,2s,te nominaa,yes
 nominare,nominà,,1st conjugation,passato prossimo,3s,l’a nominaa,yes
 nominare,nominà,,1st conjugation,passato prossimo,1p,em nominaa,yes
 nominare,nominà,,1st conjugation,passato prossimo,2p,ii nominaa,yes
-nominare,nominà,,1st conjugation,passato prossimo,3p,i an nominaa,yes
+nominare,nominà,,1st conjugation,passato prossimo,3p,i a numinaa,
 nominare,nominà,,1st conjugation,trapassato prossimo,1s,eva nominaa,yes
 nominare,nominà,,1st conjugation,trapassato prossimo,2s,ta evat nominaa,yes
 nominare,nominà,,1st conjugation,trapassato prossimo,3s,l’eva nominaa,yes
@@ -4767,7 +4767,7 @@ osservare,uservà,yes,1st conjugation,presente,2p,uservuf,yes
 osservare,uservà,yes,1st conjugation,presente,3p,i uservan,yes
 osservare,uservà,yes,1st conjugation,imperfetto,1s,uservava,yes
 osservare,uservà,yes,1st conjugation,imperfetto,2s,ta uservavat,yes
-osservare,uservà,yes,1st conjugation,imperfetto,3s,l’uservava,yes
+osservare,uservà,yes,1st conjugation,imperfetto,3s,l’uservava,
 osservare,uservà,yes,1st conjugation,imperfetto,1p,uservavum,yes
 osservare,uservà,yes,1st conjugation,imperfetto,2p,uservavuf,yes
 osservare,uservà,yes,1st conjugation,imperfetto,3p,i uservavan,yes
@@ -4900,7 +4900,7 @@ parlare,parlà,,1st conjugation,presente,2s,ta parlat,yes
 parlare,parlà,,1st conjugation,presente,3s,la/al parla,yes
 parlare,parlà,,1st conjugation,presente,1p,parlum,yes
 parlare,parlà,,1st conjugation,presente,2p,parluf,yes
-parlare,parlà,,1st conjugation,presente,3p,i parlan,yes
+parlare,parlà,,1st conjugation,presente,3p,i parlan,
 parlare,parlà,,1st conjugation,imperfetto,1s,parlava,yes
 parlare,parlà,,1st conjugation,imperfetto,2s,ta parlavat,yes
 parlare,parlà,,1st conjugation,imperfetto,3s,la/al parlava,yes
@@ -4912,7 +4912,7 @@ parlare,parlà,,1st conjugation,passato prossimo,2s,te parlaa,yes
 parlare,parlà,,1st conjugation,passato prossimo,3s,l’a parlaa,yes
 parlare,parlà,,1st conjugation,passato prossimo,1p,em parlaa,yes
 parlare,parlà,,1st conjugation,passato prossimo,2p,ii parlaa,yes
-parlare,parlà,,1st conjugation,passato prossimo,3p,i an parlaa,yes
+parlare,parlà,,1st conjugation,passato prossimo,3p,i a parlaa,
 parlare,parlà,,1st conjugation,trapassato prossimo,1s,eva parlaa,yes
 parlare,parlà,,1st conjugation,trapassato prossimo,2s,ta evat parlaa,yes
 parlare,parlà,,1st conjugation,trapassato prossimo,3s,l’eva parlaa,yes
@@ -4931,7 +4931,7 @@ parlare,parlà,,1st conjugation,futuro prossimo,3s,l’avrà parlaa,yes
 parlare,parlà,,1st conjugation,futuro prossimo,1p,avrem parlaa,yes
 parlare,parlà,,1st conjugation,futuro prossimo,2p,avrii parlaa,yes
 parlare,parlà,,1st conjugation,futuro prossimo,3p,i avran parlaa,yes
-parlare,parlà,,1st conjugation,condizionale presente,1s,parlaria/parlaressa,yes
+parlare,parlà,,1st conjugation,condizionale presente,1s,parlaress,
 parlare,parlà,,1st conjugation,condizionale presente,2s,ta parlariat/parlaressat,yes
 parlare,parlà,,1st conjugation,condizionale presente,3s,la/al parlaria/parlaressa,yes
 parlare,parlà,,1st conjugation,condizionale presente,1p,parlarium/parlaressum,yes
@@ -4977,8 +4977,8 @@ partire,partì,yes,4th conjugation,imperfetto,2p,partivuf,yes
 partire,partì,yes,4th conjugation,imperfetto,3p,i partivan,yes
 partire,partì,yes,4th conjugation,passato prossimo,1s,sum partii,yes
 partire,partì,yes,4th conjugation,passato prossimo,2s,ta se/set partii,yes
-partire,partì,yes,4th conjugation,passato prossimo,3s,l’è partii,yes
-partire,partì,yes,4th conjugation,passato prossimo,1p,sem partii,yes
+partire,partì,yes,4th conjugation,passato prossimo,3s,l’è partii,
+partire,partì,yes,4th conjugation,passato prossimo,1p,sem partii,
 partire,partì,yes,4th conjugation,passato prossimo,2p,sii partii,yes
 partire,partì,yes,4th conjugation,passato prossimo,3p,i è partii,yes
 partire,partì,yes,4th conjugation,trapassato prossimo,1s,seva partii,yes
@@ -5030,7 +5030,7 @@ partire,partì,yes,4th conjugation,imperativo negativo,2s,partis mia,yes
 partire,partì,yes,4th conjugation,imperativo negativo,1p,partisem mia,yes
 partire,partì,yes,4th conjugation,imperativo negativo,2p,partisii mia,yes
 partire,partì,yes,4th conjugation,gerundio,-,partendo,yes
-partire,partì,yes,4th conjugation,participio passato,-,partii,yes
+partire,partì,yes,4th conjugation,participio passato,-,partii,
 passare,pasà / passà,,1st conjugation,presente,1s,pasi,yes
 passare,pasà / passà,,1st conjugation,presente,2s,ta pasat,yes
 passare,pasà / passà,,1st conjugation,presente,3s,la/al passa,
@@ -5045,7 +5045,7 @@ passare,pasà / passà,,1st conjugation,imperfetto,2p,pasavuf,yes
 passare,pasà / passà,,1st conjugation,imperfetto,3p,i pasavan,yes
 passare,pasà / passà,,1st conjugation,passato prossimo,1s,u pasaa,yes
 passare,pasà / passà,,1st conjugation,passato prossimo,2s,te pasaa,yes
-passare,pasà / passà,,1st conjugation,passato prossimo,3s,l’a pasaa,yes
+passare,pasà / passà,,1st conjugation,passato prossimo,3s,l’a pasaa,
 passare,pasà / passà,,1st conjugation,passato prossimo,1p,em pasaa,yes
 passare,pasà / passà,,1st conjugation,passato prossimo,2p,ii pasaa,yes
 passare,pasà / passà,,1st conjugation,passato prossimo,3p,i an pasaa,yes
@@ -5167,13 +5167,13 @@ pasticciare,pastrügnà,,1st conjugation,imperativo negativo,1p,pastrügnem mia,
 pasticciare,pastrügnà,,1st conjugation,imperativo negativo,2p,pastrügnii mia,yes
 pasticciare,pastrügnà,,1st conjugation,gerundio,-,pastrügnando,yes
 pasticciare,pastrügnà,,1st conjugation,participio passato,-,pastrügnaa,yes
-pensare,pensà,,1st conjugation,presente,1s,pensi,yes
-pensare,pensà,,1st conjugation,presente,2s,ta pensat,yes
+pensare,pensà,,1st conjugation,presente,1s,pensi,
+pensare,pensà,,1st conjugation,presente,2s,ta pensati(t),
 pensare,pensà,,1st conjugation,presente,3s,la/al pensa,yes
 pensare,pensà,,1st conjugation,presente,1p,pensum,yes
 pensare,pensà,,1st conjugation,presente,2p,pensuf,yes
 pensare,pensà,,1st conjugation,presente,3p,i pensan,yes
-pensare,pensà,,1st conjugation,imperfetto,1s,pensava,yes
+pensare,pensà,,1st conjugation,imperfetto,1s,pensava,
 pensare,pensà,,1st conjugation,imperfetto,2s,ta pensavat,yes
 pensare,pensà,,1st conjugation,imperfetto,3s,la/al pensava,yes
 pensare,pensà,,1st conjugation,imperfetto,1p,pensavum,yes
@@ -5409,7 +5409,7 @@ piacere,piasé,yes,2nd conjugation,futuro prossimo,2p,avrii piasüü,yes
 piacere,piasé,yes,2nd conjugation,futuro prossimo,3p,i avran piasüü,yes
 piacere,piasé,yes,2nd conjugation,condizionale presente,1s,piasaria/piasaressa,yes
 piacere,piasé,yes,2nd conjugation,condizionale presente,2s,ta piasariat/piasaressat,yes
-piacere,piasé,yes,2nd conjugation,condizionale presente,3s,la/al piasaria/piasaressa,yes
+piacere,piasé,yes,2nd conjugation,condizionale presente,3s,ma piasaress / piasaria,
 piacere,piasé,yes,2nd conjugation,condizionale presente,1p,piasarium/piasaressum,yes
 piacere,piasé,yes,2nd conjugation,condizionale presente,2p,piasariuf/piasaressuf,yes
 piacere,piasé,yes,2nd conjugation,condizionale presente,3p,i piasarian/piasaressan,yes
@@ -5507,12 +5507,12 @@ picchiare,picà,yes,1st conjugation,imperativo negativo,1p,pichem mia,yes
 picchiare,picà,yes,1st conjugation,imperativo negativo,2p,pichii mia,yes
 picchiare,picà,yes,1st conjugation,gerundio,-,picando,yes
 picchiare,picà,yes,1st conjugation,participio passato,-,picaa,yes
-portare,purtà,,1st conjugation,presente,1s,purti,yes
-portare,purtà,,1st conjugation,presente,2s,ta purtat,yes
-portare,purtà,,1st conjugation,presente,3s,la/al purta,yes
-portare,purtà,,1st conjugation,presente,1p,purtum,yes
-portare,purtà,,1st conjugation,presente,2p,purtuf,yes
-portare,purtà,,1st conjugation,presente,3p,i purtan,yes
+portare,purtà,,1st conjugation,presente,1s,porti,
+portare,purtà,,1st conjugation,presente,2s,ta portat,
+portare,purtà,,1st conjugation,presente,3s,la/al porta,yes
+portare,purtà,,1st conjugation,presente,1p,portum,yes
+portare,purtà,,1st conjugation,presente,2p,portuf,yes
+portare,purtà,,1st conjugation,presente,3p,i portan,yes
 portare,purtà,,1st conjugation,imperfetto,1s,purtava,yes
 portare,purtà,,1st conjugation,imperfetto,2s,ta purtavat,yes
 portare,purtà,,1st conjugation,imperfetto,3s,la/al purtava,yes
@@ -5520,7 +5520,7 @@ portare,purtà,,1st conjugation,imperfetto,1p,purtavum,yes
 portare,purtà,,1st conjugation,imperfetto,2p,purtavuf,yes
 portare,purtà,,1st conjugation,imperfetto,3p,i purtavan,yes
 portare,purtà,,1st conjugation,passato prossimo,1s,u purtaa,yes
-portare,purtà,,1st conjugation,passato prossimo,2s,te purtaa,yes
+portare,purtà,,1st conjugation,passato prossimo,2s,te purtaa,
 portare,purtà,,1st conjugation,passato prossimo,3s,l’a purtaa,yes
 portare,purtà,,1st conjugation,passato prossimo,1p,em purtaa,yes
 portare,purtà,,1st conjugation,passato prossimo,2p,ii purtaa,yes
@@ -5531,46 +5531,46 @@ portare,purtà,,1st conjugation,trapassato prossimo,3s,l’eva purtaa,yes
 portare,purtà,,1st conjugation,trapassato prossimo,1p,evum purtaa,yes
 portare,purtà,,1st conjugation,trapassato prossimo,2p,evuf purtaa,yes
 portare,purtà,,1st conjugation,trapassato prossimo,3p,i evan purtaa,yes
-portare,purtà,,1st conjugation,futuro,1s,purtarò,yes
-portare,purtà,,1st conjugation,futuro,2s,ta purtaret,yes
-portare,purtà,,1st conjugation,futuro,3s,la/al purtarà,yes
-portare,purtà,,1st conjugation,futuro,1p,purtarem,yes
-portare,purtà,,1st conjugation,futuro,2p,purtarii,yes
-portare,purtà,,1st conjugation,futuro,3p,i purtaran,yes
+portare,purtà,,1st conjugation,futuro,1s,portarò,
+portare,purtà,,1st conjugation,futuro,2s,ta portaret,yes
+portare,purtà,,1st conjugation,futuro,3s,la/al portarà,
+portare,purtà,,1st conjugation,futuro,1p,portarem,yes
+portare,purtà,,1st conjugation,futuro,2p,portarii,yes
+portare,purtà,,1st conjugation,futuro,3p,i portaran,yes
 portare,purtà,,1st conjugation,futuro prossimo,1s,avrò purtaa,yes
 portare,purtà,,1st conjugation,futuro prossimo,2s,ta avret purtaa,yes
 portare,purtà,,1st conjugation,futuro prossimo,3s,l’avrà purtaa,yes
 portare,purtà,,1st conjugation,futuro prossimo,1p,avrem purtaa,yes
 portare,purtà,,1st conjugation,futuro prossimo,2p,avrii purtaa,yes
 portare,purtà,,1st conjugation,futuro prossimo,3p,i avran purtaa,yes
-portare,purtà,,1st conjugation,condizionale presente,1s,purtaria/purtaressa,yes
-portare,purtà,,1st conjugation,condizionale presente,2s,ta purtariat/purtaressat,yes
-portare,purtà,,1st conjugation,condizionale presente,3s,la/al purtaria/purtaressa,yes
-portare,purtà,,1st conjugation,condizionale presente,1p,purtarium/purtaressum,yes
-portare,purtà,,1st conjugation,condizionale presente,2p,purtariuf/purtaressuf,yes
-portare,purtà,,1st conjugation,condizionale presente,3p,i purtarian/purtaressan,yes
+portare,purtà,,1st conjugation,condizionale presente,1s,portaria/portaressa,yes
+portare,purtà,,1st conjugation,condizionale presente,2s,ta portariat/portaressat,yes
+portare,purtà,,1st conjugation,condizionale presente,3s,la/al portaria/portaressa,yes
+portare,purtà,,1st conjugation,condizionale presente,1p,portarium/portaressum,yes
+portare,purtà,,1st conjugation,condizionale presente,2p,portariuf/portaressuf,yes
+portare,purtà,,1st conjugation,condizionale presente,3p,i portarian/portaressan,yes
 portare,purtà,,1st conjugation,condizionale passato,1s,avria/avress purtaa,yes
 portare,purtà,,1st conjugation,condizionale passato,2s,t’avriat/t’avressat purtaa,yes
 portare,purtà,,1st conjugation,condizionale passato,3s,l’avria/l’avressa purtaa,yes
 portare,purtà,,1st conjugation,condizionale passato,1p,avrium/avressum purtaa,yes
 portare,purtà,,1st conjugation,condizionale passato,2p,avriuf/avressuf purtaa,yes
 portare,purtà,,1st conjugation,condizionale passato,3p,i avrian/i avressan purtaa,yes
-portare,purtà,,1st conjugation,congiuntivo presente,1s,purta,yes
-portare,purtà,,1st conjugation,congiuntivo presente,2s,ta purtat,yes
-portare,purtà,,1st conjugation,congiuntivo presente,3s,la/al purta,yes
-portare,purtà,,1st conjugation,congiuntivo presente,1p,purtum,yes
-portare,purtà,,1st conjugation,congiuntivo presente,2p,purtuf,yes
-portare,purtà,,1st conjugation,congiuntivo presente,3p,i purtan,yes
+portare,purtà,,1st conjugation,congiuntivo presente,1s,porta,yes
+portare,purtà,,1st conjugation,congiuntivo presente,2s,ta portat,yes
+portare,purtà,,1st conjugation,congiuntivo presente,3s,la/al porta,yes
+portare,purtà,,1st conjugation,congiuntivo presente,1p,portum,yes
+portare,purtà,,1st conjugation,congiuntivo presente,2p,portuf,yes
+portare,purtà,,1st conjugation,congiuntivo presente,3p,i portan,yes
 portare,purtà,,1st conjugation,congiuntivo imperfetto,1s,purtassa,yes
 portare,purtà,,1st conjugation,congiuntivo imperfetto,2s,ta purtassat,yes
 portare,purtà,,1st conjugation,congiuntivo imperfetto,3s,la/al purtass,yes
 portare,purtà,,1st conjugation,congiuntivo imperfetto,1p,purtassum,yes
 portare,purtà,,1st conjugation,congiuntivo imperfetto,2p,purtassuf,yes
 portare,purtà,,1st conjugation,congiuntivo imperfetto,3p,i purtassan,yes
-portare,purtà,,1st conjugation,imperativo,2s,purta,yes
+portare,purtà,,1st conjugation,imperativo,2s,porta,yes
 portare,purtà,,1st conjugation,imperativo,1p,purtem,yes
-portare,purtà,,1st conjugation,imperativo,2p,purtii,yes
-portare,purtà,,1st conjugation,imperativo negativo,2s,purta mia,yes
+portare,purtà,,1st conjugation,imperativo,2p,portii / purtee,
+portare,purtà,,1st conjugation,imperativo negativo,2s,porta mia,yes
 portare,purtà,,1st conjugation,imperativo negativo,1p,purtem mia,yes
 portare,purtà,,1st conjugation,imperativo negativo,2p,purtii mia,yes
 portare,purtà,,1st conjugation,gerundio,-,purtando,yes
@@ -5612,9 +5612,9 @@ potere,podé / pudé,,2nd conjugation,futuro prossimo,1p,avrem pudüü,
 potere,podé / pudé,,2nd conjugation,futuro prossimo,2p,avrii pudüü,
 potere,podé / pudé,,2nd conjugation,futuro prossimo,3p,i avrà pudüü,
 potere,podé / pudé,,2nd conjugation,condizionale presente,1s,podaria/podaressa,
-potere,podé / pudé,,2nd conjugation,condizionale presente,2s,ta podaressat,
+potere,podé / pudé,,2nd conjugation,condizionale presente,2s,ta podaressat / ta pudaressat,
 potere,podé / pudé,,2nd conjugation,condizionale presente,3s,podaria/podaressa,
-potere,podé / pudé,,2nd conjugation,condizionale presente,1p,podaressum / pudaressum,
+potere,podé / pudé,,2nd conjugation,condizionale presente,1p,podaressum / pudaressum / podaresum / pudressum,
 potere,podé / pudé,,2nd conjugation,condizionale presente,2p,podaressuf,
 potere,podé / pudé,,2nd conjugation,condizionale presente,3p,podarian/podaressan,
 potere,podé / pudé,,2nd conjugation,condizionale passato,1s,avria/avress pudüü,yes
@@ -5983,12 +5983,12 @@ protestare,prutesctà,yes,1st conjugation,imperativo negativo,1p,prutesctem mia,
 protestare,prutesctà,yes,1st conjugation,imperativo negativo,2p,prutesctii mia,yes
 protestare,prutesctà,yes,1st conjugation,gerundio,-,prutesctando,yes
 protestare,prutesctà,yes,1st conjugation,participio passato,-,prutesctaa,
-provare,pruà,,1st conjugation,presente,1s,prui,yes
-provare,pruà,,1st conjugation,presente,2s,ta pruat,yes
-provare,pruà,,1st conjugation,presente,3s,la/al prua,yes
-provare,pruà,,1st conjugation,presente,1p,pruum,yes
-provare,pruà,,1st conjugation,presente,2p,pruuf,yes
-provare,pruà,,1st conjugation,presente,3p,i pruan,yes
+provare,pruà,,1st conjugation,presente,1s,prövi,
+provare,pruà,,1st conjugation,presente,2s,ta prövat,yes
+provare,pruà,,1st conjugation,presente,3s,la/al pröva,yes
+provare,pruà,,1st conjugation,presente,1p,prövum,yes
+provare,pruà,,1st conjugation,presente,2p,prövuf,yes
+provare,pruà,,1st conjugation,presente,3p,i prövan,yes
 provare,pruà,,1st conjugation,imperfetto,1s,pruava,yes
 provare,pruà,,1st conjugation,imperfetto,2s,ta pruavat,yes
 provare,pruà,,1st conjugation,imperfetto,3s,la/al pruava,yes
@@ -6007,36 +6007,36 @@ provare,pruà,,1st conjugation,trapassato prossimo,3s,l’eva pruaa,yes
 provare,pruà,,1st conjugation,trapassato prossimo,1p,evum pruaa,yes
 provare,pruà,,1st conjugation,trapassato prossimo,2p,evuf pruaa,yes
 provare,pruà,,1st conjugation,trapassato prossimo,3p,i evan pruaa,yes
-provare,pruà,,1st conjugation,futuro,1s,pruarò,yes
-provare,pruà,,1st conjugation,futuro,2s,ta pruaret,yes
-provare,pruà,,1st conjugation,futuro,3s,la/al pruarà,yes
-provare,pruà,,1st conjugation,futuro,1p,pruarem,yes
-provare,pruà,,1st conjugation,futuro,2p,pruarii,yes
-provare,pruà,,1st conjugation,futuro,3p,i pruaran,yes
+provare,pruà,,1st conjugation,futuro,1s,prövarò,yes
+provare,pruà,,1st conjugation,futuro,2s,ta prövaret,yes
+provare,pruà,,1st conjugation,futuro,3s,la/al prövarà,yes
+provare,pruà,,1st conjugation,futuro,1p,pruarem,
+provare,pruà,,1st conjugation,futuro,2p,prövarii,yes
+provare,pruà,,1st conjugation,futuro,3p,i prövaran,yes
 provare,pruà,,1st conjugation,futuro prossimo,1s,avrò pruaa,yes
 provare,pruà,,1st conjugation,futuro prossimo,2s,ta avret pruaa,yes
 provare,pruà,,1st conjugation,futuro prossimo,3s,l’avrà pruaa,yes
 provare,pruà,,1st conjugation,futuro prossimo,1p,avrem pruaa,yes
 provare,pruà,,1st conjugation,futuro prossimo,2p,avrii pruaa,yes
 provare,pruà,,1st conjugation,futuro prossimo,3p,i avran pruaa,yes
-provare,pruà,,1st conjugation,condizionale presente,1s,pruaria/pruaressa,yes
-provare,pruà,,1st conjugation,condizionale presente,2s,ta pruariat/pruaressat,yes
-provare,pruà,,1st conjugation,condizionale presente,3s,la/al pruaria/pruaressa,yes
-provare,pruà,,1st conjugation,condizionale presente,1p,pruarium/pruaressum,yes
-provare,pruà,,1st conjugation,condizionale presente,2p,pruariuf/pruaressuf,yes
-provare,pruà,,1st conjugation,condizionale presente,3p,i pruarian/pruaressan,yes
+provare,pruà,,1st conjugation,condizionale presente,1s,prövaria/prövaressa,yes
+provare,pruà,,1st conjugation,condizionale presente,2s,ta prövariat/prövaressat,yes
+provare,pruà,,1st conjugation,condizionale presente,3s,la/al prövaria/prövaressa,yes
+provare,pruà,,1st conjugation,condizionale presente,1p,prövarium/prövaressum,yes
+provare,pruà,,1st conjugation,condizionale presente,2p,prövariuf/prövaressuf,yes
+provare,pruà,,1st conjugation,condizionale presente,3p,i prövarian/prövaressan,yes
 provare,pruà,,1st conjugation,condizionale passato,1s,avria/avress pruaa,yes
 provare,pruà,,1st conjugation,condizionale passato,2s,t’avriat/t’avressat pruaa,yes
 provare,pruà,,1st conjugation,condizionale passato,3s,l’avria/l’avressa pruaa,yes
 provare,pruà,,1st conjugation,condizionale passato,1p,avrium/avressum pruaa,yes
 provare,pruà,,1st conjugation,condizionale passato,2p,avriuf/avressuf pruaa,yes
 provare,pruà,,1st conjugation,condizionale passato,3p,i avrian/i avressan pruaa,yes
-provare,pruà,,1st conjugation,congiuntivo presente,1s,prua,yes
-provare,pruà,,1st conjugation,congiuntivo presente,2s,ta pruat,yes
-provare,pruà,,1st conjugation,congiuntivo presente,3s,la/al prua,yes
-provare,pruà,,1st conjugation,congiuntivo presente,1p,pruum,yes
-provare,pruà,,1st conjugation,congiuntivo presente,2p,pruuf,yes
-provare,pruà,,1st conjugation,congiuntivo presente,3p,i pruan,yes
+provare,pruà,,1st conjugation,congiuntivo presente,1s,pröva,yes
+provare,pruà,,1st conjugation,congiuntivo presente,2s,ta prövat,yes
+provare,pruà,,1st conjugation,congiuntivo presente,3s,la/al pröva,yes
+provare,pruà,,1st conjugation,congiuntivo presente,1p,prövum,yes
+provare,pruà,,1st conjugation,congiuntivo presente,2p,prövuf,yes
+provare,pruà,,1st conjugation,congiuntivo presente,3p,i prövan,yes
 provare,pruà,,1st conjugation,congiuntivo imperfetto,1s,pruassa,yes
 provare,pruà,,1st conjugation,congiuntivo imperfetto,2s,ta pruassat,yes
 provare,pruà,,1st conjugation,congiuntivo imperfetto,3s,la/al pruass,yes
@@ -6045,8 +6045,8 @@ provare,pruà,,1st conjugation,congiuntivo imperfetto,2p,pruassuf,yes
 provare,pruà,,1st conjugation,congiuntivo imperfetto,3p,i pruassan,yes
 provare,pruà,,1st conjugation,imperativo,2s,pröva,
 provare,pruà,,1st conjugation,imperativo,1p,pruem,yes
-provare,pruà,,1st conjugation,imperativo,2p,pruii,yes
-provare,pruà,,1st conjugation,imperativo negativo,2s,prua mia,yes
+provare,pruà,,1st conjugation,imperativo,2p,pruvee,
+provare,pruà,,1st conjugation,imperativo negativo,2s,pröva mia,yes
 provare,pruà,,1st conjugation,imperativo negativo,1p,pruem mia,yes
 provare,pruà,,1st conjugation,imperativo negativo,2p,pruii mia,yes
 provare,pruà,,1st conjugation,gerundio,-,pruando,yes
@@ -6056,7 +6056,7 @@ puzzare,scpüzzà,yes,1st conjugation,presente,2s,ta scpüzzat,yes
 puzzare,scpüzzà,yes,1st conjugation,presente,3s,la/al scpüzza,
 puzzare,scpüzzà,yes,1st conjugation,presente,1p,scpüzzum,yes
 puzzare,scpüzzà,yes,1st conjugation,presente,2p,scpüzzuf,yes
-puzzare,scpüzzà,yes,1st conjugation,presente,3p,i scpüzzan,yes
+puzzare,scpüzzà,yes,1st conjugation,presente,3p,i spüzan,
 puzzare,scpüzzà,yes,1st conjugation,imperfetto,1s,scpüzzava,yes
 puzzare,scpüzzà,yes,1st conjugation,imperfetto,2s,ta scpüzzavat,yes
 puzzare,scpüzzà,yes,1st conjugation,imperfetto,3s,la/al scpüzzava,yes
@@ -6187,77 +6187,77 @@ respirare,rescpirà,yes,1st conjugation,imperativo negativo,1p,rescpirem mia,yes
 respirare,rescpirà,yes,1st conjugation,imperativo negativo,2p,rescpirii mia,yes
 respirare,rescpirà,yes,1st conjugation,gerundio,-,rescpirando,yes
 respirare,rescpirà,yes,1st conjugation,participio passato,-,rescpiraa,yes
-ricordarsi,regordas,yes,1st conjugation,presente,1s,ma regordi,
-ricordarsi,regordas,yes,1st conjugation,presente,2s,ta sa regordat,
-ricordarsi,regordas,yes,1st conjugation,presente,3s,la/al sa regorda,yes
-ricordarsi,regordas,yes,1st conjugation,presente,1p,sa regordum,yes
-ricordarsi,regordas,yes,1st conjugation,presente,2p,sa regorduf,yes
-ricordarsi,regordas,yes,1st conjugation,presente,3p,i sa regordan,yes
-ricordarsi,regordas,yes,1st conjugation,imperfetto,1s,ma sa regurdava,yes
-ricordarsi,regordas,yes,1st conjugation,imperfetto,2s,ta sa regurdavat,yes
-ricordarsi,regordas,yes,1st conjugation,imperfetto,3s,la/al sa regurdava,yes
-ricordarsi,regordas,yes,1st conjugation,imperfetto,1p,sa regurdavum,yes
-ricordarsi,regordas,yes,1st conjugation,imperfetto,2p,sa regurdavuf,yes
-ricordarsi,regordas,yes,1st conjugation,imperfetto,3p,i sa regurdavan,yes
-ricordarsi,regordas,yes,1st conjugation,passato prossimo,1s,ma sum regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,passato prossimo,2s,ta sa set regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,passato prossimo,3s,la/al s’è regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,passato prossimo,1p,sa sem regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,passato prossimo,2p,sa sii regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,passato prossimo,3p,i s’è regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,trapassato prossimo,1s,ma seva regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,trapassato prossimo,2s,ta sa sevat regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,trapassato prossimo,3s,la/al s’eva regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,trapassato prossimo,1p,sa sevum regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,trapassato prossimo,2p,sa sevuf regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,trapassato prossimo,3p,i s’evan regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,futuro,1s,ma sa regordarò,yes
-ricordarsi,regordas,yes,1st conjugation,futuro,2s,ta sa regordaret,yes
-ricordarsi,regordas,yes,1st conjugation,futuro,3s,la/al sa regordarà,yes
-ricordarsi,regordas,yes,1st conjugation,futuro,1p,sa regordarem,yes
-ricordarsi,regordas,yes,1st conjugation,futuro,2p,sa regordarii,yes
-ricordarsi,regordas,yes,1st conjugation,futuro,3p,i sa regordaran,yes
-ricordarsi,regordas,yes,1st conjugation,futuro prossimo,1s,ma sarò regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,futuro prossimo,2s,ta sa saret regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,futuro prossimo,3s,la/al sa sarà regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,futuro prossimo,1p,sa sarem regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,futuro prossimo,2p,sa sarii regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,futuro prossimo,3p,i sa saran regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale presente,1s,ma sa regordaria/regordaressa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale presente,2s,ta sa regordariat/regordaressat,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale presente,3s,la/al sa regordaria/regordaressa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale presente,1p,sa regordarium/regordaressum,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale presente,2p,sa regordariuf/regordaressuf,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale presente,3p,i sa regordarian/regordaressan,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale passato,1s,ma saria/saress regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale passato,2s,ta sa sariat/saressat regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale passato,3s,la/al sa saria/saressa regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale passato,1p,sa sarium/saressum regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale passato,2p,sa sariuf/saressuf regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,condizionale passato,3p,i sa sarian/saressan regurdaa,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo presente,1s,ma sa regorda,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo presente,2s,ta sa regordat,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo presente,3s,la/al sa regorda,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo presente,1p,sa regordum,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo presente,2p,sa regorduf,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo presente,3p,i sa regordan,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo imperfetto,1s,ma sa regurdassa,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo imperfetto,2s,ta sa regurdassat,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo imperfetto,3s,la/al sa regurdass,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo imperfetto,1p,sa regurdassum,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo imperfetto,2p,sa regurdassuf,yes
-ricordarsi,regordas,yes,1st conjugation,congiuntivo imperfetto,3p,i sa regurdassan,yes
-ricordarsi,regordas,yes,1st conjugation,imperativo,2s,regordas,yes
-ricordarsi,regordas,yes,1st conjugation,imperativo,1p,regurdemas,yes
-ricordarsi,regordas,yes,1st conjugation,imperativo,2p,regurdevas,yes
-ricordarsi,regordas,yes,1st conjugation,imperativo negativo,2s,regordas mia,
-ricordarsi,regordas,yes,1st conjugation,imperativo negativo,1p,regurdemas mia,
-ricordarsi,regordas,yes,1st conjugation,imperativo negativo,2p,regurdevas mia,
-ricordarsi,regordas,yes,1st conjugation,gerundio,-,regurdandos,yes
-ricordarsi,regordas,yes,1st conjugation,participio passato,-,regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,presente,1s,ma regordi,
+ricordarsi,regordas / regurdas,yes,1st conjugation,presente,2s,ta sa regordat,
+ricordarsi,regordas / regurdas,yes,1st conjugation,presente,3s,la/al sa regorda,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,presente,1p,sa regordum,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,presente,2p,sa regorduf,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,presente,3p,i sa regordan,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperfetto,1s,ma sa regurdava,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperfetto,2s,ta sa regurdavat,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperfetto,3s,la/al sa regurdava,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperfetto,1p,sa regurdavum,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperfetto,2p,sa regurdavuf,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperfetto,3p,i sa regurdavan,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,passato prossimo,1s,ma sum regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,passato prossimo,2s,ta sa set regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,passato prossimo,3s,la/al s’è regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,passato prossimo,1p,sa sem regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,passato prossimo,2p,sa sii regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,passato prossimo,3p,i s’è regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,trapassato prossimo,1s,ma seva regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,trapassato prossimo,2s,ta sa sevat regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,trapassato prossimo,3s,la/al s’eva regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,trapassato prossimo,1p,sa sevum regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,trapassato prossimo,2p,sa sevuf regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,trapassato prossimo,3p,i s’evan regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro,1s,ma sa regordarò,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro,2s,ta sa regordaret,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro,3s,la/al sa regordarà,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro,1p,sa regordarem,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro,2p,sa regordarii,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro,3p,i sa regordaran,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro prossimo,1s,ma sarò regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro prossimo,2s,ta sa saret regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro prossimo,3s,la/al sa sarà regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro prossimo,1p,sa sarem regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro prossimo,2p,sa sarii regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,futuro prossimo,3p,i sa saran regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale presente,1s,ma sa regordaria/regordaressa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale presente,2s,ta sa regordariat/regordaressat,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale presente,3s,la/al sa regordaria/regordaressa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale presente,1p,sa regordarium/regordaressum,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale presente,2p,sa regordariuf/regordaressuf,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale presente,3p,i sa regordarian/regordaressan,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale passato,1s,ma saria/saress regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale passato,2s,ta sa sariat/saressat regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale passato,3s,la/al sa saria/saressa regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale passato,1p,sa sarium/saressum regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale passato,2p,sa sariuf/saressuf regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,condizionale passato,3p,i sa sarian/saressan regurdaa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo presente,1s,ma sa regorda,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo presente,2s,ta sa regordat,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo presente,3s,la/al sa regorda,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo presente,1p,sa regordum,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo presente,2p,sa regorduf,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo presente,3p,i sa regordan,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo imperfetto,1s,ma sa regurdassa,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo imperfetto,2s,ta sa regurdassat,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo imperfetto,3s,la/al sa regurdass,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo imperfetto,1p,sa regurdassum,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo imperfetto,2p,sa regurdassuf,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,congiuntivo imperfetto,3p,i sa regurdassan,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperativo,2s,regordas,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperativo,1p,regurdemas,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperativo,2p,regurdevas,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperativo negativo,2s,regordas mia,
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperativo negativo,1p,regurdemas mia,
+ricordarsi,regordas / regurdas,yes,1st conjugation,imperativo negativo,2p,regurdevas mia,
+ricordarsi,regordas / regurdas,yes,1st conjugation,gerundio,-,regurdandos,yes
+ricordarsi,regordas / regurdas,yes,1st conjugation,participio passato,-,regurdaa,yes
 ridere,rid,,3rd conjugation,presente,1s,ridi,yes
 ridere,rid,,3rd conjugation,presente,2s,ta ridat,yes
-ridere,rid,,3rd conjugation,presente,3s,la/al rid,yes
+ridere,rid,,3rd conjugation,presente,3s,la/al riid,
 ridere,rid,,3rd conjugation,presente,1p,ridum,yes
 ridere,rid,,3rd conjugation,presente,2p,riduf,yes
 ridere,rid,,3rd conjugation,presente,3p,i ridan,yes
@@ -6269,10 +6269,10 @@ ridere,rid,,3rd conjugation,imperfetto,2p,ridevuf,yes
 ridere,rid,,3rd conjugation,imperfetto,3p,i ridevan,yes
 ridere,rid,,3rd conjugation,passato prossimo,1s,u ridüü,yes
 ridere,rid,,3rd conjugation,passato prossimo,2s,te ridüü,yes
-ridere,rid,,3rd conjugation,passato prossimo,3s,l’a ridüü,yes
+ridere,rid,,3rd conjugation,passato prossimo,3s,l’a ridüü,
 ridere,rid,,3rd conjugation,passato prossimo,1p,em ridüü,yes
 ridere,rid,,3rd conjugation,passato prossimo,2p,ii ridüü,yes
-ridere,rid,,3rd conjugation,passato prossimo,3p,i an ridüü,yes
+ridere,rid,,3rd conjugation,passato prossimo,3p,i a ridüü,
 ridere,rid,,3rd conjugation,trapassato prossimo,1s,eva ridüü,yes
 ridere,rid,,3rd conjugation,trapassato prossimo,2s,ta evat ridüü,yes
 ridere,rid,,3rd conjugation,trapassato prossimo,3s,l’eva ridüü,yes
@@ -6325,7 +6325,7 @@ ridere,rid,,3rd conjugation,gerundio,-,ridendo,yes
 ridere,rid,,3rd conjugation,participio passato,-,ridüü,
 rimanere,restà,,1st conjugation,presente,1s,resti,yes
 rimanere,restà,,1st conjugation,presente,2s,ta restat,yes
-rimanere,restà,,1st conjugation,presente,3s,la/al resta,yes
+rimanere,restà,,1st conjugation,presente,3s,ma rescta,
 rimanere,restà,,1st conjugation,presente,1p,restum,yes
 rimanere,restà,,1st conjugation,presente,2p,restuf,yes
 rimanere,restà,,1st conjugation,presente,3p,i restan,yes
@@ -6337,10 +6337,10 @@ rimanere,restà,,1st conjugation,imperfetto,2p,restavuf,yes
 rimanere,restà,,1st conjugation,imperfetto,3p,i restavan,yes
 rimanere,restà,,1st conjugation,passato prossimo,1s,sum restaa,yes
 rimanere,restà,,1st conjugation,passato prossimo,2s,ta se/set restaa,yes
-rimanere,restà,,1st conjugation,passato prossimo,3s,l’è restaa,yes
+rimanere,restà,,1st conjugation,passato prossimo,3s,l’è resctaa,
 rimanere,restà,,1st conjugation,passato prossimo,1p,sem restaa,yes
 rimanere,restà,,1st conjugation,passato prossimo,2p,sii restaa,yes
-rimanere,restà,,1st conjugation,passato prossimo,3p,i è restaa,yes
+rimanere,restà,,1st conjugation,passato prossimo,3p,i è resctaa,
 rimanere,restà,,1st conjugation,trapassato prossimo,1s,seva restaa,yes
 rimanere,restà,,1st conjugation,trapassato prossimo,2s,ta sevat restaa,yes
 rimanere,restà,,1st conjugation,trapassato prossimo,3s,l’eva restaa,yes
@@ -6459,76 +6459,76 @@ ripartire,ripartì,yes,4th conjugation,imperativo negativo,1p,ripartem mia,yes
 ripartire,ripartì,yes,4th conjugation,imperativo negativo,2p,ripartii mia,yes
 ripartire,ripartì,yes,4th conjugation,gerundio,-,ripartendo,yes
 ripartire,ripartì,yes,4th conjugation,participio passato,-,ripartii,
-rispondere,rescpond,yes,3rd conjugation,presente,1s,rescpondi,yes
-rispondere,rescpond,yes,3rd conjugation,presente,2s,ta rescpondat,yes
-rispondere,rescpond,yes,3rd conjugation,presente,3s,la/al rescpond,yes
-rispondere,rescpond,yes,3rd conjugation,presente,1p,rescpondum,yes
-rispondere,rescpond,yes,3rd conjugation,presente,2p,rescponduf,yes
-rispondere,rescpond,yes,3rd conjugation,presente,3p,i rescpondan,yes
-rispondere,rescpond,yes,3rd conjugation,imperfetto,1s,rescpondeva,yes
-rispondere,rescpond,yes,3rd conjugation,imperfetto,2s,ta rescpondevat,yes
-rispondere,rescpond,yes,3rd conjugation,imperfetto,3s,la/al rescpondeva,yes
-rispondere,rescpond,yes,3rd conjugation,imperfetto,1p,rescpondevum,yes
-rispondere,rescpond,yes,3rd conjugation,imperfetto,2p,rescpondevuf,yes
-rispondere,rescpond,yes,3rd conjugation,imperfetto,3p,i rescpondevan,yes
-rispondere,rescpond,yes,3rd conjugation,passato prossimo,1s,u rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,passato prossimo,2s,te rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,passato prossimo,3s,l’a rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,passato prossimo,1p,em rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,passato prossimo,2p,ii rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,passato prossimo,3p,i an rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,trapassato prossimo,1s,eva rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,trapassato prossimo,2s,ta evat rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,trapassato prossimo,3s,l’eva rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,trapassato prossimo,1p,evum rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,trapassato prossimo,2p,evuf rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,trapassato prossimo,3p,i evan rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,futuro,1s,rescpondarò,yes
-rispondere,rescpond,yes,3rd conjugation,futuro,2s,ta rescpondaret,yes
-rispondere,rescpond,yes,3rd conjugation,futuro,3s,la/al rescpondarà,yes
-rispondere,rescpond,yes,3rd conjugation,futuro,1p,rescpondarem,yes
-rispondere,rescpond,yes,3rd conjugation,futuro,2p,rescpondarii,yes
-rispondere,rescpond,yes,3rd conjugation,futuro,3p,i rescpondaran,yes
-rispondere,rescpond,yes,3rd conjugation,futuro prossimo,1s,avrò rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,futuro prossimo,2s,ta avret rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,futuro prossimo,3s,l’avrà rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,futuro prossimo,1p,avrem rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,futuro prossimo,2p,avrii rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,futuro prossimo,3p,i avran rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale presente,1s,rescpondaria/rescpondaressa,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale presente,2s,ta rescpondariat/rescpondaressat,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale presente,3s,la/al rescpondaria/rescpondaressa,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale presente,1p,rescpondarium/rescpondaressum,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale presente,2p,rescpondariuf/rescpondaressuf,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale presente,3p,i rescpondarian/rescpondaressan,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale passato,1s,avria/avress rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale passato,2s,t’avriat/t’avressat rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale passato,3s,l’avria/l’avressa rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale passato,1p,avrium/avressum rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale passato,2p,avriuf/avressuf rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,condizionale passato,3p,i avrian/i avressan rescpundüü,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo presente,1s,rescponda,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo presente,2s,ta rescpondat,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo presente,3s,la/al rescponda,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo presente,1p,rescpondum,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo presente,2p,rescponduf,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo presente,3p,i rescpondan,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo imperfetto,1s,rescpondessa,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo imperfetto,2s,ta rescpondessat,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo imperfetto,3s,la/al rescpondess,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo imperfetto,1p,rescpondessum,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo imperfetto,2p,rescpondessuf,yes
-rispondere,rescpond,yes,3rd conjugation,congiuntivo imperfetto,3p,i rescpondessan,yes
-rispondere,rescpond,yes,3rd conjugation,imperativo,2s,rescpond,yes
-rispondere,rescpond,yes,3rd conjugation,imperativo,1p,rescpondem,yes
-rispondere,rescpond,yes,3rd conjugation,imperativo,2p,rescpondii,yes
-rispondere,rescpond,yes,3rd conjugation,imperativo negativo,2s,rescpond mia,yes
-rispondere,rescpond,yes,3rd conjugation,imperativo negativo,1p,rescpondem mia,yes
-rispondere,rescpond,yes,3rd conjugation,imperativo negativo,2p,rescpondii mia,yes
-rispondere,rescpond,yes,3rd conjugation,gerundio,-,rescpondendo,yes
-rispondere,rescpond,yes,3rd conjugation,participio passato,-,rescpundüü / riscpundüü,
-ritornare,turna o torna indré,,1st conjugation,presente,1s,torni in dré,
-ritornare,turna o torna indré,,1st conjugation,presente,2s,ta tornat in dré,
+rispondere,rescpond / riscpund,yes,3rd conjugation,presente,1s,rescpondi,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,presente,2s,ta rescpondat,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,presente,3s,la/al rescpond,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,presente,1p,rescpondum,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,presente,2p,rescponduf,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,presente,3p,i rescpondan,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperfetto,1s,rescpondeva,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperfetto,2s,ta rescpondevat,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperfetto,3s,la/al rescpondeva,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperfetto,1p,rescpondevum,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperfetto,2p,rescpondevuf,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperfetto,3p,i rescpondevan,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,passato prossimo,1s,u rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,passato prossimo,2s,te rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,passato prossimo,3s,l’a riscpundüü / l’a respundüü,
+rispondere,rescpond / riscpund,yes,3rd conjugation,passato prossimo,1p,em rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,passato prossimo,2p,ii rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,passato prossimo,3p,i an rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,trapassato prossimo,1s,eva rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,trapassato prossimo,2s,ta evat rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,trapassato prossimo,3s,l’eva rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,trapassato prossimo,1p,evum rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,trapassato prossimo,2p,evuf rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,trapassato prossimo,3p,i evan rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro,1s,rescpondarò,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro,2s,ta rescpondaret,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro,3s,la/al rescpondarà,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro,1p,rescpondarem,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro,2p,rescpondarii,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro,3p,i rescpondaran,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro prossimo,1s,avrò rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro prossimo,2s,ta avret rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro prossimo,3s,l’avrà rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro prossimo,1p,avrem rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro prossimo,2p,avrii rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,futuro prossimo,3p,i avran rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale presente,1s,rescpondaria/rescpondaressa,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale presente,2s,ta rescpondariat/rescpondaressat,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale presente,3s,la/al rescpondaria/rescpondaressa,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale presente,1p,rescpondarium/rescpondaressum,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale presente,2p,rescpondariuf/rescpondaressuf,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale presente,3p,i rescpondarian/rescpondaressan,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale passato,1s,avria/avress rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale passato,2s,t’avriat/t’avressat rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale passato,3s,l’avria/l’avressa rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale passato,1p,avrium/avressum rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale passato,2p,avriuf/avressuf rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,condizionale passato,3p,i avrian/i avressan rescpundüü,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo presente,1s,rescponda,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo presente,2s,ta rescpondat,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo presente,3s,la/al rescponda,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo presente,1p,rescpondum,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo presente,2p,rescponduf,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo presente,3p,i rescpondan,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo imperfetto,1s,rescpondessa,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo imperfetto,2s,ta rescpondessat,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo imperfetto,3s,la/al rescpondess,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo imperfetto,1p,rescpondessum,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo imperfetto,2p,rescpondessuf,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,congiuntivo imperfetto,3p,i rescpondessan,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperativo,2s,rescpond,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperativo,1p,rescpondem,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperativo,2p,rescpondii,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperativo negativo,2s,rescpond mia,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperativo negativo,1p,rescpondem mia,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,imperativo negativo,2p,rescpondii mia,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,gerundio,-,rescpondendo,yes
+rispondere,rescpond / riscpund,yes,3rd conjugation,participio passato,-,rescpundüü / riscpundüü,
+ritornare,turna o torna indré,,1st conjugation,presente,1s,torni in dré / turni,
+ritornare,turna o torna indré,,1st conjugation,presente,2s,ta tornat in dré / ta turnat,
 ritornare,turna o torna indré,,1st conjugation,presente,3s,la/al torna in dré,
 ritornare,turna o torna indré,,1st conjugation,presente,1p,tornum in dré,
 ritornare,turna o torna indré,,1st conjugation,presente,2p,tornuf in dré,
@@ -6544,7 +6544,7 @@ ritornare,turna o torna indré,,1st conjugation,passato prossimo,2s,ta se/set tu
 ritornare,turna o torna indré,,1st conjugation,passato prossimo,3s,l’è turnaa,yes
 ritornare,turna o torna indré,,1st conjugation,passato prossimo,1p,sem turnaa,yes
 ritornare,turna o torna indré,,1st conjugation,passato prossimo,2p,sii turnaa,yes
-ritornare,turna o torna indré,,1st conjugation,passato prossimo,3p,i è turnaa,yes
+ritornare,turna o torna indré,,1st conjugation,passato prossimo,3p,i è turnaa / i’è riturnaa,
 ritornare,turna o torna indré,,1st conjugation,trapassato prossimo,1s,seva turnaa,yes
 ritornare,turna o torna indré,,1st conjugation,trapassato prossimo,2s,ta sevat turnaa,yes
 ritornare,turna o torna indré,,1st conjugation,trapassato prossimo,3s,l’eva turnaa,yes
@@ -6588,13 +6588,13 @@ ritornare,turna o torna indré,,1st conjugation,congiuntivo imperfetto,1p,turnas
 ritornare,turna o torna indré,,1st conjugation,congiuntivo imperfetto,2p,turnassuf,yes
 ritornare,turna o torna indré,,1st conjugation,congiuntivo imperfetto,3p,i turnassan,yes
 ritornare,turna o torna indré,,1st conjugation,imperativo,2s,torna,yes
-ritornare,turna o torna indré,,1st conjugation,imperativo,1p,turnem,yes
+ritornare,turna o torna indré,,1st conjugation,imperativo,1p,turnum,
 ritornare,turna o torna indré,,1st conjugation,imperativo,2p,turnii,yes
 ritornare,turna o torna indré,,1st conjugation,imperativo negativo,2s,torna mia,yes
 ritornare,turna o torna indré,,1st conjugation,imperativo negativo,1p,turnem mia,yes
 ritornare,turna o torna indré,,1st conjugation,imperativo negativo,2p,turnii mia,yes
 ritornare,turna o torna indré,,1st conjugation,gerundio,-,turnando,yes
-ritornare,turna o torna indré,,1st conjugation,participio passato,-,turnaa,yes
+ritornare,turna o torna indré,,1st conjugation,participio passato,-,turnaa,
 ritrovare,ritruà,yes,1st conjugation,presente,1s,ritrui,yes
 ritrovare,ritruà,yes,1st conjugation,presente,2s,ta ritruat,yes
 ritrovare,ritruà,yes,1st conjugation,presente,3s,la/al ritrua,yes
@@ -6804,7 +6804,7 @@ sapere,savé,,2nd conjugation,presente,2s,ta se(t),
 sapere,savé,,2nd conjugation,presente,3s,la/al sa,
 sapere,savé,,2nd conjugation,presente,1p,savum,yes
 sapere,savé,,2nd conjugation,presente,2p,savuf,yes
-sapere,savé,,2nd conjugation,presente,3p,i sa,yes
+sapere,savé,,2nd conjugation,presente,3p,i sann,
 sapere,savé,,2nd conjugation,imperfetto,1s,saveva,yes
 sapere,savé,,2nd conjugation,imperfetto,2s,ta savevat,yes
 sapere,savé,,2nd conjugation,imperfetto,3s,la/al saveva,yes
@@ -6848,7 +6848,7 @@ sapere,savé,,2nd conjugation,condizionale passato,1p,avrium/avressum savüü,ye
 sapere,savé,,2nd conjugation,condizionale passato,2p,avriuf/avressuf savüü,yes
 sapere,savé,,2nd conjugation,condizionale passato,3p,i avrian/i avressan savüü,yes
 sapere,savé,,2nd conjugation,congiuntivo presente,1s,sapia,yes
-sapere,savé,,2nd conjugation,congiuntivo presente,2s,ta sapiat,yes
+sapere,savé,,2nd conjugation,congiuntivo presente,2s,ta sappiat,
 sapere,savé,,2nd conjugation,congiuntivo presente,3s,la/al sapia,yes
 sapere,savé,,2nd conjugation,congiuntivo presente,1p,sapium,yes
 sapere,savé,,2nd conjugation,congiuntivo presente,2p,sapiuf,yes
@@ -7004,7 +7004,7 @@ scappare,scapà,yes,1st conjugation,imperativo negativo,2p,scapii mia,yes
 scappare,scapà,yes,1st conjugation,gerundio,-,scapando,yes
 scappare,scapà,yes,1st conjugation,participio passato,-,scapaa,yes
 schiacciare,schiscià,yes,1st conjugation,presente,1s,schisci,
-schiacciare,schiscià,yes,1st conjugation,presente,2s,ta schisciat,
+schiacciare,schiscià,yes,1st conjugation,presente,2s,ta schisciat / ta schiscat,
 schiacciare,schiscià,yes,1st conjugation,presente,3s,la/al schiscia,
 schiacciare,schiscià,yes,1st conjugation,presente,1p,schiscium,
 schiacciare,schiscià,yes,1st conjugation,presente,2p,schisciuf,
@@ -7337,7 +7337,7 @@ scusare,scüsà,yes,1st conjugation,congiuntivo imperfetto,2p,scüsassuf,yes
 scusare,scüsà,yes,1st conjugation,congiuntivo imperfetto,3p,i scüsassan,yes
 scusare,scüsà,yes,1st conjugation,imperativo,2s,scüsa,
 scusare,scüsà,yes,1st conjugation,imperativo,1p,scüsem,yes
-scusare,scüsà,yes,1st conjugation,imperativo,2p,scüsii,yes
+scusare,scüsà,yes,1st conjugation,imperativo,2p,scüsee,
 scusare,scüsà,yes,1st conjugation,imperativo negativo,2s,scüsa mia,yes
 scusare,scüsà,yes,1st conjugation,imperativo negativo,1p,scüsem mia,yes
 scusare,scüsà,yes,1st conjugation,imperativo negativo,2p,scüsii mia,yes
@@ -7357,10 +7357,10 @@ sedersi,setas giò / setas giô,,1st conjugation,imperfetto,2p,sa setavuf giò,y
 sedersi,setas giò / setas giô,,1st conjugation,imperfetto,3p,i sa setavan giò,yes
 sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,1s,ma sum setaa giò,yes
 sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,2s,ta sa set setaa giò,yes
-sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,3s,la/al s’è setaa giò,yes
+sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,3s,la/al s’è setaa giô,
 sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,1p,sa sem setaa giò,yes
 sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,2p,sa sii setaa giò,yes
-sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,3p,i s’è setaa giò,yes
+sedersi,setas giò / setas giô,,1st conjugation,passato prossimo,3p,i s’è setaa giô,
 sedersi,setas giò / setas giô,,1st conjugation,trapassato prossimo,1s,ma seva setaa giò,yes
 sedersi,setas giò / setas giô,,1st conjugation,trapassato prossimo,2s,ta sa sevat setaa giò,yes
 sedersi,setas giò / setas giô,,1st conjugation,trapassato prossimo,3s,la/al s’eva setaa giò,yes
@@ -7410,7 +7410,7 @@ sedersi,setas giò / setas giô,,1st conjugation,imperativo negativo,2s,setat mi
 sedersi,setas giò / setas giô,,1st conjugation,imperativo negativo,1p,setemas mia,
 sedersi,setas giò / setas giô,,1st conjugation,imperativo negativo,2p,setevas mia,
 sedersi,setas giò / setas giô,,1st conjugation,gerundio,-,setandos giò,
-sedersi,setas giò / setas giô,,1st conjugation,participio passato,-,setaa,yes
+sedersi,setas giò / setas giô,,1st conjugation,participio passato,-,setaa,
 segare,resegà,,1st conjugation,presente,1s,resèghi,
 segare,resegà,,1st conjugation,presente,2s,ta resègat,
 segare,resegà,,1st conjugation,presente,3s,la/al resèga,
@@ -7480,7 +7480,7 @@ segare,resegà,,1st conjugation,imperativo negativo,2p,reseghii mia,yes
 segare,resegà,,1st conjugation,gerundio,-,resegando,yes
 segare,resegà,,1st conjugation,participio passato,-,resegaa,yes
 sembrare,sumeà,yes,1st conjugation,presente,1s,sumei,yes
-sembrare,sumeà,yes,1st conjugation,presente,2s,ta sumeat,yes
+sembrare,sumeà,yes,1st conjugation,presente,2s,ta sumeat,
 sembrare,sumeà,yes,1st conjugation,presente,3s,la/al sumea,
 sembrare,sumeà,yes,1st conjugation,presente,1p,sumeum,yes
 sembrare,sumeà,yes,1st conjugation,presente,2p,sumeuf,yes
@@ -7547,7 +7547,7 @@ sembrare,sumeà,yes,1st conjugation,imperativo negativo,1p,sumeem mia,yes
 sembrare,sumeà,yes,1st conjugation,imperativo negativo,2p,sumeii mia,yes
 sembrare,sumeà,yes,1st conjugation,gerundio,-,sumeando,yes
 sembrare,sumeà,yes,1st conjugation,participio passato,-,sumeaa,yes
-sentire,sentì,,4th conjugation,presente,1s,senti,yes
+sentire,sentì,,4th conjugation,presente,1s,senti,
 sentire,sentì,,4th conjugation,presente,2s,ta sentat,yes
 sentire,sentì,,4th conjugation,presente,3s,la/al sent,
 sentire,sentì,,4th conjugation,presente,1p,sentum,yes
@@ -7555,7 +7555,7 @@ sentire,sentì,,4th conjugation,presente,2p,sentuf,yes
 sentire,sentì,,4th conjugation,presente,3p,i sentan,yes
 sentire,sentì,,4th conjugation,imperfetto,1s,sentiva,yes
 sentire,sentì,,4th conjugation,imperfetto,2s,ta sentivat,yes
-sentire,sentì,,4th conjugation,imperfetto,3s,la/al sentiva,yes
+sentire,sentì,,4th conjugation,imperfetto,3s,la/al sentiva,
 sentire,sentì,,4th conjugation,imperfetto,1p,sentivum,yes
 sentire,sentì,,4th conjugation,imperfetto,2p,sentivuf,yes
 sentire,sentì,,4th conjugation,imperfetto,3p,i sentivan,yes
@@ -7602,7 +7602,7 @@ sentire,sentì,,4th conjugation,congiuntivo presente,1p,sentum,yes
 sentire,sentì,,4th conjugation,congiuntivo presente,2p,sentuf,yes
 sentire,sentì,,4th conjugation,congiuntivo presente,3p,i sentan,yes
 sentire,sentì,,4th conjugation,congiuntivo imperfetto,1s,sentissa,yes
-sentire,sentì,,4th conjugation,congiuntivo imperfetto,2s,ta sentissat,yes
+sentire,sentì,,4th conjugation,congiuntivo imperfetto,2s,ta sa sentessat,
 sentire,sentì,,4th conjugation,congiuntivo imperfetto,3s,la/al sentiss,yes
 sentire,sentì,,4th conjugation,congiuntivo imperfetto,1p,sentissum,yes
 sentire,sentì,,4th conjugation,congiuntivo imperfetto,2p,sentissuf,yes
@@ -7629,7 +7629,7 @@ spiegare,scpiegà,yes,1st conjugation,imperfetto,2p,scpiegavuf,yes
 spiegare,scpiegà,yes,1st conjugation,imperfetto,3p,i scpiegavan,yes
 spiegare,scpiegà,yes,1st conjugation,passato prossimo,1s,u scpiegaa,yes
 spiegare,scpiegà,yes,1st conjugation,passato prossimo,2s,te scpiegaa,yes
-spiegare,scpiegà,yes,1st conjugation,passato prossimo,3s,l’a scpiegaa,
+spiegare,scpiegà,yes,1st conjugation,passato prossimo,3s,l’a scpiegaa / l’a spiegaa,
 spiegare,scpiegà,yes,1st conjugation,passato prossimo,1p,em scpiegaa,yes
 spiegare,scpiegà,yes,1st conjugation,passato prossimo,2p,ii scpiegaa,yes
 spiegare,scpiegà,yes,1st conjugation,passato prossimo,3p,i an scpiegaa,yes
@@ -7684,7 +7684,7 @@ spiegare,scpiegà,yes,1st conjugation,imperativo negativo,2p,scpieghii mia,yes
 spiegare,scpiegà,yes,1st conjugation,gerundio,-,scpiegando,yes
 spiegare,scpiegà,yes,1st conjugation,participio passato,-,scpiegaa,
 stare,stà,,irregular,presente,1s,sctò,
-stare,stà,,irregular,presente,2s,ta sctét,
+stare,stà,,irregular,presente,2s,ta sctét / ta sté(t),
 stare,stà,,irregular,presente,3s,la/al scta,yes
 stare,stà,,irregular,presente,1p,sctem,
 stare,stà,,irregular,presente,2p,sctii,
@@ -7751,7 +7751,7 @@ stare,stà,,irregular,imperativo negativo,1p,sctem mia,
 stare,stà,,irregular,imperativo negativo,2p,sctii mia,
 stare,stà,,irregular,gerundio,-,sctandu,
 stare,stà,,irregular,participio passato,-,sctai,
-studiare,sctudià / stüdià / studià,,1st conjugation,presente,1s,stüdi,
+studiare,sctudià / stüdià / studià,,1st conjugation,presente,1s,stüdi / sctüdi,
 studiare,sctudià / stüdià / studià,,1st conjugation,presente,2s,ta sctudiat,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,presente,3s,la/al sctudia,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,presente,1p,sctudium,yes
@@ -7813,15 +7813,15 @@ studiare,sctudià / stüdià / studià,,1st conjugation,congiuntivo imperfetto,2
 studiare,sctudià / stüdià / studià,,1st conjugation,congiuntivo imperfetto,3p,i sctudiassan,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,imperativo,2s,sctudia,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,imperativo,1p,sctudiem,yes
-studiare,sctudià / stüdià / studià,,1st conjugation,imperativo,2p,sctudii,yes
+studiare,sctudià / stüdià / studià,,1st conjugation,imperativo,2p,stüdii,
 studiare,sctudià / stüdià / studià,,1st conjugation,imperativo negativo,2s,sctudia mia,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,imperativo negativo,1p,sctudiem mia,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,imperativo negativo,2p,sctudii mia,yes
 studiare,sctudià / stüdià / studià,,1st conjugation,gerundio,-,sctudiando,yes
-studiare,sctudià / stüdià / studià,,1st conjugation,participio passato,-,sctudiaa,yes
+studiare,sctudià / stüdià / studià,,1st conjugation,participio passato,-,sctudiaa,
 succedere,süced,yes,3rd conjugation,presente,1s,sücedi,yes
 succedere,süced,yes,3rd conjugation,presente,2s,ta sücedat,yes
-succedere,süced,yes,3rd conjugation,presente,3s,la/al süced,yes
+succedere,süced,yes,3rd conjugation,presente,3s,la/al süceed,
 succedere,süced,yes,3rd conjugation,presente,1p,sücedum,yes
 succedere,süced,yes,3rd conjugation,presente,2p,süceduf,yes
 succedere,süced,yes,3rd conjugation,presente,3p,i sücedan,yes
@@ -7969,7 +7969,7 @@ suonare,sunà,yes,1st conjugation,imperfetto,2p,sunavuf,yes
 suonare,sunà,yes,1st conjugation,imperfetto,3p,i sunavan,yes
 suonare,sunà,yes,1st conjugation,passato prossimo,1s,u sunaa,yes
 suonare,sunà,yes,1st conjugation,passato prossimo,2s,te sunaa,yes
-suonare,sunà,yes,1st conjugation,passato prossimo,3s,l’a sunaa,yes
+suonare,sunà,yes,1st conjugation,passato prossimo,3s,l’a sunaa,
 suonare,sunà,yes,1st conjugation,passato prossimo,1p,em sunaa,yes
 suonare,sunà,yes,1st conjugation,passato prossimo,2p,ii sunaa,yes
 suonare,sunà,yes,1st conjugation,passato prossimo,3p,i an sunaa,yes
@@ -8022,7 +8022,7 @@ suonare,sunà,yes,1st conjugation,imperativo negativo,2s,suna mia,yes
 suonare,sunà,yes,1st conjugation,imperativo negativo,1p,sunem mia,yes
 suonare,sunà,yes,1st conjugation,imperativo negativo,2p,sunii mia,yes
 suonare,sunà,yes,1st conjugation,gerundio,-,sunando,yes
-suonare,sunà,yes,1st conjugation,participio passato,-,sunaa,yes
+suonare,sunà,yes,1st conjugation,participio passato,-,sunaa,
 svegliare,disedà,yes,1st conjugation,presente,1s,disedi,yes
 svegliare,disedà,yes,1st conjugation,presente,2s,ta disedat,yes
 svegliare,disedà,yes,1st conjugation,presente,3s,la/al diseda,yes
@@ -8093,7 +8093,7 @@ svegliare,disedà,yes,1st conjugation,gerundio,-,disedando,yes
 svegliare,disedà,yes,1st conjugation,participio passato,-,disedaa,
 tacere,tasé,yes,2nd conjugation,presente,1s,tasi,
 tacere,tasé,yes,2nd conjugation,presente,2s,ta tasat,
-tacere,tasé,yes,2nd conjugation,presente,3s,la/al tas,
+tacere,tasé,yes,2nd conjugation,presente,3s,la/al tas / la/al taas,
 tacere,tasé,yes,2nd conjugation,presente,1p,tasum,
 tacere,tasé,yes,2nd conjugation,presente,2p,tasuf,
 tacere,tasé,yes,2nd conjugation,presente,3p,i tas (i tasan),
@@ -8105,7 +8105,7 @@ tacere,tasé,yes,2nd conjugation,imperfetto,2p,tasevuf,yes
 tacere,tasé,yes,2nd conjugation,imperfetto,3p,i tasevan,yes
 tacere,tasé,yes,2nd conjugation,passato prossimo,1s,u tasüü,yes
 tacere,tasé,yes,2nd conjugation,passato prossimo,2s,te tasüü,yes
-tacere,tasé,yes,2nd conjugation,passato prossimo,3s,l’a tasüü,yes
+tacere,tasé,yes,2nd conjugation,passato prossimo,3s,l’a tasüü,
 tacere,tasé,yes,2nd conjugation,passato prossimo,1p,em tasüü,yes
 tacere,tasé,yes,2nd conjugation,passato prossimo,2p,ii tasüü,yes
 tacere,tasé,yes,2nd conjugation,passato prossimo,3p,i an tasüü,yes
@@ -8158,7 +8158,7 @@ tacere,tasé,yes,2nd conjugation,imperativo negativo,2s,tas mia,yes
 tacere,tasé,yes,2nd conjugation,imperativo negativo,1p,tasem mia,yes
 tacere,tasé,yes,2nd conjugation,imperativo negativo,2p,tasii mia,yes
 tacere,tasé,yes,2nd conjugation,gerundio,-,tasendo,yes
-tacere,tasé,yes,2nd conjugation,participio passato,-,tasüü,yes
+tacere,tasé,yes,2nd conjugation,participio passato,-,tasüü,
 tagliare,taià,,1st conjugation,presente,1s,tai,
 tagliare,taià,,1st conjugation,presente,2s,ta taiat,
 tagliare,taià,,1st conjugation,presente,3s,la/al taia,
@@ -8229,7 +8229,7 @@ tagliare,taià,,1st conjugation,gerundio,-,taiando,
 tagliare,taià,,1st conjugation,participio passato,-,taiaa,
 tenere,tegnì,,4th conjugation,presente,1s,tegni,yes
 tenere,tegnì,,4th conjugation,presente,2s,ta tegnat,yes
-tenere,tegnì,,4th conjugation,presente,3s,la/al tegna,yes
+tenere,tegnì,,4th conjugation,presente,3s,la/al tégn,
 tenere,tegnì,,4th conjugation,presente,1p,tegnum,yes
 tenere,tegnì,,4th conjugation,presente,2p,tegnuf,yes
 tenere,tegnì,,4th conjugation,presente,3p,i tegnan,yes
@@ -8289,7 +8289,7 @@ tenere,tegnì,,4th conjugation,congiuntivo imperfetto,2p,tegnissuf,yes
 tenere,tegnì,,4th conjugation,congiuntivo imperfetto,3p,i tegnissan,yes
 tenere,tegnì,,4th conjugation,imperativo,2s,tegna,yes
 tenere,tegnì,,4th conjugation,imperativo,1p,tegnem,yes
-tenere,tegnì,,4th conjugation,imperativo,2p,tegnii,yes
+tenere,tegnì,,4th conjugation,imperativo,2p,tignii / tegnii,
 tenere,tegnì,,4th conjugation,imperativo negativo,2s,tegna mia,yes
 tenere,tegnì,,4th conjugation,imperativo negativo,1p,tegnem mia,yes
 tenere,tegnì,,4th conjugation,imperativo negativo,2p,tegnii mia,yes
@@ -8318,7 +8318,7 @@ tirare,tirà,,1st conjugation,trapassato prossimo,2s,ta evat tiraa,yes
 tirare,tirà,,1st conjugation,trapassato prossimo,3s,l’eva tiraa,yes
 tirare,tirà,,1st conjugation,trapassato prossimo,1p,evum tiraa,yes
 tirare,tirà,,1st conjugation,trapassato prossimo,2p,evuf tiraa,yes
-tirare,tirà,,1st conjugation,trapassato prossimo,3p,i evan tiraa,yes
+tirare,tirà,,1st conjugation,trapassato prossimo,3p,i evan tiraa,
 tirare,tirà,,1st conjugation,futuro,1s,tirarò,yes
 tirare,tirà,,1st conjugation,futuro,2s,ta tiraret,yes
 tirare,tirà,,1st conjugation,futuro,3s,la/al tirarà,yes
@@ -8362,7 +8362,7 @@ tirare,tirà,,1st conjugation,imperativo negativo,2s,tira mia,yes
 tirare,tirà,,1st conjugation,imperativo negativo,1p,tirem mia,yes
 tirare,tirà,,1st conjugation,imperativo negativo,2p,tirii mia,yes
 tirare,tirà,,1st conjugation,gerundio,-,tirando (fö),
-tirare,tirà,,1st conjugation,participio passato,-,tiraa,yes
+tirare,tirà,,1st conjugation,participio passato,-,tiraa,
 toccare,tucà,yes,1st conjugation,presente,1s,tuchi,yes
 toccare,tucà,yes,1st conjugation,presente,2s,ta tucat,yes
 toccare,tucà,yes,1st conjugation,presente,3s,la/al tuca,yes
@@ -8649,7 +8649,7 @@ trovare,truà,,1st conjugation,imperfetto,2p,truavuf,yes
 trovare,truà,,1st conjugation,imperfetto,3p,i truavan,yes
 trovare,truà,,1st conjugation,passato prossimo,1s,u truaa,yes
 trovare,truà,,1st conjugation,passato prossimo,2s,te truaa,yes
-trovare,truà,,1st conjugation,passato prossimo,3s,l’a truaa,yes
+trovare,truà,,1st conjugation,passato prossimo,3s,l’a truvaa,
 trovare,truà,,1st conjugation,passato prossimo,1p,em truaa,yes
 trovare,truà,,1st conjugation,passato prossimo,2p,ii truaa,yes
 trovare,truà,,1st conjugation,passato prossimo,3p,i an truaa,yes
@@ -8696,8 +8696,8 @@ trovare,truà,,1st conjugation,congiuntivo imperfetto,1p,truassum,yes
 trovare,truà,,1st conjugation,congiuntivo imperfetto,2p,truassuf,yes
 trovare,truà,,1st conjugation,congiuntivo imperfetto,3p,i truassan,yes
 trovare,truà,,1st conjugation,imperativo,2s,tröva,yes
-trovare,truà,,1st conjugation,imperativo,1p,truem,yes
-trovare,truà,,1st conjugation,imperativo,2p,truii,yes
+trovare,truà,,1st conjugation,imperativo,1p,truvem,
+trovare,truà,,1st conjugation,imperativo,2p,truvii,
 trovare,truà,,1st conjugation,imperativo negativo,2s,tröva mia,yes
 trovare,truà,,1st conjugation,imperativo negativo,1p,truem mia,yes
 trovare,truà,,1st conjugation,imperativo negativo,2p,truii mia,yes
@@ -8777,9 +8777,9 @@ vedere,vedé,,2nd conjugation,presente,3s,la/al ved,
 vedere,vedé,,2nd conjugation,presente,1p,vedum,
 vedere,vedé,,2nd conjugation,presente,2p,veduf,
 vedere,vedé,,2nd conjugation,presente,3p,i veda(n),
-vedere,vedé,,2nd conjugation,imperfetto,1s,vedeva,yes
+vedere,vedé,,2nd conjugation,imperfetto,1s,vedeva / a vedevi,
 vedere,vedé,,2nd conjugation,imperfetto,2s,ta vedevat,yes
-vedere,vedé,,2nd conjugation,imperfetto,3s,la/al vedeva,yes
+vedere,vedé,,2nd conjugation,imperfetto,3s,la/al vedeva,
 vedere,vedé,,2nd conjugation,imperfetto,1p,vedevum,yes
 vedere,vedé,,2nd conjugation,imperfetto,2p,vedevuf,yes
 vedere,vedé,,2nd conjugation,imperfetto,3p,i vedevan,yes
@@ -8798,8 +8798,8 @@ vedere,vedé,,2nd conjugation,trapassato prossimo,3p,i evan visct,yes
 vedere,vedé,,2nd conjugation,futuro,1s,vedarò,yes
 vedere,vedé,,2nd conjugation,futuro,2s,ta vedaret,yes
 vedere,vedé,,2nd conjugation,futuro,3s,la/al vedarà,yes
-vedere,vedé,,2nd conjugation,futuro,1p,vedarem,yes
-vedere,vedé,,2nd conjugation,futuro,2p,vedarii,yes
+vedere,vedé,,2nd conjugation,futuro,1p,vedarem,
+vedere,vedé,,2nd conjugation,futuro,2p,vedari,
 vedere,vedé,,2nd conjugation,futuro,3p,i vedaran,yes
 vedere,vedé,,2nd conjugation,futuro prossimo,1s,avrò visct,yes
 vedere,vedé,,2nd conjugation,futuro prossimo,2s,ta avret visct,yes
@@ -8837,7 +8837,7 @@ vedere,vedé,,2nd conjugation,imperativo,2p,vedii,yes
 vedere,vedé,,2nd conjugation,imperativo negativo,2s,ved mia,yes
 vedere,vedé,,2nd conjugation,imperativo negativo,1p,vedem mia,yes
 vedere,vedé,,2nd conjugation,imperativo negativo,2p,vedii mia,yes
-vedere,vedé,,2nd conjugation,gerundio,-,vedendo,yes
+vedere,vedé,,2nd conjugation,gerundio,-,vedendu,
 vedere,vedé,,2nd conjugation,participio passato,-,visct,
 vendere,vend,yes,3rd conjugation,presente,1s,vendi,yes
 vendere,vend,yes,3rd conjugation,presente,2s,ta vendat,yes
@@ -8936,7 +8936,7 @@ venire,vegnì,,4th conjugation,futuro,2s,ta vegnaret,
 venire,vegnì,,4th conjugation,futuro,3s,la/al vegnarà,
 venire,vegnì,,4th conjugation,futuro,1p,vegnarem,
 venire,vegnì,,4th conjugation,futuro,2p,vegnarii,
-venire,vegnì,,4th conjugation,futuro,3p,i vegnarà,
+venire,vegnì,,4th conjugation,futuro,3p,i vegnarà / i vegnaran,
 venire,vegnì,,4th conjugation,futuro prossimo,1s,sarò vegnüü (da),
 venire,vegnì,,4th conjugation,futuro prossimo,2s,ta saret vegnüü (da),
 venire,vegnì,,4th conjugation,futuro prossimo,3s,la/al sarà vegnüü (da),
@@ -8963,7 +8963,7 @@ venire,vegnì,,4th conjugation,congiuntivo presente,2p,vegnuf,
 venire,vegnì,,4th conjugation,congiuntivo presente,3p,i vegnan,
 venire,vegnì,,4th conjugation,congiuntivo imperfetto,1s,vegnissa,yes
 venire,vegnì,,4th conjugation,congiuntivo imperfetto,2s,ta vegnissat,yes
-venire,vegnì,,4th conjugation,congiuntivo imperfetto,3s,la/al vegniss,yes
+venire,vegnì,,4th conjugation,congiuntivo imperfetto,3s,la/al vegnis,
 venire,vegnì,,4th conjugation,congiuntivo imperfetto,1p,vegnissum,yes
 venire,vegnì,,4th conjugation,congiuntivo imperfetto,2p,vegnissuf,yes
 venire,vegnì,,4th conjugation,congiuntivo imperfetto,3p,i vegnissan,yes
@@ -8976,9 +8976,9 @@ venire,vegnì,,4th conjugation,imperativo negativo,2p,vegnii mia,
 venire,vegnì,,4th conjugation,gerundio,-,vegnendu,
 venire,vegnì,,4th conjugation,participio passato,-,vegnüü,
 vincere,vinc,yes,3rd conjugation,presente,1s,vinchi,yes
-vincere,vinc,yes,3rd conjugation,presente,2s,ta vincat,yes
+vincere,vinc,yes,3rd conjugation,presente,2s,ta vinciat,
 vincere,vinc,yes,3rd conjugation,presente,3s,la/al vinc,yes
-vincere,vinc,yes,3rd conjugation,presente,1p,vincum,yes
+vincere,vinc,yes,3rd conjugation,presente,1p,a vincium,
 vincere,vinc,yes,3rd conjugation,presente,2p,vincuf,yes
 vincere,vinc,yes,3rd conjugation,presente,3p,i vincan,yes
 vincere,vinc,yes,3rd conjugation,imperfetto,1s,vincheva,yes
@@ -9058,12 +9058,12 @@ vivere,vif,,3rd conjugation,imperfetto,3p,i vivevan,yes
 vivere,vif,,3rd conjugation,passato prossimo,1s,u vivüü,yes
 vivere,vif,,3rd conjugation,passato prossimo,2s,te vivüü,yes
 vivere,vif,,3rd conjugation,passato prossimo,3s,l’a vivüü,yes
-vivere,vif,,3rd conjugation,passato prossimo,1p,em vivüü,yes
+vivere,vif,,3rd conjugation,passato prossimo,1p,em visüü,
 vivere,vif,,3rd conjugation,passato prossimo,2p,ii vivüü,yes
 vivere,vif,,3rd conjugation,passato prossimo,3p,i an vivüü,yes
 vivere,vif,,3rd conjugation,trapassato prossimo,1s,eva vivüü,yes
 vivere,vif,,3rd conjugation,trapassato prossimo,2s,ta evat vivüü,yes
-vivere,vif,,3rd conjugation,trapassato prossimo,3s,l’eva vivüü,yes
+vivere,vif,,3rd conjugation,trapassato prossimo,3s,l’eva visüü,
 vivere,vif,,3rd conjugation,trapassato prossimo,1p,evum vivüü,yes
 vivere,vif,,3rd conjugation,trapassato prossimo,2p,evuf vivüü,yes
 vivere,vif,,3rd conjugation,trapassato prossimo,3p,i evan vivüü,yes
@@ -9110,16 +9110,16 @@ vivere,vif,,3rd conjugation,imperativo negativo,2s,vif mia,yes
 vivere,vif,,3rd conjugation,imperativo negativo,1p,vivem mia,yes
 vivere,vif,,3rd conjugation,imperativo negativo,2p,vivii mia,yes
 vivere,vif,,3rd conjugation,gerundio,-,vivendo,yes
-vivere,vif,,3rd conjugation,participio passato,-,vivüü,yes
+vivere,vif,,3rd conjugation,participio passato,-,visüü,
 volere,vöré,,2nd conjugation,presente,1s,vöri,
 volere,vöré,,2nd conjugation,presente,2s,ta vörat,
-volere,vöré,,2nd conjugation,presente,3s,la/al vö,
+volere,vöré,,2nd conjugation,presente,3s,la/al vö / la/al vör,
 volere,vöré,,2nd conjugation,presente,1p,vörum,
 volere,vöré,,2nd conjugation,presente,2p,vöruf,
 volere,vöré,,2nd conjugation,presente,3p,i vörlan / i vöran,
 volere,vöré,,2nd conjugation,imperfetto,1s,vureva,
 volere,vöré,,2nd conjugation,imperfetto,2s,ta vurevat,
-volere,vöré,,2nd conjugation,imperfetto,3s,la/al vureva,
+volere,vöré,,2nd conjugation,imperfetto,3s,la/al vureva / la/al vöreva,
 volere,vöré,,2nd conjugation,imperfetto,1p,vurevum,
 volere,vöré,,2nd conjugation,imperfetto,2p,vurevuf,
 volere,vöré,,2nd conjugation,imperfetto,3p,i vurevan,
@@ -9136,8 +9136,8 @@ volere,vöré,,2nd conjugation,trapassato prossimo,1p,evum vurüü,
 volere,vöré,,2nd conjugation,trapassato prossimo,2p,evuf vurüü,
 volere,vöré,,2nd conjugation,trapassato prossimo,3p,i eva vurüü,
 volere,vöré,,2nd conjugation,futuro,1s,vurarò,
-volere,vöré,,2nd conjugation,futuro,2s,ta vuraret,
-volere,vöré,,2nd conjugation,futuro,3s,la/al vurarà,
+volere,vöré,,2nd conjugation,futuro,2s,ta vuraret / ta vöraret,
+volere,vöré,,2nd conjugation,futuro,3s,la/al vurarà / la ta vöraré / la ta vörarà,
 volere,vöré,,2nd conjugation,futuro,1p,vurarem,
 volere,vöré,,2nd conjugation,futuro,2p,vurarii,
 volere,vöré,,2nd conjugation,futuro,3p,i vurarà,
@@ -9147,9 +9147,9 @@ volere,vöré,,2nd conjugation,futuro prossimo,3s,l’avrà vurüü,
 volere,vöré,,2nd conjugation,futuro prossimo,1p,avrem vurüü,
 volere,vöré,,2nd conjugation,futuro prossimo,2p,avrii vurüü,
 volere,vöré,,2nd conjugation,futuro prossimo,3p,i avrà vurüü,
-volere,vöré,,2nd conjugation,condizionale presente,1s,vöraria/vöraressa / vöraresa,
+volere,vöré,,2nd conjugation,condizionale presente,1s,vöraria/vöraressa / vöraresa / vörares / a vöraresi,
 volere,vöré,,2nd conjugation,condizionale presente,2s,vörariat/vöraressat,
-volere,vöré,,2nd conjugation,condizionale presente,3s,vöraria/vöraressa,
+volere,vöré,,2nd conjugation,condizionale presente,3s,vöraria/vöraressa / la vöraress,
 volere,vöré,,2nd conjugation,condizionale presente,1p,vörarium/vöraressum,
 volere,vöré,,2nd conjugation,condizionale presente,2p,vörariuf/vöraressuf,
 volere,vöré,,2nd conjugation,condizionale presente,3p,vörarian/vöraressan,

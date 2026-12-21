@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | scundem | scundem mia |
 | *vialtri* | scundii | scundii mia |
 
-**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)
+**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx); [2026-09-17-0948-🌴 100 frasi utili per quattro persone in vacanza al mare](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-17-0948-%F0%9F%8C%B4%20100%20frasi%20utili%20per%20quattro%20persone%20in%20vacanza%20al%20mare.docx)
 
 [← all verbs](README.md)

@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | capisuf † | capisarii † | avrii capii |
 | *lur* | i capis † | i capisaran † | i avran capii |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo |
 |---|---|---|---|
-| *mi* | capiva | u capii | eva capii † |
-| *ti* | ta capivat | te capii | ta evat capii † |
+| *mi* | capiva | u capii † | eva capii † |
+| *ti* | ta capivat | te capii † | ta evat capii † |
 | *le / lü* | la/al capiva | l’a capii | l’eva capii |
-| *nüm* | capivum | em capii | evum capii † |
-| *vialtri* | capivuf | ii capii | evuf capii † |
-| *lur* | i capivan | i an capii | i evan capii † |
+| *nüm* | capivum | em capii † | evum capii † |
+| *vialtri* | capivuf | ii capii † | evuf capii † |
+| *lur* | i capivan | i an capii † | i evan capii † |
 
 ## Condizionale
 

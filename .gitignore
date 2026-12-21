@@ -26,3 +26,4 @@ pipeline/cache/*_model.json
 pipeline/cache/app_data.json
 pipeline/cache/*.pdf
 pipeline/cache/pdfx_cmyk.ps
+logs/

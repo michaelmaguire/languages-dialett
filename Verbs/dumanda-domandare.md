@@ -26,14 +26,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | dumanduf | dumandarii | avrii dumandaa |
 | *lur* | i dumandan | i dumandaran | i avran dumandaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | dumandava | u dumandaa | eva dumandaa |
+| *mi* | dumandava | u dumandaa † | eva dumandaa |
 | *ti* | ta dumandavat | te dumandaa | ta evat dumandaa |
 | *le / lü* | la/al dumandava | l’a dumandaa | l’eva dumandaa |
-| *nüm* | dumandavum | em dumandaa | evum dumandaa |
-| *vialtri* | dumandavuf | ii dumandaa | evuf dumandaa |
-| *lur* | i dumandavan | i an dumandaa | i evan dumandaa |
+| *nüm* | dumandavum | em dumandaa † | evum dumandaa |
+| *vialtri* | dumandavuf | ii dumandaa † | evuf dumandaa |
+| *lur* | i dumandavan | i an dumandaa † | i evan dumandaa |
 
 ## Condizionale
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | dumandem | dumandem mia |
 | *vialtri* | dumandii | dumandii mia |
 
-**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)
+**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

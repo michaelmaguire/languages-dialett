@@ -48,14 +48,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Congiuntivo
 
-|  | Congiuntivo presente † | Congiuntivo imperfetto † |
+|  | Congiuntivo presente † | Congiuntivo imperfetto |
 |---|---|---|
-| *mi* | nassa | nassessa |
-| *ti* | ta nassat | ta nassessat |
-| *le / lü* | la/al nassa | la/al nassess |
-| *nüm* | nassum | nassessum |
-| *vialtri* | nassuf | nassessuf |
-| *lur* | i nassan | i nassessan |
+| *mi* | nassa | nassessa † |
+| *ti* | ta nassat | ta nassessat † |
+| *le / lü* | la/al nassa | la/al nassess † |
+| *nüm* | nassum | nasessum |
+| *vialtri* | nassuf | nassessuf † |
+| *lur* | i nassan | i nassessan † |
 
 ## Imperativo
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | nassem | nassem mia |
 | *vialtri* | nassii | nassii mia |
 
-**Sources:** [2023-04-04-1529-Cors da dialet da Rögn 11a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx)
+**Sources:** [2023-04-04-1529-Cors da dialet da Rögn 11a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-04-1529-Cors%20da%20dialet%20da%20R%C3%B6gn%2011a%20leziun.docx); [2024-08-20-1910-frasi fai 1 - Copia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)
 
 [← all verbs](README.md)

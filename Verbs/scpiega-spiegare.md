@@ -30,7 +30,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | scpiegava | u scpiegaa † | eva scpiegaa |
 | *ti* | ta scpiegavat | te scpiegaa † | ta evat scpiegaa |
-| *le / lü* | la/al scpiegava | l’a scpiegaa | l’eva scpiegaa |
+| *le / lü* | la/al scpiegava | l’a scpiegaa / l’a spiegaa | l’eva scpiegaa |
 | *nüm* | scpiegavum | em scpiegaa † | evum scpiegaa |
 | *vialtri* | scpiegavuf | ii scpiegaa † | evuf scpiegaa |
 | *lur* | i scpiegavan | i an scpiegaa † | i evan scpiegaa |
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | scpieghem | scpieghem mia |
 | *vialtri* | scpieghii | scpieghii mia |
 
-**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)
+**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)
 
 [← all verbs](README.md)

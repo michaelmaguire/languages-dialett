@@ -19,7 +19,7 @@
         {
             "rdf:about": "git@github.com:michaelmaguire/languages-dialett",
             "rdf:type": "prov:Entity",
-            "dc:created": "b6cdc6c",
+            "dc:created": "85b49d0",
             "dc:title": "Repository"
         }
     ],
@@ -38,7 +38,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 1585,
+            "dc:extent": 3072,
             "tableSchema": {
                 "columns": [
                     {
@@ -122,6 +122,14 @@
                             "format": "attested|inferred"
                         },
                         "name": "Masculine_Status"
+                    },
+                    {
+                        "dc:description": "inferred when the headword is predicted, not found in a document: a noun seen only in its Plural (its singular), a verb seen only conjugated (its infinitive); Headword_Basis of etc/words_from_texts.csv, shown with \u2020. Adjectives use Masculine_Status. Not a CLDF term",
+                        "datatype": {
+                            "base": "string",
+                            "format": "attested|inferred"
+                        },
+                        "name": "Headword_Status"
                     },
                     {
                         "datatype": {
@@ -213,7 +221,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 1641,
+            "dc:extent": 3127,
             "tableSchema": {
                 "columns": [
                     {
@@ -564,7 +572,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ContributionTable",
-            "dc:extent": 91,
+            "dc:extent": 92,
             "tableSchema": {
                 "columns": [
                     {
@@ -711,7 +719,7 @@
             "url": "media.csv"
         },
         {
-            "dc:extent": 309,
+            "dc:extent": 458,
             "tableSchema": {
                 "columns": [
                     {
@@ -779,7 +787,7 @@
             "url": "variants.csv"
         },
         {
-            "dc:extent": 10133,
+            "dc:extent": 10417,
             "tableSchema": {
                 "columns": [
                     {

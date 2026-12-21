@@ -19,21 +19,21 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | senti † | sentarò | avrò sentüü |
+| *mi* | senti | sentarò | avrò sentüü |
 | *ti* | ta sentat † | ta sentaret | ta avret sentüü |
 | *le / lü* | la/al sent | la/al sentarà | l’avrà sentüü |
 | *nüm* | sentum † | sentarem | avrem sentüü |
 | *vialtri* | sentuf † | sentarii | avrii sentüü |
 | *lur* | i sentan † | i sentaran | i avran sentüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | sentiva | u sentüü | eva sentüü |
-| *ti* | ta sentivat | te sentüü | ta evat sentüü |
+| *mi* | sentiva † | u sentüü | eva sentüü |
+| *ti* | ta sentivat † | te sentüü | ta evat sentüü |
 | *le / lü* | la/al sentiva | l’a sentüü | l’eva sentüü |
-| *nüm* | sentivum | em sentüü | evum sentüü |
-| *vialtri* | sentivuf | ii sentüü | evuf sentüü |
-| *lur* | i sentivan | i an sentüü | i evan sentüü |
+| *nüm* | sentivum † | em sentüü | evum sentüü |
+| *vialtri* | sentivuf † | ii sentüü | evuf sentüü |
+| *lur* | i sentivan † | i an sentüü | i evan sentüü |
 
 ## Condizionale
 
@@ -48,14 +48,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Congiuntivo
 
-|  | Congiuntivo presente † | Congiuntivo imperfetto † |
+|  | Congiuntivo presente † | Congiuntivo imperfetto |
 |---|---|---|
-| *mi* | senta | sentissa |
-| *ti* | ta sentat | ta sentissat |
-| *le / lü* | la/al senta | la/al sentiss |
-| *nüm* | sentum | sentissum |
-| *vialtri* | sentuf | sentissuf |
-| *lur* | i sentan | i sentissan |
+| *mi* | senta | sentissa † |
+| *ti* | ta sentat | ta sa sentessat |
+| *le / lü* | la/al senta | la/al sentiss † |
+| *nüm* | sentum | sentissum † |
+| *vialtri* | sentuf | sentissuf † |
+| *lur* | i sentan | i sentissan † |
 
 ## Imperativo
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | sentem | sentem mia |
 | *vialtri* | sentii | sentii mia |
 
-**Sources:** [2023-04-20-1234-Cors da dialet da Rögn 13a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx); [2025-02-28-1445-brevi frasi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)
+**Sources:** [2023-04-20-1234-Cors da dialet da Rögn 13a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-04-20-1234-Cors%20da%20dialet%20da%20R%C3%B6gn%2013a%20leziun.docx); [2025-02-28-1445-brevi frasi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2024-08-20-1910-frasi fai 1 - Copia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)
 
 [← all verbs](README.md)

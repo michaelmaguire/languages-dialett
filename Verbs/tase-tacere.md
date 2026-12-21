@@ -8,7 +8,7 @@
 |---|---|---|
 | **tasé** | tacere | to be silent |
 
-| Gerundio † | Participio passato † | Verb class |
+| Gerundio † | Participio passato | Verb class |
 |---|---|---|
 | tasendo | tasüü/tasüda | 2nd conjugation: infinitive in -é (Italian -ere, stressed ending) |
 
@@ -25,19 +25,19 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | tasi | tasarò | avrò tasüü |
 | *ti* | ta tasat | ta tasaret | ta avret tasüü |
-| *le / lü* | la/al tas | la/al tasarà | l’avrà tasüü |
+| *le / lü* | la/al tas / la/al taas | la/al tasarà | l’avrà tasüü |
 | *nüm* | tasum | tasarem | avrem tasüü |
 | *vialtri* | tasuf | tasarii | avrii tasüü |
 | *lur* | i tas (i tasan) | i tasaran | i avran tasüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | taseva | u tasüü | eva tasüü |
-| *ti* | ta tasevat | te tasüü | ta evat tasüü |
+| *mi* | taseva | u tasüü † | eva tasüü |
+| *ti* | ta tasevat | te tasüü † | ta evat tasüü |
 | *le / lü* | la/al taseva | l’a tasüü | l’eva tasüü |
-| *nüm* | tasevum | em tasüü | evum tasüü |
-| *vialtri* | tasevuf | ii tasüü | evuf tasüü |
-| *lur* | i tasevan | i an tasüü | i evan tasüü |
+| *nüm* | tasevum | em tasüü † | evum tasüü |
+| *vialtri* | tasevuf | ii tasüü † | evuf tasüü |
+| *lur* | i tasevan | i an tasüü † | i evan tasüü |
 
 ## Condizionale
 

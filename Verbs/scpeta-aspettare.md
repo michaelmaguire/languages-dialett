@@ -33,7 +33,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | la/al scpetava | l’a scpetaa | l’eva scpetaa |
 | *nüm* | scpetavum † | em scpetaa | evum scpetaa |
 | *vialtri* | scpetavuf † | ii scpetaa | evuf scpetaa |
-| *lur* | i scpetavan † | i an scpetaa | i evan scpetaa |
+| *lur* | i scpetavan | i an scpetaa | i evan scpetaa |
 
 ## Condizionale
 
@@ -59,12 +59,12 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
 | *ti* | scpeta | scpeta mia |
-| *nüm* | scpetem | scpetem mia |
-| *vialtri* | scpetii | scpetii mia |
+| *nüm* | scpetem † | scpetem mia |
+| *vialtri* | scpetii † | scpetii mia |
 
-**Sources:** [2026-06-07-1609-I düü magnan](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx)
+**Sources:** [2026-06-07-1609-I düü magnan](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf); [2026-03-25-0926-vari canti Divina Commedia (copia completa)](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-03-25-0926-vari%20canti%20Divina%20Commedia%20%28copia%20completa%29.pdf)
 
 [← all verbs](README.md)

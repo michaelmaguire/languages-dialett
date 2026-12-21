@@ -115,7 +115,7 @@ property | value
 [dc:identifier](http://purl.org/dc/terms/identifier) | https://github.com/michaelmaguire/languages-dialett
 [dc:license](http://purl.org/dc/terms/license) | https://creativecommons.org/licenses/by/4.0/
 [dcat:accessURL](http://www.w3.org/ns/dcat#accessURL) | git@github.com:michaelmaguire/languages-dialett
-[prov:wasDerivedFrom](http://www.w3.org/ns/prov#wasDerivedFrom) | <ol><li><a href="git@github.com:michaelmaguire/languages-dialett/tree/b6cdc6c">git@github.com:michaelmaguire/languages-dialett  b6cdc6c</a></li></ol>
+[prov:wasDerivedFrom](http://www.w3.org/ns/prov#wasDerivedFrom) | <ol><li><a href="git@github.com:michaelmaguire/languages-dialett/tree/85b49d0">git@github.com:michaelmaguire/languages-dialett  85b49d0</a></li></ol>
 [prov:wasGeneratedBy](http://www.w3.org/ns/prov#wasGeneratedBy) | <ol><li><strong>python</strong>: 3.12.3</li><li><strong>python-packages</strong>: <a href="./requirements.txt">requirements.txt</a></li></ol>
 [rdf:ID](http://www.w3.org/1999/02/22-rdf-syntax-ns#ID) | rogn
 [rdf:type](http://www.w3.org/1999/02/22-rdf-syntax-ns#type) | http://www.w3.org/ns/dcat#Distribution
@@ -126,7 +126,7 @@ property | value
 property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF EntryTable](http://cldf.clld.org/v1.0/terms.rdf#EntryTable)
-[dc:extent](http://purl.org/dc/terms/extent) | 1585
+[dc:extent](http://purl.org/dc/terms/extent) | 3072
 
 
 ### Columns
@@ -146,6 +146,7 @@ Name/Property | Datatype | Description
 `Feminine` | `string` | Feminine of an adjective. Not a CLDF term. From etc/parts_of_speech.csv, else predicted from the masculine (pipeline/feminine.py: bagnaa, bagnada)
 `Feminine_Status` | `string`<br>Valid choices:<br> `attested` `inferred` | Whether the Feminine is a word found in a document's text (attested) or predicted (inferred, shown with †). Not a CLDF term
 `Masculine_Status` | `string`<br>Valid choices:<br> `attested` `inferred` | For an adjective: inferred when the source gives only the feminine and the masculine headword comes from the Masculine column of etc/parts_of_speech.csv (shown with †). Not a CLDF term
+`Headword_Status` | `string`<br>Valid choices:<br> `attested` `inferred` | inferred when the headword is predicted, not found in a document: a noun seen only in its Plural (its singular), a verb seen only conjugated (its infinitive); Headword_Basis of etc/words_from_texts.csv, shown with †. Adjectives use Masculine_Status. Not a CLDF term
 `Auxiliary` | `string`<br>Valid choices:<br> `ves` `vegh` | 
 `Status` | `string`<br>Valid choices:<br> `accepted` `pending` `inferred` `rejected` | 
 [Comment](http://cldf.clld.org/v1.0/terms.rdf#comment) | `string` | 
@@ -158,7 +159,7 @@ Name/Property | Datatype | Description
 property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF SenseTable](http://cldf.clld.org/v1.0/terms.rdf#SenseTable)
-[dc:extent](http://purl.org/dc/terms/extent) | 1641
+[dc:extent](http://purl.org/dc/terms/extent) | 3127
 
 
 ### Columns
@@ -231,7 +232,7 @@ Name/Property | Datatype | Description
 property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF ContributionTable](http://cldf.clld.org/v1.0/terms.rdf#ContributionTable)
-[dc:extent](http://purl.org/dc/terms/extent) | 91
+[dc:extent](http://purl.org/dc/terms/extent) | 92
 
 
 ### Columns
@@ -285,7 +286,7 @@ Name/Property | Datatype | Description
 
 property | value
  --- | ---
-[dc:extent](http://purl.org/dc/terms/extent) | 309
+[dc:extent](http://purl.org/dc/terms/extent) | 458
 
 
 ### Columns
@@ -304,7 +305,7 @@ Name/Property | Datatype | Description
 
 property | value
  --- | ---
-[dc:extent](http://purl.org/dc/terms/extent) | 10133
+[dc:extent](http://purl.org/dc/terms/extent) | 10417
 
 
 ### Columns

@@ -37,14 +37,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Condizionale
 
-|  | Condizionale presente † | Condizionale passato † |
+|  | Condizionale presente | Condizionale passato † |
 |---|---|---|
-| *mi* | piasaria/piasaressa | avria/avress piasüü |
-| *ti* | ta piasariat/piasaressat | t’avriat/t’avressat piasüü |
-| *le / lü* | la/al piasaria/piasaressa | l’avria/l’avressa piasüü |
-| *nüm* | piasarium/piasaressum | avrium/avressum piasüü |
-| *vialtri* | piasariuf/piasaressuf | avriuf/avressuf piasüü |
-| *lur* | i piasarian/piasaressan | i avrian/i avressan piasüü |
+| *mi* | piasaria/piasaressa † | avria/avress piasüü |
+| *ti* | ta piasariat/piasaressat † | t’avriat/t’avressat piasüü |
+| *le / lü* | ma piasaress / piasaria | l’avria/l’avressa piasüü |
+| *nüm* | piasarium/piasaressum † | avrium/avressum piasüü |
+| *vialtri* | piasariuf/piasaressuf † | avriuf/avressuf piasüü |
+| *lur* | i piasarian/piasaressan † | i avrian/i avressan piasüü |
 
 ## Congiuntivo
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | piasem | piasem mia |
 | *vialtri* | piasii | piasii mia |
 
-**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)
+**Sources:** [2025-04-06-1703-dialoghi a Lugano](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf); [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2024-08-20-1910-frasi fai 1 - Copia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx)
 
 [← all verbs](README.md)

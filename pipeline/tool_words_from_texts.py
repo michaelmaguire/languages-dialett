@@ -13,7 +13,7 @@ gender, plural, feminine, (unused), Italian, English. Gender, plural and feminin
 a plural or feminine is given only where the texts show it. Each word cites the first line of the
 documents where it occurs; words already in etc/words_from_texts.csv or in the dictionary are left out.
 
-For each dialect word form of the canonical sentence pairs that the dictionary has in no form (headword,
+For each dialect word form of the canonical sentence pairs that the dictionary has in no Rögn form (headword,
 spelling, feminine, plural, verb form), used at least N times (default 3): how often, a suggested Italian
 word (the word of the teacher's translation that looks most alike: sctrada -> strada), and up to three
 sentence pairs with their document and line. The list quotes the documents, so it is written to the private
@@ -26,7 +26,7 @@ from paths import CLDF, ETC, PRIVATE, extraction
 
 OUT = ETC / "words_from_texts.csv"
 FIELDS = ["Language_ID", "Form", "Part_Of_Speech", "Gender", "Plural", "Feminine", "Italian", "English",
-          "Source", "Line", "Reason", "Date"]
+          "Source", "Line", "Reason", "Date", "Headword_Basis", "Confidence"]
 
 WORD = re.compile(r"[^\W\d_]+")
 
@@ -40,16 +40,36 @@ def words(text):
 
 
 def known_forms():
-    """Every form the dictionary already has, accents ignored."""
-    out = set()
-    split = lambda s: (plain(w) for w in re.split(r"[\s/,()]+", s or "") if w)
+    """Every form the dictionary already has as a Rögn word, accents ignored. A word known only from another
+    region (almen, from the owner's Ticinese spreadsheet) is still listed: the course's texts are Rögn, and
+    the look-ups give the Rögn word (2026-12-21; until then such words were never reviewed). Only whole
+    forms count: a word inside a longer headword (temp of bel temp, laur of laur / loiro) or the clitics of a
+    verb form (che of che al sa da nagott, sem of sa sem guardaa) is still listed; counting those hid 276 words
+    from the review of 2026-12-21. Forms on etc/words_to_check.csv and etc/words_left_out.csv are not listed
+    again (tests/test_curation_files.py checks that every word is somewhere)."""
+    out, rogn = set(), set()
+    parts = lambda s: [plain(w) for w in re.split(r"[\s/,()'’]+", s or "") if w]
+
+    def one(s):
+        p = parts(s)
+        return p if len(p) == 1 else []
     for e in csv.DictReader((CLDF / "entries.csv").open(encoding="utf-8")):
-        if e["Status"] != "rejected":
-            for col in ("Headword", "Feminine", "Plural"):
-                out.update(split(e.get(col)))
-    for name in ("variants.csv", "paradigms.csv"):
-        for r in csv.DictReader((CLDF / name).open(encoding="utf-8")):
-            out.update(split(r["Form"]))
+        if e["Status"] != "rejected" and e["Language_ID"] == "rogn":
+            rogn.add(e["ID"])
+            out.update(one(e["Headword"]))
+            for col in ("Feminine", "Plural"):
+                for alt in (e.get(col) or "").split("/"):
+                    out.update(one(alt))
+    for r in csv.DictReader((CLDF / "variants.csv").open(encoding="utf-8")):
+        if r["Entry_ID"] in rogn:
+            out.update(one(r["Form"]))
+    for r in csv.DictReader((CLDF / "paradigms.csv").open(encoding="utf-8")):
+        if r["Entry_ID"] in rogn:
+            out.update(parts(alt)[-1] for alt in r["Form"].split("/") if parts(alt))
+    for name in ("words_to_check.csv", "words_left_out.csv"):
+        if (ETC / name).exists():
+            out.update(plain(r["Form"].replace("†", "").strip())
+                       for r in csv.DictReader((ETC / name).open(encoding="utf-8")))
     return out
 
 

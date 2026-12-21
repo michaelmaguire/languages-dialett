@@ -17,7 +17,7 @@
 | *le / lü* | l’è | eva | sarà |
 | *nüm* | sem / sémm | sevum | sarem |
 | *vialtri* | sii | sevuf | sarii |
-| *lur* | i e / i è / i é / i ien / i inn | i eva | i saran / sarà (n) |
+| *lur* | i e / i è / i é / i ien / i inn | i eva / i evan | i saran / sarà (n) / i sarann |
 
 | Italiano | English |
 |---|---|
@@ -43,9 +43,9 @@
 
 |  | presente | imperfetto | futuro |
 |---|---|---|---|
-| *mi* | gò | gheva | gavarò / gavroo |
+| *mi* | gò | gheva | gavarò / gavroo / g’avrò |
 | *ti* | ta ghé(t) | ta ghevat | ta gavaré(t) / gavré(t) |
-| *le / lü* | la/al ga / la/al gà | la/al gheva | la/al gavarà / gavrà |
+| *le / lü* | la/al ga / la/al gà | la/al gheva / ga néva | la/al gavarà / gavrà |
 | *nüm* | ghem | ghevum | gavarem / gavrem |
 | *vialtri* | ghii | ghevuf | gavarii / gavrii |
 | *lur* | i ga | i ghevan | i gavaran / gavran |

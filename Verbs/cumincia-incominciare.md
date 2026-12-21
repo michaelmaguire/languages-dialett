@@ -8,7 +8,7 @@
 |---|---|---|
 | **cumincià / tacà** | incominciare | to begin |
 
-| Gerundio | Participio passato † | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
 | cuminciando | cuminciaa/cuminciada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -21,23 +21,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | cuminci | cuminciarò | avrò cuminciaa |
-| *ti* | ta cuminciat | ta cuminciaret | ta avret cuminciaa |
-| *le / lü* | la/al cumincia | la/al cuminciarà | l’avrà cuminciaa |
-| *nüm* | cumincium | cuminciarem | avrem cuminciaa |
-| *vialtri* | cuminciuf | cuminciarii | avrii cuminciaa |
-| *lur* | i cumincian | i cuminciaran | i avran cuminciaa |
+| *mi* | incuminci | cuminciarò | avrò cuminciaa |
+| *ti* | ta cuminciat † | ta cuminciaret | ta avret cuminciaa |
+| *le / lü* | la/al cumincia † | la/al cuminciarà | l’avrà cuminciaa |
+| *nüm* | cumincium † | cuminciarem | avrem cuminciaa |
+| *vialtri* | cuminciuf † | cuminciarii | avrii cuminciaa |
+| *lur* | i cumincian † | i cuminciaran | i avran cuminciaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | cuminciava | u cuminciaa | eva cuminciaa |
-| *ti* | ta cuminciavat | te cuminciaa | ta evat cuminciaa |
+| *mi* | cuminciava † | u cuminciaa | eva cuminciaa |
+| *ti* | ta cuminciavat † | te cuminciaa † | ta evat cuminciaa |
 | *le / lü* | la/al cuminciava | l’a cuminciaa | l’eva cuminciaa |
-| *nüm* | cuminciavum | em cuminciaa | evum cuminciaa |
-| *vialtri* | cuminciavuf | ii cuminciaa | evuf cuminciaa |
-| *lur* | i cuminciavan | i an cuminciaa | i evan cuminciaa |
+| *nüm* | cuminciavum † | em cuminciaa † | evum cuminciaa |
+| *vialtri* | cuminciavuf † | ii cuminciaa † | evuf cuminciaa |
+| *lur* | i cumenciava | i an cuminciaa † | i evan cuminciaa |
 
 ## Condizionale
 

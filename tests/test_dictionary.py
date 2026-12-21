@@ -72,7 +72,8 @@ def test_alternate_spellings_have_their_own_line():
     heads = {}
     for r in rows:
         for f in re.split(r"\s+/\s+|\s+o\s+", re.sub(r"\s*\*.*$", "", r["_head"])):
-            heads.setdefault(build.key(f.replace("†", "").strip()), r)
+            # a word can head several rows (adess of the owner's spreadsheet and adess of Rögn)
+            heads.setdefault(build.key(f.replace("†", "").strip()), []).append(r)
     refs = {build.key(r["_head"].split(" (= ")[0]): r for r in rows if " (= " in r["_head"]}
     near = {build.same_letters(h) for h in heads}
     bad = []
@@ -83,8 +84,8 @@ def test_alternate_spellings_have_their_own_line():
             if k in heads or k in refs or build.same_letters(f) in near:
                 if k in refs:
                     main = build.key(refs[k]["_head"].split(" (= ")[1].rstrip(")"))
-                    m = heads.get(main)
-                    if m and set(refs[k]["_senses"]["Italiano"]) - set(m["_senses"]["Italiano"]):
+                    ms = heads.get(main, [])
+                    if ms and all(set(refs[k]["_senses"]["Italiano"]) - set(m["_senses"]["Italiano"]) for m in ms):
                         bad.append(f"{f!r}: senses differ from {main!r}")
                 continue
             bad.append(f"{f!r} ({';'.join(forms)}) cannot be looked up")
@@ -174,17 +175,23 @@ def test_verb_forms_without_page():
               for p in VERBS.glob("*.md") if p.name != "README.md"}
     labels = {}
     for r in lookup_rows("dialett.md"):
-        labels.setdefault(headword(r["_head"]), []).extend(re.findall(r"\*(v\.[^*]*)\*", r["_head"]))
+        # a head with its spellings (scperà / sperà) gives the label to each
+        for h in headword(r["_head"]).split(" / "):
+            labels.setdefault(h, []).extend(re.findall(r"\*(v\.[^*]*)\*", r["_head"]))
     bad = []
     for r in read_csv(ETC / "verb_forms_without_page.csv"):
         p = cells.get((r["Headword"], r["Tense"], r["Person"]))
-        if not p or p["Form"] != r["Form"] or p["Status"] != "attested":
+        # two forms found for one cell share it (i cosctan / i costan, 2026-12-21)
+        # as the verb tables show it (la pregaa is l’a pregaa, owner 2026-11-30)
+        shown = build.shown_form(r["Headword"], r["Tense"], r["Form"], {})
+        if not p or shown not in p["Form"].split(" / ") or p["Status"] != "attested":
             bad.append(f"{r['Headword']}: {r['Form']!r} is not an attested form in cldf/paradigms.csv")
         if r["Headword"] in titles:
             bad.append(f"{r['Headword']}: has a verb page")
         if (r["Tense"], r["Person"]) == ("presente", "1s") and not any(
-                re.match(rf"v\. \({re.escape(r['Form'])},", lab) for lab in labels.get(r["Headword"], [])):
-            bad.append(f"{r['Headword']}: the dictionary shows {labels.get(r['Headword'])}, not {r['Form']!r}")
+                re.match(rf"v\. \((?:[^,]* / )?{re.escape(shown)}( / [^,]*)?,", lab)
+                for lab in labels.get(build.key(r["Headword"]), [])):
+            bad.append(f"{r['Headword']}: the dictionary shows {labels.get(build.key(r['Headword']))}, not {r['Form']!r}")
     report(bad, "verb forms without a page not shown as agreed")
 
 
@@ -268,3 +275,16 @@ def test_no_empty_source_links():
     failures = [f"{p.name}:{n}: {line[:80]}" for p in sorted(DICT.glob("*.md"))
                 for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1) if "/blob/main/)" in line]
     report(failures, "dictionary rows linking to no document")
+
+
+def test_quoted_dialogue_is_not_a_word():
+    """2026-12-21, in giro per l'Europa: short lines of dialogue such as (V)«Coraggio.» / “Curagg.” became
+    dictionary words, because the full stop hidden by the closing quotation mark was not seen. A quoted line
+    that ends in . ! or ? is a sentence (kind expression), as is one without quotation marks."""
+    import step2_find_pairs_and_verbs as step2
+    cases = [("(V)«Coraggio.»", "“Curagg.”"), ("«Una serata?»", "“Na sirada?”"),
+             ("“Avete fame?” — “Sempre.”", "“Ghii fam?” – “Sempru.”"), ("provvidenza divina.”", "Pruvidenza divina”"),
+             ("Coraggio.", "Curagg.")]
+    bad = [it for it, di in cases if step2.kind_of(it, di) != "expression"]
+    assert not bad, f"{len(bad)} quoted sentences taken as words: {bad}"
+    assert step2.kind_of("il freddo", "al frecc") == "word"

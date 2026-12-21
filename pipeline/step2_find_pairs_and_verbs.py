@@ -166,7 +166,9 @@ def clean(s):
 def kind_of(italian, dialect=""):
     if len(dialect) > 45 or len(dialect.split()) > 5:
         return "expression"
-    if re.match(r"\s*\d", italian) or italian.rstrip()[-1:] in ".!?":
+    # a closing quotation mark does not hide the full stop: «Coraggio.» is a line of dialogue, not a word
+    # (in giro per l'Europa, 2026-12-21)
+    if re.match(r"\s*\d", italian) or italian.rstrip().rstrip("»”\"'’ ")[-1:] in ".!?":
         return "expression"
     n = len([t for t in WORD.findall(italian.lower()) if t not in IT_FUNC])
     return "word" if n <= 2 and len(italian) < 40 else "expression"

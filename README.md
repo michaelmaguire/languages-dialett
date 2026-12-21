@@ -24,24 +24,24 @@ Printable PDFs (A4, to download and print at home):
 
 | Section | What is in it | Size |
 |---|---|---|
-| [Dictionary](Dictionary/README.md) | Single words and short terms: Italiano ↔ Dialett, with English where available and a Region column; also as a [printable PDF](Dictionary/arogno-dictionary.pdf) | 1566 entries |
+| [Dictionary](Dictionary/README.md) | Single words and short terms: Italiano ↔ Dialett, with English where available and a Region column; also as a [printable PDF](Dictionary/arogno-dictionary.pdf) | 3051 entries |
 | [Expressions](Expressions/README.md) | Sayings, idioms and phrases grouped by topic; also as a [printable PDF](Expressions/arogno-expressions.pdf) | 1103 expressions |
 | [Verbs](Verbs/README.md) | Conjugation charts, one page per verb; also as a [printable PDF](Verbs/arogno-verbs.pdf) | 136 verbs |
 | [Grammar](Grammar/README.md) | A short grammar, explained in Italian and English side by side, with examples from the course; also as a [printable PDF](Grammar/arogno-grammar.pdf) | 13 chapters |
-| [To check](TO-CHECK.md) | Every inferred form and uncertain extraction, for checking with a teacher | 7843 items |
-| [CLDF dataset](cldf/README.md) | The master data set behind these pages, in the [CLDF](https://cldf.clld.org/) (Cross-Linguistic Data Formats) Dictionary format: words, meanings, examples, verb forms, sources and decisions on variants | 1585 entries |
-| [Raw sources](https://github.com/michaelmaguire/languages-dialett-raw) | The original course documents, and the owner's own spreadsheet and notes (a separate repository, private for now) | 109 files |
+| [To check](TO-CHECK.md) | Every inferred form and uncertain extraction, for checking with a teacher | 7718 items |
+| [CLDF dataset](cldf/README.md) | The master data set behind these pages, in the [CLDF](https://cldf.clld.org/) (Cross-Linguistic Data Formats) Dictionary format: words, meanings, examples, verb forms, sources and decisions on variants | 3072 entries |
+| [Raw sources](https://github.com/michaelmaguire/languages-dialett-raw) | The original course documents, and the owner's own spreadsheet and notes (a separate repository, private for now) | 110 files |
 | [Curation](etc/README.md) | Every decision and correction applied when building the data set |  |
 | [Attributions](ATTRIBUTIONS.md) | Who wrote what, and what was generated |  |
 
 ## Reading the pages
 
 - Everything in `Dictionary/`, `Expressions/` and `Verbs/` is **generated automatically** from the documents in `raw/`. It has not been proofread line by line and will contain mistakes.
-- ⚠ marks an entry where the script was unsure which side is dialect or where a line was split (7 of 2669 entries).
+- ⚠ marks an entry where the script was unsure which side is dialect or where a line was split (7 of 4154 entries).
 - **Region** shows which dialect an entry is: *Rögn* for the course, another name for material from elsewhere in Ticino, blank where the variety has not been identified.
 - ↗ links to the source document, which is always the authority.
 - The teacher's spelling is kept exactly as written, including variants (`dialet` / `dialett`, `ul` / `al`).
-- English is present for 2669 of 2669 entries so far.
+- English is present for 4154 of 4154 entries so far.
 - Verb charts have the same sections for every verb. † marks a form that is inferred from the patterns in the course material rather than found in a document.
 
 ## Source documents
@@ -108,6 +108,7 @@ Printable PDFs (A4, to download and print at home):
 | [2026-09-24-0946-100 frasi di persone in montagna](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-09-24-0946-100%20frasi%20di%20persone%20in%20montagna.docx) | Rögn (Arogno) | extracted | teacher's exercise sheet, a companion to the 100 frasi for a holiday at the seaside |
 | [2026-10-27-1006-Aggettivi e contrari](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-Aggettivi%20e%20contrari.docx) | Rögn (Arogno) | extracted | teacher's sheet: adjectives and their opposites, four columns (Italian, opposite, dialect, opposite) |
 | [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) | Rögn (Arogno) | extracted | teacher's story set in Arogno, each Italian line followed by its dialect translation |
+| [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) | Rögn (Arogno) | extracted | teacher's story of a class trip around Europe (the course's members as characters), each Italian line followed by its dialect translation |
 
 ### Other material
 

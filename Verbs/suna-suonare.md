@@ -8,7 +8,7 @@
 |---|---|---|
 | **sunà** | suonare | to play (an instrument); ring |
 
-| Gerundio † | Participio passato † | Verb class |
+| Gerundio † | Participio passato | Verb class |
 |---|---|---|
 | sunando | sunaa/sunada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -26,14 +26,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | sunuf † | sunarii | avrii sunaa |
 | *lur* | i sunan † | i sunaran | i avran sunaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | sunava | u sunaa | eva sunaa |
-| *ti* | ta sunavat | te sunaa | ta evat sunaa |
+| *mi* | sunava | u sunaa † | eva sunaa |
+| *ti* | ta sunavat | te sunaa † | ta evat sunaa |
 | *le / lü* | la/al sunava | l’a sunaa | l’eva sunaa |
-| *nüm* | sunavum | em sunaa | evum sunaa |
-| *vialtri* | sunavuf | ii sunaa | evuf sunaa |
-| *lur* | i sunavan | i an sunaa | i evan sunaa |
+| *nüm* | sunavum | em sunaa † | evum sunaa |
+| *vialtri* | sunavuf | ii sunaa † | evuf sunaa |
+| *lur* | i sunavan | i an sunaa † | i evan sunaa |
 
 ## Condizionale
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | sunem | sunem mia |
 | *vialtri* | sunii | sunii mia |
 
-**Sources:** [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx)
+**Sources:** [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

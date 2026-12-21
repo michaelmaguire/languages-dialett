@@ -21,23 +21,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | resti | restarò | sarò restaa |
-| *ti* | ta restat | ta restaret | ta saret restaa |
-| *le / lü* | la/al resta | la/al restarà | la/al sarà restaa |
-| *nüm* | restum | restarem | sarem restaa |
-| *vialtri* | restuf | restarii | sarii restaa |
-| *lur* | i restan | i restaran | i saran restaa |
+| *mi* | resti † | restarò | sarò restaa |
+| *ti* | ta restat † | ta restaret | ta saret restaa |
+| *le / lü* | ma rescta | la/al restarà | la/al sarà restaa |
+| *nüm* | restum † | restarem | sarem restaa |
+| *vialtri* | restuf † | restarii | sarii restaa |
+| *lur* | i restan † | i restaran | i saran restaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | restava | sum restaa | seva restaa |
-| *ti* | ta restavat | ta se/set restaa | ta sevat restaa |
-| *le / lü* | la/al restava | l’è restaa | l’eva restaa |
-| *nüm* | restavum | sem restaa | sevum restaa |
-| *vialtri* | restavuf | sii restaa | sevuf restaa |
-| *lur* | i restavan | i è restaa | i evan restaa |
+| *mi* | restava | sum restaa † | seva restaa |
+| *ti* | ta restavat | ta se/set restaa † | ta sevat restaa |
+| *le / lü* | la/al restava | l’è resctaa | l’eva restaa |
+| *nüm* | restavum | sem restaa † | sevum restaa |
+| *vialtri* | restavuf | sii restaa † | sevuf restaa |
+| *lur* | i restavan | i è resctaa | i evan restaa |
 
 ## Condizionale
 

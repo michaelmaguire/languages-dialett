@@ -21,23 +21,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | scolti /sculti(?) | scoltarò | avrò scultaa |
-| *ti* | ta scoltat | ta scoltaret | ta avret scultaa |
-| *le / lü* | la/al scolta | la/al scoltarà | l’avrà scultaa |
-| *nüm* | scoltum | scoltarem | avrem scultaa |
-| *vialtri* | scoltuf | scoltarii | avrii scultaa |
-| *lur* | i scolta(n) | i scoltaran | i avran scultaa |
+| *mi* | scolti /sculti(?) / i scolti | scoltarò † | avrò scultaa |
+| *ti* | ta scoltat | ta scoltaret † | ta avret scultaa |
+| *le / lü* | la/al scolta | la/al scoltarà † | l’avrà scultaa |
+| *nüm* | scoltum | scultarem | avrem scultaa |
+| *vialtri* | scoltuf | scoltarii † | avrii scultaa |
+| *lur* | i scolta(n) | i scoltaran † | i avran scultaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | scultava | u scultaa | eva scultaa |
-| *ti* | ta scultavat | te scultaa | ta evat scultaa |
-| *le / lü* | la/al scultava | l’a scultaa | l’eva scultaa |
-| *nüm* | scultavum | em scultaa | evum scultaa |
-| *vialtri* | scultavuf | ii scultaa | evuf scultaa |
-| *lur* | i scultavan | i an scultaa | i evan scultaa |
+| *mi* | scoltava | u scultaa | eva scultaa |
+| *ti* | ta scultavat † | te scultaa | ta evat scultaa |
+| *le / lü* | la/al scultava † | l’a scultaa | l’eva scultaa |
+| *nüm* | scultavum † | em scultaa | evum scultaa |
+| *vialtri* | scultavuf † | ii scultaa | evuf scultaa |
+| *lur* | i scultavan † | i an scultaa | i evan scultaa |
 
 ## Condizionale
 
@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo |
+|  | Imperativo | Imperativo negativo |
 |---|---|---|
-| *ti* | sculta | sculta mia |
-| *nüm* | scultem | scultem mia |
-| *vialtri* | scultii | scultii mia |
+| *ti* | sculta † | sculta mia |
+| *nüm* | scultem † | scultem mia |
+| *vialtri* | scultee | scultii mia |
 
 **Sources:** [2023-02-06-0000-Cors da dialett da Rögn 3a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx); [2025-06-01-1159-il gerundio](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)
 

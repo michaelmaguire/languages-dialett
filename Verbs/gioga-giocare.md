@@ -23,7 +23,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | giöghi | giögarò | avrò giügaa |
+| *mi* | giöghi / giüghi | giögarò | avrò giügaa |
 | *ti* | ta giögat | ta giögaret | ta avret giügaa |
 | *le / lü* | la/al giöga | la/al giögarà | l’avrà giügaa |
 | *nüm* | giögum | giögarem | avrem giügaa |
@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | giöga | giöga mia |
-| *nüm* | giüghem | giüghem mia |
-| *vialtri* | giüghii | giüghii mia |
+| *ti* | giöga † | giöga mia |
+| *nüm* | giüghem † | giüghem mia |
+| *vialtri* | giöghii | giüghii mia |
 
 **Sources:** [2023-02-06-0000-Cors da dialett da Rögn 3a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)
 

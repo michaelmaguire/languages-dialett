@@ -21,14 +21,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | tegni | tegnarò | avrò tegnüü |
-| *ti* | ta tegnat | ta tegnaret | ta avret tegnüü |
-| *le / lü* | la/al tegna | la/al tegnarà | l’avrà tegnüü |
-| *nüm* | tegnum | tegnarem | avrem tegnüü |
-| *vialtri* | tegnuf | tegnarii | avrii tegnüü |
-| *lur* | i tegnan | i tegnaran | i avran tegnüü |
+| *mi* | tegni † | tegnarò | avrò tegnüü |
+| *ti* | ta tegnat † | ta tegnaret | ta avret tegnüü |
+| *le / lü* | la/al tégn | la/al tegnarà | l’avrà tegnüü |
+| *nüm* | tegnum † | tegnarem | avrem tegnüü |
+| *vialtri* | tegnuf † | tegnarii | avrii tegnüü |
+| *lur* | i tegnan † | i tegnaran | i avran tegnüü |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | tegna | tegna mia |
-| *nüm* | tegnem | tegnem mia |
-| *vialtri* | tegnii | tegnii mia |
+| *ti* | tegna † | tegna mia |
+| *nüm* | tegnem † | tegnem mia |
+| *vialtri* | tignii / tegnii | tegnii mia |
 
 **Sources:** [2024-01-29-2020-Il Condizionale Presente](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-01-29-2020-Il%20Condizionale%20Presente.docx)
 

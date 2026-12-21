@@ -30,6 +30,9 @@ ISE = re.compile(r"\b(organis|recognis|realis|apologis|specialis|summaris|emphas
                  r"modernis|optimis|familiaris|sympathis|harmonis|colonis|fertilis|sterilis|stabilis)"
                  r"(e|ed|es|ing|ation|ations|er|ers)\b", re.I)
 KNOWN = {"mum's the word", "mum’s the word"}          # an idiom (keep quiet), not a mother
+# dialect words spelt like a non-Canadian English one, skipped on a line that has their Italian or is
+# their own entry in cldf/entries.csv: color is the Rögn for colore (I düü magnan, added 2026-12-21)
+DIALECT = {"color": r"\bcolore\b|^color,rogn,color,"}
 
 
 def english_of(text):
@@ -48,6 +51,8 @@ def test_canadian_spelling():
         for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = english_of(line)
             for w in re.findall(r"[A-Za-z]+", line):
+                if DIALECT.get(w) and re.search(DIALECT[w], line):
+                    continue
                 if w.lower() in WRONG:
                     bad.append(f"{f.relative_to(ROOT)}:{n}: {w} -> {WRONG[w.lower()]}")
             for m in ISE.finditer(line):

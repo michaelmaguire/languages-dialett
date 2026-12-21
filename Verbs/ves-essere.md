@@ -28,7 +28,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | l’è | sarà | sarà stai (a) |
 | *nüm* | sem / sémm | sarem | sarem stai |
 | *vialtri* | sii | sarii | sarii stai |
-| *lur* | i e / i è / i é / i ien / i inn | i saran / sarà (n) | i saran stai |
+| *lur* | i e / i è / i é / i ien / i inn | i saran / sarà (n) / i sarann | i saran stai |
 
 |  | Imperfetto | Passato prossimo | Trapassato prossimo |
 |---|---|---|---|
@@ -37,7 +37,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *le / lü* | eva | l’è stai | eva stai (a) |
 | *nüm* | sevum | sem stai | sevum stai |
 | *vialtri* | sevuf | sii stai | sevuf stai |
-| *lur* | i eva | i è stai | i eva stai |
+| *lur* | i eva / i evan | i è stai | i eva stai |
 
 ## Condizionale
 
@@ -45,7 +45,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|
 | *mi* | saria/saressa | saria/saressa stai /a |
 | *ti* | ta saressat | ta sariat/ta saressat stai/a |
-| *le / lü* | la/al saria/saressa | al saria / saressa stai / la saria / saressa staia |
+| *le / lü* | la/al saria/saressa / la/al sares | al saria / saressa stai / la saria / saressa staia |
 | *nüm* | sarium/saressum | sarium/saressum stai |
 | *vialtri* | saressuf | sariuf/saressuf stai |
 | *lur* | i sarian/saressan | i sarian /i saressan stai |
@@ -54,9 +54,9 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Congiuntivo presente | Congiuntivo imperfetto |
 |---|---|---|
-| *mi* | sia | füdessa |
-| *ti* | ta siat | ta füdessat † |
-| *le / lü* | la/al sia | al füdess |
+| *mi* | sia | füdessa / fossa |
+| *ti* | ta siat | ta fossat |
+| *le / lü* | la/al sia | al füdess / la/al fos / la/al füssa |
 | *nüm* | a sium | füdessum |
 | *vialtri* | siuf | füdessuf † |
 | *lur* | i sia (n) / sian | i füdessan † |

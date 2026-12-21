@@ -8,7 +8,7 @@
 |---|---|---|
 | **turna o torna indré** | ritornare | to return |
 
-| Gerundio † | Participio passato † | Verb class |
+| Gerundio † | Participio passato | Verb class |
 |---|---|---|
 | turnando | turnaa/turnada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -23,21 +23,21 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | torni in dré | tornarò | sarò turnaa |
-| *ti* | ta tornat in dré | ta tornaret | ta saret turnaa |
+| *mi* | torni in dré / turni | tornarò | sarò turnaa |
+| *ti* | ta tornat in dré / ta turnat | ta tornaret | ta saret turnaa |
 | *le / lü* | la/al torna in dré | la/al tornarà | la/al sarà turnaa |
 | *nüm* | tornum in dré | tornarem | sarem turnaa |
 | *vialtri* | tornuf in dré | tornarii | sarii turnaa |
 | *lur* | i torna(n) in dré | i tornaran | i saran turnaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | turnava | sum turnaa | seva turnaa |
-| *ti* | ta turnavat | ta se/set turnaa | ta sevat turnaa |
-| *le / lü* | la/al turnava | l’è turnaa | l’eva turnaa |
-| *nüm* | turnavum | sem turnaa | sevum turnaa |
-| *vialtri* | turnavuf | sii turnaa | sevuf turnaa |
-| *lur* | i turnavan | i è turnaa | i evan turnaa |
+| *mi* | turnava | sum turnaa † | seva turnaa |
+| *ti* | ta turnavat | ta se/set turnaa † | ta sevat turnaa |
+| *le / lü* | la/al turnava | l’è turnaa † | l’eva turnaa |
+| *nüm* | turnavum | sem turnaa † | sevum turnaa |
+| *vialtri* | turnavuf | sii turnaa † | sevuf turnaa |
+| *lur* | i turnavan | i è turnaa / i’è riturnaa | i evan turnaa |
 
 ## Condizionale
 
@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo † |
+|  | Imperativo | Imperativo negativo † |
 |---|---|---|
-| *ti* | torna | torna mia |
-| *nüm* | turnem | turnem mia |
-| *vialtri* | turnii | turnii mia |
+| *ti* | torna † | torna mia |
+| *nüm* | turnum | turnem mia |
+| *vialtri* | turnii † | turnii mia |
 
 **Sources:** [2023-02-06-0000-Cors da dialett da Rögn 3a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx)
 

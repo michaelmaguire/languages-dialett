@@ -17,14 +17,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | vinchi | vincarò | avrò vinciüü |
-| *ti* | ta vincat | ta vincaret | ta avret vinciüü |
-| *le / lü* | la/al vinc | la/al vincarà | l’avrà vinciüü |
-| *nüm* | vincum | vincarem | avrem vinciüü |
-| *vialtri* | vincuf | vincarii | avrii vinciüü |
-| *lur* | i vincan | i vincaran | i avran vinciüü |
+| *mi* | vinchi † | vincarò | avrò vinciüü |
+| *ti* | ta vinciat | ta vincaret | ta avret vinciüü |
+| *le / lü* | la/al vinc † | la/al vincarà | l’avrà vinciüü |
+| *nüm* | a vincium | vincarem | avrem vinciüü |
+| *vialtri* | vincuf † | vincarii | avrii vinciüü |
+| *lur* | i vincan † | i vincaran | i avran vinciüü |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | vinchem | vinchem mia |
 | *vialtri* | vinchii | vinchii mia |
 
-**Sources:** [2025-02-28-1445-brevi frasi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)
+**Sources:** [2025-02-28-1445-brevi frasi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf); [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)
 
 [← all verbs](README.md)

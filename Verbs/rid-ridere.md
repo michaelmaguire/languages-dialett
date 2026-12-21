@@ -17,23 +17,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | ridi | ridarò | avrò ridüü |
-| *ti* | ta ridat | ta ridaret | ta avret ridüü |
-| *le / lü* | la/al rid | la/al ridarà | l’avrà ridüü |
-| *nüm* | ridum | ridarem | avrem ridüü |
-| *vialtri* | riduf | ridarii | avrii ridüü |
-| *lur* | i ridan | i ridaran | i avran ridüü |
+| *mi* | ridi † | ridarò | avrò ridüü |
+| *ti* | ta ridat † | ta ridaret | ta avret ridüü |
+| *le / lü* | la/al riid | la/al ridarà | l’avrà ridüü |
+| *nüm* | ridum † | ridarem | avrem ridüü |
+| *vialtri* | riduf † | ridarii | avrii ridüü |
+| *lur* | i ridan † | i ridaran | i avran ridüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | rideva | u ridüü | eva ridüü |
-| *ti* | ta ridevat | te ridüü | ta evat ridüü |
+| *mi* | rideva | u ridüü † | eva ridüü |
+| *ti* | ta ridevat | te ridüü † | ta evat ridüü |
 | *le / lü* | la/al rideva | l’a ridüü | l’eva ridüü |
-| *nüm* | ridevum | em ridüü | evum ridüü |
-| *vialtri* | ridevuf | ii ridüü | evuf ridüü |
-| *lur* | i ridevan | i an ridüü | i evan ridüü |
+| *nüm* | ridevum | em ridüü † | evum ridüü |
+| *vialtri* | ridevuf | ii ridüü † | evuf ridüü |
+| *lur* | i ridevan | i a ridüü | i evan ridüü |
 
 ## Condizionale
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | ridem | ridem mia |
 | *vialtri* | ridii | ridii mia |
 
-**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx)
+**Sources:** [2026-10-27-1006-La spesa che non ti aspetti](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

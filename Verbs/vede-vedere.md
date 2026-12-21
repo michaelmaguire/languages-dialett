@@ -8,9 +8,9 @@
 |---|---|---|
 | **vedé** | vedere | to see |
 
-| Gerundio † | Participio passato | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
-| vedendo | visct/viscta | 2nd conjugation: infinitive in -é (Italian -ere, stressed ending) |
+| vedendu | visct/viscta | 2nd conjugation: infinitive in -é (Italian -ere, stressed ending) |
 
 Il participio femminile: con *ves* concorda con il soggetto (*sum rivada*); con *vegh* con un pronome oggetto messo prima (*l’u tirada*, l’ho tirata).  
 The feminine participle: with *ves* it agrees with the subject (*sum rivada*); with *vegh* with an object pronoun placed before it (*l’u tirada*, I pulled it, a feminine thing).
@@ -21,23 +21,23 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | vedi | vedarò | avrò visct |
-| *ti* | ta vedat | ta vedaret | ta avret visct |
-| *le / lü* | la/al ved | la/al vedarà | l’avrà visct |
+| *mi* | vedi | vedarò † | avrò visct |
+| *ti* | ta vedat | ta vedaret † | ta avret visct |
+| *le / lü* | la/al ved | la/al vedarà † | l’avrà visct |
 | *nüm* | vedum | vedarem | avrem visct |
-| *vialtri* | veduf | vedarii | avrii visct |
-| *lur* | i veda(n) | i vedaran | i avran visct |
+| *vialtri* | veduf | vedari | avrii visct |
+| *lur* | i veda(n) | i vedaran † | i avran visct |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | vedeva | u visct | eva visct |
-| *ti* | ta vedevat | te visct | ta evat visct |
+| *mi* | vedeva / a vedevi | u visct | eva visct |
+| *ti* | ta vedevat † | te visct | ta evat visct |
 | *le / lü* | la/al vedeva | l’a visct | l’eva visct |
-| *nüm* | vedevum | em visct | evum visct |
-| *vialtri* | vedevuf | ii visct | evuf visct |
-| *lur* | i vedevan | i an visct | i evan visct |
+| *nüm* | vedevum † | em visct | evum visct |
+| *vialtri* | vedevuf † | ii visct | evuf visct |
+| *lur* | i vedevan † | i an visct | i evan visct |
 
 ## Condizionale
 

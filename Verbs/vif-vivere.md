@@ -8,9 +8,9 @@
 |---|---|---|
 | **vif** | vivere | to live |
 
-| Gerundio † | Participio passato † | Verb class |
+| Gerundio † | Participio passato | Verb class |
 |---|---|---|
-| vivendo | vivüü/vivüda | 3rd conjugation: infinitive with no ending (Italian -ere, unstressed ending) |
+| vivendo | visüü/visüda | 3rd conjugation: infinitive with no ending (Italian -ere, unstressed ending) |
 
 Il participio femminile: con *ves* concorda con il soggetto (*sum rivada*); con *vegh* con un pronome oggetto messo prima (*l’u tirada*, l’ho tirata).  
 The feminine participle: with *ves* it agrees with the subject (*sum rivada*); with *vegh* with an object pronoun placed before it (*l’u tirada*, I pulled it, a feminine thing).
@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | vivuf † | vivarii | avrii vivüü |
 | *lur* | i vivan | i vivaran | i avran vivüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo |
 |---|---|---|---|
-| *mi* | viveva | u vivüü | eva vivüü |
-| *ti* | ta vivevat | te vivüü | ta evat vivüü |
-| *le / lü* | la/al viveva | l’a vivüü | l’eva vivüü |
-| *nüm* | vivevum | em vivüü | evum vivüü |
-| *vialtri* | vivevuf | ii vivüü | evuf vivüü |
-| *lur* | i vivevan | i an vivüü | i evan vivüü |
+| *mi* | viveva | u vivüü † | eva vivüü † |
+| *ti* | ta vivevat | te vivüü † | ta evat vivüü † |
+| *le / lü* | la/al viveva | l’a vivüü † | l’eva visüü |
+| *nüm* | vivevum | em visüü | evum vivüü † |
+| *vialtri* | vivevuf | ii vivüü † | evuf vivüü † |
+| *lur* | i vivevan | i an vivüü † | i evan vivüü † |
 
 ## Condizionale
 

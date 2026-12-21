@@ -8,7 +8,7 @@
 |---|---|---|
 | **setas giò / setas giô** | sedersi | to sit down |
 
-| Gerundio | Participio passato † | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
 | setandos giò | setaa/setada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | sa setuf giò / sa setuf giô | sa setarii giò | sa sarii setaa giò |
 | *lur* | i sa setan giò / i sa setan giô | i sa setaran giò | i sa saran setaa giò |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | ma sa setava giò | ma sum setaa giò | ma seva setaa giò |
-| *ti* | ta sa setavat giò | ta sa set setaa giò | ta sa sevat setaa giò |
-| *le / lü* | la/al sa setava giò | la/al s’è setaa giò | la/al s’eva setaa giò |
-| *nüm* | sa setavum giò | sa sem setaa giò | sa sevum setaa giò |
-| *vialtri* | sa setavuf giò | sa sii setaa giò | sa sevuf setaa giò |
-| *lur* | i sa setavan giò | i s’è setaa giò | i s’evan setaa giò |
+| *mi* | ma sa setava giò | ma sum setaa giò † | ma seva setaa giò |
+| *ti* | ta sa setavat giò | ta sa set setaa giò † | ta sa sevat setaa giò |
+| *le / lü* | la/al sa setava giò | la/al s’è setaa giô | la/al s’eva setaa giò |
+| *nüm* | sa setavum giò | sa sem setaa giò † | sa sevum setaa giò |
+| *vialtri* | sa setavuf giò | sa sii setaa giò † | sa sevuf setaa giò |
+| *lur* | i sa setavan giò | i s’è setaa giô | i s’evan setaa giò |
 
 ## Condizionale
 

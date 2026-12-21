@@ -26,14 +26,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | pasuf † | pasarii | avrii pasaa |
 | *lur* | i pasan † | i pasaran | i avran pasaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | pasava | u pasaa | eva pasaa |
-| *ti* | ta pasavat | te pasaa | ta evat pasaa |
+| *mi* | pasava | u pasaa † | eva pasaa |
+| *ti* | ta pasavat | te pasaa † | ta evat pasaa |
 | *le / lü* | la/al pasava | l’a pasaa | l’eva pasaa |
-| *nüm* | pasavum | em pasaa | evum pasaa |
-| *vialtri* | pasavuf | ii pasaa | evuf pasaa |
-| *lur* | i pasavan | i an pasaa | i evan pasaa |
+| *nüm* | pasavum | em pasaa † | evum pasaa |
+| *vialtri* | pasavuf | ii pasaa † | evuf pasaa |
+| *lur* | i pasavan | i an pasaa † | i evan pasaa |
 
 ## Condizionale
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | pasem | pasem mia |
 | *vialtri* | pasii | pasii mia |
 
-**Sources:** [2024-05-29-1014-frasi fatte](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx); [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2025-12-02-1358-Canto 1 della Divina Commedia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx)
+**Sources:** [2024-05-29-1014-frasi fatte](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-05-29-1014-frasi%20fatte.docx); [2024-10-10-1054-varie situazioni](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-10-10-1054-varie%20situazioni.docx); [2025-12-02-1358-Canto 1 della Divina Commedia](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-12-02-1358-Canto%201%20della%20Divina%20Commedia.docx); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

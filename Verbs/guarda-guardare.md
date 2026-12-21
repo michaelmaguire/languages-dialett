@@ -8,7 +8,7 @@
 |---|---|---|
 | **guardà** | guardare | to look at |
 
-| Gerundio | Participio passato † | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
 | guardandu | guardaa/guardada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | guarduf | guardarii | avrii guardaa |
 | *lur* | i guarda(n) | i guardaran | i avran guardaa |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | guardava | u guardaa | eva guardaa |
-| *ti* | ta guardavat | te guardaa | ta evat guardaa |
+| *mi* | guardava | u guardaa † | eva guardaa |
+| *ti* | ta guardavat | te guardaa † | ta evat guardaa |
 | *le / lü* | la/al guardava | l’a guardaa | l’eva guardaa |
-| *nüm* | guardavum | em guardaa | evum guardaa |
-| *vialtri* | guardavuf | ii guardaa | evuf guardaa |
-| *lur* | i guardavan | i an guardaa | i evan guardaa |
+| *nüm* | guardavum | em guardaa † | evum guardaa |
+| *vialtri* | guardavuf | ii guardaa † | evuf guardaa |
+| *lur* | i guardavan | i an guardaa † | i evan guardaa |
 
 ## Condizionale
 
@@ -63,11 +63,11 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Imperativo
 
-|  | Imperativo † | Imperativo negativo |
+|  | Imperativo | Imperativo negativo |
 |---|---|---|
 | *ti* | guarda | guarda mia |
-| *nüm* | guardem | guardem mia |
-| *vialtri* | guardii | guardii mia |
+| *nüm* | guardem † | guardem mia |
+| *vialtri* | guardee | guardii mia |
 
 **Sources:** [2023-02-06-0000-Cors da dialett da Rögn 3a leziun](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-06-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%203a%20leziun.docx); [2025-06-01-1159-il gerundio](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-06-01-1159-il%20gerundio.pdf); [2025-05-07-0930-imperativo](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-05-07-0930-imperativo.pdf)
 

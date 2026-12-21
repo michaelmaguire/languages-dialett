@@ -33,7 +33,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
 | *mi* | tögheva | u töi | eva töi |
-| *ti* | ta töghevat | te töi † | ta evat töi |
+| *ti* | ta töghevat | te töi | ta evat töi |
 | *le / lü* | la/al tögheva | l’a töi | l’eva töi |
 | *nüm* | töghevum | em töi † | evum töi |
 | *vialtri* | töghevuf | ii töi † | evuf töi |

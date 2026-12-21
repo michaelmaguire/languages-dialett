@@ -26,14 +26,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | uservuf | uservarii | avrii uservaa |
 | *lur* | i uservan | i uservaran | i avran uservaa |
 
-|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | uservava | u uservaa † | eva uservaa |
-| *ti* | ta uservavat | te uservaa † | ta evat uservaa |
+| *mi* | uservava † | u uservaa † | eva uservaa |
+| *ti* | ta uservavat † | te uservaa † | ta evat uservaa |
 | *le / lü* | l’uservava | l’a uservaa | l’eva uservaa |
-| *nüm* | uservavum | em uservaa † | evum uservaa |
-| *vialtri* | uservavuf | ii uservaa † | evuf uservaa |
-| *lur* | i uservavan | i an uservaa † | i evan uservaa |
+| *nüm* | uservavum † | em uservaa † | evum uservaa |
+| *vialtri* | uservavuf † | ii uservaa † | evuf uservaa |
+| *lur* | i uservavan † | i an uservaa † | i evan uservaa |
 
 ## Condizionale
 
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | uservem | uservem mia |
 | *vialtri* | uservii | uservii mia |
 
-**Sources:** 
+**Sources:** [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

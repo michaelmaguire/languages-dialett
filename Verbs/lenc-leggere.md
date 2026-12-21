@@ -23,21 +23,21 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | le(n)gi | lengarò | avrò lengiüü |
+| *mi* | le(n)gi / a legi | lengarò | avrò lengiüü |
 | *ti* | ta le(n)giat | ta lengaret | ta avret lengiüü |
 | *le / lü* | la/al le(n)g (?) | la/al lengarà | l’avrà lengiüü |
 | *nüm* | le(n)gium | lengarem | avrem lengiüü |
 | *vialtri* | le(n)giuf | lengarii | avrii lengiüü |
 | *lur* | i le(n)gian | i lengaran | i avran lengiüü |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | lengheva | u lengiüü | eva lengiüü |
-| *ti* | ta lenghevat | te lengiüü | ta evat lengiüü |
-| *le / lü* | la/al lengheva | l’a lengiüü | l’eva lengiüü |
-| *nüm* | lenghevum | em lengiüü | evum lengiüü |
-| *vialtri* | lenghevuf | ii lengiüü | evuf lengiüü |
-| *lur* | i lenghevan | i an lengiüü | i evan lengiüü |
+| *mi* | lengheva † | u lengiüü | eva lengiüü |
+| *ti* | ta lenghevat † | te lengiüü | ta evat lengiüü |
+| *le / lü* | la/al lengheva † | l’a lengiüü | l’eva lengiüü |
+| *nüm* | lengevum | em lengiüü | evum lengiüü |
+| *vialtri* | lenghevuf † | ii lengiüü | evuf lengiüü |
+| *lur* | i lenghevan † | i an lengiüü | i evan lengiüü |
 
 ## Condizionale
 

@@ -24,8 +24,8 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |  | Presente | Futuro | Futuro prossimo |
 |---|---|---|---|
 | *mi* | vöri | vurarò | avrò vurüü |
-| *ti* | ta vörat | ta vuraret | ta avret vurüü |
-| *le / lü* | la/al vö | la/al vurarà | l’avrà vurüü |
+| *ti* | ta vörat | ta vuraret / ta vöraret | ta avret vurüü |
+| *le / lü* | la/al vö / la/al vör | la/al vurarà / la ta vöraré / la ta vörarà | l’avrà vurüü |
 | *nüm* | vörum | vurarem | avrem vurüü |
 | *vialtri* | vöruf | vurarii | avrii vurüü |
 | *lur* | i vörlan / i vöran | i vurarà | i avrà vurüü |
@@ -34,7 +34,7 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 |---|---|---|---|
 | *mi* | vureva | u vurüü | eva vurüü |
 | *ti* | ta vurevat | te vurüü | ta evat vurüü |
-| *le / lü* | la/al vureva | l’a vurüü | l’eva vurüü |
+| *le / lü* | la/al vureva / la/al vöreva | l’a vurüü | l’eva vurüü |
 | *nüm* | vurevum | em vurüü | evum vurüü |
 | *vialtri* | vurevuf | ii vurüü | evuf vurüü |
 | *lur* | i vurevan | i an vurüü | i eva vurüü |
@@ -43,9 +43,9 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 |  | Condizionale presente | Condizionale passato † |
 |---|---|---|
-| *mi* | vöraria/vöraressa / vöraresa | avria/avress vurüü |
+| *mi* | vöraria/vöraressa / vöraresa / vörares / a vöraresi | avria/avress vurüü |
 | *ti* | vörariat/vöraressat | t’avriat/t’avressat vurüü |
-| *le / lü* | vöraria/vöraressa | l’avria/l’avressa vurüü |
+| *le / lü* | vöraria/vöraressa / la vöraress | l’avria/l’avressa vurüü |
 | *nüm* | vörarium/vöraressum | avrium/avressum vurüü |
 | *vialtri* | vörariuf/vöraressuf | avriuf/avressuf vurüü |
 | *lur* | vörarian/vöraressan | i avrian/i avressan vurüü |

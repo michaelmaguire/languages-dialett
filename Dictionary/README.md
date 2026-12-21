@@ -4,9 +4,9 @@
 
 | Look up by | Columns | Entries |
 |---|---|---|
-| [Italiano](italiano.md) | Italiano → Dialett → English | 1507 |
-| [Dialett](dialett.md) | Dialett → Italiano → English | 1566 |
-| [English](english.md) | English → Dialett → Italiano | 1623 |
+| [Italiano](italiano.md) | Italiano → Dialett → English | 3003 |
+| [Dialett](dialett.md) | Dialett → Italiano → English | 3051 |
+| [English](english.md) | English → Dialett → Italiano | 3172 |
 
 **[arogno-dictionary.pdf](arogno-dictionary.pdf)** has all three for printing.
 

@@ -17,14 +17,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 
 ## Indicativo
 
-|  | Presente † | Futuro † | Futuro prossimo † |
+|  | Presente | Futuro † | Futuro prossimo † |
 |---|---|---|---|
-| *mi* | sücedi | sücedarò | sarò sücedüü |
-| *ti* | ta sücedat | ta sücedaret | ta saret sücedüü |
-| *le / lü* | la/al süced | la/al sücedarà | la/al sarà sücedüü |
-| *nüm* | sücedum | sücedarem | sarem sücedüü |
-| *vialtri* | süceduf | sücedarii | sarii sücedüü |
-| *lur* | i sücedan | i sücedaran | i saran sücedüü |
+| *mi* | sücedi † | sücedarò | sarò sücedüü |
+| *ti* | ta sücedat † | ta sücedaret | ta saret sücedüü |
+| *le / lü* | la/al süceed | la/al sücedarà | la/al sarà sücedüü |
+| *nüm* | sücedum † | sücedarem | sarem sücedüü |
+| *vialtri* | süceduf † | sücedarii | sarii sücedüü |
+| *lur* | i sücedan † | i sücedaran | i saran sücedüü |
 
 |  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
 |---|---|---|---|
@@ -65,6 +65,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | sücedem | sücedem mia |
 | *vialtri* | sücedii | sücedii mia |
 
-**Sources:** [2025-02-28-1445-brevi frasi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf)
+**Sources:** [2025-02-28-1445-brevi frasi](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

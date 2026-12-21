@@ -8,7 +8,7 @@
 |---|---|---|
 | **partì** | partire | to leave |
 
-| Gerundio † | Participio passato † | Verb class |
+| Gerundio † | Participio passato | Verb class |
 |---|---|---|
 | partendo | partii/partida | 4th conjugation: infinitive in -ì (Italian -ire) |
 
@@ -30,14 +30,14 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *vialtri* | partisuf | partisarii | sarii partii |
 | *lur* | i partis | i partisaran | i saran partii |
 
-|  | Imperfetto † | Passato prossimo † | Trapassato prossimo † |
+|  | Imperfetto † | Passato prossimo | Trapassato prossimo † |
 |---|---|---|---|
-| *mi* | partiva | sum partii | seva partii |
-| *ti* | ta partivat | ta se/set partii | ta sevat partii |
+| *mi* | partiva | sum partii † | seva partii |
+| *ti* | ta partivat | ta se/set partii † | ta sevat partii |
 | *le / lü* | la/al partiva | l’è partii | l’eva partii |
 | *nüm* | partivum | sem partii | sevum partii |
-| *vialtri* | partivuf | sii partii | sevuf partii |
-| *lur* | i partivan | i è partii | i evan partii |
+| *vialtri* | partivuf | sii partii † | sevuf partii |
+| *lur* | i partivan | i è partii † | i evan partii |
 
 ## Condizionale
 

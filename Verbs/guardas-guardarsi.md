@@ -6,9 +6,9 @@
 
 | Dialett † | Italiano | English |
 |---|---|---|
-| **guardas** | guardarsi | to look at oneself |
+| **guardas** | guardarsi | to look at oneself, to look at each other |
 
-| Gerundio † | Participio passato | Verb class |
+| Gerundio | Participio passato | Verb class |
 |---|---|---|
 | guardandos | guardaa/guardada | 1st conjugation: infinitive in -à (Italian -are) |
 
@@ -69,6 +69,6 @@ The feminine participle: with *ves* it agrees with the subject (*sum rivada*); w
 | *nüm* | guardemas | guardemas mia |
 | *vialtri* | guardevas | guardevas mia |
 
-**Sources:** [notes_added_by_hand.csv](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv)
+**Sources:** [notes_added_by_hand.csv](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv); [2026-12-20-2017-in giro per l'Europa](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf)
 
 [← all verbs](README.md)

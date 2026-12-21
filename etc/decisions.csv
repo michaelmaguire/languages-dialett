@@ -277,7 +277,6 @@ correct,rogn,maa da schena,,,,mal di schiena,backache,"Claude inferred: lesson 1
 correct,rogn,maa da spal,,,,male alla spalla,shoulder pain,"Claude inferred: lesson 14 lists these under ""Malattie / dolori"" (maa e dulur); the Italian column gives only the body part, so maa da … is the pain, not the body part",2026-10-14
 correct,rogn,maa da urecc,,,,mal d’orecchie,earache,"Claude inferred: lesson 14 lists these under ""Malattie / dolori"" (maa e dulur); the Italian column gives only the body part, so maa da … is the pain, not the body part",2026-10-14
 correct,rogn,maa da gura o gora,,,,mal di gola,sore throat,"Claude inferred: lesson 14 lists these under ""Malattie / dolori"" (maa e dulur); the Italian column gives only the body part, so maa da … is the pain, not the body part",2026-10-14
-expression,rogn,A ghii fam? “sempru”,,,,,,"Claude inferred: a sentence (question and answer), not a dictionary word, so it belongs with the expressions",2026-10-14
 expression,rogn,a öcc e cros,,,,,,"Claude inferred: an idiom, so it belongs with the expressions",2026-10-14
 expression,rogn,a sem ni petul,,,,,,"Claude inferred: an idiom, so it belongs with the expressions",2026-10-14
 expression,rogn,a sunt pien cum'è n'öv,,,,,,"Claude inferred: a simile, so it belongs with the expressions",2026-10-14
@@ -316,7 +315,6 @@ expression,rogn,cori parché sum in ritard,,,,,,"Claude inferred: a sentence, so
 expression,rogn,cum 'è ta see pedic,,,,,,"Claude inferred: an exclamation about a person, so it belongs with the expressions",2026-10-14
 expression,rogn,cumè ta set poss,,,,,,"Claude inferred: an exclamation about a person, so it belongs with the expressions",2026-10-14
 expression,rogn,cun la tescta süi scpall,,,,,,"Claude inferred: an idiom, so it belongs with the expressions",2026-10-14
-expression,rogn,E da indua ta set?,,,,,,"Claude inferred: a line of dialogue, so it belongs with the expressions",2026-10-14
 expression,rogn,fa ‘l galett,,,,,,"Claude inferred: an idiom, so it belongs with the expressions",2026-10-14
 expression,basso-ceresio,fa ul fürbo,,,,,,"Claude inferred: an idiom, so it belongs with the expressions",2026-10-14
 expression,rogn,fas ‘l mazz,,,,,,"Claude inferred: an idiom, so it belongs with the expressions",2026-10-14
@@ -485,7 +483,7 @@ reject,rogn,01-01-2024,,,,,,"Claude inferred: NUVANT'ANN, the date line of the t
 reject,rogn,nUVANT’ANN,,,,,,"Claude inferred: NUVANT'ANN, the title of the text, not a dictionary word",2026-10-14
 reject,rogn,"ghéva pòsct par tücc,",,,,,,"Claude inferred: NUVANT'ANN, a fragment of a line of the text",2026-10-14
 reject,rogn,pruvidenza divina”,,,,,,"Claude inferred: NUVANT'ANN, a fragment of a line of the text",2026-10-14
-correct,ticinese,al,,lü al ghe,,lui ha,he has,"the spreadsheet cell held only the clitic al: he has = lü al ghe",2026-10-15
+correct,ticinese,al,,lü al ghe,,lui ha,he has,the spreadsheet cell held only the clitic al: he has = lü al ghe,2026-10-15
 variant,rogn,bèf,,bef,,,,Claude inferred: spelling of the verb bef in the heading of the teacher's subjunctive sheet (Cors da dialett da Rögn al congiuntif),2026-10-26
 variant,rogn,côr,,cor,,,,Claude inferred: spelling of the verb cor in the heading of the teacher's subjunctive sheet (Cors da dialett da Rögn al congiuntif),2026-10-26
 variant,rogn,bürlà giô,,bürlà giò,,,,Claude inferred: spelling of the verb bürlà giò in the heading of the teacher's subjunctive sheet (Cors da dialett da Rögn al congiuntif),2026-10-26
@@ -506,3 +504,6 @@ expression,rogn,l'a scgranaa i öcc,,,,,,"Claude inferred: from the owner's note
 correct,rogn,la ciapaa na piumba,,l’a ciapaa na piumba,,,,Owner: la is a typo for the auxiliary l'a,2026-11-30
 correct,rogn,A la truvaa ul Signur indurmentaa,,A l’a truvaa ul Signur indurmentaa,,,,Owner: la is a typo for the auxiliary l'a,2026-11-30
 correct,rogn,la fai l’öf fö dal nì (o cavagnöö),,l’a fai l’öf fö dal nì (o cavagnöö),,,,Owner: la is a typo for the auxiliary l'a,2026-11-30
+expression,rogn,pö la tacaa là,,,,,,"Claude inferred: a fragment of the narration of in giro per l'Europa (poi aggiunse), not a dictionary word",2026-12-21
+correct,ticinese,quart,,,,quarto,quarter,"Claude inferred: the article ""un"" dropped from the spreadsheet's Italian, as for centesim; un quarto could not be looked up once Rögn quart (quarto) was added",2026-12-21
+correct,ticinese,terz,,,,terzo,third,"Claude inferred: the article ""un"" dropped from the spreadsheet's Italian, as for centesim; un terzo could not be looked up once Rögn tèrz (terzo) was added",2026-12-21
