@@ -27,7 +27,7 @@
 | unlawful | abüsif/abüsiva † *adj.* | abusivo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
 | unlawful building | abusivismo *n. m., pl. abusivismi* | abusivismo | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |
 | unlikely | imprubabil/imprubabila † *adj.* | improbabile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
-| unlucky | sc’furtünaa/sc’furtünada *adj.* | sfortunato | Basso Ceresio | also: scarugnàä | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
+| unlucky | scfurtünaa / sc’furtünaa (sc’furtünada) *adj.* | sfortunato | Basso Ceresio | also: disclipaa | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
 | unmistakable | incunfundibil †/incunfundibila *adj.* | inconfondibile | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
 | to unpack | discfà *v. (discfi †, discfaa †)* | disfare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-10-27-1006-La%20spesa%20che%20non%20ti%20aspetti.docx) |
 | unpretentious | ala bôna *adv.* | alla buona | Basso Ceresio | also: andant | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-03-05-1249-Dizionario%20con%20filastrocche%20di%20R.%20Gaggini.docx) |
@@ -42,7 +42,7 @@
 | upstairs | sura *adv.* | sopra | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-06-07-1609-I%20d%C3%BC%C3%BC%20magnan.docx) |
 | upwards | inzü *adv.* | in su | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
 | urgent | ürgent/ürgenta † *adj.* | urgente | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
-| us | nümm / nüm / numm *pron.* | noi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
+| us | nümm / nüm *pron.* | noi | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
 | USB stick | ciaveta *n. f., pl. ciavett* | chiavetta | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2024-08-20-1910-frasi%20fai%201%20-%20Copia.docx) |
 | to use | duprà / doprà *v. (dopri / duperi, dupraa)*<br>duprà / doprà *v. (dopri / duperi, dupraa)* | adoperare<br>usare | Rögn<br>Rögn | Italian synonym of adoperare<br>Like Italian adoperare, from OPERA ‘work’. The stem is long where the stress falls (al dupera) and short elsewhere (duprà, dupraa). † | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf)<br>[↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-04-06-1703-dialoghi%20a%20Lugano.pdf) |
 | use | utilizzaziun *n. f., pl. utilizzaziun* | utilizzazione | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-10-21-1500-articolo%20CdT.docx) |

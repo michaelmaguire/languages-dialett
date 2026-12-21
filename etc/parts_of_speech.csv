@@ -89,7 +89,6 @@ ticinese,l’è nai,phrase,,,Claude inferred: from the Italian of the senses,202
 rogn,l’è sofic,phrase,,,Claude inferred: from the Italian of the senses,2026-10-26
 rogn,l’è sücc (l’è sec),phrase,,,Claude inferred: from the Italian of the senses,2026-10-26
 rogn,l’è ümid,phrase,,,Claude inferred: from the Italian of the senses,2026-10-26
-rogn,lecc o lencc,verb,,,Claude inferred: from the Italian of the senses,2026-10-26
 ticinese,lü al ghe,phrase,,,Claude inferred: from the Italian of the senses,2026-10-26
 rogn,luganès,adjective,,,Claude inferred: from the Italian of the senses,2026-10-26
 ticinese,lur,pronoun,,,Claude inferred: from the Italian of the senses,2026-10-26
@@ -209,7 +208,6 @@ ticinese,tri(m) tre(f),numeral,,,Claude inferred: from the Italian of the senses
 ticinese,tripli,adjective,,,Claude inferred: from the Italian of the senses,2026-10-26
 basso-ceresio,trist,adjective,,,Claude inferred: from the Italian of the senses,2026-10-26
 basso-ceresio,trüsà,verb,,,Claude inferred: from the Italian of the senses,2026-10-26
-rogn,trüsà o rügà,verb,,,Claude inferred: from the Italian of the senses,2026-10-26
 ticinese,tua presón,phrase,,,Claude inferred: from the Italian of the senses,2026-10-26
 ticinese,"tütt, tücc",pronoun,,,Claude inferred: from the Italian of the senses,2026-10-26
 ticinese,ghel,noun,,,Claude inferred: from the Italian of the senses,2026-10-26
@@ -312,7 +310,7 @@ rogn,sec,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contr
 rogn,ümid,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
 rogn,calt,adjective,calda,,Claude inferred: from the teacher's sheet Aggettivi e contrari; feminine calda as calt/calda (a final -t is a -d before -a),2026-10-28
 rogn,frecc,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari; a homograph of the noun al frecc (il freddo),2026-10-28
-rogn,ciaar,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
+rogn,ciaar,adjective,ciara,,"Claude inferred: from the teacher's sheet Aggettivi e contrari; the feminine ciara is in articolo CdT, l.30",2026-10-28
 rogn,scür,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
 rogn,lüminos,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
 rogn,rümuros,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
@@ -433,7 +431,7 @@ rogn,necessari,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e
 rogn,da pü,adverb,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
 rogn,che cress,phrase,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
 rogn,legal,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
-rogn,illegal,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
+rogn,illegal,adjective,ilegala,,"Claude inferred: from the teacher's sheet Aggettivi e contrari; the feminine ilegala is in articolo CdT, l.66",2026-10-28
 rogn,vivace,adjective,,,Claude inferred: from the teacher's sheet Aggettivi e contrari,2026-10-28
 rogn,a podi,phrase,,,"Claude inferred: from the Italian of the senses (owner’s notes, 2026-11-10)",2026-11-10
 rogn,ammò peg,adverb,,,"Claude inferred: from the Italian of the senses (owner’s notes, 2026-11-10)",2026-11-10

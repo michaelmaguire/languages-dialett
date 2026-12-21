@@ -837,7 +837,7 @@ capita-trapassato-prossimo-2s,capita,trapassato prossimo,2s,ta evat capitaa,infe
 capita-trapassato-prossimo-3p,capita,trapassato prossimo,3p,i evan capitaa,inferred,,
 capita-trapassato-prossimo-3s,capita,trapassato prossimo,3s,l’eva capitaa,inferred,,
 careza-imperativo-2s,careza,imperativo,2s,caréza,attested,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.64]
-carezza-participio-passato-x,carezza,participio passato,,carezzaa,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.184]
+careza-participio-passato-x,careza,participio passato,,carezzaa,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.184]
 cata-condizionale-passato-1p,cata,condizionale passato,1p,avrium/avressum catà,inferred,,
 cata-condizionale-passato-1s,cata,condizionale passato,1s,avria/avress catà,inferred,,
 cata-condizionale-passato-2p,cata,condizionale passato,2p,avriuf/avressuf catà,inferred,,
@@ -2868,8 +2868,7 @@ guardas-trapassato-prossimo-3s,guardas,trapassato prossimo,3s,la/al s’eva guar
 gura-presente-3s,gura,presente,3s,goora,attested,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.36]
 ignura-participio-passato-x,ignura,participio passato,,ignurada,attested,,2025-10-21-1500-articolo-cdt[l.94]
 illumina-imperfetto-3s,illumina,imperfetto,3s,l’illüminava,attested,,2026-12-20-2017-in-giro-per-l-europa[l.488]
-illumina-participio-passato-x,illumina,participio passato,,illüminaa,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.170]
-ilumina-participio-passato-x,ilumina,participio passato,,ilüminada,attested,,2026-12-20-2017-in-giro-per-l-europa[l.934]
+illumina-participio-passato-x,illumina,participio passato,,illüminaa / ilüminada,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.170];2026-12-20-2017-in-giro-per-l-europa[l.934]
 imbruia-participio-passato-x,imbruia,participio passato,,imbruiaa,attested,,2025-02-28-1445-brevi-frasi[l.99]
 immagina-imperativo-2s,immagina,imperativo,2s,imagina,attested,,2025-02-28-1445-brevi-frasi[l.99]
 immagina-imperfetto-1s,immagina,imperfetto,1s,immaginava,attested,,2026-12-20-2017-in-giro-per-l-europa[l.142]
@@ -3520,7 +3519,7 @@ mangia-trapassato-prossimo-2p,mangia,trapassato prossimo,2p,evuf mangiaa,atteste
 mangia-trapassato-prossimo-2s,mangia,trapassato prossimo,2s,ta evat mangiaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.62]
 mangia-trapassato-prossimo-3p,mangia,trapassato prossimo,3p,i eva mangiaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.66]
 mangia-trapassato-prossimo-3s,mangia,trapassato prossimo,3s,l’eva mangiaa,attested,,2023-09-27-1739-cors-da-dialet-da-rogn-18a-leziun[l.63]
-mantegni-presente-3s,mantegni,presente,3s,sa mantégn,attested,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.18]
+mante-presente-3s,mante,presente,3s,sa mantégn,attested,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.18]
 mazza-condizionale-passato-1p,mazza,condizionale passato,1p,avrium/avressum mazzaa,inferred,,
 mazza-condizionale-passato-1s,mazza,condizionale passato,1s,avria/avress mazzaa,inferred,,
 mazza-condizionale-passato-2p,mazza,condizionale passato,2p,avriuf/avressuf mazzaa,inferred,,
@@ -6525,6 +6524,7 @@ ruba-trapassato-prossimo-2p,ruba,trapassato prossimo,2p,evuf rubaa,inferred,,
 ruba-trapassato-prossimo-2s,ruba,trapassato prossimo,2s,ta evat rubaa,inferred,,
 ruba-trapassato-prossimo-3p,ruba,trapassato prossimo,3p,i evan rubaa,inferred,,
 ruba-trapassato-prossimo-3s,ruba,trapassato prossimo,3s,l’eva rubaa,inferred,,
+s-ciupa-passato-prossimo-3p,s-ciupa,passato prossimo,3p,i è sciupaa,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.222]
 s-ciupa-presente-3s,s-ciupa,presente,3s,la/al s’ciöpa,attested,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.270]
 sacrifica-participio-passato-x,sacrifica,participio passato,,sacrificaa,attested,,2023-11-21-0910-dall-italiano-al-dialetto[l.36]
 salta-condizionale-passato-1p,salta,condizionale passato,1p,avrium/avressum saltaa,inferred,,
@@ -7086,7 +7086,6 @@ schiscia-trapassato-prossimo-2p,schiscia,trapassato prossimo,2p,evuf schisciaa,i
 schiscia-trapassato-prossimo-2s,schiscia,trapassato prossimo,2s,ta evat schisciaa,inferred,,
 schiscia-trapassato-prossimo-3p,schiscia,trapassato prossimo,3p,i evan schisciaa,inferred,,
 schiscia-trapassato-prossimo-3s,schiscia,trapassato prossimo,3s,l’eva schisciaa,inferred,,
-sciupa-passato-prossimo-3p,sciupa,passato prossimo,3p,i è sciupaa,attested,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.222]
 sclungass-presente-3p,sclungass,presente,3p,i sa sclunga,attested,,2024-05-29-1014-frasi-fatte[l.131]
 scmurza-imperativo-2s,scmurza,imperativo,2s,scmorza,attested,,2025-05-07-0930-imperativo[l.179]
 scolta-o-sculta-condizionale-passato-1p,scolta-o-sculta,condizionale passato,1p,avrium/avressum scultaa,inferred,,

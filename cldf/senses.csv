@@ -49,7 +49,7 @@ al-e-na-stela-basso-ceresio-al-e-na-pioda,al‘è na pioda,al-e-na-stela-basso-c
 al-faree-il-fabbro,fabbro,faree,blacksmith,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.134],
 al-fiuriscta-il-fiorista,fiorista,fiuriscta,florist,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.122],
 al-frecc-il-freddo,freddo,frecc,cold,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.68],2023-05-01-0000-cors-da-22;2023-05-01-0000-cors-da-74;2025-05-07-0930-imperati-190;2023-04-20-1234-cors-da-36;2026-09-24-0946-100-fras-70
-al-fredel-i-fredei-il-fratello-i-fratelli,fratello,fredel,brother,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-10-04-1747-cors-da-dialet-da-rogn-19a-leziun[l.57],
+al-fredel-i-fredei-il-fratello-i-fratelli,fratello,fredel-2,brother,rejected,,duplicate of a sense of fredel-2,2023-10-04-1747-cors-da-dialet-da-rogn-19a-leziun[l.57],
 al-furmagiatt-il-casaro,casaro,furmagiatt,cheesemaker,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.123],
 al-gener-il-genero,genero,gener,son-in-law,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-10-04-1747-cors-da-dialet-da-rogn-19a-leziun[l.59],2024-08-20-1910-frasi-fa-25
 al-gota-pioviggina,pioviggina,al-gota,it is drizzling,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.64],
@@ -59,7 +59,7 @@ al-legnamee-il-falegname,falegname,legnamee,carpenter (joiner),attested,,,2023-0
 al-macelar-il-macellaio,macellaio,macelar,butcher,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.105],
 al-maesctru-il-maestro,maestro,maesctru,teacher,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.106],
 al-magnan-lo-stagnino,stagnino,magnan,tinker,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.148],
-al-mes-il-mese,mese,mes,month,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.38],
+al-mes-il-mese,mese,mees,month,rejected,,duplicate of a sense of mees,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.38],
 al-muradu-il-muratore,muratore,muradu,bricklayer,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.139],
 al-natal-il-natale,Natale,natal,Christmas,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.78],2025-02-28-1445-brevi-fr-42
 al-neut-il-nipote,nipote,neut,"grandson, nephew",confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-10-04-1747-cors-da-dialet-da-rogn-19a-leziun[l.33],
@@ -195,7 +195,7 @@ autobus-autobus,autobus,autobus,bus,attested,,,2024-01-29-2020-il-condizionale-p
 automatic-automatico,automatico,automatic,automatic,attested,,,owner-notes[l.15],
 autor-autore,autore,autor,author,attested,,,2026-02-02-1116-canto-1-della-divina-commedia[l.97],
 autorizzaziun-autorizzazione,autorizzazione,autorizzaziun,permit,attested,,,2025-10-21-1500-articolo-cdt[l.68],
-autun-autunno,autunno,autun,autumn,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.43],2024-09-24-1032-al-congi-34
+autun-autunno,autunno,autunn,autumn,rejected,,duplicate of a sense of autunn,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.43],
 avanzaa-avanzato,avanzato,avanzaa,advanced,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.58],2024-08-20-1910-frasi-fa-57
 avech-pagura-basso-ceresio-avere-paura,avere paura,vegh-pagura,to be afraid,attested,,also: sc’fótiga,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.236],
 avent-avvento,Avvento,avent,Advent,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.158],2023-05-01-0000-cors-da-160
@@ -279,7 +279,7 @@ biott-nudo,nudo,biott,naked,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-11
 biott-ticinese-lombrico,lombrico,biott-ticinese,earthworm,attested,,,owner-spreadsheet,
 bira-birra,birra,bira,beer,attested,,,2025-06-05-0915-espressioni-in-italiano-2-6-2025[l.60],2025-04-06-1703-dialoghi-321;2025-06-05-0915-espressi-60;2023-03-14-1034-cors-da-5;2023-04-25-1139-cors-da-65
 biroll-basso-ceresio-castagne,castagne,biroll-basso-ceresio,chestnuts,attested,,also: castégn,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.91],
-biscot-biscotto,biscotto,biscot,biscuit,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.65],
+biscot-biscotto,biscotto,biscott,biscuit,rejected,,duplicate of a sense of biscott,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.65],
 biscott-biscotto,biscotto,biscott,biscuit,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.102],2024-08-20-1910-frasi-fa-102
 biscteca-bistecca,bistecca,biscteca,steak,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.271],2025-04-06-1703-dialoghi-273
 bisest-bisestile,bisestile,bisest,leap (year),attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.128],2023-05-01-0000-cors-da-130
@@ -345,8 +345,7 @@ business-business,business,business,business,attested,,,2024-05-29-1014-frasi-fa
 buta-buttare,buttare,buta,to throw (away),attested,,Italian synonym of gettare,2025-06-05-0915-espressioni-in-italiano-2-6-2025,2024-05-29-1014-frasi-fa-124
 buta-gettare,gettare,buta,to throw (away),attested,,,2025-06-05-0915-espressioni-in-italiano-2-6-2025,buta-la-scpugna
 buta-versare,versare,buta,"to pour, to spill",attested,,Italian synonym of gettare,2025-06-05-0915-espressioni-in-italiano-2-6-2025,2025-06-05-0915-espressi-7
-butega-2-bottega,bottega,butega-2,"shop, workshop",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.655],
-butega-bottega,bottega,butega,shop,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.4],
+butega-bottega,bottega,butega,"shop, workshop",attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.4],
 butiglia-bottiglia,bottiglia,butiglia,bottle,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.719],2025-05-07-0930-imperati-216
 ca-ticinese-casa,casa,ca-ticinese,house,attested,,,owner-spreadsheet,
 caar-costoso,costoso,caar,expensive,attested,,contrario: ecunomic (economico),2026-10-27-1006-aggettivi-e-contrari[l.87],
@@ -368,7 +367,7 @@ calurosament-calorosamente,calorosamente,calurosament,warmly,attested,,,2026-10-
 calzett-calze,calze,calzett,socks,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.44],
 calzon-basso-ceresio-calzone,calzone,calzon-basso-ceresio,trouser leg,attested,,also: bràgh,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.88],
 calzon-braag-pantaloni,pantaloni,calzon-braag,trousers,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.45],
-calzon-pantaloni,pantaloni,calzon,trousers,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.25],
+calzon-pantaloni,pantaloni,calzon-braag,trousers,rejected,,duplicate of a sense of calzon-braag,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.25],
 calzular-basso-ceresio-calzolaio,calzolaio,calzular-basso-ceresio,shoemaker,attested,,also: bagátt,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.94],
 cambia-cambiare,cambiare,cambia,to change,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.36],2023-05-01-0000-cors-da-36;2024-11-18-1837-domande-87;2025-06-05-0915-espressi-495
 camin-camino,camino,camin,fireplace,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.31],2023-03-14-1034-cors-da-11
@@ -393,8 +392,8 @@ canvela-caviglia,caviglia,canvela,ankle,attested,,,2023-02-13-0000-cors-da-diale
 canzon-ticinese-canzone,canzone,canzon-ticinese,song,attested,,,2025-02-20-1019-poesie-in-dialetto[l.71],
 canzun-canzone,canzone,canzun,song,attested,,,2024-11-18-1837-domande-di-vario-tipo[l.119],2024-11-18-1837-domande-118;2024-05-29-1014-frasi-fa-98;2025-05-07-0930-imperati-179
 cap-capo,capo,cap,boss,attested,,,2024-01-29-2020-il-condizionale-presente[l.87],
-capel-cappello,cappello,capel,hat,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.56],2025-06-05-0915-espressi-469;2026-09-24-0946-100-fras-77
-capell-cappello,cappello,capell,hat,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.217],2023-05-01-0000-cors-da-220
+capel-cappello,cappello,capel,hat,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.56],2023-05-01-0000-cors-da-220;2025-06-05-0915-espressi-469;2026-09-24-0946-100-fras-77
+capell-cappello,cappello,capel,hat,rejected,,duplicate of a sense of capel,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.217],
 capi-capire,capire,capi,to understand,attested,,,2025-06-01-1159-il-gerundio,
 capita-capitare,capitare,capita,to happen,attested,,,2024-08-20-1910-frasi-fai-1-copia,2024-08-20-1910-frasi-fa-130;al-capita-a-fasoo
 capital-capitale,capitale,capital,capital (city),attested,,,2026-12-20-2017-in-giro-per-l-europa[l.134],
@@ -406,8 +405,7 @@ caramell-basso-ceresio-caramelle,caramelle,caramell-basso-ceresio,sweets,atteste
 carater-carattere,carattere,carater,character (letter),attested,,,2026-12-20-2017-in-giro-per-l-europa[l.249],
 carel-carrello,carrello,carel,"trolley, cart",attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.22],
 careta-carriola,carriola,careta,wheelbarrow,attested,,,2023-04-20-1234-cors-da-dialet-da-rogn-13a-leziun[l.101],
-careza-accarezzare,accarezzare,careza,to stroke,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.64],2023-05-01-0000-cors-da-65
-carezza-accarezzare,accarezzare,carezza,"to stroke, to caress",attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.184],
+careza-accarezzare,accarezzare,careza,"to stroke, to caress",attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.64],2023-05-01-0000-cors-da-65
 caric-carico,carico,caric,laden,attested,,,2026-01-13-1438-canto-1-della-divina-commedia[l.57],
 caricatura-caricatura,caricatura,caricatura,caricature,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.789],
 carioo-tarlo-legno-tarlato,"tarlo, legno tarlato",carioo,"woodworm, worm-eaten wood",attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.54],
@@ -484,7 +482,6 @@ ciapaa-dal-lavor-basso-ceresio-preso-dal-lavoro,preso dal lavoro,ciapaa-dal-lavo
 ciapaa-occupato,occupato,ciapaa,"busy, occupied",attested,,contrario: libar (libero),2026-10-27-1006-aggettivi-e-contrari[l.52],
 ciapar-take-myself-ticinese-prendere,prendere,ciapar-take-myself-ticinese,take,attested,,"ciapàmm, ciapàtt, ciapàll, ciapànn, ciapàv, ciapài",owner-spreadsheet,
 ciapp-natiche,natiche,ciapp,buttocks,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.109],
-ciar-chiaro,chiaro,ciar,clear,attested,,,2025-10-21-1500-articolo-cdt[l.30],
 ciaveta-chiavetta,chiavetta,ciaveta,USB stick,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.133],2024-08-20-1910-frasi-fa-132
 ciculat-cioccolato,cioccolato,ciculat,chocolate,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.176],2024-08-20-1910-frasi-fa-176
 ciech-cieco,cieco,ciech,blind,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.193],
@@ -506,7 +503,7 @@ cis-capelli,capelli,cis,hair,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-
 ciss-basso-ceresio-cavi,capelli,ciss-basso-ceresio,hair,attested,,also: capelli,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.122],
 cita-citta,città,cita,"city, town",attested,,,2025-02-28-1445-brevi-frasi[l.5],2025-02-28-1445-brevi-fr-5;2025-04-06-1703-dialoghi-578;2025-05-07-0930-imperati-249;2026-09-24-0946-100-fras-7
 citadin-cittadino,cittadino,citadin,citizen,attested,,,2025-10-21-1500-articolo-cdt[l.27],
-citta-citta,città,citta,city,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.83],
+citta-citta,città,cita,city,rejected,,duplicate of a sense of cita,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.83],
 ciudin-basso-ceresio-chiodi-piccoli,chiodi piccoli,ciudin-basso-ceresio,small nails,attested,,also: stachett,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.252],
 ciuff-basso-ceresio-ciuffo,ciuffo,ciuff-basso-ceresio,tuft,attested,,also: züff,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.280],
 ciugnada-snack,snack,ciugnada,snack,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.17],
@@ -777,7 +774,7 @@ diretor-direttore,direttore,diretor,director,attested,,,2026-12-20-2017-in-giro-
 direziun-direzione,direzione,direziun,direction,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.158],
 disagi-disagio,disagio,disagi,nuisance,attested,,,2025-10-21-1500-articolo-cdt[l.99],
 disasctru-disastro,disastro,disasctru,disaster,attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.75],2026-09-17-0948-100-fr-68;2026-09-24-0946-100-fras-75
-discdot-diciotto,diciotto,discdot,eighteen,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.249],
+discdot-diciotto,diciotto,discdott,eighteen,rejected,,duplicate of a sense of discdott,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.249],
 discdott-diciotto,diciotto,discdott,eighteen,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.113],2024-08-20-1910-frasi-fa-112
 discesa-discesa,discesa,discesa,descent,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.272],
 discfa-disfare,disfare,discfa,"to undo, to unpack",attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.280],
@@ -870,8 +867,8 @@ ecunomic-economico,economico,ecunomic,"cheap, economical",attested,,contrario: c
 ecunumia-economia,economia,ecunumia,economics,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.5],2025-04-06-1703-dialoghi-9;2025-04-06-1703-dialoghi-73
 eduardo-duard-duardin-basso-ceresio-giuseppina-p,Giuseppina Pina,eduardo-duard-duardin-basso-ceresio,,attested,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.55],
 educaa-educato,educato,educaa,polite,attested,,contrario: maleducaa (maleducato),2026-10-27-1006-aggettivi-e-contrari[l.15],
-efet-effetto,effetto,efet,effect,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.683],
-efett-effetto,effetto,efett,effect,attested,,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.96],2026-09-17-0948-100-fr-96
+efet-effetto,effetto,efet,effect,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.683],2026-09-17-0948-100-fr-96
+efett-effetto,effetto,efet,effect,rejected,,duplicate of a sense of efet,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.96],
 ehi-ehi,ehi,ehi,hey,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.41],
 elegant-elegante,elegante,elegant,elegant,attested,,contrario: trasandaa / cunsc da trà via (trasandato),2026-10-27-1006-aggettivi-e-contrari[l.84],
 eletronic-elettronico,elettronico,eletronic,electronic,attested,,,2025-02-28-1445-brevi-frasi[l.139],
@@ -1020,14 +1017,13 @@ fregadura-fregatura,fregatura,fregadura,rip-off,attested,,,2025-02-28-1445-brevi
 fregg-freddo,freddo,fregg,cold,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.558],
 fregui-basso-ceresio-briciole,briciole,fregui-basso-ceresio,crumbs,attested,,also: briciul,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.143],
 frequenta-frequentare,frequentare,frequenta,to attend,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.226],2025-04-06-1703-dialoghi-69
-fresc-fresco,fresco,fresc,cool,attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.62],2026-09-24-0946-100-fras-62
-fresch-fresco,fresco,fresch,"fresh, cool",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.915],
+fresc-fresco,fresco,fresc,"cool, fresh",attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.62],2026-09-24-0946-100-fras-62
 frigo-frigorifero,frigorifero,frigo,fridge,attested,,,owner-notes[l.11],
-frigo-refrigerant-frigorifero,frigorifero,frigo-refrigerant,fridge,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.29],
+frigo-refrigerant-frigorifero,frigorifero,refrigerant,fridge,attested,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.29],
 fru-basso-ceresio-castagne-bollite,castagne bollite,fru-basso-ceresio,boiled chestnuts,attested,,also: casc`tegn büii,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.144],
 frumento-cereali,cereali:,frumento,cereals:,pending,direction,"furment, orzo; orz, segale; segra, mais; carlun,",2023-02-28-0951-7a-leziun-da-dialet-da-rogn[l.24],
 fuculaa-basso-ceresio-focolaio,focolaio,fuculaa-basso-ceresio,hearth,attested,,also: fuguraa,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.145],
-fuiett-bigliettino,bigliettino,fuiett,note (a slip of paper),attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.284],
+fuiett-bigliettino,bigliettino,fuieet,note (a slip of paper),rejected,,duplicate of a sense of fuieet,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.284],
 fulcin-falcetto,falcetto,fulcin,small sickle,attested,,,2023-04-20-1234-cors-da-dialet-da-rogn-13a-leziun[l.72],
 fulmin-basso-ceresio-fulmine,fulmine,fulmin-basso-ceresio,lightning,attested,,also: stralüsc,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.254],
 fumm-fumo,fumo,fumm,smoke,attested,,,2023-04-20-1234-cors-da-dialet-da-rogn-13a-leziun[l.44],2023-04-20-1234-cors-da-44
@@ -1115,11 +1111,11 @@ giuin-giovane,giovane,giuin,young,attested,,contrario: vecc (vecchio),2026-10-27
 giuinott-giovanotto,giovanotto,giuinott,young man,attested,,,2026-06-07-1609-i-duu-magnan[l.71],
 giurnada-giornata,giornata,giurnada,day,attested,,,2024-11-18-1837-domande-di-vario-tipo[l.3],2024-11-18-1837-domande-3;2024-11-18-1837-domande-105;2024-08-20-1910-frasi-fa-140;2024-10-10-1054-varie-si-69;2026-09-17-0948-100-fr-92;2026-09-24-0946-100-fras-59;2026-09-24-0946-100-fras-71;2026-09-24-0946-100-fras-99
 gius-succo,succo,gius,juice,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.65],
-giusct-giusto,giusto,giusct,"right, fair",attested,,,2025-02-28-1445-brevi-frasi[l.161],2025-02-28-1445-brevi-fr-161;2026-09-17-0948-100-fr-6
+giusct-giusto,giusto,giusct,"right, fair, just, righteous",attested,,,2025-02-28-1445-brevi-frasi[l.161],2025-02-28-1445-brevi-fr-161;2026-09-17-0948-100-fr-6
 giusctizia-giustizia,giustizia,giusctizia,justice,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.200],
 giuseppa-pepa-basso-ceresio-orazio-gnazzi,Orazio Gnázzi,giuseppa-pepa-basso-ceresio,,attested,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.55],
 giuseppe-pepp-pepin-basso-ceresio-gianni-iani,Gianni Iani,giuseppe-pepp-pepin-basso-ceresio,,attested,,,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.55],
-giusst-giusto,giusto,giusst,"just, righteous",attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.703],
+giusst-giusto,giusto,giusct,"just, righteous",rejected,,duplicate of a sense of giusct,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.703],
 glubal-globale,globale,glubal,global,attested,,contrario: lucal (locale),2026-10-27-1006-aggettivi-e-contrari[l.50],
 gnanca-nemmeno,nemmeno,gnanca,not even,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.249],
 gnoca-bella-donna-vulgar,bella donna (vulgar),gnoca,stunner (vulgar),attested,,,2023-03-23-0951-cors-da-dialet-da-rogn-10a-leziun[l.27],
@@ -1128,10 +1124,10 @@ gram-gramo,gramo,gram,miserable,attested,,,2023-04-04-1529-cors-da-dialet-da-rog
 gramm-grammo,grammo,gramm,gram,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.722],
 gran-gran-grande,"gran, grande",gran,great,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.38],
 grand-basso-ceresio-misura-abbondante,misura abbondante,grand-basso-ceresio,generous measure,attested,,also: agius,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.81],
-grand-grande,grande,grand,"big, great",attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.63],2023-04-04-1529-cors-da-29-2;2023-04-04-1529-cors-da-30-2;2023-05-01-0000-cors-da-127;2024-11-18-1837-domande-126;2024-08-20-1910-frasi-fa-104;al-e-n-grand-lavativ;al-e-un-grand-paiascion
+grand-grande,grande,grant,"big, great",rejected,,duplicate of a sense of grant,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.63],
 grandezza-grandezza,grandezza,grandezza,size,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.298],
 granita-granita,granita,granita,slush,attested,,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.33],2026-09-17-0948-100-fr-33
-grant-grande,grande,grant,"big, large",attested,,contrario: picul / pinin (piccolo),2026-10-27-1006-aggettivi-e-contrari[l.3],2024-11-18-1837-domande-29
+grant-grande,grande,grant,"big, large, great",attested,,contrario: picul / pinin (piccolo),2026-10-27-1006-aggettivi-e-contrari[l.3],2023-04-04-1529-cors-da-29-2;2023-04-04-1529-cors-da-30-2;2023-05-01-0000-cors-da-127;2024-11-18-1837-domande-29;2024-11-18-1837-domande-126;2024-08-20-1910-frasi-fa-104;al-e-n-grand-lavativ;al-e-un-grand-paiascion
 grata-grattare,grattare,grata,to scratch,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.48],2023-05-01-0000-cors-da-48
 grazia-grazia,grazia,grazia,grace,attested,,,2025-04-12-1249-frasi-di-ultranovantenni-di-arogno[l.23],2025-04-12-1249-frasi-di-23;2023-04-20-1234-cors-da-41
 grazie-grazie,grazie,grazie,thank you,attested,,,2025-02-28-1445-brevi-frasi[l.42],2025-02-28-1445-brevi-fr-42;2025-04-06-1703-dialoghi-106;2025-04-06-1703-dialoghi-205;2025-04-06-1703-dialoghi-440;2024-10-10-1054-varie-si-69
@@ -1172,10 +1168,8 @@ idraulic-basso-ceresio-idraulico,idraulico,idraulic-basso-ceresio,plumber,attest
 ier-ieri,ieri,ier,yesterday,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.35],
 ignura-ignorare,ignorare,ignura,to ignore,attested,,,2025-10-21-1500-articolo-cdt[l.94],
 ignurant-ignorante,ignorante,ignurant,ignorant,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.331],2023-05-01-0000-cors-da-336
-ilegal-illegale,illegale,ilegal,illegal,attested,,,2025-10-21-1500-articolo-cdt[l.66],
 illegal-illegale,illegale,illegal,illegal,attested,,contrario: legal (legale),2026-10-27-1006-aggettivi-e-contrari[l.99],
 illumina-illuminare,illuminare,illumina,to light up,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.488],
-ilumina-illuminare,illuminare,ilumina,to light up,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.934],
 imagin-immagine,immagine,imagin,"picture, image",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.1061],
 imbroi-imbroglio,imbroglio,imbroi,swindle,attested,,,2025-02-28-1445-brevi-frasi[l.112],2025-02-28-1445-brevi-fr-109
 imbruia-imbrogliare,imbrogliare,imbruia,to cheat,attested,,,2025-02-28-1445-brevi-frasi[l.99],2025-02-28-1445-brevi-fr-96
@@ -1202,7 +1196,7 @@ impruvis-improvviso,improvviso,impruvis,sudden,attested,,,2023-04-04-1529-cors-d
 impurtant-importante,importante,impurtant,important,attested,,,2024-05-29-1014-frasi-fatte[l.136],2024-05-29-1014-frasi-fa-136;2025-06-01-1159-il-gerun-183;2025-05-07-0930-imperati-178;2025-05-07-0930-imperati-233
 impurtanza-importanza,importanza,impurtanza,importance,attested,,,2025-10-21-1500-articolo-cdt[l.14],
 impusibil-impossibile,impossibile,impusibil,impossible,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.350],2024-08-20-1910-frasi-fa-160
-impussibil-impossibile,impossibile,impussibil,impossible,attested,,contrario: pussibil (possibile),2026-10-27-1006-aggettivi-e-contrari[l.44],
+impussibil-impossibile,impossibile,impusibil,impossible,rejected,,duplicate of a sense of impusibil,2026-10-27-1006-aggettivi-e-contrari[l.44],
 in-da-la-ticinese-nella,nella,in-da-la-ticinese,in the,attested,,,2025-02-20-1019-poesie-in-dialetto[l.46],
 in-gio-e-ticinese-in-giu-e,in giù e,in-gio-e-ticinese,down and,attested,,,2025-02-20-1019-poesie-in-dialetto[l.14],
 in-gir-ticinese-in-giro,in giro,in-gir-ticinese,around,attested,,,2025-02-20-1019-poesie-in-dialetto[l.7],
@@ -1270,8 +1264,8 @@ intens-intenso,intenso,intens,intense,attested,,,2026-12-20-2017-in-giro-per-l-e
 intenziun-intenzione,intenzione,intenziun,intention,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.16],
 interes-interesse,interesse,interes,interest,attested,,,2025-10-21-1500-articolo-cdt[l.98],
 interesa-interessare,interessare,interesa,to interest,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.73],
-interesant-interessante,interessante,interesant,interesting,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.178],2025-04-06-1703-dialoghi-178;2025-04-06-1703-dialoghi-578
-interessant-interessante,interessante,interessant,"interesting, exciting",supplied,,Italian and English supplied; the lesson gives the dialect only,owner-notes[l.17],
+interesant-interessante,interessante,interesant,"interesting, exciting",attested,,,2025-04-06-1703-dialoghi-a-lugano[l.178],2025-04-06-1703-dialoghi-178;2025-04-06-1703-dialoghi-578
+interessant-interessante,interessante,interesant,"interesting, exciting",rejected,,duplicate of a sense of interesant,owner-notes[l.17],
 internet-internet,internet,internet,internet,attested,,,2025-02-28-1445-brevi-frasi[l.107],2025-02-28-1445-brevi-fr-109;2025-05-07-0930-imperati-241
 internu-interno,interno,internu,"internal, inside",attested,,contrario: escternu / da föra (esterno),2026-10-27-1006-aggettivi-e-contrari[l.49],
 intervent-intervento,intervento,intervent,intervention,attested,,,2025-10-21-1500-articolo-cdt[l.74],
@@ -1304,10 +1298,10 @@ iuta-aiutare,aiutare,iuta,to help,attested,,,2025-02-28-1445-brevi-frasi[l.38],2
 kifer-cornetto,cornetto,kifer,croissant,attested,,,owner-notes[l.46],2024-08-20-1910-frasi-fa-79
 l-ai-aglio,aglio,ai,garlic,attested,,,owner-notes[l.2],
 l-altrer-l-altroieri,altroieri,altrer,day before yesterday,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.36],
-l-an-l-anno,anno,an,year,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.40],
+l-an-l-anno,anno,ann,year,rejected,,duplicate of a sense of ann,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.40],
 l-aranz-frutto-aranz-o-portugal-arancio,arancio,aranz,orange tree,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.20],
 l-architett-l-architetto,architetto,architett,architect,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.118],
-l-autunn-l-autunno,autunno,autunn,autumn,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.86],
+l-autunn-l-autunno,autunno,autunn,autumn,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.86],2024-09-24-1032-al-congi-34
 l-avucat-l-avvocato,avvocato,avucat,lawyer,attested,,,2023-03-14-1034-cors-da-dialet-da-rogn-9a-leziun[l.142],2023-05-01-0000-cors-da-194
 l-e-nai-ticinese-e-andato,è andato,l-e-nai-ticinese,has gone,attested,,,2025-02-20-1019-poesie-in-dialetto[l.4],
 l-e-pu-bianch-ticinese-non-e-piu-bianco,"non è più bianco,",l-e-pu-bianch-ticinese,"is no longer white,",attested,,,2025-02-20-1019-poesie-in-dialetto[l.25],
@@ -1394,7 +1388,7 @@ laag-lago,lago,laag,lake,attested,,,2026-09-24-0946-100-frasi-di-persone-in-mont
 labri-labbra,labbra,labri,lips,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.92],
 lacc-latte,latte,lacc,milk,attested,,,2025-02-28-1445-brevi-frasi[l.79],2025-02-28-1445-brevi-fr-79;2025-06-05-0915-espressi-7;2025-06-05-0915-espressi-12
 lacc-latte-basso-ceresio-si-pronunciano-sempre-d,si pronunciano sempre dolci:,lacc-latte-basso-ceresio,always pronounced soft:,attested,,tecc – tetto; magg - maggio,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.31],
-lag-lago,lago,lag,lake,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.204],
+lag-lago,lago,laag,lake,rejected,,duplicate of a sense of laag,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.204],
 lagrima-lacrima,lacrima,lagrima,tear (from the eye),attested,,,2026-12-20-2017-in-giro-per-l-europa[l.64],
 lamentass-lamentarsi,lamentarsi,lamentass,to complain,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.185],2025-02-28-1445-brevi-fr-85
 lampada-lampada,lampada,lampada,lamp,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.31],
@@ -1415,7 +1409,7 @@ lavura-lavorare,lavorare,lavura,to work,attested,,,2023-05-01-0000-cors-da-diale
 le-lula-al-cor-coreva,coreva,le-lula-al-cor,,pending,direction,eva corüü (da); eva; corarà; avrà corüü; sarà,2023-05-15-0000-cors-da-dialet-da-rogn-17a-leziun[l.63],
 leal-leale,leale,leal,loyal,attested,,contrario: scleal / mia leal (sleale),2026-10-27-1006-aggettivi-e-contrari[l.73],
 lecc-leggi,leggi,lecc,laws,attested,,,owner-notes[l.3],
-lecc-o-lencc-leggere,leggere,lecc-o-lencc,to read,attested,,verb,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.41],
+lecc-o-lencc-leggere,leggere,lecc-o-lencc,read,attested,,verb,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.41],
 lee-lei,lei,lee,"she, her",attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.52],
 legal-legale,legale,legal,legal,attested,,contrario: illegal (illegale),2026-10-27-1006-aggettivi-e-contrari[l.99],
 leger-leggero,leggero,leger,light,attested,,contrario: pesant (pesante),2026-10-27-1006-aggettivi-e-contrari[l.6],2025-02-28-1445-brevi-fr-46
@@ -1427,10 +1421,10 @@ lengua-lingua,lingua,lengua,tongue,attested,,,2023-02-13-0000-cors-da-dialett-da
 lent-lento,lento,lent,slow,attested,,contrario: svelt (veloce),2026-10-27-1006-aggettivi-e-contrari[l.8],
 lenzoo-lenzuolo,lenzuolo,lenzoo,sheet,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.10],
 leon-leone,leone,leon,lion,attested,,,2026-01-13-1438-canto-1-della-divina-commedia[l.52],
-let-letto,letto,let,bed,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.140],
+let-letto,letto,lett-lecc,bed,rejected,,duplicate of a sense of lett-lecc,2024-08-20-1910-frasi-fai-1-copia[l.140],
 letin-lettino,lettino,letin,"cot, small bed",confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.6],
 lett-lecc-letto,letto,lett-lecc,bed,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.9],2024-08-20-1910-frasi-fa-13;2024-08-20-1910-frasi-fa-100;2025-05-07-0930-imperati-198
-lettra-lettera,lettera,lettra,letter,attested,,,2024-10-10-1054-varie-situazioni[l.15],2024-10-10-1054-varie-si-14
+lettra-lettera,lettera,letra,letter,rejected,,duplicate of a sense of letra,2024-10-10-1054-varie-situazioni[l.15],
 letura-lettura,lettura,letura,reading,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.508],
 leva-alzare-leva-su-alzarsi,alzare (levà sü: alzarsi),leva,to raise (levà sü: to get up),attested,,,2024-08-20-1910-frasi-fai-1-copia[l.141],
 leziun-lezione,lezione,leziun,lesson,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.5],2025-04-06-1703-dialoghi-9;2025-05-07-0930-imperati-205;2023-03-14-1034-cors-da-13
@@ -1542,7 +1536,6 @@ mangia-mangiare,mangiare,mangia,to eat,attested,,,2023-01-30-0000-cors-da-dialet
 mangiuca-basso-ceresio-mangiucchiare,mangiucchiare,mangiuca-basso-ceresio,to nibble,attested,,also: bucunà,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.96],
 manic-manico,manico,manic,handle,attested,,,2025-06-05-0915-espressioni-in-italiano-2-6-2025[l.516],2025-06-05-0915-espressi-525
 mante-mantenere,mantenere,mante,"to keep, to maintain",attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.18],2023-05-01-0000-cors-da-105
-mantegni-mantenere,mantenere,mantegni,"to keep, to maintain",attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.18],
 mantuvan-mantovano,mantovano,mantuvan,Mantuan,attested,,,2026-01-13-1438-canto-1-della-divina-commedia[l.79],
 manuel-manuale,manuale,manuel,manual,attested,,,owner-notes[l.16],
 mar-mare,mare,mar,sea,attested,,,2024-02-21-0902-il-condizionale-passato[l.33],
@@ -1674,7 +1667,7 @@ mugiett-mucchietto-gruzzolo,"mucchietto, gruzzolo",mugiett,small heap,attested,,
 mugnada-miagolata,miagolata,mugnada,miaow,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.260],
 mulescta-molestare,molestare,mulescta,to torment,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.332],
 mulet-di-pagn-molletta-per-i-panni,molletta per i panni,mulet-di-pagn,clothes peg,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.21],
-mull-mulo,mulo,mull,mule,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.14],2023-04-04-1529-cors-da-14-2
+mull-mulo,mulo,mul,mule,rejected,,duplicate of a sense of mul,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.14],
 multa-multa,multa,multa,fine,attested,,,2025-02-28-1445-brevi-frasi[l.18],2025-02-28-1445-brevi-fr-18
 mument-momento,momento,mument,moment,attested,,,2024-11-18-1837-domande-di-vario-tipo[l.105],2024-11-18-1837-domande-105;2026-09-17-0948-100-fr-32;2026-09-24-0946-100-fras-59
 mund-mondo,mondo,mund,world,attested,,,2025-04-12-1249-frasi-di-ultranovantenni-di-arogno[l.37],2025-04-12-1249-frasi-di-37;2024-11-18-1837-domande-134;2024-08-20-1910-frasi-fa-43;2024-08-20-1910-frasi-fa-66;2024-08-20-1910-frasi-fa-158;2024-05-29-1014-frasi-fa-51;2024-05-29-1014-frasi-fa-122;2024-05-29-1014-frasi-fa-196;2026-09-24-0946-100-fras-23
@@ -1728,9 +1721,9 @@ ne-ticinese-ne,né,ne-ticinese,neither,attested,,,owner-spreadsheet,
 nebia-ticinese-nebbia,nebbia,nebia,fog,rejected,,duplicate of a sense of la-nebia,2025-02-20-1019-poesie-in-dialetto[l.1],
 nebion-ticinese-nebbia,nebbia,nebion-ticinese,fog,attested,,,2025-02-20-1019-poesie-in-dialetto[l.19],
 necesari-necessario,necessario,necesari,necessary,attested,,,2025-10-21-1500-articolo-cdt[l.67],2025-04-06-1703-dialoghi-545;2024-09-24-1032-al-congi-27
-necessari-necessario,necessario,necessari,necessary,attested,,contrario: da pü / che cress (superfluo),2026-10-27-1006-aggettivi-e-contrari[l.98],
+necessari-necessario,necessario,necesari,necessary,rejected,,duplicate of a sense of necesari,2026-10-27-1006-aggettivi-e-contrari[l.98],
 necessita-necessita,necessità,necessita,need,attested,,,2023-11-21-0910-dall-italiano-al-dialetto[l.36],
-neef-neve,neve,neef,snow,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.565],
+neef-neve,neve,nef-fioca,snow,rejected,,duplicate of a sense of nef-fioca,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.565],
 neev-basso-ceresio-neve,neve,neev-basso-ceresio,snow,attested,,also: fioca,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.142],
 negozi-negozio,negozio,negozi,shop,attested,,,2024-10-10-1054-varie-situazioni[l.97],
 negrisoo-mirtillo,mirtillo,negrisoo,bilberry,attested,,,2023-01-30-0000-cors-da-dialett-da-rogn-lezium-1-e-2[l.258],2023-01-30-0000-cors-da-258
@@ -1847,7 +1840,7 @@ parti-partire,partire,parti,to leave,attested,,,2024-01-29-2020-il-condizionale-
 particular-particolare,particolare,particular,particular,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.405],
 particularment-particolarmente,particolarmente,particularment,particularly,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.997],
 paruchial-parrocchiale,parrocchiale,paruchial,parish,attested,,,2025-10-21-1500-articolo-cdt[l.44],
-pas-pace,pace,pas,peace,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.313],
+pas-pace,pace,paas,peace,rejected,,duplicate of a sense of paas,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.313],
 pasa-passare,passare,pasa,to pass; spend (time),attested,,,2024-05-29-1014-frasi-fatte;2024-10-10-1054-varie-situazioni;2025-12-02-1358-canto-1-della-divina-commedia;2026-12-20-2017-in-giro-per-l-europa,2023-05-01-0000-cors-da-90;2024-01-29-2020-il-condi-106;2025-06-05-0915-espressi-139;2025-06-05-0915-espressi-395;2024-08-20-1910-frasi-fa-146;2024-08-20-1910-frasi-fa-172;2024-05-29-1014-frasi-fa-202;2023-04-20-1234-cors-da-27;l-e-pasaa-par-un-ragg
 pasagg-passaggio,passaggio,pasagg,"lift, ride; passage",attested,,,2025-02-28-1445-brevi-frasi[l.50],2025-02-28-1445-brevi-fr-50;2025-02-28-1445-brevi-fr-57
 pascta-pasta,pasta,pascta,pasta,attested,,,2025-02-28-1445-brevi-frasi[l.24],2025-02-28-1445-brevi-fr-24;2025-05-07-0930-imperati-200
@@ -1883,8 +1876,8 @@ peel-pelo,pelo,peel,hair,attested,,,2025-06-05-0915-espressioni-in-italiano-2-6-
 peer-pelo,pelo,peer,"fur, hair",attested,,,2026-01-13-1438-canto-1-della-divina-commedia[l.40],
 pegg-peggio,peggio,pegg,worse,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.40],2023-04-04-1529-cors-da-40-2
 pegiur-peggiore,peggiore,pegiur,worse,attested,,,2026-06-07-1609-i-duu-magnan[l.11],
-pel-pelle,pelle,pel,skin,attested,,,2026-06-07-1609-i-duu-magnan[l.66],
-pell-pelle,pelle,pell,skin,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.110],2023-05-01-0000-cors-da-111
+pel-pelle,pelle,pel,skin,attested,,,2026-06-07-1609-i-duu-magnan[l.66],2023-05-01-0000-cors-da-111
+pell-pelle,pelle,pel,skin,rejected,,duplicate of a sense of pel,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.110],
 pena-appena,appena,pena,"just, as soon as",attested,,,owner-notes[l.39],
 pendent-pendente,pendente,pendent,pending,attested,,,2025-10-21-1500-articolo-cdt[l.70],
 penitenza-penitenza,penitenza,penitenza,penance,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.99],2023-05-01-0000-cors-da-99
@@ -1977,8 +1970,8 @@ pizzeria-pizzeria,pizzeria,pizzeria,pizzeria,attested,,,2026-12-20-2017-in-giro-
 plafon-basso-ceresio-soffitto,soffitto,plafon-basso-ceresio,ceiling,attested,,also: sufitt,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.187],
 plafon-soffitto,soffitto,plafon,ceiling,attested,,,2026-06-07-1609-i-duu-magnan[l.15],
 po-ticinese-poi,poi,po-ticinese,then,attested,,,owner-spreadsheet,
-pobbia-pioppo,pioppo,pobbia,poplar,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.7],
-pobia-pioppo,pioppo,pobia,poplar,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.29],2023-04-04-1529-cors-da-29-2
+pobbia-pioppo,pioppo,pobbia,poplar,attested,,,2023-04-25-1139-cors-da-dialet-da-rogn-14a-leziun[l.7],2023-04-04-1529-cors-da-29-2
+pobia-pioppo,pioppo,pobbia,poplar,rejected,,duplicate of a sense of pobbia,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.29],
 poc-poco,poco,poc,"little, not much",attested,,,2024-11-18-1837-domande-di-vario-tipo[l.51],2023-05-01-0000-cors-da-48;2023-05-01-0000-cors-da-330;2025-04-12-1249-frasi-di-45
 poch-basso-ceresio-poco,poco,poch-basso-ceresio,little,attested,,also: zica,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.278],
 podarsi-magari-ticinese-forse-magari,"forse, magari",podarsi-magari-ticinese,maybe,attested,,,owner-spreadsheet,
@@ -2022,7 +2015,7 @@ prezius-prezioso,prezioso,prezius,precious,attested,,,2026-12-20-2017-in-giro-pe
 prim-primo,primo,prim,first,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.227],2023-05-01-0000-cors-da-227;2025-04-06-1703-dialoghi-73
 prima-gia-ticinese-prima-gia,"prima, già",prima-gia-ticinese,before,attested,,,owner-spreadsheet,
 principesa-principessa,principessa,principesa,princess,attested,,,2026-06-07-1609-i-duu-magnan[l.56],
-principessa-principessa,principessa,principessa,princess,attested,,,2026-06-07-1609-i-duu-magnan[l.91],
+principessa-principessa,principessa,principesa,princess,rejected,,duplicate of a sense of principesa,2026-06-07-1609-i-duu-magnan[l.91],
 principi-principio,principio,principi,principle,attested,,,2025-10-21-1500-articolo-cdt[l.24],2024-05-29-1014-frasi-fa-7
 prison-prigione,prigione,prison,prison,attested,,,2026-06-07-1609-i-duu-magnan[l.72],
 priur-priore,priore,priur,prior,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.240],2023-05-01-0000-cors-da-244
@@ -2037,7 +2030,6 @@ propi-proprio,proprio,propi,"really, just",attested,,,2023-04-04-1529-cors-da-di
 propri-proprio,proprio,propri,own,attested,,,2025-10-21-1500-articolo-cdt[l.77],2024-05-29-1014-frasi-fa-63;2026-09-17-0948-100-fr-6;2026-09-17-0948-100-fr-40;2023-04-20-1234-cors-da-47;2023-04-20-1234-cors-da-50
 propuni-proporre,proporre,propuni,to suggest,attested,,,2026-06-07-1609-i-duu-magnan[l.59],
 prosciutt-basso-ceresio-prosciutto,prosciutto,prosciutt-basso-ceresio,ham,attested,,also: giambôn,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.149],
-prosim-prossimo,prossimo,prosim,next,attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.46],
 prossim-prossimo,prossimo,prossim,next,attested,,,2023-11-21-0910-dall-italiano-al-dialetto[l.27],
 prossimita-prossimita,prossimità,prossimita,nearness,attested,,,2023-11-21-0910-dall-italiano-al-dialetto[l.26],
 prua-provare,provare,prua,to try,attested,,,2025-05-07-0930-imperativo;2026-12-20-2017-in-giro-per-l-europa;2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan,2025-02-28-1445-brevi-fr-109;2025-04-06-1703-dialoghi-247;2025-04-06-1703-dialoghi-370;2024-08-20-1910-frasi-fa-72;2024-05-29-1014-frasi-fa-124;2025-05-07-0930-imperati-191;2025-05-07-0930-imperati-222;2026-09-24-0946-100-fras-47;2026-09-24-0946-100-fras-86
@@ -2046,7 +2038,7 @@ prudenza-prudenza,prudenza,prudenza,caution,attested,,,2026-12-20-2017-in-giro-p
 prufita-approfittare,approfittare,prufita,to take advantage,attested,,,2026-06-07-1609-i-duu-magnan[l.95],
 prufum-profumo,profumo,prufum,scent,attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.60],2026-09-24-0946-100-fras-60
 prufuma-profumare,profumare,prufuma,to smell (of),attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.69],
-prufund-profondo,profondo,prufund,deep,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.178],
+prufund-profondo,profondo,prufunt,deep,rejected,,duplicate of a sense of prufunt,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.178],
 prufundament-profondamente,profondamente,prufundament,deeply,attested,,,2025-05-07-0930-imperativo[l.228],2025-05-07-0930-imperati-231
 prufunt-profondo,profondo,prufunt,deep,attested,,contrario: süperficial (superficiale),2026-10-27-1006-aggettivi-e-contrari[l.64],
 prugett-progetto,progetto,prugett,project,attested,,,2023-11-21-0910-dall-italiano-al-dialetto[l.23],
@@ -2098,10 +2090,10 @@ pusctegia-parcheggiare,parcheggiare,pusctegia,to park,attested,,,2026-10-27-1006
 puse-tantu-tanti-ticinese-piu-tanto,"più, tanto",puse-tantu-tanti-ticinese,more,attested,,,owner-spreadsheet,
 pusee-piu,più,pusee,more,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.23],
 pusibil-possibile,possibile,pusibil,possible,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.295],2025-04-06-1703-dialoghi-297
-pusibilita-possibilita,possibilità,pusibilita,"possibility, chance",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.427],2024-08-20-1910-frasi-fa-81
+pusibilita-possibilita,possibilità,pusibilita,"possibility, chance, opportunity",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.427],2025-04-12-1249-frasi-di-8;2024-08-20-1910-frasi-fa-81
 pusiziun-posizione,posizione,pusiziun,position,attested,,,2025-10-21-1500-articolo-cdt[l.21],
-pussibil-possibile,possibile,pussibil,possible,attested,,contrario: impussibil (impossibile),2026-10-27-1006-aggettivi-e-contrari[l.44],
-pussibilita-possibilita,possibilità,pussibilita,opportunity,attested,,,2025-04-12-1249-frasi-di-ultranovantenni-di-arogno[l.8],2025-04-12-1249-frasi-di-8
+pussibil-possibile,possibile,pusibil,possible,rejected,,duplicate of a sense of pusibil,2026-10-27-1006-aggettivi-e-contrari[l.44],
+pussibilita-possibilita,possibilità,pusibilita,opportunity,rejected,,duplicate of a sense of pusibilita,2025-04-12-1249-frasi-di-ultranovantenni-di-arogno[l.8],
 putent-potente,potente,putent,powerful,attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.31],
 puu-po,po',puu,"a bit (un puu, a little)",attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-11a-leziun[l.65],
 quadraa-quadrato,quadrato,quadraa,square,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.92],
@@ -2164,7 +2156,7 @@ rasona-ragionare,ragionare,rasona,to reason,attested,,,2023-03-23-0951-cors-da-d
 rastru-quattrodenti,quattrodenti,rastru,four-pronged fork,attested,,,2023-04-20-1234-cors-da-dialet-da-rogn-13a-leziun[l.80],
 rasun-ragione,ragione,rasun,reason,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.68],2023-05-01-0000-cors-da-68
 rata-rata,rata,rata,instalment,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.72],2024-08-20-1910-frasi-fa-72
-ratt-topo,topo,ratt,"mouse, rat",attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.22],2023-04-04-1529-cors-da-22-2
+ratt-topo,topo,rat,"mouse, rat",rejected,,duplicate of a sense of rat,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.22],
 rava-rapa,rapa,rava,turnip,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.13],
 ravanel-ravanei-rapanelli,rapanelli,ravanel,radishes,attested,,,2023-02-13-0000-cors-da-dialett-da-rogn-4a-leziun[l.14],
 reagi-reagire,reagire,reagi,to react,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.148],
@@ -2248,9 +2240,9 @@ riscaldament-riscaldamento,riscaldamento,riscaldament,heating,attested,,,2026-10
 riscia-rischiare,rischiare,riscia,to risk,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.148],
 risciada-acciottolato,acciottolato,risciada,cobbled paving,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.655],
 risciara-rischiarare,rischiarare,risciara,to light up,attested,,,2026-06-07-1609-i-duu-magnan[l.14],
-riscpet-rispetto,rispetto,riscpet,respect,attested,,,2024-05-29-1014-frasi-fatte[l.42],2024-05-29-1014-frasi-fa-41
+riscpet-rispetto,rispetto,riscpett,respect,rejected,,duplicate of a sense of riscpett,2024-05-29-1014-frasi-fatte[l.42],
 riscpeta-rispettare,rispettare,riscpeta,to respect,attested,,,2025-10-21-1500-articolo-cdt[l.26],
-riscpett-rispetto,rispetto,riscpett,respect,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.110],2024-08-20-1910-frasi-fa-110;2024-05-29-1014-frasi-fa-65
+riscpett-rispetto,rispetto,riscpett,respect,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.110],2024-08-20-1910-frasi-fa-110;2024-05-29-1014-frasi-fa-41;2024-05-29-1014-frasi-fa-65
 riscposcta-risposta,risposta,riscposcta,answer,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.171],
 riscposta-risposta,risposta,riscposta,answer,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.172],
 riscturant-ristorante,ristorante,riscturant,restaurant,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.468],
@@ -2301,7 +2293,7 @@ rumuros-rumoroso,rumoroso,rumuros,noisy,attested,,contrario: silenzios (silenzio
 rusctic-rustico,rustico,rusctic,rustic,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.69],
 rusumada-basso-ceresio-zabaione,zabaione,rusumada-basso-ceresio,zabaglione,attested,,also: zabaion,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.215],
 ruza-basso-ceresio-spingere,spingere,ruza-basso-ceresio,to push,attested,,also: scp’inc,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.213],
-s-ciupa-scoppiare,scoppiare,s-ciupa,to burst,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.270],
+s-ciupa-scoppiare,scoppiare,s-ciupa,to burst (s’ciupà a rid: to burst out laughing),attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.270],
 s-e-sctiracchiadda-s-e-stiracchiato-a,s’è stiracchiato/a,s-e-sctiracchiadda,stretched himself/herself out,attested,,,owner-notes[l.6],
 sa-slunga-ticinese-si-allunga,si allunga,sa-slunga-ticinese,stretches out,attested,,,2025-02-20-1019-poesie-in-dialetto[l.30],
 saa-sale,sale,saa,salt,attested,,,2025-05-07-0930-imperativo[l.197],
@@ -2344,7 +2336,7 @@ sbagliaa-basso-ceresio-sbagliare,sbagliare,sbagliaa-basso-ceresio,to make a mist
 sbaia-sbagliare,sbagliare,sbaia,to get wrong,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.174],2024-01-29-2020-il-condi-47;2024-08-20-1910-frasi-fa-116;2024-08-20-1910-frasi-fa-154
 sbogia-forare,forare,sbogia,to pierce,attested,,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun,
 sc-cufiott-basso-ceresio-cazzotto,cazzotto,sc-cufiott-basso-ceresio,punch,attested,,also: cazzott,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.235],
-sc-furtunaa-basso-ceresio-sfortunato,sfortunato,sc-furtunaa-basso-ceresio,unlucky,attested,,also: scarugnàä,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.227],
+sc-furtunaa-basso-ceresio-sfortunato,sfortunato,scfurtunaa-basso-ceresio,unlucky,rejected,,duplicate of a sense of scfurtunaa-basso-ceresio,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.227],
 sc-parangada-basso-ceresio-ringhiera,ringhiera,sc-parangada-basso-ceresio,railing,attested,,also: ringhiera,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.231],
 scadent-scadente,scadente,scadent,"shoddy, poor-quality",attested,,contrario: pregiaa (pregiato),2026-10-27-1006-aggettivi-e-contrari[l.91],
 scafaa-scaffale,scaffale,scafaa,shelving,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.25],
@@ -2392,7 +2384,6 @@ scigola-scigoll-cipolla,cipolla,scigola,onion,attested,,,2023-02-13-0000-cors-da
 scima-cima,cima,scima,"top, summit",attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.18],2026-09-24-0946-100-fras-18;2026-09-24-0946-100-fras-63;2026-09-24-0946-100-fras-74;2026-09-24-0946-100-fras-88;2026-09-24-0946-100-fras-93
 scimmia-scimmia,scimmia,scimmia,monkey; drunkenness,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.65],
 scior-ricco,ricco,scior,rich,attested,,contrario: poru (povero),2026-10-27-1006-aggettivi-e-contrari[l.9],
-sciupa-scoppiare,scoppiare,sciupa,to burst (sciupà a rid: to burst out laughing),attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.222],
 sciur-signore-ricco,"signore, ricco",sciur,"gentleman, rich man",attested,,,2024-08-20-1910-frasi-fai-1-copia[l.121],
 sciura-signora-ricca,"signora, ricca",sciura,"lady, rich woman",attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.182],
 scivulaa-basso-ceresio-scivolare,scivolare,scivulaa-basso-ceresio,to slip,attested,,also: scarligà,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.228],
@@ -2424,8 +2415,8 @@ scpeta-aspettare,aspettare,scpeta,to wait (for),attested,,,2026-06-07-1609-i-duu
 scpetacul-spettacolo,spettacolo,scpetacul,"show, sight",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.938],2026-09-24-0946-100-fras-11
 scpetacular-spettacolare,spettacolare,scpetacular,spectacular,attested,,,2026-09-24-0946-100-frasi-di-persone-in-montagna[l.83],2026-09-24-0946-100-fras-83
 scpezi-spezia,spezia,scpezi,spice,attested,,,2025-04-06-1703-dialoghi-a-lugano[l.283],
-scpiaggia-spiaggia,spiaggia,scpiaggia,beach,attested,,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.44],2026-09-17-0948-100-fr-44;2026-09-17-0948-100-fr-49
-scpiagia-spiaggia,spiaggia,scpiagia,beach,attested,,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.80],2026-09-17-0948-100-fr-80
+scpiaggia-spiaggia,spiaggia,scpiagia,beach,rejected,,duplicate of a sense of scpiagia,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.44],
+scpiagia-spiaggia,spiaggia,scpiagia,beach,attested,,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.80],2026-09-17-0948-100-fr-44;2026-09-17-0948-100-fr-49;2026-09-17-0948-100-fr-80
 scpiega-spiegare,spiegare,scpiega,to explain,attested,,,2025-04-06-1703-dialoghi-a-lugano;2026-10-27-1006-la-spesa-che-non-ti-aspetti,2024-09-24-1032-al-congi-75
 scpina-spina,spina,scpina,thorn,attested,,,2025-06-05-0915-espressioni-in-italiano-2-6-2025[l.332],2025-06-05-0915-espressi-337
 scpirit-spirito,spirito,scpirit,spirit,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.209],
@@ -2468,7 +2459,7 @@ sctivai-stivale,stivale,sctivai,boot,attested,,,2024-10-10-1054-varie-situazioni
 sctoria-storia,storia,sctoria,story,attested,,,2024-11-18-1837-domande-di-vario-tipo[l.69],
 sctoric-storico,storico,sctoric,historian,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.60],2026-09-17-0948-100-fr-72
 sctort-storto,storto,sctort,crooked,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.310],
-sctrac-stanco,stanco,sctrac,tired,attested,,,2025-02-28-1445-brevi-frasi[l.46],2023-05-01-0000-cors-da-265;2025-02-28-1445-brevi-fr-46
+sctrac-stanco,stanco,sctrac,tired,attested,,,2025-02-28-1445-brevi-frasi[l.46],2025-02-28-1445-brevi-fr-46
 sctracass-stancarsi,stancarsi,sctracass,to get tired,attested,,,2026-09-17-0948-100-frasi-utili-per-quattro-persone-in-vacan[l.99],
 sctrada-strada,strada,sctrada,"road, street",attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.130],
 sctradina-stradina,stradina,sctradina,little street,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.630],
@@ -2580,7 +2571,7 @@ sirada-serata,serata,sirada,evening,attested,,,2026-09-17-0948-100-frasi-utili-p
 sisctema-sistemare,sistemare,sisctema,"to tidy, to arrange",attested,,,2026-12-20-2017-in-giro-per-l-europa[l.1021],
 sita-continuare,continuare,sita,to keep on,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.699],2024-08-20-1910-frasi-fa-77
 situaziun-situazione,situazione,situaziun,situation,attested,,,2025-10-21-1500-articolo-cdt[l.75],2025-04-06-1703-dialoghi-566
-soc-la-letra-la-lettera,lettera,letra,letter,attested,split,,2024-10-10-1054-varie-situazioni[l.11],2025-05-07-0930-imperati-160
+soc-la-letra-la-lettera,lettera,letra,letter,attested,split,,2024-10-10-1054-varie-situazioni[l.11],2025-05-07-0930-imperati-160;2024-10-10-1054-varie-si-14
 soci-amico-compagno,"amico, compagno",soci,"friend, mate",attested,,,2025-04-06-1703-dialoghi-a-lugano[l.395],
 sodiscfaa-soddisfatto,soddisfatto,sodiscfaa,satisfied,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.768],
 sofa-sofa,sofà,sofa,sofa,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.31],
@@ -2679,7 +2670,7 @@ suna-suonare,suonare,suna,to play (an instrument); ring,attested,,,2024-10-10-10
 supa-zuppa,zuppa,supa,soup,attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.27],2023-04-04-1529-cors-da-27
 supera-superare,superare,supera,to overcome,attested,,,2026-03-25-0926-vari-canti-divina-commedia-copia-completa[l.69],
 superbo-superbo,superbo,superbo,"proud, haughty",attested,,contrario: ümil (umile),2026-10-27-1006-aggettivi-e-contrari[l.25],
-superbu-superbo,superbo,superbu,proud,attested,,,2026-01-13-1438-canto-1-della-divina-commedia[l.87],
+superbu-superbo,superbo,superbo,proud,rejected,,duplicate of a sense of superbo,2026-01-13-1438-canto-1-della-divina-commedia[l.87],
 superficial-superficiale,superficiale,superficial,"superficial, shallow",attested,,contrario: prufunt (profondo),2026-10-27-1006-aggettivi-e-contrari[l.64],
 supermercaa-supermercato,supermercato,supermercaa,supermarket,attested,,,2025-05-07-0930-imperativo[l.175],2025-05-07-0930-imperati-175
 suporta-sopportare,sopportare,suporta,to stand,attested,,,2024-11-18-1837-domande-di-vario-tipo[l.12],2024-11-18-1837-domande-11;2023-04-20-1234-cors-da-23
@@ -2764,7 +2755,7 @@ tera-seca-ticinese-terra-secca,terra secca,tera-seca-ticinese,dry earth,attested
 tera-terra,terra,tera,"earth, ground",attested,,,2023-04-04-1529-cors-da-dialet-da-rogn-12a-leziun[l.49],2024-11-18-1837-domande-87;2025-06-05-0915-espressi-331;2024-05-29-1014-frasi-fa-124
 teritori-territorio,territorio,teritori,territory,attested,,,2025-10-21-1500-articolo-cdt[l.65],
 terminal-terminal,terminal,terminal,terminal,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.239],
-territori-territorio,territorio,territori,territory,attested,,,2023-11-21-0910-dall-italiano-al-dialetto[l.21],
+territori-territorio,territorio,teritori,territory,rejected,,duplicate of a sense of teritori,2023-11-21-0910-dall-italiano-al-dialetto[l.21],
 terz-terzo,terzo,terz,third,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.224],2023-05-01-0000-cors-da-227
 terz-ticinese-un-terzo,terzo,terz-ticinese,third,attested,,,owner-spreadsheet,
 tescta-testa,testa,tescta,head,attested,,,2025-06-05-0915-espressioni-in-italiano-2-6-2025[l.214],2025-06-05-0915-espressi-214;2025-06-05-0915-espressi-248;cun-la-tescta-sui-scpall
@@ -2847,7 +2838,7 @@ trufa-truffa,truffa,trufa,swindle,attested,,,2025-02-28-1445-brevi-frasi[l.112],
 trupical-tropicale,tropicale,trupical,tropical,attested,,,2026-10-27-1006-la-spesa-che-non-ti-aspetti[l.50],
 trusa-basso-ceresio-mescolare,mescolare,trusa-basso-ceresio,to mix,attested,,also: mesculà,2024-03-05-1249-dizionario-con-filastrocche-di-r-gaggini[l.270],
 trusa-mescolare,mescolare,trusa,to mix,attested,,,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun,
-trusa-o-ruga-mescolare,mescolare,trusa-o-ruga,to mix,attested,,verb,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.230],
+trusa-o-ruga-mescolare,mescolare,trusa-o-ruga,mix,attested,,verb,2023-02-06-0000-cors-da-dialett-da-rogn-3a-leziun[l.230],
 tua-preson-ticinese-tua-prigione,tua prigione,tua-preson-ticinese,your prison,attested,,,2025-02-20-1019-poesie-in-dialetto[l.47],
 tua-tua,tua,tua,your (f.),attested,,,2024-02-21-0902-il-condizionale-passato[l.25],
 tuaia-tovaglia,tovaglia,tuaia,tablecloth,confirmed,,Italian and English supplied (the lesson gives the dialect only) and confirmed by the owner,2023-02-20-0000-cors-da-dialett-da-rogn-5a-leziun[l.15],
@@ -2911,7 +2902,7 @@ ul-un-leun-il-un-leone,leone,leun,lion,attested,,,2023-02-27-1529-cors-da-dialet
 ul-un-luf-il-un-lupo,lupo,luf,wolf,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.45],
 ul-un-manz-il-un-manzo,manzo,manz,steer,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.33],
 ul-un-mezzarat-il-un-pipistrello,pipistrello,mezzarat,bat,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.70],
-ul-un-mul-il-un-mulo,mulo,mul,mule,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.26],
+ul-un-mul-il-un-mulo,mulo,mul,mule,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.26],2023-04-04-1529-cors-da-14-2
 ul-un-nerc-il-un-lumacone,lumacone,nerc,slug,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.57],
 ul-un-ors-l-un-orso,orso,ors,bear,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.50],
 ul-un-piocc-il-ul-pidocchio,pidocchio,piocc-2,louse,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.80],
@@ -2920,7 +2911,7 @@ ul-un-purcel-il-un-maiale,maiale,purcel,pig,attested,,,2023-02-27-1529-cors-da-d
 ul-un-purcel-il-un-verro,verro,purcel,boar (male pig),attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.21],
 ul-un-purcelin-il-un-maialino,maialino,purcelin,piglet,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.23],
 ul-un-ragn-il-un-ragno,ragno,ragn,spider,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.68],
-ul-un-rat-il-un-topo,topo,rat,mouse,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.53],
+ul-un-rat-il-un-topo,topo,rat,"mouse, rat",attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.53],2023-04-04-1529-cors-da-22-2
 ul-un-risc-il-un-riccio,riccio,risc,hedgehog,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.64],
 ul-un-saltarot-la-una-cavalletta,cavalletta,saltarot,grasshopper,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.78],
 ul-un-sciat-il-un-rospo,rospo,sciat,toad,attested,,,2023-02-27-1529-cors-da-dialet-da-rogn-6a-leziun[l.63],
@@ -2947,7 +2938,7 @@ umidita-umidita,umidità,umidita,humidity,attested,,,2024-05-29-1014-frasi-fatte
 umil-umile,umile,umil,humble,attested,,contrario: süperbo (superbo),2026-10-27-1006-aggettivi-e-contrari[l.25],
 un-corp-ticinese-un-corpo,corpo,corp-ticinese,body,attested,,,2025-02-20-1019-poesie-in-dialetto[l.3],
 un-di-ticinese-un-giorno,"giorno,",di-ticinese,"one day,",attested,,,2025-02-20-1019-poesie-in-dialetto[l.50],
-un-fuieet-un-bigliettino,bigliettino,fuieet,little note,attested,,,owner-notes[l.7],
+un-fuieet-un-bigliettino,bigliettino,fuieet,"little note, note",attested,,,owner-notes[l.7],
 un-ghel-du-ghep-ticinese-centesimo,centesimo,ghel-ticinese,penny,attested,,,owner-spreadsheet,
 un-oov-ticinese-un-uovo,uovo,oov-ticinese,egg,attested,,,owner-spreadsheet,
 un-sognasc-ticinese-incubo,incubo,sognasc-ticinese,nightmare,attested,,,owner-spreadsheet,
@@ -3081,7 +3072,7 @@ vitoria-vittoria,vittoria,vitoria,victory,attested,,,2024-05-29-1014-frasi-fatte
 viulent-violento,violento,viulent,violent,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.131],
 viulenza-violenza,violenza,viulenza,violence,attested,,,2024-05-29-1014-frasi-fatte[l.168],2024-05-29-1014-frasi-fa-168
 viuliniscta-violinista,violinista,viuliniscta,violinist,attested,,,2026-12-20-2017-in-giro-per-l-europa[l.568],
-viv-vivo,vivo,viv,alive,attested,,,2024-08-20-1910-frasi-fai-1-copia[l.73],
+viv-vivo,vivo,vif-2,alive,rejected,,duplicate of a sense of vif-2,2024-08-20-1910-frasi-fai-1-copia[l.73],
 vivace-vivace,vivace,vivace,lively,attested,,"same word in Italian and dialect, so the parser skipped it; contrario: apatic (apatico)",2026-10-27-1006-aggettivi-e-contrari[l.68],
 vizi-vizio,vizio,vizi,vice,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.105],2023-05-01-0000-cors-da-105
 viziett-vizietto,vizietto,viziett,little vice,attested,,,2023-05-01-0000-cors-da-dialet-da-rogn-15a-leziun-proverbi[l.280],

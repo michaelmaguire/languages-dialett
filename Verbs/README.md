@@ -53,7 +53,7 @@ Verb classes follow the four conjugations used in Western Lombard grammars: 1st 
 | [lavà](lava-lavare.md) | lavare | to wash | 1st conjugation | 1 of 68 |
 | [lavas](lavas-lavarsi.md) | lavarsi | to wash oneself | 1st conjugation | 41 of 68 |
 | [lavurà / laurà](lavura-lavorare.md) | lavorare | to work | 1st conjugation | 3 of 68 |
-| [lenc](lenc-leggere.md) | leggere | to read | 3rd conjugation | 12 of 68 |
+| [lenc / lencc](lenc-leggere.md) | leggere | to read | 3rd conjugation | 12 of 68 |
 | [mancà](manca-mancare.md) † | mancare | to be missing; miss | 1st conjugation | 1 of 68 |
 | [mandà](manda-mandare.md) | mandare | to send | 1st conjugation | 6 of 68 |
 | [mangià](mangia-mangiare.md) | mangiare | to eat | 1st conjugation | 46 of 68 |

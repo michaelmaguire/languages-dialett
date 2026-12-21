@@ -4,26 +4,26 @@
 
 | Letter | Words |
 |---|---|
-| [A](dialett/a.md) | 138 |
-| [B](dialett/b.md) | 160 |
-| [C](dialett/c.md) | 358 |
-| [D](dialett/d.md) | 177 |
-| [E](dialett/e.md) | 58 |
-| [F](dialett/f.md) | 156 |
-| [G](dialett/g.md) | 114 |
-| [I](dialett/i.md) | 135 |
+| [A](dialett/a.md) | 133 |
+| [B](dialett/b.md) | 157 |
+| [C](dialett/c.md) | 344 |
+| [D](dialett/d.md) | 176 |
+| [E](dialett/e.md) | 57 |
+| [F](dialett/f.md) | 151 |
+| [G](dialett/g.md) | 111 |
+| [I](dialett/i.md) | 130 |
 | [K](dialett/k.md) | 1 |
-| [L](dialett/l.md) | 106 |
-| [M](dialett/m.md) | 236 |
-| [N](dialett/n.md) | 90 |
+| [L](dialett/l.md) | 99 |
+| [M](dialett/m.md) | 231 |
+| [N](dialett/n.md) | 86 |
 | [O](dialett/o.md) | 19 |
-| [P](dialett/p.md) | 333 |
-| [Q](dialett/q.md) | 47 |
-| [R](dialett/r.md) | 166 |
-| [S](dialett/s.md) | 454 |
-| [T](dialett/t.md) | 185 |
-| [U](dialett/u.md) | 75 |
-| [V](dialett/v.md) | 124 |
+| [P](dialett/p.md) | 317 |
+| [Q](dialett/q.md) | 46 |
+| [R](dialett/r.md) | 164 |
+| [S](dialett/s.md) | 444 |
+| [T](dialett/t.md) | 182 |
+| [U](dialett/u.md) | 74 |
+| [V](dialett/v.md) | 122 |
 | [Y](dialett/y.md) | 2 |
 | [Z](dialett/z.md) | 16 |
 

@@ -6,7 +6,7 @@
 
 | English | Dialett | Italiano | Region | Note | Source |
 |---|---|---|---|---|---|
-| to keep | manté / mantégnì *v. (manti †, mantüü †)* | mantenere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
+| to keep | manté / mantégnì / mantegnì *v. (manti †, mantüü †)* | mantenere | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-05-01-0000-Cors%20da%20dialet%20da%20R%C3%B6gn%2015a%20leziun%20-%20proverbi.pdf) |
 | to keep on | sità † *v. (a siti, sitaa †)* | continuare | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2026-12-20-2017-in%20giro%20per%20l%27Europa.pdf) |
 | key | ciaf *n. f., pl. ciaf* | chiave | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2025-02-28-1445-brevi%20frasi.pdf) |
 | kid | cavrett *n. m., pl. cavritt* | capretto | Rögn |  | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-27-1529-cors%20da%20dialet%20da%20R%C3%B6gn%206a%20leziun.docx) |

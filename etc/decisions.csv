@@ -507,3 +507,6 @@ correct,rogn,la fai l’öf fö dal nì (o cavagnöö),,l’a fai l’öf fö da
 expression,rogn,pö la tacaa là,,,,,,"Claude inferred: a fragment of the narration of in giro per l'Europa (poi aggiunse), not a dictionary word",2026-12-21
 correct,ticinese,quart,,,,quarto,quarter,"Claude inferred: the article ""un"" dropped from the spreadsheet's Italian, as for centesim; un quarto could not be looked up once Rögn quart (quarto) was added",2026-12-21
 correct,ticinese,terz,,,,terzo,third,"Claude inferred: the article ""un"" dropped from the spreadsheet's Italian, as for centesim; un terzo could not be looked up once Rögn tèrz (terzo) was added",2026-12-21
+reject,rogn,trüsà o rügà,,,,,,"Claude inferred: the same as the verb trüsà / rügà, from the same lesson",2026-12-21
+correct,rogn,frigo/refrigèrant,,refrigèrant,,,,Claude inferred: two words for the fridge; frigo has its own entry,2026-12-21
+reject,rogn,lecc o lencc,,,,,,"Claude inferred: the heading of lesson 3's table of the verb lenc (the owner gives lenc, 2026-10-19), which has its own entry",2026-12-21

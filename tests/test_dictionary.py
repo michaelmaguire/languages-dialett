@@ -1,4 +1,5 @@
 """The dictionary look-ups (Dictionary/*.md and the dictionary PDF)."""
+import functools
 import re
 
 import pytest
@@ -80,7 +81,7 @@ def test_alternate_spellings_have_their_own_line():
     bad = []
     for v in read_csv(ETC / "spelling_variants.csv"):
         forms = [f.strip() for f in [v["Headword"]] + v["Variants"].split(";") if f.strip()]
-        for f in forms:
+        for f in (x for y in forms for x in build.SPELLINGS.split(re.sub(r"\([^)]*\)", "", y).strip())):   # nef / fioca
             k = build.key(f)
             if k in heads or k in refs or build.same_letters(f) in near:
                 if k in refs:
@@ -91,6 +92,11 @@ def test_alternate_spellings_have_their_own_line():
                 continue
             bad.append(f"{f!r} ({';'.join(forms)}) cannot be looked up")
     report(bad, "alternate spellings")
+
+
+@functools.cache
+def lookup_rows_dialett():
+    return lookup_rows("dialett.md")
 
 
 def word_classes():
@@ -109,7 +115,8 @@ def test_homographs_keep_each_part_of_speech():
     for r in lookup_rows("dialett.md"):
         k = headword(r["_head"])
         for pos in classes.get(k, set()) & set(labels):
-            if f"*{labels[pos]}" not in r["_head"]:
+            # another region's chi (here) is in the row of the Rögn chì / chi (2026-12-21)
+            if not any(f"*{labels[pos]}" in x["_head"] and (k == headword(x["_head"]) or k in headword(x["_head"]).split(" / ")) for x in lookup_rows_dialett()):
                 bad.append(f"{r['_head'][:60]!r}: no {labels[pos]} label")
     report(bad, "homographs missing a part of speech")
 
@@ -324,7 +331,7 @@ def test_every_row_links_to_its_source_in_full(page):
     2026-12-21, left 983 rows of dialett.md with plain text: GitHub stops resolving them in a long page."""
     link = re.compile(r"\[↗\]\(https://github\.com/\S+?/blob/main/[^)\s]+\)")
     bad = [f"{r['_head'][:40]!r}: {s!r}" for r in lookup_rows(page) for s in r["_senses"]["Source"]
-           if s.strip() and not link.fullmatch(s.strip())]
+           if not all(link.fullmatch(x) for x in s.split())]
     assert any(link.search(r["Source"]) for r in lookup_rows(page))
     report(bad, f"source links on {page}")
 
@@ -338,3 +345,59 @@ def test_links_between_pages_lead_somewhere():
            for t in sorted(set(re.findall(r"\]\((?!https?:|#|mailto:)([^)#]+)", f.read_text(encoding="utf-8"))))
            if not (f.parent / unquote(t)).exists()]
     report(bad, "links to pages that do not exist")
+
+
+# pairs left as two rows: Basso Ceresio's rügà is under R, beside the line rügà (= trüsà), and trüsà under T
+DIFFERENT_WORDS = {("rügà", "trüsà / rügà")}
+
+
+def test_one_entry_per_word_however_spelled():
+    """2026-12-21 (owner: corp and còrp, both corpo, were two entries; 85 pairs in all, 35 of them Rögn). Two rows of
+    the Dialett look-up never have the same part of speech, an Italian word in common and spellings that differ only
+    by an accent, an apostrophe or a doubled letter. Rögn spellings go in etc/spelling_variants.csv; another
+    region's are folded by the model."""
+    import dictionary_model
+    groups = {}
+    for e in dictionary_model.entries(dictionary_model.load(), "dialect"):
+        if " (= " in e["head"]:
+            continue
+        for s in e["senses"]:
+            italian = {build.plain(build.bare(w)) for w in build.split_translation(s["italian"].replace("†", ""))}
+            for f in build.SPELLINGS.split(re.sub(r"\s*\([^)]*\)|†", "", s["dialect"])):
+                groups.setdefault((build.same_letters(f.split("/")[0]), s["pos"]), []).append((e["head"], italian))
+    bad = {tuple(sorted((a, b))) for g in groups.values() for i, (a, x) in enumerate(g) for b, y in g[i + 1:]
+           if a != b and x & y}
+    report([f"{a} | {b}" for a, b in sorted(bad - DIFFERENT_WORDS)], "words with two entries")
+
+
+def test_folded_spellings_are_shown():
+    """The cases of 2026-12-21: the other spelling is right after the headword, with its region when that is known and
+    both sources; no English word is lost. A spelling only worked out from a plural or feminine (ciar from
+    ciara, ilegal from ilegala) is not shown as a spelling: the form found is, with the main word (owner, same day)."""
+    rows = {r["_head"].split(" *")[0]: r for r in lookup_rows("dialett.md")}
+    corp, col = rows["corp / còrp"], rows["col / coll (Basso Ceresio)"]
+    assert corp["Italiano"] == "corpo" and corp["Region"] == "Rögn" and len(corp["Source"].split()) == 2
+    assert "collo-nuca" in col["Italiano"]
+    assert rows["efet / efett"]["Italiano"] == "effetto"
+    butega = rows["butéga / butega"]                           # both in the lessons; the plural from in giro per l'Europa
+    assert butega["English"] == "shop, workshop" and "pl. butegh*" in butega["_head"]
+    for head in ("ciaar/ciara", "illegal/ilegala", "prossim/prossima / prosima"):
+        assert head in rows, head
+
+
+def test_spelling_variants_are_written_in_the_documents():
+    """2026-12-21 (owner: "You're inferring an alternative spelling??"): ciar, ilegal and prosim, worked out from
+    ciara, ilegala and prosima, were listed as spellings. Every spelling in etc/spelling_variants.csv is
+    a word of a course document or of the owner's notes. Needs the private raw/ submodule."""
+    import lexicon
+    if not lexicon.TEXT.is_dir():
+        pytest.skip("needs the private text in raw/extracted/")
+    words = {scope: {build.key(w) for w in ws} for scope, ws in lexicon.attested_words().items()}
+    bad = []
+    for r in read_csv(ETC / "spelling_variants.csv"):
+        have = words["rogn" if r["Language_ID"] == "rogn" else "any"]
+        for f in r["Variants"].split(";"):
+            missing = [w for w in re.findall(r"[^\W\d_]+", build.key(f)) if w not in have]
+            if missing:
+                bad.append(f"{r['Headword']}: {f.strip()!r}")
+    report(bad, "spellings that no document has")

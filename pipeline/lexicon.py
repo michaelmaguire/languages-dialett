@@ -734,6 +734,7 @@ def make(writer):
     missing_notes = add_notes(rows)
     missing_pos = add_parts_of_speech(rows)
     missing_forms = add_forms_without_page(rows, bib)
+    folded = fold_spellings(rows)
     verbs_in_english(rows)
     unsorted = place_examples(rows, bib)
     lesson_meta = {r["file"]: r for r in pages.read(ETC / "lesson_sources.csv")}
@@ -754,6 +755,7 @@ def make(writer):
           f"{len(rows['contributions.csv'])} contributions, {len(rows['topics.csv'])} topics")
     linked = [s for s in rows["senses.csv"] if s["Example_IDs"]]
     print(f"  {len(linked)} senses linked to {len({x for s in linked for x in s['Example_IDs']})} expressions")
+    print(f"  {len(folded)} entries folded into the same word spelled another way: " + "; ".join(folded))
     for r in missing_spellings:
         print(f"  WARNING: spelling variant row matched no entry: {r['Language_ID']} {r['Headword']!r}")
     for r in missing_pos:
@@ -801,6 +803,8 @@ def add_spellings(rows):
         matches = [e for e in E if pages.key(e["Headword"]) == pages.key(r["Headword"]) and e["Language_ID"] == r["Language_ID"]]
         if not matches:
             missing.append(r)
+        if (r.get("Part_Of_Speech") or "").strip():     # one homograph's only: viv is vif, alive, not vif, to live;
+            continue                                    # its own entry is folded in by fold_spellings()
         for e in matches:                      # homographs (vert, to open / green) share the spellings
             have = {pages.key(v["Form"]) for v in V if v["Entry_ID"] == e["ID"]} | {pages.key(e["Headword"])}
             for form in (f.strip() for f in r["Variants"].split(";")):
@@ -808,6 +812,61 @@ def add_spellings(rows):
                     V.append({"ID": ids.make(f"{e['ID']}-{form}"), "Entry_ID": e["ID"], "Form": form, "Kind": "spelling",
                               "Status": "accepted", "Comment": r.get("Evidence") or None, "Source": list(e["Source"] or [])})
     return missing
+
+
+def fold_spellings(rows):
+    """One entry per word, however it is spelled (owner, 2026-12-21: efet and efett, effetto, were two): an entry
+    whose headword etc/spelling_variants.csv gives as a spelling of another, with the same part of speech and an
+    Italian word in common, is folded into that one. Its sources, English words, verb forms and note move over, and
+    a feminine or plural found in a document replaces a predicted one (two found feminines are both kept). Only
+    spellings written in a document belong in that file, never one worked out from a plural or a feminine: ciara
+    is a feminine of ciaar, not proof of a Rögn spelling ciar (owner, 2026-12-21). Run after every file of etc/ has
+    found its entries. Returns what was folded, for the build's summary."""
+    E, S, V = rows["entries.csv"], rows["senses.csv"], rows["variants.csv"]
+    vids, done = Ids(v["ID"] for v in V), []
+    plurals = {(r["Language_ID"], pages.key(r["Form"])): r["Plural"].strip()
+               for r in pages.read(ETC / "words_from_texts.csv") if (r["Plural"] or "").strip()}
+
+    def meanings(e):
+        return {pages.plain(pages.bare(w)) for s in S if s["Entry_ID"] == e["ID"] and s["Status"] != "rejected"
+                for w in pages.split_translation(s["Description"] or "")}
+
+    def live(form, language):
+        return [e for e in E if pages.key(e["Headword"]) == pages.key(form) and e["Language_ID"] == language
+                and e["Status"] not in ("rejected", "typo")]
+    for r in pages.read(ETC / "spelling_variants.csv"):
+        lang = r["Language_ID"]
+        for form in (f.strip() for f in r["Variants"].split(";") if f.strip()):
+            for e in live(form, lang):
+                target = next((t for t in live(r["Headword"], lang) if t is not e and meanings(t) & meanings(e)
+                               and t["Part_Of_Speech"] == e["Part_Of_Speech"]
+                               and (r.get("Part_Of_Speech") or "").strip() in ("", e["Part_Of_Speech"])), None)
+                if not target:
+                    continue
+                own = {pages.key(s["Description"]): s for s in S if s["Entry_ID"] == target["ID"] and s["Status"] != "rejected"}
+                for s in (s for s in S if s["Entry_ID"] == e["ID"] and s["Status"] != "rejected"):
+                    twin = own.get(pages.key(s["Description"]))
+                    if twin:                                   # the same Italian: keep every English word
+                        have = pages.split_translation(twin["Description_English"] or "")
+                        twin["Description_English"] = ", ".join(have + [
+                            w for w in pages.split_translation(s["Description_English"] or "") if w not in have]) or None
+                if e.get("Feminine_Status") == "attested":
+                    both = [target["Feminine"], e["Feminine"]] if target.get("Feminine_Status") == "attested" else [e["Feminine"]]
+                    target["Feminine"], target["Feminine_Status"] = " / ".join(dict.fromkeys(both)), "attested"
+                if (lang, pages.key(form)) in plurals and (lang, pages.key(r["Headword"])) not in plurals:
+                    target["Plural"] = e["Plural"]
+                for col in ("Note", "Note_English"):
+                    target[col] = target.get(col) or e.get(col)
+                # add_spellings() cited the main entry's documents for this spelling: it has its own
+                V[:] = [v for v in V if not (v["Entry_ID"] == target["ID"] and pages.key(v["Form"]) == pages.key(form))]
+                for t in rows.values():                        # whatever pointed at the entry now points at the other
+                    for x in t:
+                        for col in ("Entry_ID", "Variant_Of", "Feminine_Of", "Base_Verb"):
+                            if t is not S and t is not V and x.get(col) == e["ID"]:
+                                x[col] = target["ID"]
+                fold_entry(rows, e, target, "spelling", "accepted", r.get("Evidence") or None, vids)
+                done.append(f"{form} -> {target['Headword']}")
+    return done
 
 
 def add_notes(rows):

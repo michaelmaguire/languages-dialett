@@ -521,10 +521,12 @@ def dialect_shown(p):
     predicted rather than found in a document (bass/bassa †; sec †/seca when the source has only seca;
     sctradina † for a noun found only in the plural, an infinitive † for a verb found only conjugated)."""
     if p.get("pos") == "adjective" and p.get("feminine"):
-        masc = p["dialect"] + (INFERRED if p.get("masculine_inferred") else "")
+        first, *others = p["dialect"].split(" / ")
+        masc = " / ".join([first + (INFERRED if p.get("masculine_inferred") else ""), *others])
         return feminine.with_feminine(masc, p["feminine"] + (INFERRED if p.get("feminine_inferred") else ""))
     if p.get("headword_inferred"):
-        return p["dialect"] + INFERRED      # sctradina †, pl. sctradin; surid † (v.): only a plural or a conjugated form is found
+        first, *others = p["dialect"].split(" / ")
+        return " / ".join([first + INFERRED, *others])      # sctradina †, pl. sctradin; surid † (v.): only a plural or a conjugated form is found
     return p["dialect"]
 
 
@@ -585,7 +587,7 @@ def dictionary_table(part, entries):
     cols = [c for c in ("dialect", "italian", "english") if c != part["head"]] + ["region", "note", "source"]
     show = {"dialect": lambda s: s["dialect"] + (f" *{s['label']}*" if s["label"] else "") + (FLAG if s["check"] else ""),
             "italian": lambda s: s["italian"], "english": lambda s: s["english"], "region": lambda s: s["region"],
-            "source": lambda s: src_link(s["source"], text="↗")}
+            "source": lambda s: " ".join(src_link(x, text="↗") for x in [s["source"], *s["more_sources"]])}
 
     def head_cell(e):
         if part["head"] != "dialect":
@@ -921,6 +923,8 @@ def render(uniq, tables, eng, topics=None):
             "names are other parts of Ticino, and a blank means the variety has not been identified yet. "
             f"{FLAG.strip()} marks an entry the extraction script was unsure about; follow ↗ to the source "
             "document to check it. "
+            "Other spellings of a word follow it (*efet / efett*); one from another region is named (*col / coll (Basso "
+            "Ceresio)*), or shown without a region when its variety has not been identified (*corp / còrp*). "
             f"{INFERRED.strip()} after the Italian means the lesson gives the word in dialect only and the Italian "
             "was supplied afterwards. "
             "After each word, its part of speech: " + ", ".join(f"*{en}* {pos}" for pos, (en, it) in POS_ABBR.items())

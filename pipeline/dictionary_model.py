@@ -9,8 +9,8 @@ look-ups, and fixes had to be made twice (the double arrow, the homograph labels
     book["parts"][0]               # Dialett → Italiano → English
         ["sections"][0]            # the letter A ("#" last: entries with no word to sort on)
             ["entries"][0]         # one headword: head, words, flag, notes, no_word
-                ["senses"][0]      # dialect, label, italian, english, region, note, source, check, new_word,
-                                   # verb_page
+                ["senses"][0]      # dialect, label, italian, english, region, note, source, more_sources, check,
+                                   # new_word, verb_page
 
 Saved by step 4 as pipeline/cache/dictionary_model.json (not committed: rebuilt on every build), which
 step 5 and the tests read.
@@ -60,17 +60,78 @@ def rows_for(words, head):
     return pages.lookup_rows(words, head)
 
 
+def fold_spellings(groups):
+    """The Dialett look-up's groups (one headword each), with a word of another region folded into the row of the
+    same word spelled another way: còrp is shown right after the headword, 'corp / còrp', and coll with its region,
+    'col / coll (Basso Ceresio)' (owner, 2026-12-21: they looked like two words). Only an accent, an apostrophe or a
+    doubled letter may differ, and the part of speech and an Italian word must be the same. The folded word's
+    source is linked after the main one's; a meaning the main word does not have stays as a line of its own.
+    Rögn spellings of one word are one entry already (fold_spellings() in lexicon.py)."""
+    def spellings(p):
+        return pages.SPELLINGS.split(p["dialect"])
+
+    def alike(p, q):
+        return p["pos"] == q["pos"] and letters(p) & letters(q)
+
+    def letters(p):                                # an adjective's feminine too: sctrac/straca, stracch/stracca
+        return {pages.same_letters(f) for x in (p["dialect"], p["feminine"] or "") for f in pages.SPELLINGS.split(x) if f}
+
+    def italian(p):
+        return {pages.plain(pages.bare(w)) for w in pages.split_translation(p["italian"].replace(pages.INFERRED, ""))}
+
+    def own(p):                                    # not the 'x (= y)' line of an alternate spelling
+        return "(= " not in p["dialect"]
+    groups = [list(g) for g in groups]
+    for i, g in enumerate(groups):
+        rogn_pos = {p["pos"] for p in g if p["canonical"] == "yes" and own(p)}
+        for pos in dict.fromkeys(p["pos"] for p in g if p["canonical"] != "yes" and own(p)):
+            if pos in rogn_pos:                    # the same word, spelled the same: already one row
+                continue
+            folded = [p for p in g if p["pos"] == pos and p["canonical"] != "yes" and own(p)]
+            for j, t in sorted(enumerate(groups), key=lambda x: not any(p["canonical"] == "yes" for p in x[1])):
+                main = next((p for p in t if j != i and own(p) and (p["canonical"] == "yes" or j < i)
+                             and alike(p, folded[0]) and any(italian(p) & italian(q) for q in folded)), None)
+                if main:
+                    fold(t, main, folded, spellings, italian)
+                    g[:] = [p for p in g if not any(p is q for q in folded)]
+                    break
+    return [g for g in groups if g]
+
+
+def fold(row, main, folded, spellings, italian):
+    """Put the rows of one word of another region (folded) into the row of the same word, main (fold_spellings)."""
+    same = [n for n, p in enumerate(row) if (p["dialect"], p["pos"]) == (main["dialect"], main["pos"])]
+    known = {pages.key(f) for f in spellings(main)}
+    where = pages.region(folded[0])
+    if pages.key(folded[0]["dialect"]) in known:   # Rögn writes trüsà too: a line with the region, no new spelling
+        new = []
+    else:
+        new = [folded[0]["dialect"] + (f" ({where})" if where else "")]
+    for n in same:
+        row[n] = dict(row[n], other_spellings=[*row[n].get("other_spellings", []), *new])
+    for q in folded:
+        n = next((n for n in same if italian(q) & italian(row[n])), None)
+        if new and italian(q) <= set().union(*(italian(row[n]) for n in same)):
+            row[n]["more_sources"] = [*row[n].get("more_sources", []), q["source"]]
+            row[n]["note"] = "; ".join(x for x in dict.fromkeys([row[n]["note"], q["note"]]) if x)
+        else:                                      # a line of its own, under the main word's name, with its region
+            row.append(dict(q, dialect=main["dialect"], other_spellings=row[same[0]]["other_spellings"],
+                            **{k: main[k] for k in ("gender", "plural", "feminine", "feminine_inferred", "partner",
+                                                    "masculine_inferred", "headword_inferred", "principal")}))
+
+
 def sense(p, part, verb_pages):
     lang = part["lang"]
     first = pages.SPELLINGS.split(p["dialect"])[0].strip()
     page = verb_pages.get(pages.key(p["dialect"])) or verb_pages.get(pages.key(first)) if p.get("pos") == "verb" else None
-    return {"dialect": pages.dialect_shown(p), "label": pages.word_label(p, lang), "pos": p.get("pos") or "",
+    return {"dialect": pages.dialect_shown(dict(p, dialect=" / ".join([p["dialect"], *p.get("other_spellings", [])]))), "label": pages.word_label(p, lang), "pos": p.get("pos") or "",
             # a verb's page (Verbs/<file>), which the PDF links the verb to (owner, 2026-10-30)
             "verb_page": page or "",
             "italian": p["italian"] + (pages.INFERRED if p.get("supplied") else ""),
             "english": p["english"], "region": pages.region(p), "note": p["note"],
             "entry_note": p.get("entry_note_en" if lang == "en" else "entry_note", ""),
-            "source": p["source"], "check": bool(p["check"])}
+            "source": p["source"], "more_sources": [x for x in dict.fromkeys(p.get("more_sources", [])) if x != p["source"]],
+            "check": bool(p["check"])}
 
 
 def entry(group, part, verb_pages):
@@ -108,6 +169,8 @@ def part_model(words, part, verb_pages):
         group = letters[name]
         merged = pages.merge_same_head([p for p in group if p[head]], head, part["others"], pages.region) \
             + [[p] for p in group if not p[head]]
+        if head == "dialect":
+            merged = fold_spellings(merged)
         sections.append({"letter": name, "name": part["no_word"] if name == "#" else name,
                          "entries": [entry(g, part, verb_pages) for g in merged]})
     return {**{x: part[x] for x in ("head", "lang", "title", "pdf_title")}, "rows": len(rows),

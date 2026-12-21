@@ -8,9 +8,9 @@ Tutto ciò che nelle pagine generate non è preso direttamente da un documento d
 |---|---|
 | [† Infiniti dialettali dedotti](#infiniti-dedotti) | 56 |
 | [† Forme verbali dedotte](#forme-verbali-dedotte) | 7655 |
-| [† Italiano aggiunto agli elenchi solo in dialetto](#italiano-aggiunto) | 7 |
+| [† Italiano aggiunto agli elenchi solo in dialetto](#italiano-aggiunto) | 6 |
 | [Domande aperte](#domande-aperte) | 8 |
-| [Grafie preferite](#grafie-preferite) | 182 |
+| [Grafie preferite](#grafie-preferite) | 217 |
 | [† Parole nei nomi degli argomenti non trovate nel corso](#nomi-degli-argomenti) | 6 |
 | [⚠ Estrazioni incerte](#estrazioni-incerte) | 7 |
 
@@ -39,7 +39,9 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | adess · ades · dèss | ora, adesso | now |
 | almen · almeno · almenu | almeno | at least |
 | altru · altro | altro | other |
+| ann · an | anno | year |
 | assee · asée | abbastanza | enough |
+| autunn · autün | autunno | autumn |
 | barabitt · barabit | monello | rascal |
 | barbiis · barbis | baffi | moustache |
 | bef · bèf | bere | to drink |
@@ -47,14 +49,18 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | belissim · belisim | bellissimo | very beautiful |
 | bell · bèla · bel | bello | beautiful, nice |
 | biciclèta · biciclett | bicicletta | bicycle |
+| biscott · biscot | biscotto | biscuit |
 | bröd · bröö | brodo | broth |
 | brütt · brüt | brutto | ugly |
 | bun · bon | buono | good |
+| butéga · butega | bottega | shop, workshop |
+| calzon / braag · calzòn |  |  |
 | canzun · canzon | canzone | song |
-| capél · capèl | cappello | hat |
+| capél · capèl · capell | cappello | hat |
 | capital · capitaal | capitale | capital (city) |
 | cert · certu | certo | certainly, of course |
 | chissà · chisà | chissà | who knows |
+| cità · città | città | city, town |
 | comün · cumün | comune | municipality |
 | cöör · cör | cuore | heart |
 | cor · côr | correre | to run |
@@ -71,6 +77,7 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | denc · dencc | dente | tooth |
 | diferent · divers | diverso, differente | different |
 | disasctru · disastru | disastro | disaster |
+| discdott · discdot | diciotto | eighteen |
 | discmentigà · dismentiga | dimenticare | to forget |
 | dopu · dop | dopo | after, then |
 | dörmi · durmì | dormire | to sleep |
@@ -78,6 +85,7 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | dunque · dunca | dunque | so |
 | duprà · doprà | adoperare | to use |
 | ecu · eccu | ecco | here is, that is |
+| efet · efett | effetto | effect |
 | entüsiascmo · entüsiascmu · entüsiasmo | entusiasmo | enthusiasm |
 | escperienza · esperienza | esperienza | experience |
 | escpressiun · espressiun | espressione | expression |
@@ -90,93 +98,117 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | fiüm · fiümm | fiume | river |
 | fö · föö | fuori | out, outside |
 | forse · forsi | forse | perhaps |
+| fredel · fredèl | fratello | brother |
+| fuieet · fuiett | bigliettino | little note, note |
 | fümm · füm | fumo | smoke |
 | gatt · gat | gatto | cat |
 | gent · gént | genitori | parents |
 | ghett · ghet | ghette | gaiters |
 | giò · giô · giõ | giù | down |
 | giögà · giügà | giocare | to play |
+| giüsct · giüsst | giusto | right, fair, just, righteous |
 | giüsctizia · giüstizia | giustizia | justice |
+| grant · grand | grande | big, large, great |
 | gross · gros | grosso | big |
 | grüpp · grüp | gruppo | group |
 | güsct · güst | gusto | flavour |
 | ier · ièr | ieri | yesterday |
 | impresa · impressa | veloce, in fretta | fast |
+| impusibil · impussibil | impossibile | impossible |
 | incöö · incö | oggi | today |
+| interesant · interessant | interessante | interesting, exciting |
 | intreg · intreeg | intero | whole |
 | istaa · isctaa | estate | summer |
 | italian · itaglian | italiano | Italian |
 | kifer · chifer · chifar | cornetto | croissant |
+| laag · lag | lago | lake |
 | lacc · latt | latte | milk |
 | laur · laor · lavór · lavur | alloro | bay laurel |
 | lavurà · laurà | lavorare | to work |
+| lenc · lencc | leggere | to read |
+| letra · lettra | lettera | letter |
+| lett (lecc) · let | letto | bed |
 | lor · luur · lur | loro | they, them |
 | lünedi · lünedì | lunedì | Monday |
 | lüs · lüüs | luce | light |
 | maesctru · maestru | maestro | teacher |
 | magiur · magior | maggiore | greater, larger |
 | mamm · mam | madre | mother |
-| manté · mantégnì | mantenere | to keep, to maintain |
+| manté · mantégnì · mantegnì | mantenere | to keep, to maintain |
 | mantuvan · mantovana | mantovano | Mantuan |
 | matt · mat | sciocco | foolish, silly |
+| mees · mès | mese | month |
 | mesctée · mestee · misctée | mestiere | trade |
 | met · mett | mettere | to put |
 | miée · mié | moglie | wife |
 | miliun · milion | milione | million |
 | moltu · multu · multo | molto | very, a lot |
+| mül · mull | mulo | mule |
 | na · nà | andare | to go |
 | nagot · nagöta · nagott | niente | nothing |
 | naziun · nazion | nazione | nation |
-| nessün · nesün · nisün | nessuno | no, none |
+| necesari · necessari | necessario | necessary |
+| nef / fioca · neef |  |  |
+| nessün · nisün | nessuno | no, none |
 | nient · niente | niente | nothing |
 | nocc · nott | buio | dark |
 | nöf · neuf | nuovo | new |
 | nöfcent · növcent | novecento | nine hundred |
 | nos · noss | nostro | our |
 | nosa · nossa | nostra | our (f.) |
-| nümm · nüm · numm | noi | we, us |
+| nümm · nüm | noi | we, us |
+| paas · pas | pace | peace |
 | pasà · passà | passare | to pass; spend (time) |
 | pasiùn · passiún | passione | passion |
 | pè · pé · pée · pee | piede | foot |
 | peer · pei | pelo | fur, hair |
+| pel · pell | pelle | skin |
 | perfett · perfet | perfetto | perfect |
 | pes · pess | pesce | fish |
 | piatt · piat | piatto | plate |
+| pobbia · pobia | pioppo | poplar |
 | poc · pooc · pòch | poco | little, not much |
 | podé · pudé | potere | to be able to |
 | presct · prést | presto | early, soon |
+| principesa · principessa | principessa | princess |
 | problema · prubléma | problema | problem |
 | prodot · prudot | prodotto | product |
 | propi · propri | proprio | really, just |
+| prufunt · prufund | profondo | deep |
 | prugett · pruget | progetto | project |
 | purtropp · pürtrop | purtroppo | unfortunately |
 | püsee · püssee | più | more |
+| pusibil · pussibil | possibile | possible |
+| pusibilità · pussibilitá | possibilità | possibility, chance, opportunity |
 | quadrel · quadrell | mattone | brick |
 | qual · quaa | quale | which |
 | quel · quéll | quello | that, that one |
 | quesctu · questu · quescto | questo | this, this one |
 | question · quéstiun | questione | question |
+| rat · ratt | topo | mouse, rat |
 | realizzaziun · realizaziun | realizzazione | realization |
 | refüdà · rifüdà | rifiutare | to refuse |
 | regordas · regurdas | ricordarsi | to remember |
 | rescpond · riscpund | rispondere | to answer |
 | ricurs · ricors | ricorso | appeal |
 | rilasant · rilassant | rilassante | relaxing |
+| riscpett · riscpet | rispetto | respect |
 | ros · ross | rosso | red |
 | sachett · sachet | sacchetto | bag |
 | salüd · salüt | salute | health |
 | salvas · salvass | salvarsi | to save oneself |
 | sbaià · sbaglià | sbagliare | to get wrong |
 | scbat · scbatt | sbattere | to slam |
+| scfurtünaa · sc’furtünaa | sfortunato | unlucky |
 | sciur · scioor | signore, ricco | gentleman, rich man |
 | scpend · spent | spendere | to spend |
-| scperà · sperà | sperare | to hope |
 | scpess · spes · spess | spesso | often (da scpess) |
+| scpiagia · scpiaggia | spiaggia | beach |
 | sctasira · stasira | stasera | tonight, this evening |
 | sctazion · staziun · sctaziun | stazione | station |
 | sctela · sctèla · stell | stella | star |
 | sctess · stess | uguale | same |
-| sctrac · straca · stracc | stanco | tired |
+| sctrac · stracc | stanco | tired |
 | sctrada · sctráda · stràda | strada | road, street |
 | sctudià · studià | studiare | to study |
 | sctudià · stüdià · studià | studiare | to study |
@@ -193,11 +225,13 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | sôta · sot | sotto | under |
 | stomic · sctomic | stomaco | stomach |
 | sucietà · società | società | society |
+| süperbo · superbu | superbo | proud, haughty |
 | süpermercaa · supermercaat | supermercato | supermarket |
 | surèla · surela | sorella | sister |
 | suscpir · suspir | sospiro | sigh |
 | taula · tavula | tavola | table |
 | tenziun · tenzion | attenzione | attention |
+| teritori · territori | territorio | territory |
 | töö · tö | comprare | to buy |
 | tri · trii | tre | three |
 | tropp · trop | troppo | too, too much |
@@ -213,6 +247,7 @@ Le lezioni scrivono queste parole in più modi. Tutte le grafie restano e si pos
 | vert · vèrt | aprire | to open |
 | ves · véss | essere | to be |
 | vesctii · visctii | vestito | dress, suit |
+| vif · viv | vivere | to live |
 | vosà o vusà · vôsà o vusà | gridare | to shout |
 | vutant · vutan | ottanta | eighty |
 | zenta · zentura | cintura | belt |
@@ -328,7 +363,7 @@ Una riga per ogni verbo con almeno una forma dedotta. I *tempi interi* sono le c
 | [lavà](Verbs/lava-lavare.md) | lavare | vegh † | presente; imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; participio passato |  |
 | [lavas](Verbs/lavas-lavarsi.md) | lavarsi | ves | passato prossimo; condizionale presente; condizionale passato; congiuntivo imperfetto; imperativo |  |
 | [lavurà / laurà](Verbs/lavura-lavorare.md) | lavorare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: lavrum, lavruf, i lavran |
-| [lenc](Verbs/lenc-leggere.md) | leggere | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | imperfetto: lengheva, ta lenghevat, la/al lengheva, lenghevuf, i lenghevan |
+| [lenc / lencc](Verbs/lenc-leggere.md) | leggere | vegh † | passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo | imperfetto: lengheva, ta lenghevat, la/al lengheva, lenghevuf, i lenghevan |
 | [mancà](Verbs/manca-mancare.md) † | mancare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato | presente: manchi, ta mancat, mancum, mancuf, i mancan |
 | [mandà](Verbs/manda-mandare.md) | mandare | vegh † | imperfetto; passato prossimo; trapassato prossimo; futuro; futuro prossimo; condizionale presente; condizionale passato; congiuntivo presente; congiuntivo imperfetto; imperativo; imperativo negativo; gerundio; participio passato |  |
 | [mangià](Verbs/mangia-mangiare.md) | mangiare | vegh | passato prossimo; condizionale presente; congiuntivo imperfetto; imperativo; gerundio |  |
@@ -430,7 +465,6 @@ Queste parole compaiono nelle lezioni solo in dialetto, in elenchi sotto un tito
 
 | Dialett | Italiano aggiunto | Inglese | Fonte |
 |---|---|---|---|
-| interessant | interessante | interesting, exciting | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/notes_added_by_hand.csv) |
 | remignaga | albicocca | apricot | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-01-30-0000-Cors%20da%20dialett%20da%20R%C3%B6gn%20lezium%201%20e%202.docx) |
 | mica | pagnotta | loaf | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
 | nuschifer | cornetto alle noci | nut croissant | [↗](https://github.com/michaelmaguire/languages-dialett-raw/blob/main/2023-02-28-0951-7a%20leziun%20da%20dialet%20da%20R%C3%B6gn.docx) |
