@@ -286,7 +286,7 @@ Name/Property | Datatype | Description
 
 property | value
  --- | ---
-[dc:extent](http://purl.org/dc/terms/extent) | 490
+[dc:extent](http://purl.org/dc/terms/extent) | 492
 
 
 ### Columns
